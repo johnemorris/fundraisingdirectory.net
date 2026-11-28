@@ -168,6 +168,7 @@ function canonicalProgramPatch(program: Record<string, any>): Record<string, any
     availability_state: program.availability_state,
     geographic_restriction: program.geographic_restriction,
     feature_availability: program.feature_availability,
+    local_discovery: program.local_discovery,
     economics_mode: program.economics_mode,
     economics: program.economics,
     requirements: program.requirements,

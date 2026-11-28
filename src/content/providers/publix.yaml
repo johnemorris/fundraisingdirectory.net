@@ -1,0 +1,183 @@
+meta:
+  id: prov_500030
+  schema_version: 2
+  created_at: '2026-11-28'
+  created_by: user_000001
+  modified_at: '2026-11-28'
+  modified_by: user_000001
+  deleted: false
+  deleted_at: null
+  deleted_by: null
+  deletion_reason: null
+identity:
+  name: Publix
+  slug: publix
+  legal_name: null
+  aliases: []
+  website: https://www.publix.com/
+  fundraising_url: https://corporate.publix.com/community/requests/community-relations-contacts
+  logo: null
+classification:
+  methods:
+    - everyday-passive-fundraising
+  products_services: []
+  organizations:
+    - schools
+  outcomes:
+    - cash
+programs:
+  - id: prog_500060
+    name: Publix Partners
+    slug: publix-partners
+    url: https://corporate.publix.com/community/requests/community-relations-contacts
+    method: everyday-passive-fundraising
+    products_services: []
+    channels:
+      - in-person
+    online_ordering: null
+    fulfillment:
+      - varies
+    inventory_model: unknown
+    upfront_cost: unknown
+    ease_to_raise: null
+    summary: Publix Partners. In-store checkout only (phone number or Publix App); excludes Instacart delivery/curbside, gift cards, alcohol, tobacco, lottery, prescriptions, stamps.
+    local_discovery:
+      participation_model: corporate-standardized
+      program_status: confirmed
+      reach: regional-network
+      markets:
+        - wake-county-nc
+      booking_url: https://corporate.publix.com/community/requests/community-relations-contacts
+      scheduling:
+        booking: required
+        days: []
+        time_blocks: []
+        notes: Must link My Publix Partner in Club Publix profile.
+      seasonal_notes: Year-round
+      participation_notes: In-store checkout only (phone number or Publix App); excludes Instacart delivery/curbside, gift cards, alcohol, tobacco, lottery, prescriptions, stamps. Current enrollment URL needs recheck; contact Publix Community Relations before relying on this program.
+      source_ids:
+        - src_590030
+      research_id: wc_030
+    economics_mode: program-specific
+    economics:
+      status: known
+      arrangements:
+        - type: other
+          value:
+            kind: variable
+            description: Quarterly checks issued up to 4x/year based on linked supporter grocery spend; balances under $250 roll over.
+          basis: Program-specific qualifying activity described by the provider
+          conditions:
+            - $250 quarterly minimum earning threshold for check issuance.
+          caveats:
+            - Terms are from the November 26 research snapshot; confirm your format and location before booking.
+      notes: []
+    requirements:
+      status: known
+      legal_status: []
+      age_range: null
+      grade_range: null
+      participation_requirements:
+        - Accredited K-12 schools
+        - $250 quarterly minimum earning threshold for check issuance.
+      minimum_group_size: null
+      minimum_order: null
+      minimum_sales: null
+      other_restrictions:
+        - In-store checkout only (phone number or Publix App); excludes Instacart delivery/curbside, gift cards, alcohol, tobacco, lottery, prescriptions, stamps.
+      editorial_summary: Accredited K-12 schools
+    timing:
+      status: known
+      notes:
+        - Must link My Publix Partner in Club Publix profile.
+        - Year-round
+      setup_lead_time: null
+      campaign_duration: null
+      fulfillment_time: null
+      funds_available_time: null
+      payout_time: null
+      payout_schedules: []
+    logistics:
+      status: known
+      notes:
+        - In-store checkout only (phone number or Publix App); excludes Instacart delivery/curbside, gift cards, alcohol, tobacco, lottery, prescriptions, stamps.
+    outcomes:
+      - cash
+geography:
+  scope:
+    - us-nationwide
+  countries:
+    - US
+  states: []
+  regions: []
+  notes: Publix footprint (NC, SC, GA, AL, TN, VA, KY; select store exclusions). Research reports Wake County presence; this does not certify all stores participate.
+content:
+  summary: Publix Partners. In-store checkout only (phone number or Publix App); excludes Instacart delivery/curbside, gift cards, alcohol, tobacco, lottery, prescriptions, stamps.
+  how_it_works: Request the provider's approval using its application or local contact process. Must link My Publix Partner in Club Publix profile.
+  best_for: []
+  considerations:
+    - In-store checkout only (phone number or Publix App); excludes Instacart delivery/curbside, gift cards, alcohol, tobacco, lottery, prescriptions, stamps.
+    - $250 quarterly minimum earning threshold for check issuance.
+    - 'Seasonal availability: Year-round'
+    - The research URL publix.com/partners returned 404 during the November 28 automated check. An official participation document supports the program, but confirm current enrollment with Publix Community Relations.
+status:
+  lifecycle: active
+  first_verified_at: '2026-11-26'
+  last_verified_at: '2026-11-26'
+  next_review_at: null
+  inactive_since: null
+  inactive_reason: null
+verification:
+  level: partially-verified
+  review_status: needs-recheck
+  completeness: standard
+  first_researched_at: '2026-11-26'
+  reviewed_by: Wake County supplied research
+  verified_by: null
+  sources:
+    - id: src_500030
+      type: official-program
+      url: https://www.publix.com/partners
+      title: 'Publix: program source supplied by Wake County research'
+      checked_at: '2026-11-26'
+      status: needs-recheck
+      supports:
+        - path: programs
+          status: current
+          notes: Imported from supplied research wc_030; brand program evidence does not confirm every store.
+      notes: Research inventory wc_030. Local participation and uncertain terms retain their qualifications.
+    - id: src_590030
+      type: official-document
+      url: https://corporate.publix.com/about-publix/publix-faq/-/media/CD9820B7C63D4659943B89A43F653537.ashx
+      title: Publix Partners participation form
+      checked_at: '2026-11-28'
+      status: current
+      supports:
+        - path: programs
+          status: current
+          notes: Published participation agreement; current enrollment remains subject to confirmation.
+      notes: Keeps a primary program source while the research landing URL is unavailable.
+provenance:
+  discovered_via:
+    - editorial-research
+  intake_origins:
+    - internal-research
+  legacy:
+    listed: false
+    name: null
+    url: null
+commercial_research:
+  affiliate_status: unknown
+  affiliate_program_url: null
+  affiliate_network: null
+  commission_structure: null
+  cookie_duration_days: null
+  eligibility_requirements: null
+  checked_at: null
+  approved_destination_url: null
+  internal_notes: No referral eligibility or commercial relationship established by this import.
+affiliation:
+  type: none
+  disclosure_required: false
+editorial:
+  featured: false

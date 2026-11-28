@@ -1,0 +1,175 @@
+meta:
+  id: prov_500008
+  schema_version: 2
+  created_at: '2026-11-28'
+  created_by: user_000001
+  modified_at: '2026-11-28'
+  modified_by: user_000001
+  deleted: false
+  deleted_at: null
+  deleted_by: null
+  deletion_reason: null
+identity:
+  name: Freddy's Frozen Custard & Steakburgers
+  slug: freddy-s-frozen-custard-and-steakburgers
+  legal_name: null
+  aliases: []
+  website: https://freddys.force4good.com/
+  fundraising_url: https://freddys.force4good.com/
+  logo: null
+classification:
+  methods:
+    - restaurant-business-partnerships
+  products_services: []
+  organizations:
+    - schools
+    - pto-pta
+    - sports-athletics
+    - nonprofits-charities
+    - churches-faith
+  outcomes:
+    - cash
+programs:
+  - id: prog_500016
+    name: Freddy's Giveback Fundraisers
+    slug: freddy-s-giveback-fundraisers
+    url: https://freddys.force4good.com/
+    method: restaurant-business-partnerships
+    products_services: []
+    channels:
+      - in-person
+    online_ordering: null
+    fulfillment:
+      - varies
+    inventory_model: unknown
+    upfront_cost: unknown
+    ease_to_raise: null
+    summary: Freddy's Giveback Fundraisers. Franchise participation varies; excludes taxes, gift cards, catering, and delivery fees; no on-site flyering.
+    local_discovery:
+      participation_model: corporate-standardized
+      program_status: confirmed
+      reach: national-network
+      markets:
+        - wake-county-nc
+      booking_url: https://freddys.force4good.com/
+      scheduling:
+        booking: required
+        days: []
+        time_blocks: []
+        notes: Excludes non-501(c)(3) religious groups, political groups, and mission/travel trips.
+      seasonal_notes: Year-round
+      participation_notes: Franchise participation varies; excludes taxes, gift cards, catering, and delivery fees; no on-site flyering.
+      source_ids:
+        - src_500008
+      research_id: wc_008
+    economics_mode: program-specific
+    economics:
+      status: known
+      arrangements:
+        - type: other
+          value:
+            kind: variable
+            description: Typically 15%–20% of qualifying food and beverage sales (in-store flyer/mention or app/web GIVEBACK promo code).
+          basis: Program-specific qualifying activity described by the provider
+          conditions:
+            - W-9 or Tax ID if requested; location-specific minimums may apply.
+          caveats:
+            - Terms are from the November 26 research snapshot; confirm your format and location before booking.
+      notes: []
+    requirements:
+      status: known
+      legal_status: []
+      age_range: null
+      grade_range: null
+      participation_requirements:
+        - K-12 schools; PTAs/PTOs; College student groups; Youth sports teams; 501(c)(3) nonprofits and 501(c)(3) churches
+        - W-9 or Tax ID if requested; location-specific minimums may apply.
+      minimum_group_size: null
+      minimum_order: null
+      minimum_sales: null
+      other_restrictions:
+        - Franchise participation varies; excludes taxes, gift cards, catering, and delivery fees; no on-site flyering.
+      editorial_summary: K-12 schools; PTAs/PTOs; College student groups; Youth sports teams; 501(c)(3) nonprofits and 501(c)(3) churches
+    timing:
+      status: known
+      notes:
+        - Excludes non-501(c)(3) religious groups, political groups, and mission/travel trips.
+        - Year-round
+      setup_lead_time: null
+      campaign_duration: null
+      fulfillment_time: null
+      funds_available_time: null
+      payout_time: null
+      payout_schedules: []
+    logistics:
+      status: known
+      notes:
+        - Franchise participation varies; excludes taxes, gift cards, catering, and delivery fees; no on-site flyering.
+    outcomes:
+      - cash
+geography:
+  scope:
+    - us-nationwide
+  countries:
+    - US
+  states: []
+  regions: []
+  notes: US participating Freddy's locations. Research reports Wake County presence; this does not certify all stores participate.
+content:
+  summary: Freddy's Giveback Fundraisers. Franchise participation varies; excludes taxes, gift cards, catering, and delivery fees; no on-site flyering.
+  how_it_works: Request the provider's approval using its application or local contact process. Excludes non-501(c)(3) religious groups, political groups, and mission/travel trips.
+  best_for: []
+  considerations:
+    - Franchise participation varies; excludes taxes, gift cards, catering, and delivery fees; no on-site flyering.
+    - W-9 or Tax ID if requested; location-specific minimums may apply.
+    - 'Seasonal availability: Year-round'
+status:
+  lifecycle: active
+  first_verified_at: '2026-11-26'
+  last_verified_at: '2026-11-26'
+  next_review_at: null
+  inactive_since: null
+  inactive_reason: null
+verification:
+  level: partially-verified
+  review_status: current
+  completeness: standard
+  first_researched_at: '2026-11-26'
+  reviewed_by: Wake County supplied research
+  verified_by: null
+  sources:
+    - id: src_500008
+      type: official-program
+      url: https://freddys.force4good.com/
+      title: 'Freddy''s Frozen Custard & Steakburgers: program source supplied by Wake County research'
+      checked_at: '2026-11-26'
+      status: current
+      supports:
+        - path: programs
+          status: current
+          notes: Imported from supplied research wc_008; brand program evidence does not confirm every store.
+      notes: Research inventory wc_008. Local participation and uncertain terms retain their qualifications.
+provenance:
+  discovered_via:
+    - editorial-research
+  intake_origins:
+    - internal-research
+  legacy:
+    listed: false
+    name: null
+    url: null
+commercial_research:
+  affiliate_status: unknown
+  affiliate_program_url: null
+  affiliate_network: null
+  commission_structure: null
+  cookie_duration_days: null
+  eligibility_requirements: null
+  checked_at: null
+  approved_destination_url: null
+  internal_notes: No referral eligibility or commercial relationship established by this import.
+affiliation:
+  type: none
+  disclosure_required: false
+editorial:
+  featured: false

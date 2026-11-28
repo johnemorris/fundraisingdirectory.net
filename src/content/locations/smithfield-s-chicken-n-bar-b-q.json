@@ -1,0 +1,46 @@
+{
+  "provider_slug": "smithfield-s-chicken-n-bar-b-q",
+  "locations": [
+    {
+      "id": "loc_smithfields_wake_forest",
+      "provider_slug": "smithfield-s-chicken-n-bar-b-q",
+      "program_id": "prog_500030",
+      "name": "Smithfield's Wake Forest",
+      "market": "wake-county-nc",
+      "participation": "location-dependent",
+      "verified_at": "2026-11-26",
+      "booking_url": "https://www.scnbnc.com/",
+      "notes": "Address from supplied research; management must approve a store and one of the proposed Monday–Wednesday dates. Research wc_015.",
+      "sources": [
+        {
+          "url": "https://www.scnbnc.com/",
+          "title": "Business location source (see research ID)",
+          "checked_at": "2026-11-26",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://www.scnbnc.com/",
+          "title": "Program participation research",
+          "checked_at": "2026-11-26",
+          "supports": [
+            "booking"
+          ]
+        }
+      ],
+      "kind": "storefront",
+      "address": "12504 Capital Blvd",
+      "city": "Wake Forest",
+      "state": "NC",
+      "zip": "27587",
+      "coordinates": {
+        "lat": 35.986393002476,
+        "lng": -78.535060534738,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=12504+Capital+Blvd+Wake+Forest+NC+27587&benchmark=Public_AR_Current&format=json",
+        "checked_at": "2026-11-28"
+      }
+    }
+  ]
+}

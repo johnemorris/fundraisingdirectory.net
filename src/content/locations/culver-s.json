@@ -1,0 +1,87 @@
+{
+  "provider_slug": "culver-s",
+  "locations": [
+    {
+      "id": "loc_culvers_apex",
+      "provider_slug": "culver-s",
+      "program_id": "prog_500040",
+      "name": "Culver's Apex",
+      "market": "wake-county-nc",
+      "participation": "location-dependent",
+      "verified_at": "2026-11-26",
+      "booking_url": "https://www.culvers.com/locator",
+      "notes": "Address from supplied research; Share Night participation and terms require this franchise's approval. Research wc_020.",
+      "sources": [
+        {
+          "url": "https://www.culvers.com/locator",
+          "title": "Business location source (see research ID)",
+          "checked_at": "2026-11-26",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://www.culvers.com/locator",
+          "title": "Program participation research",
+          "checked_at": "2026-11-26",
+          "supports": [
+            "booking"
+          ]
+        }
+      ],
+      "kind": "storefront",
+      "address": "1401 Kelly Rd",
+      "city": "Apex",
+      "state": "NC",
+      "zip": "27502",
+      "coordinates": {
+        "lat": 35.738130895312,
+        "lng": -78.895731288754,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1401+Kelly+Rd+Apex+NC+27502&benchmark=Public_AR_Current&format=json",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_culvers_wake_forest",
+      "provider_slug": "culver-s",
+      "program_id": "prog_500040",
+      "name": "Culver's Wake Forest",
+      "market": "wake-county-nc",
+      "participation": "location-dependent",
+      "verified_at": "2026-11-26",
+      "booking_url": "https://www.culvers.com/locator",
+      "notes": "Address from supplied research; Share Night participation and terms require this franchise's approval. Research wc_020.",
+      "sources": [
+        {
+          "url": "https://www.culvers.com/locator",
+          "title": "Business location source (see research ID)",
+          "checked_at": "2026-11-26",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://www.culvers.com/locator",
+          "title": "Program participation research",
+          "checked_at": "2026-11-26",
+          "supports": [
+            "booking"
+          ]
+        }
+      ],
+      "kind": "storefront",
+      "address": "2819 Rogers Rd",
+      "city": "Wake Forest",
+      "state": "NC",
+      "zip": "27587",
+      "coordinates": {
+        "lat": 35.953405726701,
+        "lng": -78.526427135915,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2819+Rogers+Rd+Wake+Forest+NC+27587&benchmark=Public_AR_Current&format=json",
+        "checked_at": "2026-11-28"
+      }
+    }
+  ]
+}

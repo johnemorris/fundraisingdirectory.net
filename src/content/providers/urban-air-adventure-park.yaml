@@ -1,0 +1,252 @@
+meta:
+  id: prov_500036
+  schema_version: 2
+  created_at: '2026-11-28'
+  created_by: user_000001
+  modified_at: '2026-11-28'
+  modified_by: user_000001
+  deleted: false
+  deleted_at: null
+  deleted_by: null
+  deletion_reason: null
+identity:
+  name: Urban Air Adventure Park
+  slug: urban-air-adventure-park
+  legal_name: null
+  aliases: []
+  website: https://www.urbanair.com/
+  fundraising_url: https://www.urbanair.com/donations/
+  logo: null
+classification:
+  methods:
+    - events-activities
+    - in-kind-resource-fundraising
+  products_services: []
+  organizations:
+    - schools
+    - pto-pta
+    - nonprofits-charities
+  outcomes:
+    - cash
+    - supplies
+programs:
+  - id: prog_510360
+    name: Spirit Nights
+    slug: spirit-nights
+    url: https://www.urbanair.com/donations/
+    method: events-activities
+    products_services: []
+    channels:
+      - in-person
+    online_ordering: null
+    fulfillment:
+      - varies
+    inventory_model: unknown
+    upfront_cost: unknown
+    ease_to_raise: null
+    summary: Spirit Nights. Local park schedules Spirit Nights on select weeknights; confirm local park participation.
+    local_discovery:
+      participation_model: corporate-standardized
+      program_status: confirmed
+      reach: national-network
+      markets:
+        - wake-county-nc
+      booking_url: https://www.urbanair.com/donations/
+      scheduling:
+        booking: required
+        days: []
+        time_blocks: []
+        notes: Select weeknights; donation requests require 30+ days advance submission.
+      seasonal_notes: Year-round
+      participation_notes: Local park schedules Spirit Nights on select weeknights; confirm local park participation.
+      source_ids:
+        - src_500036
+      research_id: wc_036
+    economics_mode: program-specific
+    economics:
+      status: known
+      arrangements:
+        - type: other
+          value:
+            kind: variable
+            description: 20% of qualifying Spirit Night proceeds, subject to local park participation and approval.
+          basis: Program-specific qualifying activity
+          conditions:
+            - Tax-exempt ID for donation requests.
+          caveats:
+            - Confirm current written terms and location availability.
+      notes: []
+    requirements:
+      status: known
+      legal_status: []
+      age_range: null
+      grade_range: null
+      participation_requirements:
+        - Schools; PTAs/PTOs; Nonprofits (valid tax-exempt ID required for donation portal)
+        - Tax-exempt ID for donation requests.
+      minimum_group_size: null
+      minimum_order: null
+      minimum_sales: null
+      other_restrictions:
+        - Local park schedules Spirit Nights on select weeknights; confirm local park participation.
+      editorial_summary: Schools; PTAs/PTOs; Nonprofits (valid tax-exempt ID required for donation portal)
+    timing:
+      status: known
+      notes:
+        - Select weeknights; donation requests require 30+ days advance submission.
+        - Year-round
+      setup_lead_time: null
+      campaign_duration: null
+      fulfillment_time: null
+      funds_available_time: null
+      payout_time: null
+      payout_schedules: []
+    logistics:
+      status: known
+      notes:
+        - Local park schedules Spirit Nights on select weeknights; confirm local park participation.
+    outcomes:
+      - cash
+  - id: prog_510361
+    name: Charitable Pass Donations
+    slug: charitable-pass-donations
+    url: https://www.urbanair.com/donations/
+    method: in-kind-resource-fundraising
+    products_services: []
+    channels:
+      - in-person
+    online_ordering: null
+    fulfillment:
+      - varies
+    inventory_model: unknown
+    upfront_cost: unknown
+    ease_to_raise: null
+    summary: Approved in-kind pass donations; not a cash fundraiser.
+    local_discovery:
+      participation_model: corporate-standardized
+      program_status: in-kind-only
+      reach: national-network
+      markets:
+        - wake-county-nc
+      booking_url: https://www.urbanair.com/donations/
+      scheduling:
+        booking: required
+        days: []
+        time_blocks: []
+        notes: Select weeknights; donation requests require 30+ days advance submission.
+      seasonal_notes: Year-round
+      participation_notes: Local park schedules Spirit Nights on select weeknights; confirm local park participation.
+      source_ids:
+        - src_500036
+      research_id: wc_036
+    economics_mode: program-specific
+    economics:
+      status: known
+      arrangements:
+        - type: other
+          value:
+            kind: variable
+            description: In-kind passes by approved donation request; no cash give-back rate.
+          basis: Program-specific qualifying activity
+          conditions:
+            - Tax-exempt ID for donation requests.
+          caveats:
+            - Confirm current written terms and location availability.
+      notes: []
+    requirements:
+      status: known
+      legal_status: []
+      age_range: null
+      grade_range: null
+      participation_requirements:
+        - Schools; PTAs/PTOs; Nonprofits (valid tax-exempt ID required for donation portal)
+        - Tax-exempt ID for donation requests.
+      minimum_group_size: null
+      minimum_order: null
+      minimum_sales: null
+      other_restrictions:
+        - Local park schedules Spirit Nights on select weeknights; confirm local park participation.
+      editorial_summary: Schools; PTAs/PTOs; Nonprofits (valid tax-exempt ID required for donation portal)
+    timing:
+      status: known
+      notes:
+        - Select weeknights; donation requests require 30+ days advance submission.
+        - Year-round
+      setup_lead_time: null
+      campaign_duration: null
+      fulfillment_time: null
+      funds_available_time: null
+      payout_time: null
+      payout_schedules: []
+    logistics:
+      status: known
+      notes:
+        - Local park schedules Spirit Nights on select weeknights; confirm local park participation.
+    outcomes:
+      - supplies
+geography:
+  scope:
+    - us-nationwide
+  countries:
+    - US
+  states: []
+  regions: []
+  notes: US participating Urban Air parks. Research reports Wake County presence; this does not certify all stores participate.
+content:
+  summary: Urban Air Spirit Nights & Charitable Donations. Local park schedules Spirit Nights on select weeknights; confirm local park participation.
+  how_it_works: Request the provider's approval using its application or local contact process. Select weeknights; donation requests require 30+ days advance submission.
+  best_for: []
+  considerations:
+    - Local park schedules Spirit Nights on select weeknights; confirm local park participation.
+    - Tax-exempt ID for donation requests.
+    - 'Seasonal availability: Year-round'
+status:
+  lifecycle: active
+  first_verified_at: '2026-11-26'
+  last_verified_at: '2026-11-26'
+  next_review_at: null
+  inactive_since: null
+  inactive_reason: null
+verification:
+  level: partially-verified
+  review_status: current
+  completeness: standard
+  first_researched_at: '2026-11-26'
+  reviewed_by: Wake County supplied research
+  verified_by: null
+  sources:
+    - id: src_500036
+      type: official-program
+      url: https://www.urbanair.com/
+      title: 'Urban Air Adventure Park: program source supplied by Wake County research'
+      checked_at: '2026-11-26'
+      status: current
+      supports:
+        - path: programs
+          status: current
+          notes: Imported from supplied research wc_036; brand program evidence does not confirm every store.
+      notes: Research inventory wc_036. Local participation and uncertain terms retain their qualifications.
+provenance:
+  discovered_via:
+    - editorial-research
+  intake_origins:
+    - internal-research
+  legacy:
+    listed: false
+    name: null
+    url: null
+commercial_research:
+  affiliate_status: unknown
+  affiliate_program_url: null
+  affiliate_network: null
+  commission_structure: null
+  cookie_duration_days: null
+  eligibility_requirements: null
+  checked_at: null
+  approved_destination_url: null
+  internal_notes: No referral eligibility or commercial relationship established by this import.
+affiliation:
+  type: none
+  disclosure_required: false
+editorial:
+  featured: false

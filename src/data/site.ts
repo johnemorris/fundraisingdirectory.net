@@ -3,6 +3,8 @@ export const SITE_ROUTES = {
   home: "/",
   finder: "/finder/",
   directory: "/providers/",
+  local: "/providers/local/",
+  wakeCounty: "/local/wake-county-nc/",
   about: "/about/",
   contact: "/contact/",
   forProviders: "/for-providers/",

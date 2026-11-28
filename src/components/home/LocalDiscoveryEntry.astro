@@ -1,0 +1,13 @@
+<section class="local-entry" aria-labelledby="local-entry-title"><div class="shell-wide">
+  <div><p class="eyebrow">Local fundraising</p><h2 id="local-entry-title">Look nearby. Verify participation.</h2><p>Explore local restaurants, shops and venues with a ZIP and radius search. Our first researched market is Wake County, NC; national alternatives are available elsewhere.</p><a href="/local/wake-county-nc/">Read the Wake County guide</a></div>
+  <form action="/providers/local/" method="get"><label for="home-local-zip">US ZIP code<input id="home-local-zip" name="zip" pattern="[0-9]{5}" maxlength="5" inputmode="numeric" autocomplete="postal-code" placeholder="27604" required /></label><label for="home-local-radius">Radius<select id="home-local-radius" name="radius"><option value="10">10 miles</option><option value="25">25 miles</option><option value="50">50 miles</option></select></label><button class="button button-primary">Find local opportunities</button></form>
+</div></section>
+<style lang="scss">
+ .local-entry { padding-block:3rem; background:var(--surface-alternate); }
+ .shell-wide { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:2rem; align-items:center; }
+ h2 { color:var(--ink); font-size:clamp(1.75rem,3.5vw,2.5rem); line-height:1.1; }
+ p { line-height:1.75; max-width:60ch; } form { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:1rem; }
+ label { display:grid; gap:.5rem; } input,select { min-width:0; min-height:2.75rem; padding:.75rem; border:1px solid var(--border); border-radius:.5rem; background:white; font:inherit; }
+ button { grid-column:1/-1; } a { display:inline-flex; min-height:2.75rem; align-items:center; }
+ @media(max-width:50rem) { .shell-wide { grid-template-columns:minmax(0,1fr); } }
+</style>

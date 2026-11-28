@@ -118,6 +118,7 @@ export function buildIntakeRecord(draft: Record<string, any>): Record<string, un
     availability_state: text(program.availability_state),
     geographic_restriction: program.geographic_restriction,
     feature_availability: program.feature_availability,
+    local_discovery: program.local_discovery,
     economics_mode: text(program.economics_mode),
     economics: program.economics,
     requirements: program.requirements,

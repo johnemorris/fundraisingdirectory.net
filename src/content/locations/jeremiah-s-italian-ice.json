@@ -1,0 +1,39 @@
+{
+  "provider_slug": "jeremiah-s-italian-ice",
+  "locations": [
+    {
+      "id": "loc_jeremiahs_wake_forest",
+      "provider_slug": "jeremiah-s-italian-ice",
+      "program_id": "prog_500086",
+      "name": "Jeremiah's Italian Ice Wake Forest",
+      "market": "wake-county-nc",
+      "participation": "location-dependent",
+      "verified_at": "2026-11-26",
+      "booking_url": "https://jeremiahsice.com/community-fundraising/",
+      "notes": "Address from supplied research; confirm this operator's Ice Night participation, dates and terms. Research wc_043. Census matched a different street name; no distance coordinate is published.",
+      "sources": [
+        {
+          "url": "https://jeremiahsice.com/locations/",
+          "title": "Business location source (see research ID)",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://jeremiahsice.com/community-fundraising/",
+          "title": "Program participation research",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "booking"
+          ]
+        }
+      ],
+      "kind": "storefront",
+      "address": "3600 Rogers Branch Rd",
+      "city": "Wake Forest",
+      "state": "NC",
+      "zip": "27587"
+    }
+  ]
+}

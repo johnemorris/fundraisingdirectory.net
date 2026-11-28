@@ -1,0 +1,174 @@
+meta:
+  id: prov_500018
+  schema_version: 2
+  created_at: '2026-11-28'
+  created_by: user_000001
+  modified_at: '2026-11-28'
+  modified_by: user_000001
+  deleted: false
+  deleted_at: null
+  deleted_by: null
+  deletion_reason: null
+identity:
+  name: Biscuitville
+  slug: biscuitville
+  legal_name: null
+  aliases: []
+  website: https://biscuitville.com/
+  fundraising_url: https://biscuitville.com/
+  logo: null
+classification:
+  methods:
+    - in-kind-resource-fundraising
+  products_services: []
+  organizations:
+    - schools
+    - nonprofits-charities
+    - churches-faith
+  outcomes:
+    - supplies
+programs:
+  - id: prog_500036
+    name: Biscuitville Community Food Donation Program
+    slug: biscuitville-community-food-donation-program
+    url: https://biscuitville.com/
+    method: in-kind-resource-fundraising
+    products_services: []
+    channels:
+      - in-person
+    online_ordering: null
+    fulfillment:
+      - varies
+    inventory_model: unknown
+    upfront_cost: unknown
+    ease_to_raise: null
+    summary: 'Biscuitville Community Food Donation Program: in-kind support; not an open cash give-back event.'
+    local_discovery:
+      participation_model: in-kind-or-corporate-only
+      program_status: in-kind-only
+      reach: regional-network
+      markets:
+        - wake-county-nc
+      booking_url: https://biscuitville.com/
+      scheduling:
+        booking: required
+        days: []
+        time_blocks: []
+        notes: Cannot resell donated biscuits.
+      seasonal_notes: Year-round
+      participation_notes: Does NOT offer cash contributions, gift cards, or financial percentage-back spirit nights; food items only and cannot be resold.
+      source_ids:
+        - src_500018
+      research_id: wc_018
+    economics_mode: program-specific
+    economics:
+      status: known
+      arrangements:
+        - type: other
+          value:
+            kind: variable
+            description: In-kind fresh-baked biscuit donations (typically up to 100 biscuits) for events; $0 cash giveback.
+          basis: Program-specific qualifying activity described by the provider
+          conditions:
+            - First-come, first-served online request.
+          caveats:
+            - Terms are from the November 26 research snapshot; confirm your format and location before booking.
+      notes: []
+    requirements:
+      status: known
+      legal_status: []
+      age_range: null
+      grade_range: null
+      participation_requirements:
+        - Schools/teachers; Churches; First responders; Healthcare; Nonprofits
+        - First-come, first-served online request.
+      minimum_group_size: null
+      minimum_order: null
+      minimum_sales: null
+      other_restrictions:
+        - Does NOT offer cash contributions, gift cards, or financial percentage-back spirit nights; food items only and cannot be resold.
+      editorial_summary: Schools/teachers; Churches; First responders; Healthcare; Nonprofits
+    timing:
+      status: known
+      notes:
+        - Cannot resell donated biscuits.
+        - Year-round
+      setup_lead_time: null
+      campaign_duration: null
+      fulfillment_time: null
+      funds_available_time: null
+      payout_time: null
+      payout_schedules: []
+    logistics:
+      status: known
+      notes:
+        - Does NOT offer cash contributions, gift cards, or financial percentage-back spirit nights; food items only and cannot be resold.
+    outcomes:
+      - supplies
+geography:
+  scope:
+    - us-regional
+  countries:
+    - US
+  states:
+    - NC
+  regions: []
+  notes: NC, VA, SC. Research reports Wake County presence; this does not certify all stores participate.
+content:
+  summary: 'Biscuitville Community Food Donation Program: in-kind support; not an open cash give-back event.'
+  how_it_works: Request the provider's approval using its application or local contact process. Cannot resell donated biscuits.
+  best_for: []
+  considerations:
+    - Does NOT offer cash contributions, gift cards, or financial percentage-back spirit nights; food items only and cannot be resold.
+    - First-come, first-served online request.
+    - 'Seasonal availability: Year-round'
+status:
+  lifecycle: active
+  first_verified_at: '2026-11-26'
+  last_verified_at: '2026-11-26'
+  next_review_at: null
+  inactive_since: null
+  inactive_reason: null
+verification:
+  level: partially-verified
+  review_status: current
+  completeness: standard
+  first_researched_at: '2026-11-26'
+  reviewed_by: Wake County supplied research
+  verified_by: null
+  sources:
+    - id: src_500018
+      type: official-program
+      url: https://biscuitville.com/
+      title: 'Biscuitville: program source supplied by Wake County research'
+      checked_at: '2026-11-26'
+      status: current
+      supports:
+        - path: programs
+          status: current
+          notes: Imported from supplied research wc_018; brand program evidence does not confirm every store.
+      notes: Research inventory wc_018. Local participation and uncertain terms retain their qualifications.
+provenance:
+  discovered_via:
+    - editorial-research
+  intake_origins:
+    - internal-research
+  legacy:
+    listed: false
+    name: null
+    url: null
+commercial_research:
+  affiliate_status: unknown
+  affiliate_program_url: null
+  affiliate_network: null
+  commission_structure: null
+  cookie_duration_days: null
+  eligibility_requirements: null
+  checked_at: null
+  approved_destination_url: null
+  internal_notes: No referral eligibility or commercial relationship established by this import.
+affiliation:
+  type: none
+  disclosure_required: false
+editorial:
+  featured: false

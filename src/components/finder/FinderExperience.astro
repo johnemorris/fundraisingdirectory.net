@@ -167,6 +167,7 @@ const providerJson = JSON.stringify(providers).replaceAll("<", "\\u003c");
                 ))}
               </div>
               <label class="finder-zip">ZIP / postal code <input name="zip" autocomplete="postal-code" maxlength="10" /></label>
+              <p><a href="/providers/local/" data-finder-local>Check local participation by ZIP and radius</a>. Local search separates confirmed locations from brand programs and national options. US ZIP coverage is incomplete.</p>
               <p class="finder-help">ZIP-level fit is used only when a provider documents a relevant service area.</p>
             </fieldset>
 
@@ -203,6 +204,7 @@ const providerJson = JSON.stringify(providers).replaceAll("<", "\\u003c");
         <p class="eyebrow">Ranked shortlist</p>
         <h2 id="finder-results-title" tabindex="-1">Your recommendations</h2>
         <p data-results-summary aria-live="polite"></p>
+        <p><a href="/providers/local/" data-finder-local>Explore local participation by ZIP</a>; these national program recommendations do not establish nearby store participation.</p>
       </div>
 
       <section class="finder-result-section" aria-labelledby="provider-results-title">
@@ -522,10 +524,13 @@ const providerJson = JSON.stringify(providers).replaceAll("<", "\\u003c");
     return matches.length;
   };
 
+  const updateLocalLinks = (zip: string) => document.querySelectorAll<HTMLAnchorElement>("[data-finder-local]").forEach(link => { link.href = /^\d{5}$/.test(zip) ? `/providers/local/?zip=${encodeURIComponent(zip)}&radius=10` : "/providers/local/"; });
+  form?.querySelector<HTMLInputElement>('[name="zip"]')?.addEventListener('input', event => updateLocalLinks((event.target as HTMLInputElement).value));
   const render = () => {
     if (!form || !providerData) return;
     const providers = JSON.parse(providerData.textContent ?? "[]");
     const answers = answersFromForm();
+    updateLocalLinks(String(answers.zip));
     renderMethods(answers);
     const providerResultCount = renderProviders(answers, providers);
     const suppliedAnswers = Array.from(new FormData(form).entries()).filter(([name, value]) => Boolean(value) && !(["products", "events", "budget"].includes(name) && value === "any")).length;

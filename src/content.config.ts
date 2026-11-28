@@ -1,6 +1,7 @@
 import { defineCollection, reference, z } from "astro:content";
 import { glob } from "astro/loaders";
 import { providerSchema } from "./data/providerSchema";
+import { locationSchema } from "./data/localRecords";
 import { legacyRoutes } from "./data/legacyRoutes";
 import { topicRoutes } from "./data/topics";
 
@@ -25,4 +26,8 @@ const topics = defineCollection({
   }).refine((topic) => !topic.related.includes(topic.legacyPath) && new Set(topic.related).size === topic.related.length, "Related routes must be unique and exclude the current topic"),
 });
 
-export const collections = { providers, topics };
+const locations = defineCollection({
+  loader: glob({ pattern: "*.json", base: "./src/content/locations" }),
+  schema: z.object({ provider_slug: z.string(), locations: z.array(locationSchema) }),
+});
+export const collections = { providers, topics, locations };

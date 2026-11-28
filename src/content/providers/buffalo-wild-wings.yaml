@@ -1,0 +1,174 @@
+meta:
+  id: prov_500012
+  schema_version: 2
+  created_at: '2026-11-28'
+  created_by: user_000001
+  modified_at: '2026-11-28'
+  modified_by: user_000001
+  deleted: false
+  deleted_at: null
+  deleted_by: null
+  deletion_reason: null
+identity:
+  name: Buffalo Wild Wings
+  slug: buffalo-wild-wings
+  legal_name: null
+  aliases: []
+  website: https://www.buffalowildwings.com/
+  fundraising_url: https://www.buffalowildwings.com/
+  logo: null
+classification:
+  methods:
+    - restaurant-business-partnerships
+  products_services: []
+  organizations:
+    - schools
+    - sports-athletics
+    - nonprofits-charities
+    - clubs-community
+  outcomes:
+    - cash
+programs:
+  - id: prog_500024
+    name: Eat Wings, Raise Funds (EWRF)
+    slug: eat-wings-raise-funds-ewrf
+    url: https://www.buffalowildwings.com/
+    method: restaurant-business-partnerships
+    products_services: []
+    channels:
+      - in-person
+    online_ordering: null
+    fulfillment:
+      - varies
+    inventory_model: unknown
+    upfront_cost: unknown
+    ease_to_raise: null
+    summary: Eat Wings, Raise Funds (EWRF). Franchise participation and exact rate vary by location; excludes tax, gratuity, alcohol, and discounts.
+    local_discovery:
+      participation_model: corporate-standardized
+      program_status: confirmed
+      reach: national-network
+      markets:
+        - wake-county-nc
+      booking_url: https://www.buffalowildwings.com/
+      scheduling:
+        booking: required
+        days: []
+        time_blocks: []
+        notes: Recommend 2–4 weeks advance booking; strictly no flyering on or near restaurant property.
+      seasonal_notes: Year-round
+      participation_notes: Franchise participation and exact rate vary by location; excludes tax, gratuity, alcohol, and discounts.
+      source_ids:
+        - src_500012
+      research_id: wc_012
+    economics_mode: program-specific
+    economics:
+      status: known
+      arrangements:
+        - type: other
+          value:
+            kind: variable
+            description: 15%–20% of qualifying pre-tax food and non-alcoholic beverage sales; check arrives 3–5 weeks post-event ($15 check reissue fee may apply).
+          basis: Program-specific qualifying activity described by the provider
+          conditions:
+            - Many locations require $300 minimum pre-tax sales; W-9/501(c)(3) may be required.
+          caveats:
+            - Terms are from the November 26 research snapshot; confirm your format and location before booking.
+      notes: []
+    requirements:
+      status: known
+      legal_status: []
+      age_range: null
+      grade_range: null
+      participation_requirements:
+        - Schools; Sports teams; 501(c)(3) nonprofits; Community groups
+        - Many locations require $300 minimum pre-tax sales; W-9/501(c)(3) may be required.
+      minimum_group_size: null
+      minimum_order: null
+      minimum_sales: null
+      other_restrictions:
+        - Franchise participation and exact rate vary by location; excludes tax, gratuity, alcohol, and discounts.
+      editorial_summary: Schools; Sports teams; 501(c)(3) nonprofits; Community groups
+    timing:
+      status: known
+      notes:
+        - Recommend 2–4 weeks advance booking; strictly no flyering on or near restaurant property.
+        - Year-round
+      setup_lead_time: null
+      campaign_duration: null
+      fulfillment_time: null
+      funds_available_time: null
+      payout_time: null
+      payout_schedules: []
+    logistics:
+      status: known
+      notes:
+        - Franchise participation and exact rate vary by location; excludes tax, gratuity, alcohol, and discounts.
+    outcomes:
+      - cash
+geography:
+  scope:
+    - us-nationwide
+  countries:
+    - US
+  states: []
+  regions: []
+  notes: US participating Buffalo Wild Wings locations. Research reports Wake County presence; this does not certify all stores participate.
+content:
+  summary: Eat Wings, Raise Funds (EWRF). Franchise participation and exact rate vary by location; excludes tax, gratuity, alcohol, and discounts.
+  how_it_works: Request the provider's approval using its application or local contact process. Recommend 2–4 weeks advance booking; strictly no flyering on or near restaurant property.
+  best_for: []
+  considerations:
+    - Franchise participation and exact rate vary by location; excludes tax, gratuity, alcohol, and discounts.
+    - Many locations require $300 minimum pre-tax sales; W-9/501(c)(3) may be required.
+    - 'Seasonal availability: Year-round'
+status:
+  lifecycle: active
+  first_verified_at: '2026-11-26'
+  last_verified_at: '2026-11-26'
+  next_review_at: null
+  inactive_since: null
+  inactive_reason: null
+verification:
+  level: partially-verified
+  review_status: current
+  completeness: standard
+  first_researched_at: '2026-11-26'
+  reviewed_by: Wake County supplied research
+  verified_by: null
+  sources:
+    - id: src_500012
+      type: official-program
+      url: https://www.buffalowildwings.com/
+      title: 'Buffalo Wild Wings: program source supplied by Wake County research'
+      checked_at: '2026-11-26'
+      status: current
+      supports:
+        - path: programs
+          status: current
+          notes: Imported from supplied research wc_012; brand program evidence does not confirm every store.
+      notes: Research inventory wc_012. Local participation and uncertain terms retain their qualifications.
+provenance:
+  discovered_via:
+    - editorial-research
+  intake_origins:
+    - internal-research
+  legacy:
+    listed: false
+    name: null
+    url: null
+commercial_research:
+  affiliate_status: unknown
+  affiliate_program_url: null
+  affiliate_network: null
+  commission_structure: null
+  cookie_duration_days: null
+  eligibility_requirements: null
+  checked_at: null
+  approved_destination_url: null
+  internal_notes: No referral eligibility or commercial relationship established by this import.
+affiliation:
+  type: none
+  disclosure_required: false
+editorial:
+  featured: false

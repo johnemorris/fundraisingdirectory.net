@@ -1,0 +1,46 @@
+{
+  "provider_slug": "stars-and-strikes",
+  "locations": [
+    {
+      "id": "loc_stars_raleigh",
+      "provider_slug": "stars-and-strikes",
+      "program_id": "prog_510370",
+      "name": "Stars and Strikes Raleigh",
+      "market": "wake-county-nc",
+      "participation": "location-dependent",
+      "verified_at": "2026-11-26",
+      "booking_url": "https://www.starsandstrikes.com/",
+      "notes": "Physical location confirmed; ask the Raleigh booking team which brand fundraising formats and dates it offers. Research wc_037.",
+      "sources": [
+        {
+          "url": "https://starsandstrikes.com/our-locations/",
+          "title": "Business location source (see research ID)",
+          "checked_at": "2026-11-26",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://starsandstrikes.com/locations/raleigh-nc/",
+          "title": "Program participation research",
+          "checked_at": "2026-11-26",
+          "supports": [
+            "booking"
+          ]
+        }
+      ],
+      "kind": "storefront",
+      "address": "4020 Capital Blvd",
+      "city": "Raleigh",
+      "state": "NC",
+      "zip": "27604",
+      "coordinates": {
+        "lat": 35.835380082353,
+        "lng": -78.582060455308,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=4020+Capital+Blvd+Raleigh+NC+27604&benchmark=Public_AR_Current&format=json",
+        "checked_at": "2026-11-28"
+      }
+    }
+  ]
+}

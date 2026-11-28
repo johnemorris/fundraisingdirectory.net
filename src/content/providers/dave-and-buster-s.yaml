@@ -1,0 +1,252 @@
+meta:
+  id: prov_500034
+  schema_version: 2
+  created_at: '2026-11-28'
+  created_by: user_000001
+  modified_at: '2026-11-28'
+  modified_by: user_000001
+  deleted: false
+  deleted_at: null
+  deleted_by: null
+  deletion_reason: null
+identity:
+  name: Dave & Buster's
+  slug: dave-and-buster-s
+  legal_name: null
+  aliases: []
+  website: https://www.daveandbusters.com/
+  fundraising_url: https://www.daveandbusters.com/
+  logo: null
+classification:
+  methods:
+    - product-sales
+    - events-activities
+  products_services: []
+  organizations:
+    - schools
+    - pto-pta
+    - sports-athletics
+    - nonprofits-charities
+  outcomes:
+    - cash
+programs:
+  - id: prog_510340
+    name: Power Card Fundraising
+    slug: power-card-fundraising
+    url: https://www.daveandbusters.com/
+    method: product-sales
+    products_services: []
+    channels:
+      - in-person
+    online_ordering: null
+    fulfillment:
+      - varies
+    inventory_model: unknown
+    upfront_cost: unknown
+    ease_to_raise: null
+    summary: Power Card Fundraising. Spirit Nights coordinated with local store Special Events department (typically Mon/Tue/Thu); Power Card campaigns often via GroupRaise.
+    local_discovery:
+      participation_model: corporate-standardized
+      program_status: confirmed
+      reach: national-network
+      markets:
+        - wake-county-nc
+      booking_url: https://www.daveandbusters.com/
+      scheduling:
+        booking: required
+        days: []
+        time_blocks: []
+        notes: Spirit Nights typically Mon, Tue, or Thu.
+      seasonal_notes: Year-round
+      participation_notes: Spirit Nights coordinated with local store Special Events department (typically Mon/Tue/Thu); Power Card campaigns often via GroupRaise.
+      source_ids:
+        - src_500034
+      research_id: wc_034
+    economics_mode: program-specific
+    economics:
+      status: known
+      arrangements:
+        - type: other
+          value:
+            kind: variable
+            description: 50% profit on $10 or $20 Power Card sales; research reports no expiration and waived activation fees. Confirm campaign terms.
+          basis: Program-specific qualifying activity
+          conditions:
+            - Varies by campaign format.
+          caveats:
+            - Confirm current written terms and location availability.
+      notes: []
+    requirements:
+      status: known
+      legal_status: []
+      age_range: null
+      grade_range: null
+      participation_requirements:
+        - Schools; PTOs; Sports teams; Nonprofits
+        - Varies by campaign format.
+      minimum_group_size: null
+      minimum_order: null
+      minimum_sales: null
+      other_restrictions:
+        - Spirit Nights coordinated with local store Special Events department (typically Mon/Tue/Thu); Power Card campaigns often via GroupRaise.
+      editorial_summary: Schools; PTOs; Sports teams; Nonprofits
+    timing:
+      status: known
+      notes:
+        - Spirit Nights typically Mon, Tue, or Thu.
+        - Year-round
+      setup_lead_time: null
+      campaign_duration: null
+      fulfillment_time: null
+      funds_available_time: null
+      payout_time: null
+      payout_schedules: []
+    logistics:
+      status: known
+      notes:
+        - Spirit Nights coordinated with local store Special Events department (typically Mon/Tue/Thu); Power Card campaigns often via GroupRaise.
+    outcomes:
+      - cash
+  - id: prog_510341
+    name: Spirit Nights
+    slug: spirit-nights
+    url: https://www.daveandbusters.com/
+    method: events-activities
+    products_services: []
+    channels:
+      - in-person
+    online_ordering: null
+    fulfillment:
+      - varies
+    inventory_model: unknown
+    upfront_cost: unknown
+    ease_to_raise: null
+    summary: Spirit Nights. Spirit Nights coordinated with local store Special Events department (typically Mon/Tue/Thu); Power Card campaigns often via GroupRaise.
+    local_discovery:
+      participation_model: corporate-standardized
+      program_status: confirmed
+      reach: national-network
+      markets:
+        - wake-county-nc
+      booking_url: https://www.daveandbusters.com/
+      scheduling:
+        booking: required
+        days: []
+        time_blocks: []
+        notes: Spirit Nights typically Mon, Tue, or Thu.
+      seasonal_notes: Year-round
+      participation_notes: Spirit Nights coordinated with local store Special Events department (typically Mon/Tue/Thu); Power Card campaigns often via GroupRaise.
+      source_ids:
+        - src_500034
+      research_id: wc_034
+    economics_mode: program-specific
+    economics:
+      status: known
+      arrangements:
+        - type: other
+          value:
+            kind: variable
+            description: Approximately 20% on qualifying food, non-alcoholic drinks and game play; local event approval required.
+          basis: Program-specific qualifying activity
+          conditions:
+            - Varies by campaign format.
+          caveats:
+            - Confirm current written terms and location availability.
+      notes: []
+    requirements:
+      status: known
+      legal_status: []
+      age_range: null
+      grade_range: null
+      participation_requirements:
+        - Schools; PTOs; Sports teams; Nonprofits
+        - Varies by campaign format.
+      minimum_group_size: null
+      minimum_order: null
+      minimum_sales: null
+      other_restrictions:
+        - Spirit Nights coordinated with local store Special Events department (typically Mon/Tue/Thu); Power Card campaigns often via GroupRaise.
+      editorial_summary: Schools; PTOs; Sports teams; Nonprofits
+    timing:
+      status: known
+      notes:
+        - Spirit Nights typically Mon, Tue, or Thu.
+        - Year-round
+      setup_lead_time: null
+      campaign_duration: null
+      fulfillment_time: null
+      funds_available_time: null
+      payout_time: null
+      payout_schedules: []
+    logistics:
+      status: known
+      notes:
+        - Spirit Nights coordinated with local store Special Events department (typically Mon/Tue/Thu); Power Card campaigns often via GroupRaise.
+    outcomes:
+      - cash
+geography:
+  scope:
+    - us-nationwide
+  countries:
+    - US
+  states: []
+  regions: []
+  notes: US Dave & Buster's locations (Power Cards usable nationwide). Research reports Wake County presence; this does not certify all stores participate.
+content:
+  summary: Power Card Fundraising Campaigns & Spirit Nights. Spirit Nights coordinated with local store Special Events department (typically Mon/Tue/Thu); Power Card campaigns often via GroupRaise.
+  how_it_works: Request the provider's approval using its application or local contact process. Spirit Nights typically Mon, Tue, or Thu.
+  best_for: []
+  considerations:
+    - Spirit Nights coordinated with local store Special Events department (typically Mon/Tue/Thu); Power Card campaigns often via GroupRaise.
+    - Varies by campaign format.
+    - 'Seasonal availability: Year-round'
+status:
+  lifecycle: active
+  first_verified_at: '2026-11-26'
+  last_verified_at: '2026-11-26'
+  next_review_at: null
+  inactive_since: null
+  inactive_reason: null
+verification:
+  level: partially-verified
+  review_status: current
+  completeness: standard
+  first_researched_at: '2026-11-26'
+  reviewed_by: Wake County supplied research
+  verified_by: null
+  sources:
+    - id: src_500034
+      type: official-program
+      url: https://www.daveandbusters.com/
+      title: 'Dave & Buster''s: program source supplied by Wake County research'
+      checked_at: '2026-11-26'
+      status: current
+      supports:
+        - path: programs
+          status: current
+          notes: Imported from supplied research wc_034; brand program evidence does not confirm every store.
+      notes: Research inventory wc_034. Local participation and uncertain terms retain their qualifications.
+provenance:
+  discovered_via:
+    - editorial-research
+  intake_origins:
+    - internal-research
+  legacy:
+    listed: false
+    name: null
+    url: null
+commercial_research:
+  affiliate_status: unknown
+  affiliate_program_url: null
+  affiliate_network: null
+  commission_structure: null
+  cookie_duration_days: null
+  eligibility_requirements: null
+  checked_at: null
+  approved_destination_url: null
+  internal_notes: No referral eligibility or commercial relationship established by this import.
+affiliation:
+  type: none
+  disclosure_required: false
+editorial:
+  featured: false

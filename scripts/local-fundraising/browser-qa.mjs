@@ -1,0 +1,55 @@
+import assert from 'node:assert/strict';
+import {mkdir,writeFile} from 'node:fs/promises';
+const {chromium}=await import(process.env.PLAYWRIGHT_MODULE??'playwright');
+const base=process.env.WORKER_PREVIEW_ORIGIN??'http://127.0.0.1:8789';
+assert.ok(['127.0.0.1','localhost'].includes(new URL(base).hostname),'Local QA only');
+const output=process.env.QA_OUTPUT??'reports/local-fundraising-qa';await mkdir(output,{recursive:true});
+const browser=await chromium.launch({headless:true,...(process.env.BROWSER_EXECUTABLE?{executablePath:process.env.BROWSER_EXECUTABLE}:{})});
+const context=await browser.newContext({viewport:{width:390,height:844}});await context.addInitScript(()=>localStorage.setItem('fdn_analytics_consent','denied'));
+const page=await context.newPage();const errors=[],requests=[],observations=[];
+page.on('pageerror',error=>errors.push(error.message));page.on('request',r=>requests.push(r.url()));
+const visit=async path=>{const response=await page.goto(base+path);assert.equal(response.status(),200);await page.waitForTimeout(100);};
+const check=async label=>{const sizes=await page.evaluate(()=>({viewport:innerWidth,scroll:document.documentElement.scrollWidth}));assert.ok(sizes.scroll<=sizes.viewport+1,label);observations.push({label,...sizes});};
+try{
+ await visit('/providers/local/?zip=27604&radius=10');
+ await page.waitForFunction(()=>!document.querySelector('[data-local-status]').textContent.includes('Looking up'));
+ assert.match(await page.locator('[data-local-status]').innerText(),/intersects Wake County/);
+ assert.equal(await page.locator('[data-local-results=nearby] li').count(),1);
+ assert.match(await page.locator('[data-local-results=nearby]').innerText(),/Sky Zone Raleigh/);
+ assert.doesNotMatch(await page.locator('[data-local-results=nearby] h4').innerText(),/Apex/);
+ assert.match(await page.locator('[data-local-results=dependent]').innerText(),/Kona Ice/);
+ assert.match(await page.locator('[data-local-results=inKind]').innerText(),/Biscuitville/);
+ assert.match(await page.locator('[data-local-results=national]').innerText(),/Virtual Community Fundraiser/);
+ await check('mobile ZIP matches');await page.screenshot({path:`${output}/mobile-local-results.png`});
+ await page.locator('#local-zip').fill('27502');await page.locator('#local-radius').selectOption('50');await page.getByRole('button',{name:'Find opportunities',exact:true}).click();
+ await page.waitForFunction(()=>document.querySelector('[data-local-status]').textContent.includes('27502'));
+ assert.match(await page.locator('[data-local-results=dependent]').innerText(),/Sky Zone Apex/);
+ const apex=page.locator('[data-local-results=dependent] li').filter({has:page.getByRole('heading',{name:'Sky Zone Apex',exact:true})});assert.doesNotMatch(await apex.innerText(),/Local terms: 20%/);
+ await page.locator('#local-zip').fill('10001');await page.getByRole('button',{name:'Find opportunities',exact:true}).click();await page.waitForFunction(()=>document.querySelector('[data-local-status]').textContent.includes('10001'));
+ assert.match(await page.locator('[data-local-status]').innerText(),/outside our populated/);assert.equal(await page.locator('[data-local-results=nearby] li').count(),0);assert.ok(await page.locator('[data-local-results=national] li').count()>0);
+ await page.screenshot({path:`${output}/mobile-outside-market.png`});
+ await page.locator('#local-zip').fill('00000');await page.getByRole('button',{name:'Find opportunities',exact:true}).click();await page.waitForFunction(()=>document.querySelector('[data-local-status]').textContent.includes('not represented'));
+ assert.equal(await page.locator('[data-local-results=nearby] li').count(),0);assert.match(await page.locator('[data-local-status]').innerText(),/may still be a valid postal ZIP/);
+ await visit('/providers/local/?zip=abcde&radius=999');assert.match(await page.locator('[data-local-status]').innerText(),/five-digit/);
+ await visit('/providers/local/');await page.locator('#local-zip').focus();await page.keyboard.type('27604');await page.keyboard.press('Tab');assert.equal(await page.evaluate(()=>document.activeElement.id),'local-radius');await page.keyboard.press('Tab');await page.keyboard.press('Enter');await page.waitForFunction(()=>document.querySelector('[data-local-status]').textContent.includes('27604'));
+ // A failed second lookup must not leave the previous ZIP's matches visible.
+ await page.route('**/data/zcta/100.json',route=>route.fulfill({status:503,body:'Unavailable'}));
+ await page.locator('#local-zip').fill('10001');await page.getByRole('button',{name:'Find opportunities',exact:true}).click();
+ await page.waitForFunction(()=>document.querySelector('[data-local-status]').textContent.includes('temporarily unavailable'));
+ assert.equal(await page.locator('[data-local-results=nearby] li').count(),0);
+ assert.ok(await page.locator('[data-local-results=national] li').count()>0);
+ await page.unroute('**/data/zcta/100.json');
+ await visit('/');await page.locator('#home-local-zip').fill('27604');await page.getByRole('button',{name:'Find local opportunities',exact:true}).click();await page.waitForURL('**/providers/local/?**');assert.equal(new URL(page.url()).searchParams.get('zip'),'27604');
+ await visit('/finder/?group=schools&method=product-sales&zip=27604');assert.ok((await page.locator('[data-finder-local]').first().getAttribute('href')).includes('zip=27604'));
+ for(const width of [390,820,1280,1440]){await page.setViewportSize({width,height:1000});for(const path of ['/','/providers/local/','/local/wake-county-nc/','/providers/panda-express/','/providers/sky-zone/']){await visit(path);await check(`${width} ${path}`);if(width===390||width===1440)await page.screenshot({path:`${output}/${width}-${path==='/'?'home':path.split('/').filter(Boolean).join('-')}.png`});}}
+ await page.setViewportSize({width:1440,height:1000});await visit('/providers/local/');await page.locator('[data-provider-menu-toggle]').focus();await page.keyboard.press('Enter');const nav=page.locator('#provider-discovery-menu');assert.ok(await nav.isVisible());assert.equal(await nav.getByRole('link',{name:'Local opportunities by ZIP'}).getAttribute('aria-current'),'page');await page.keyboard.press('Escape');assert.ok(await nav.isHidden());
+ await visit('/local/wake-county-nc/');assert.ok(await page.locator('[data-provider-menu]').evaluate(e=>e.classList.contains('is-current-section')));
+ await page.locator('[data-provider-menu-toggle]').focus();await page.keyboard.press('Enter');
+ assert.equal(await page.locator('#provider-discovery-menu').getByRole('link',{name:'Local opportunities by ZIP'}).getAttribute('aria-current'),'location');
+ await page.keyboard.press('Escape');
+ const nojs=await browser.newContext({javaScriptEnabled:false,viewport:{width:390,height:844}});const n=await nojs.newPage();await n.goto(base+'/providers/local/?zip=27604');assert.ok(await n.getByRole('link',{name:'Read the Wake County guide and sourced location list'}).isVisible());assert.equal(await n.locator('[data-local-results=nearby] li').count(),0);await n.goto(base+'/local/wake-county-nc/');assert.equal(await n.locator('tbody tr').count(),37);await n.locator('.table-wrap').focus();await n.keyboard.press('ArrowRight');await n.waitForTimeout(100);assert.ok(await n.locator('.table-wrap').evaluate(e=>e.scrollLeft>0));await nojs.close();
+ const zipRequests=requests.filter(url=>/\/data\/zcta\//.test(url));assert.ok(zipRequests.length>0);assert.ok(zipRequests.every(url=>url.startsWith(base+'/data/zcta/')));assert.ok(!requests.some(url=>/google-analytics|googletagmanager|maps\.google|mapbox|geocoding.geo.census/.test(url)));
+ assert.deepEqual(errors,[]);
+ await writeFile(`${output}/results.json`,JSON.stringify({result:'PASS',observations,pageErrors:errors,zipRequests:[...new Set(zipRequests)],notes:['No live emails, bookings, affiliate applications or analytics events sent.','Keyboard ZIP form, menu and scrollable table checked; native labels/headings/status regions used.','No-JS search does not imply local matches; substantive hub remains usable.']},null,2)+'\n');
+ console.log(`Local browser QA passed: ${observations.length} viewport checks; ZIP/radius, fallback, territory separation, national/in-kind grouping, keyboard, homepage/Finder entry and no-JS hub.`);
+}finally{await browser.close();}

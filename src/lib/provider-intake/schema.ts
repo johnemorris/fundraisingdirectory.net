@@ -1,4 +1,5 @@
 import { z } from "astro/zod";
+import { localDiscoverySchema } from "../../data/localMetadata.ts";
 import {
   availabilityStateSchema,
   featureAvailabilityItemSchema,
@@ -78,6 +79,7 @@ export const intakeProgramSchema = z.object({
   availability_state: availabilityStateSchema.optional(),
   geographic_restriction: geographicRestrictionSchema.optional(),
   feature_availability: z.array(featureAvailabilityItemSchema).min(1).optional(),
+  local_discovery: localDiscoverySchema.optional(),
   economics_mode: z.enum(PROGRAM_ECONOMICS_MODES).optional(),
   economics: programEconomicsSchema.optional(),
   requirements: programRequirementsSchema.optional(),

@@ -1,0 +1,19 @@
+{
+  "jeremiah-s-italian-ice": {
+    "website": "https://jeremiahsice.com/",
+    "booking_url": "https://jeremiahsice.com/community-fundraising/",
+    "source_id": "src_590043",
+    "source_url": "https://jeremiahsice.com/community-fundraising/",
+    "source_title": "Community fundraising",
+    "note": "Updated the research's dead www/fundraising URL. No new financial rate inferred."
+  },
+  "publix": {
+    "website": "https://www.publix.com/",
+    "booking_url": "https://corporate.publix.com/community/requests/community-relations-contacts",
+    "source_id": "src_590030",
+    "source_url": "https://corporate.publix.com/about-publix/publix-faq/-/media/CD9820B7C63D4659943B89A43F653537.ashx",
+    "source_title": "Publix Partners participation form",
+    "review_status": "needs-recheck",
+    "note": "The research URL publix.com/partners returned 404 during the November 28 automated check. An official participation document supports the program, but confirm current enrollment with Publix Community Relations."
+  }
+}

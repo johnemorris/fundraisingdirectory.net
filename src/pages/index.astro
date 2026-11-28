@@ -1,5 +1,6 @@
 ---
 import { getCollection } from "astro:content";
+import LocalDiscoveryEntry from "../components/home/LocalDiscoveryEntry.astro";
 import FeaturedFundraisers from "../components/home/FeaturedFundraisers.astro";
 import FundraiserFinder from "../components/home/FundraiserFinder.astro";
 import HowItWorks from "../components/home/HowItWorks.astro";
@@ -40,6 +41,7 @@ const pageDescription =
     <PopularMethods />
     {featuredProvider && <FeaturedFundraisers provider={featuredProvider} />}
     <GroupDiscovery />
+    <LocalDiscoveryEntry />
 
     <section class="ideas-section" aria-labelledby="ideas-title">
       <div class="ideas-shape ideas-shape-one" aria-hidden="true"></div>
