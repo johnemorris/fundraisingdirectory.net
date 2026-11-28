@@ -231,6 +231,7 @@ const providerJson = JSON.stringify(providers).replaceAll("<", "\\u003c");
 </main>
 
 <script>
+  import { LOCAL_PILOT } from "../../data/localPilot";
   import { cloneBrandLogo } from "../../lib/brandLogo";
   import { rankMethodMatches, rankProviderMatches } from "../../lib/finderScoring.js";
   import { formatProviderLabel } from "../../data/providerLabels";
@@ -525,7 +526,7 @@ const providerJson = JSON.stringify(providers).replaceAll("<", "\\u003c");
     return matches.length;
   };
 
-  const updateLocalLinks = (zip: string) => document.querySelectorAll<HTMLAnchorElement>("[data-finder-local]").forEach(link => { link.href = /^\d{5}$/.test(zip) ? `/providers/local/?zip=${encodeURIComponent(zip)}&radius=10` : "/providers/local/"; });
+  const updateLocalLinks = (zip: string) => document.querySelectorAll<HTMLAnchorElement>("[data-finder-local]").forEach(link => { link.href = /^\d{5}$/.test(zip) ? `/providers/local/?zip=${encodeURIComponent(zip)}&radius=${LOCAL_PILOT.radius}` : "/providers/local/"; });
   form?.querySelector<HTMLInputElement>('[name="zip"]')?.addEventListener('input', event => updateLocalLinks((event.target as HTMLInputElement).value));
   const render = () => {
     if (!form || !providerData) return;
