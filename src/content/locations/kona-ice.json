@@ -60,6 +60,36 @@
         "counties": [],
         "notes": "No exclusive territory boundaries inferred from the name."
       }
+    },
+    {
+      "id": "loc_kona_wendell",
+      "provider_slug": "kona-ice",
+      "program_id": "prog_510420",
+      "name": "Kona Ice of Wendell",
+      "participation": "confirmed",
+      "sources": [
+        {
+          "url": "https://www.kona-ice.com/local-site/kona-ice-of-wendell/",
+          "title": "Official operator fundraising and request page",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity",
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://www.kona-ice.com/local-site/kona-ice-of-wendell/",
+      "notes": "Official operator page explicitly offers fundraising. Event ZIP acceptance and exclusive territory boundaries require operator confirmation.",
+      "kind": "territory",
+      "area": {
+        "type": "unresolved",
+        "zips": [],
+        "counties": [],
+        "notes": "No service boundary inferred from the operator name."
+      }
     }
   ]
 }

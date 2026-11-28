@@ -7,6 +7,8 @@ export const localSourceSchema = z.object({
 });
 const base = {
   id: z.string().regex(/^loc_[a-z0-9_]+$/), provider_slug: z.string().regex(/^[a-z0-9-]+$/), program_id: z.string().regex(/^prog_\d{6}$/),
+  additional_program_ids: z.array(z.string().regex(/^prog_\d{6}$/)).optional(),
+  participation_basis: z.enum(['location-program-page', 'booking-directory', 'card-redemption']).optional(),
   name: z.string().min(1),
   participation: z.enum(['confirmed', 'location-dependent', 'not-participating', 'closed', 'unverified']),
   sources: z.array(localSourceSchema).min(1),
@@ -23,6 +25,9 @@ export const locationSchema = z.discriminatedUnion('kind', [
 ]).superRefine((location, ctx) => {
   if (location.participation === 'confirmed' && !location.sources.some(s => s.supports.includes('participation'))) ctx.addIssue({ code: 'custom', message: 'Confirmed participation requires participation evidence' });
   if (location.local_terms_override && !location.sources.some(s => s.supports.includes('terms'))) ctx.addIssue({ code: 'custom', message: 'Terms overrides require local terms evidence' });
+  const programIds=[location.program_id,...(location.additional_program_ids??[])];
+  if(new Set(programIds).size!==programIds.length)ctx.addIssue({code:'custom',message:'Location program references must be unique'});
+  if(location.local_terms_override && location.additional_program_ids?.length)ctx.addIssue({code:'custom',message:'A local terms override must reference one program to avoid cross-format inheritance'});
   if (location.kind === 'territory' && ((location.area.type === 'zip-list' && !location.area.zips.length) || (location.area.type === 'county-list' && !location.area.counties.length))) ctx.addIssue({ code: 'custom', message: 'Defined territory requires explicit geography' });
 });
 export type LocalLocation = z.infer<typeof locationSchema>;
@@ -42,8 +47,10 @@ export function validateLocalReferences(providers: CanonicalProvider[], location
     const location = locationSchema.parse(raw);
     if (ids.has(location.id)) throw new Error('Duplicate location ID'); ids.add(location.id);
     const provider = providers.find(p => p.identity.slug === location.provider_slug);
-    const program = provider?.programs.find(p => p.id === location.program_id);
-    if (!program?.local_discovery) throw new Error(`Unknown local provider/program: ${location.id}`);
-    if (program.local_discovery.program_status === 'unverified' && location.participation === 'confirmed') throw new Error('Unverified program cannot have confirmed opportunity');
+    for(const programId of [location.program_id,...(location.additional_program_ids??[])]){
+      const program = provider?.programs.find(p => p.id === programId);
+      if (!program?.local_discovery) throw new Error(`Unknown local provider/program: ${location.id}`);
+      if (program.local_discovery.program_status === 'unverified' && location.participation === 'confirmed') throw new Error('Unverified program cannot have confirmed opportunity');
+    }
   }
 }

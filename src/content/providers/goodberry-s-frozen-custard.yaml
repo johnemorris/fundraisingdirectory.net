@@ -15,7 +15,7 @@ identity:
   legal_name: null
   aliases: []
   website: https://www.goodberrys.com/
-  fundraising_url: https://www.goodberrys.com/
+  fundraising_url: https://www.goodberrys.com/community-involvement/
   logo: null
 classification:
   methods:
@@ -31,7 +31,7 @@ programs:
   - id: prog_500032
     name: Goodberry's Spirit Nights
     slug: goodberry-s-spirit-nights
-    url: https://www.goodberrys.com/
+    url: https://www.goodberrys.com/community-involvement/
     method: restaurant-business-partnerships
     products_services: []
     channels:
@@ -49,7 +49,7 @@ programs:
       reach: regional-network
       markets:
         - wake-county-nc
-      booking_url: https://www.goodberrys.com/
+      booking_url: https://www.goodberrys.com/community-involvement/
       scheduling:
         booking: required
         days: []
@@ -59,6 +59,7 @@ programs:
       participation_notes: Coordinated with individual local Goodberry's stand.
       source_ids:
         - src_500016
+        - src_591016
       research_id: wc_016
     economics_mode: program-specific
     economics:
@@ -90,15 +91,15 @@ programs:
       editorial_summary: Local schools; PTOs; Youth groups; Nonprofits
     timing:
       status: known
-      notes:
-        - Scheduled evening coordinated directly via Community Involvement portal.
-        - Year-round
       setup_lead_time: null
       campaign_duration: null
       fulfillment_time: null
       funds_available_time: null
       payout_time: null
       payout_schedules: []
+      notes:
+        - Scheduled evening coordinated directly via Community Involvement portal.
+        - Year-round
     logistics:
       status: known
       notes:
@@ -148,6 +149,17 @@ verification:
           status: current
           notes: Imported from supplied research wc_016; brand program evidence does not confirm every store.
       notes: Research inventory wc_016. Local participation and uncertain terms retain their qualifications.
+    - id: src_591016
+      type: official-program-page
+      url: https://www.goodberrys.com/community-involvement/
+      title: Official Spirit Night form and locations
+      checked_at: '2026-11-28'
+      status: current
+      supports:
+        - path: programs
+          status: current
+          notes: Program/source recheck only; individual location confirmation is stored separately.
+      notes: Program/source recheck only; individual location confirmation is stored separately.
 provenance:
   discovered_via:
     - editorial-research

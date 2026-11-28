@@ -15,7 +15,7 @@ identity:
   legal_name: null
   aliases: []
   website: https://www.harristeeter.com/together-in-education
-  fundraising_url: https://www.harristeeter.com/together-in-education
+  fundraising_url: https://www.harristeeter.com/i/round-up
   logo: null
 classification:
   methods:
@@ -27,9 +27,9 @@ classification:
     - cash
 programs:
   - id: prog_500058
-    name: Together in Education (TIE)
+    name: Together in Education — legacy school-linking model needs recheck
     slug: together-in-education-tie
-    url: https://www.harristeeter.com/together-in-education
+    url: https://www.harristeeter.com/i/round-up
     method: everyday-passive-fundraising
     products_services: []
     channels:
@@ -40,70 +40,47 @@ programs:
     inventory_model: unknown
     upfront_cost: unknown
     ease_to_raise: null
-    summary: Together in Education (TIE). Earnings apply only to Harris Teeter private-label brands (HT, Simple Truth, Private Selection, Pet Pride, Luvsome, Comforts, Abound); VIC card must be re-linked annually.
+    summary: The previously imported school-linked Together in Education model is not supported by the current official destination. The present page describes corporate-selected round-up beneficiaries.
     local_discovery:
       participation_model: corporate-standardized
-      program_status: confirmed
+      program_status: unverified
       reach: regional-network
       markets:
         - wake-county-nc
-      booking_url: https://www.harristeeter.com/together-in-education
+      booking_url: https://www.harristeeter.com/i/round-up
       scheduling:
-        booking: required
+        booking: unknown
         days: []
         time_blocks: []
-        notes: Annual VIC card re-linking required starting August 1.
-      seasonal:
-        start: 08-01
-        end: 05-31
-      seasonal_notes: School year (August 1–May 31)
-      participation_notes: Earnings apply only to Harris Teeter private-label brands (HT, Simple Truth, Private Selection, Pet Pride, Luvsome, Comforts, Abound); VIC card must be re-linked annually.
+        notes: No open school enrollment process verified.
+      seasonal_notes: Legacy school-year earning window is not verified as current.
+      participation_notes: The previously imported school-linked Together in Education model is not supported by the current official destination. The present page describes corporate-selected round-up beneficiaries.
       source_ids:
-        - src_500029
+        - src_591029
+        - src_591129
       research_id: wc_029
     economics_mode: program-specific
     economics:
-      status: known
-      arrangements:
-        - type: other
-          value:
-            kind: variable
-            description: Ongoing passive school rewards paid 3x/year (Dec, Mar, Jun) for Aug 1–May 31 tracking period; unreached balances roll over.
-          basis: Program-specific qualifying activity described by the provider
-          conditions:
-            - $250 minimum for Dec and Mar checks; ~$25 minimum for Jun check.
-          caveats:
-            - Terms are from the November 26 research snapshot; confirm your format and location before booking.
+      status: researched-unknown
+      arrangements: []
       notes: []
     requirements:
-      status: known
+      status: researched-unknown
       legal_status: []
       age_range: null
       grade_range: null
-      participation_requirements:
-        - Public and private Pre-K–12 schools
-        - $250 minimum for Dec and Mar checks; ~$25 minimum for Jun check.
+      participation_requirements: []
       minimum_group_size: null
       minimum_order: null
       minimum_sales: null
-      other_restrictions:
-        - Earnings apply only to Harris Teeter private-label brands (HT, Simple Truth, Private Selection, Pet Pride, Luvsome, Comforts, Abound); VIC card must be re-linked annually.
-      editorial_summary: Public and private Pre-K–12 schools
+      other_restrictions: []
+      editorial_summary: null
     timing:
-      status: known
-      notes:
-        - Annual VIC card re-linking required starting August 1.
-        - School year (August 1–May 31)
-      setup_lead_time: null
-      campaign_duration: null
-      fulfillment_time: null
-      funds_available_time: null
-      payout_time: null
-      payout_schedules: []
+      status: researched-unknown
+      notes: []
     logistics:
-      status: known
-      notes:
-        - Earnings apply only to Harris Teeter private-label brands (HT, Simple Truth, Private Selection, Pet Pride, Luvsome, Comforts, Abound); VIC card must be re-linked annually.
+      status: researched-unknown
+      notes: []
     outcomes:
       - cash
 geography:
@@ -116,15 +93,13 @@ geography:
   regions: []
   notes: Harris Teeter footprint (NC, SC, VA, MD, DE, DC, FL, GA). Research reports Wake County presence; this does not certify all stores participate.
 content:
-  summary: Together in Education (TIE). Earnings apply only to Harris Teeter private-label brands (HT, Simple Truth, Private Selection, Pet Pride, Luvsome, Comforts, Abound); VIC card must be re-linked annually.
-  how_it_works: Request the provider's approval using its application or local contact process. Annual VIC card re-linking required starting August 1.
+  summary: The previously imported school-linked Together in Education model is not supported by the current official destination. The present page describes corporate-selected round-up beneficiaries.
+  how_it_works: Do not plan a school-linked VIC-card campaign from this record. The 2026 round-up announcement names nonprofit partners and a July–September window; it does not establish open school enrollment.
   best_for: []
   considerations:
-    - Earnings apply only to Harris Teeter private-label brands (HT, Simple Truth, Private Selection, Pet Pride, Luvsome, Comforts, Abound); VIC card must be re-linked annually.
-    - $250 minimum for Dec and Mar checks; ~$25 minimum for Jun check.
-    - 'Seasonal availability: School year (August 1–May 31)'
+    - Legacy enrollment, rates, payout thresholds and annual linking claims require fresh primary-source confirmation. This record is excluded from active recommendations.
 status:
-  lifecycle: active
+  lifecycle: uncertain
   first_verified_at: '2026-11-26'
   last_verified_at: '2026-11-26'
   next_review_at: null
@@ -132,7 +107,7 @@ status:
   inactive_reason: null
 verification:
   level: partially-verified
-  review_status: current
+  review_status: needs-recheck
   completeness: standard
   first_researched_at: '2026-11-26'
   reviewed_by: Wake County supplied research
@@ -143,12 +118,34 @@ verification:
       url: https://www.harristeeter.com/together-in-education
       title: 'Harris Teeter: program source supplied by Wake County research'
       checked_at: '2026-11-26'
-      status: current
+      status: needs-recheck
       supports:
         - path: programs
           status: current
           notes: Imported from supplied research wc_029; brand program evidence does not confirm every store.
       notes: Research inventory wc_029. Local participation and uncertain terms retain their qualifications.
+    - id: src_591029
+      type: official-program-page
+      url: https://www.harristeeter.com/i/round-up
+      title: Current Together in Education destination
+      checked_at: '2026-11-28'
+      status: current
+      supports:
+        - path: programs
+          status: current
+          notes: Legacy TIE URL redirects to corporate round-up campaigns, not school-by-school VIC linking.
+      notes: Legacy TIE URL redirects to corporate round-up campaigns, not school-by-school VIC linking.
+    - id: src_591129
+      type: official-program-page
+      url: https://www.harristeeter.com/i/press-release-harris-teeter-launches-together-in-education-round-up-campaign-2026
+      title: Official 2026 campaign announcement
+      checked_at: '2026-11-28'
+      status: current
+      supports:
+        - path: programs
+          status: current
+          notes: July 1–September 29 campaign benefited named nonprofit partners; not an open school enrollment program.
+      notes: July 1–September 29 campaign benefited named nonprofit partners; not an open school enrollment program.
 provenance:
   discovered_via:
     - editorial-research

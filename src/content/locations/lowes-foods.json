@@ -1,0 +1,60 @@
+{
+  "provider_slug": "lowes-foods",
+  "locations": [
+    {
+      "id": "loc_lowes_rolesville",
+      "provider_slug": "lowes-foods",
+      "program_id": "prog_500062",
+      "additional_program_ids": [
+        "prog_590031"
+      ],
+      "participation_basis": "card-redemption",
+      "name": "Lowes Foods of Rolesville",
+      "participation": "confirmed",
+      "sources": [
+        {
+          "url": "https://www.lowesfoods.com/store-locator/store-226",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://www.lowesfoods.com/cart2class",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        },
+        {
+          "url": "https://support.lowesfoods.com/hc/en-us/articles/21967916722189-What-is-Club-Cash",
+          "title": "Official Club Cash purchase/resale program",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://www.lowesfoods.com/cart2class",
+      "notes": "Rolesville store uses a Raleigh postal address. Cart 2 Class requires a linked, participating school; Club Cash requires an approved gift-card account. These are shopping/card programs, not local Spirit Nights.",
+      "kind": "storefront",
+      "address": "8440 Louisburg Rd Suite 110",
+      "city": "Raleigh",
+      "state": "NC",
+      "zip": "27616",
+      "coordinates": {
+        "lat": 35.893531,
+        "lng": -78.50957,
+        "precision": "official-point",
+        "source_url": "https://www.lowesfoods.com/store-locator/store-226",
+        "checked_at": "2026-11-28"
+      }
+    }
+  ]
+}

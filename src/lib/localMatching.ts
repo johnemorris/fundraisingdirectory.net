@@ -44,23 +44,26 @@ export function matchLocal(index: LocalIndex, zip: string, radius: number, point
     }
     // Location evidence can match across a state/market boundary. Brand footprint
     // metadata only controls generic booking suggestions, not sourced locations.
-    let hasConfirmedMatch = false;
-    for(const location of index.locations.filter(l => l.provider_slug===program.providerSlug && l.program_id===program.programId)) {
+    let hasLocationMatch = false;
+    for(const location of index.locations.filter(l => l.provider_slug===program.providerSlug && (l.program_id===program.programId || l.additional_program_ids?.includes(program.programId)))) {
       if(['closed','not-participating','unverified'].includes(location.participation)) continue;
       if(location.kind==='storefront') {
         if(!point||!location.coordinates) continue;
         const distance=haversineMiles([point[0],point[1]],[location.coordinates.lat,location.coordinates.lng]);
         if(distance>radius) continue;
-        const result={program,location,distance,season,reason:location.participation==='confirmed'?'This location advertises fundraising; date and event approval are still required.':'Nearby address; fundraising participation and local terms need confirmation.'};
-        if(location.participation==='confirmed') {nearby.push(result);hasConfirmedMatch=true;} else dependent.push(result);
+        const confirmedReason=location.participation_basis==='booking-directory'?'Listed in the provider’s fundraising request directory; event approval is still required.':location.participation_basis==='card-redemption'?'Local shopping/redemption location for the published program; group enrollment and program conditions still apply.':'This location advertises fundraising; date and event approval are still required.';
+        const result={program,location,distance,season,reason:location.participation==='confirmed'?confirmedReason:'Nearby address; fundraising participation and local terms need confirmation.'};
+        hasLocationMatch=true;
+        if(location.participation==='confirmed') nearby.push(result); else dependent.push(result);
       } else {
         const matches=(location.area.type==='zip-list'&&location.area.zips.includes(zip)) || Boolean(point && location.area.type==='county-list'&&point[2].length>0&&point[2].every(c=>location.area.counties.includes(c)));
-        if(matches && location.participation==='confirmed') {nearby.push({program,location,season,reason:'Published service territory matches this ZIP area; confirm event acceptance.'});hasConfirmedMatch=true;}
-        else if(covered && location.area.type==='unresolved') dependent.push({program,location,season,reason:'Confirmed mobile operator; exact event-ZIP assignment is not verified. No distance or coverage boundary is inferred.'});
+        if(matches && location.participation==='confirmed') {nearby.push({program,location,season,reason:'Published service territory matches this ZIP area; confirm event acceptance.'});hasLocationMatch=true;}
+        else if(covered && location.area.type==='unresolved') {dependent.push({program,location,season,reason:'Confirmed mobile operator; exact event-ZIP assignment is not verified. No distance or coverage boundary is inferred.'});hasLocationMatch=true;}
       }
     }
-    if(regionApplies && !hasConfirmedMatch) dependent.push({program,season,reason:program.local.participation_notes});
+    if(regionApplies && !hasLocationMatch) dependent.push({program,season,reason:program.local.participation_notes});
   }
   nearby.sort((a,b)=>(a.distance??Infinity)-(b.distance??Infinity)||a.program.providerName.localeCompare(b.program.providerName));
+  dependent.sort((a,b)=>(a.location?0:1)-(b.location?0:1)||(a.distance??Infinity)-(b.distance??Infinity)||a.program.providerName.localeCompare(b.program.providerName));
   return {nearby, dependent, national, inKind, covered};
 }

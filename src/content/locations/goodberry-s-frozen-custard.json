@@ -1,0 +1,349 @@
+{
+  "provider_slug": "goodberry-s-frozen-custard",
+  "locations": [
+    {
+      "id": "loc_goodberrys_1146_kildaire_farm_rd",
+      "provider_slug": "goodberry-s-frozen-custard",
+      "program_id": "prog_500032",
+      "participation_basis": "booking-directory",
+      "name": "Goodberry’s Cary – 1146 Kildaire Farm Rd",
+      "participation": "confirmed",
+      "sources": [
+        {
+          "url": "https://www.goodberrys.com/community-involvement/",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://www.goodberrys.com/community-involvement/",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://www.goodberrys.com/community-involvement/",
+      "notes": "Selectable in the Spirit Night request form. Monday–Wednesday requests; allow at least two weeks and obtain approval.",
+      "kind": "storefront",
+      "address": "1146 Kildaire Farm Rd",
+      "city": "Cary",
+      "state": "NC",
+      "zip": "27511",
+      "coordinates": {
+        "lat": 35.766419709209,
+        "lng": -78.782954099193,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1146+Kildaire+Farm+Rd%2C+Cary%2C+NC+27511&benchmark=Public_AR_Current&format=json",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_goodberrys_2325_davis_dr",
+      "provider_slug": "goodberry-s-frozen-custard",
+      "program_id": "prog_500032",
+      "participation_basis": "booking-directory",
+      "name": "Goodberry’s Cary – 2325 Davis Dr",
+      "participation": "confirmed",
+      "sources": [
+        {
+          "url": "https://www.goodberrys.com/community-involvement/",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://www.goodberrys.com/community-involvement/",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://www.goodberrys.com/community-involvement/",
+      "notes": "Selectable in the Spirit Night request form. Monday–Wednesday requests; allow at least two weeks and obtain approval.",
+      "kind": "storefront",
+      "address": "2325 Davis Dr",
+      "city": "Cary",
+      "state": "NC",
+      "zip": "27519",
+      "coordinates": {
+        "lat": 35.789332570119,
+        "lng": -78.847088956945,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2325+Davis+Dr%2C+Cary%2C+NC+27519&benchmark=Public_AR_Current&format=json",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_goodberrys_1407_garner_station_blvd",
+      "provider_slug": "goodberry-s-frozen-custard",
+      "program_id": "prog_500032",
+      "participation_basis": "booking-directory",
+      "name": "Goodberry’s Garner – 1407 Garner Station Blvd",
+      "participation": "confirmed",
+      "sources": [
+        {
+          "url": "https://www.goodberrys.com/community-involvement/",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://www.goodberrys.com/community-involvement/",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://www.goodberrys.com/community-involvement/",
+      "notes": "Selectable in the Spirit Night request form. Monday–Wednesday requests; allow at least two weeks and obtain approval. The provider calls this Garner; Census uses a Raleigh mailing locality.",
+      "kind": "storefront",
+      "address": "1407 Garner Station Blvd",
+      "city": "Garner",
+      "state": "NC",
+      "zip": "27603",
+      "coordinates": {
+        "lat": 35.724772346739,
+        "lng": -78.652796988774,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1407+Garner+Station+Blvd%2C+Garner%2C+NC+27603&benchmark=Public_AR_Current&format=json",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_goodberrys_13260_strickland_rd",
+      "provider_slug": "goodberry-s-frozen-custard",
+      "program_id": "prog_500032",
+      "participation_basis": "booking-directory",
+      "name": "Goodberry’s Raleigh – 13260 Strickland Rd",
+      "participation": "confirmed",
+      "sources": [
+        {
+          "url": "https://www.goodberrys.com/community-involvement/",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://www.goodberrys.com/community-involvement/",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://www.goodberrys.com/community-involvement/",
+      "notes": "Selectable in the Spirit Night request form. Monday–Wednesday requests; allow at least two weeks and obtain approval.",
+      "kind": "storefront",
+      "address": "13260 Strickland Rd",
+      "city": "Raleigh",
+      "state": "NC",
+      "zip": "27613",
+      "coordinates": {
+        "lat": 35.907335439706,
+        "lng": -78.726692658072,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=13260+Strickland+Rd%2C+Raleigh%2C+NC+27613&benchmark=Public_AR_Current&format=json",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_goodberrys_2042_clark_ave",
+      "provider_slug": "goodberry-s-frozen-custard",
+      "program_id": "prog_500032",
+      "participation_basis": "booking-directory",
+      "name": "Goodberry’s Raleigh – 2042 Clark Ave",
+      "participation": "confirmed",
+      "sources": [
+        {
+          "url": "https://www.goodberrys.com/community-involvement/",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://www.goodberrys.com/community-involvement/",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://www.goodberrys.com/community-involvement/",
+      "notes": "Selectable in the Spirit Night request form. Monday–Wednesday requests; allow at least two weeks and obtain approval.",
+      "kind": "storefront",
+      "address": "2042 Clark Ave",
+      "city": "Raleigh",
+      "state": "NC",
+      "zip": "27605",
+      "coordinates": {
+        "lat": 35.789030445758,
+        "lng": -78.660057252881,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2042+Clark+Ave%2C+Raleigh%2C+NC+27605&benchmark=Public_AR_Current&format=json",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_goodberrys_2421_spring_forest_rd",
+      "provider_slug": "goodberry-s-frozen-custard",
+      "program_id": "prog_500032",
+      "participation_basis": "booking-directory",
+      "name": "Goodberry’s Raleigh – 2421 Spring Forest Rd",
+      "participation": "confirmed",
+      "sources": [
+        {
+          "url": "https://www.goodberrys.com/community-involvement/",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://www.goodberrys.com/community-involvement/",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://www.goodberrys.com/community-involvement/",
+      "notes": "Selectable in the Spirit Night request form. Monday–Wednesday requests; allow at least two weeks and obtain approval.",
+      "kind": "storefront",
+      "address": "2421 Spring Forest Rd",
+      "city": "Raleigh",
+      "state": "NC",
+      "zip": "27615",
+      "coordinates": {
+        "lat": 35.860817616254,
+        "lng": -78.599283763382,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2421+Spring+Forest+Rd%2C+Raleigh%2C+NC+27615&benchmark=Public_AR_Current&format=json",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_goodberrys_9700_strickland_rd",
+      "provider_slug": "goodberry-s-frozen-custard",
+      "program_id": "prog_500032",
+      "participation_basis": "booking-directory",
+      "name": "Goodberry’s Raleigh – 9700 Strickland Rd",
+      "participation": "confirmed",
+      "sources": [
+        {
+          "url": "https://www.goodberrys.com/community-involvement/",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://www.goodberrys.com/community-involvement/",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://www.goodberrys.com/community-involvement/",
+      "notes": "Selectable in the Spirit Night request form. Monday–Wednesday requests; allow at least two weeks and obtain approval.",
+      "kind": "storefront",
+      "address": "9700 Strickland Rd",
+      "city": "Raleigh",
+      "state": "NC",
+      "zip": "27615",
+      "coordinates": {
+        "lat": 35.901866191779,
+        "lng": -78.656972339418,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=9700+Strickland+Rd%2C+Raleigh%2C+NC+27615&benchmark=Public_AR_Current&format=json",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_goodberrys_11736_retail_dr",
+      "provider_slug": "goodberry-s-frozen-custard",
+      "program_id": "prog_500032",
+      "participation_basis": "booking-directory",
+      "name": "Goodberry’s Wake Forest – 11736 Retail Dr",
+      "participation": "confirmed",
+      "sources": [
+        {
+          "url": "https://www.goodberrys.com/community-involvement/",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://www.goodberrys.com/community-involvement/",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://www.goodberrys.com/community-involvement/",
+      "notes": "Selectable in the Spirit Night request form. Monday–Wednesday requests; allow at least two weeks and obtain approval.",
+      "kind": "storefront",
+      "address": "11736 Retail Dr",
+      "city": "Wake Forest",
+      "state": "NC",
+      "zip": "27587",
+      "coordinates": {
+        "lat": 35.968418906118,
+        "lng": -78.541990197882,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=11736+Retail+Dr%2C+Wake+Forest%2C+NC+27587&benchmark=Public_AR_Current&format=json",
+        "checked_at": "2026-11-28"
+      }
+    }
+  ]
+}

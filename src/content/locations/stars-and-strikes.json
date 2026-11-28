@@ -5,12 +5,13 @@
       "id": "loc_stars_raleigh",
       "provider_slug": "stars-and-strikes",
       "program_id": "prog_510370",
+      "additional_program_ids": [
+        "prog_510371",
+        "prog_510372"
+      ],
+      "participation_basis": "booking-directory",
       "name": "Stars and Strikes Raleigh",
-      "market": "wake-county-nc",
-      "participation": "location-dependent",
-      "verified_at": "2026-11-26",
-      "booking_url": "https://www.starsandstrikes.com/",
-      "notes": "Physical location confirmed; ask the Raleigh booking team which brand fundraising formats and dates it offers. Research wc_037.",
+      "participation": "confirmed",
       "sources": [
         {
           "url": "https://starsandstrikes.com/our-locations/",
@@ -27,8 +28,21 @@
           "supports": [
             "booking"
           ]
+        },
+        {
+          "url": "https://starsandstrikes.com/events/fundraisers/",
+          "title": "Official fundraiser options and Raleigh request selector",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
         }
       ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://starsandstrikes.com/events/fundraisers/",
+      "notes": "Raleigh is selectable in the official fundraiser request form for Spirit Nights, arcade-card sales and bowling packages. Ask for format-specific terms and approval; no date is reserved.",
       "kind": "storefront",
       "address": "4020 Capital Blvd",
       "city": "Raleigh",

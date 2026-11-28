@@ -15,7 +15,7 @@ identity:
   legal_name: null
   aliases: []
   website: https://www.starsandstrikes.com/
-  fundraising_url: https://www.starsandstrikes.com/
+  fundraising_url: https://starsandstrikes.com/events/fundraisers/
   logo: null
 classification:
   methods:
@@ -34,7 +34,7 @@ programs:
   - id: prog_510370
     name: Spirit Nights
     slug: spirit-nights
-    url: https://www.starsandstrikes.com/
+    url: https://starsandstrikes.com/events/fundraisers/
     method: events-activities
     products_services: []
     channels:
@@ -52,16 +52,23 @@ programs:
       reach: national-network
       markets:
         - wake-county-nc
-      booking_url: https://www.starsandstrikes.com/
+      booking_url: https://starsandstrikes.com/events/fundraisers/
       scheduling:
         booking: required
-        days: []
+        days:
+          - mon
+          - tue
+          - wed
+          - thu
+          - fri
         time_blocks: []
-        notes: Spirit Nights Monday through Friday.
+        lead_days: 3
+        notes: Request at least three days ahead; Spirit Nights run Monday–Friday, subject to approval.
       seasonal_notes: Year-round
       participation_notes: Alcohol excluded from 15% Spirit Night calculation.
       source_ids:
         - src_500037
+        - src_591037
       research_id: wc_037
     economics_mode: program-specific
     economics:
@@ -93,15 +100,15 @@ programs:
       editorial_summary: Qualified nonprofits; Schools; Booster clubs; Sports teams; Scout groups; Churches
     timing:
       status: known
-      notes:
-        - Spirit Nights Monday through Friday.
-        - Year-round
       setup_lead_time: null
       campaign_duration: null
       fulfillment_time: null
       funds_available_time: null
       payout_time: null
       payout_schedules: []
+      notes:
+        - Spirit Nights Monday through Friday.
+        - Year-round
     logistics:
       status: known
       notes:
@@ -111,7 +118,7 @@ programs:
   - id: prog_510371
     name: Arcade Game Card Fundraising
     slug: arcade-game-card-fundraising
-    url: https://www.starsandstrikes.com/
+    url: https://starsandstrikes.com/events/fundraisers/
     method: product-sales
     products_services: []
     channels:
@@ -129,16 +136,17 @@ programs:
       reach: national-network
       markets:
         - wake-county-nc
-      booking_url: https://www.starsandstrikes.com/
+      booking_url: https://starsandstrikes.com/events/fundraisers/
       scheduling:
         booking: required
         days: []
         time_blocks: []
-        notes: Spirit Nights Monday through Friday.
+        notes: Arrange the card order with the fundraising team. The published format permits arcade-card redemption anytime, with no expiration; confirm current conditions.
       seasonal_notes: Year-round
       participation_notes: Alcohol excluded from 15% Spirit Night calculation.
       source_ids:
         - src_500037
+        - src_591037
       research_id: wc_037
     economics_mode: program-specific
     economics:
@@ -170,25 +178,24 @@ programs:
       editorial_summary: Qualified nonprofits; Schools; Booster clubs; Sports teams; Scout groups; Churches
     timing:
       status: known
-      notes:
-        - Spirit Nights Monday through Friday.
-        - Year-round
       setup_lead_time: null
       campaign_duration: null
       fulfillment_time: null
       funds_available_time: null
       payout_time: null
       payout_schedules: []
+      notes:
+        - Arrange the card order with the fundraising team; the published arcade cards have no expiration.
     logistics:
       status: known
       notes:
-        - Alcohol excluded from 15% Spirit Night calculation.
+        - Card resale and arcade redemption are separate from the Spirit Night percentage model.
     outcomes:
       - cash
   - id: prog_510372
     name: Bowling Package Fundraising
     slug: bowling-package-fundraising
-    url: https://www.starsandstrikes.com/
+    url: https://starsandstrikes.com/events/fundraisers/
     method: product-sales
     products_services: []
     channels:
@@ -206,16 +213,17 @@ programs:
       reach: national-network
       markets:
         - wake-county-nc
-      booking_url: https://www.starsandstrikes.com/
+      booking_url: https://starsandstrikes.com/events/fundraisers/
       scheduling:
         booking: required
         days: []
         time_blocks: []
-        notes: Spirit Nights Monday through Friday.
+        notes: Confirm package time and lane availability; final headcount is due three days before the event. Spirit Night weekday rules are not applied to this format.
       seasonal_notes: Year-round
       participation_notes: Alcohol excluded from 15% Spirit Night calculation.
       source_ids:
         - src_500037
+        - src_591037
       research_id: wc_037
     economics_mode: program-specific
     economics:
@@ -247,19 +255,18 @@ programs:
       editorial_summary: Qualified nonprofits; Schools; Booster clubs; Sports teams; Scout groups; Churches
     timing:
       status: known
-      notes:
-        - Spirit Nights Monday through Friday.
-        - Year-round
       setup_lead_time: null
       campaign_duration: null
       fulfillment_time: null
       funds_available_time: null
       payout_time: null
       payout_schedules: []
+      notes:
+        - Confirm package times and lane availability; final headcount is due three days before the event.
     logistics:
       status: known
       notes:
-        - Alcohol excluded from 15% Spirit Night calculation.
+        - Resell tickets for an approved bowling package; organizer proceeds depend on the resale price and agreed package cost.
     outcomes:
       - cash
 geography:
@@ -304,6 +311,17 @@ verification:
           status: current
           notes: Imported from supplied research wc_037; brand program evidence does not confirm every store.
       notes: Research inventory wc_037. Local participation and uncertain terms retain their qualifications.
+    - id: src_591037
+      type: official-program-page
+      url: https://starsandstrikes.com/events/fundraisers/
+      title: Official fundraiser formats and Raleigh selector
+      checked_at: '2026-11-28'
+      status: current
+      supports:
+        - path: programs
+          status: current
+          notes: Program/source recheck only; individual location confirmation is stored separately.
+      notes: Program/source recheck only; individual location confirmation is stored separately.
 provenance:
   discovered_via:
     - editorial-research

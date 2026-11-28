@@ -15,12 +15,11 @@ identity:
   legal_name: null
   aliases: []
   website: https://www.noodles.com/
-  fundraising_url: https://www.noodles.com/
+  fundraising_url: https://www.noodles.com/fundraising/
   logo: null
 classification:
   methods:
     - restaurant-business-partnerships
-    - product-sales
   products_services: []
   organizations:
     - schools
@@ -32,7 +31,7 @@ programs:
   - id: prog_510060
     name: Fundraiser Nights
     slug: fundraiser-nights
-    url: https://www.noodles.com/
+    url: https://www.noodles.com/fundraising/
     method: restaurant-business-partnerships
     products_services: []
     channels:
@@ -50,7 +49,7 @@ programs:
       reach: national-network
       markets:
         - wake-county-nc
-      booking_url: https://www.noodles.com/
+      booking_url: https://noodles.versaic.com/login
       scheduling:
         booking: required
         days: []
@@ -59,7 +58,7 @@ programs:
       seasonal_notes: Year-round
       participation_notes: Franchise rules and participation vary by location; third-party delivery excluded unless stated.
       source_ids:
-        - src_500006
+        - src_591006
       research_id: wc_006
     economics_mode: program-specific
     economics:
@@ -68,7 +67,7 @@ programs:
         - type: other
           value:
             kind: variable
-            description: 25%–30% of net sales depending on the approved location and format; check mailed 4–6 weeks after event.
+            description: 20% of qualifying sales under the current official Fundraiser Night program; approved restaurant/date and exclusions still apply.
           basis: Program-specific qualifying activity
           conditions:
             - Not uniformly published; varies by format.
@@ -91,15 +90,15 @@ programs:
       editorial_summary: Verified nonprofits; Schools; Booster clubs; Recognized community groups
     timing:
       status: known
-      notes:
-        - Advance online request required; 1–3 business day approval window.
-        - Year-round
       setup_lead_time: null
       campaign_duration: null
       fulfillment_time: null
       funds_available_time: null
       payout_time: null
       payout_schedules: []
+      notes:
+        - Advance online request required; 1–3 business day approval window.
+        - Year-round
     logistics:
       status: known
       notes:
@@ -107,9 +106,9 @@ programs:
     outcomes:
       - cash
   - id: prog_510061
-    name: Noodles for a Cause
+    name: Previously imported voucher format — unverified
     slug: noodles-for-a-cause
-    url: https://www.noodles.com/
+    url: https://www.noodles.com/fundraising/
     method: product-sales
     products_services: []
     channels:
@@ -120,67 +119,46 @@ programs:
     inventory_model: unknown
     upfront_cost: unknown
     ease_to_raise: null
-    summary: Noodles for a Cause. Franchise rules and participation vary by location; third-party delivery excluded unless stated.
+    summary: The separate voucher format and 50% claim from the supplied inventory were not established in the current official program page. Do not plan a campaign using these claims.
     local_discovery:
       participation_model: corporate-standardized
-      program_status: confirmed
+      program_status: unverified
       reach: national-network
       markets:
         - wake-county-nc
-      booking_url: https://www.noodles.com/
+      booking_url: https://noodles.versaic.com/login
       scheduling:
         booking: required
         days: []
         time_blocks: []
         notes: Advance online request required; 1–3 business day approval window.
       seasonal_notes: Year-round
-      participation_notes: Franchise rules and participation vary by location; third-party delivery excluded unless stated.
+      participation_notes: The separate voucher format and 50% claim from the supplied inventory were not established in the current official program page. Do not plan a campaign using these claims.
       source_ids:
-        - src_500006
+        - src_591006
       research_id: wc_006
     economics_mode: program-specific
     economics:
-      status: known
-      arrangements:
-        - type: other
-          value:
-            kind: variable
-            description: 50% of digital bowl voucher price through the designated campaign; confirm participating redemption locations.
-          basis: Program-specific qualifying activity
-          conditions:
-            - Not uniformly published; varies by format.
-          caveats:
-            - Confirm current written terms and location availability.
+      status: researched-unknown
+      arrangements: []
       notes: []
     requirements:
-      status: known
+      status: researched-unknown
       legal_status: []
       age_range: null
       grade_range: null
-      participation_requirements:
-        - Verified nonprofits; Schools; Booster clubs; Recognized community groups
-        - Not uniformly published; varies by format.
+      participation_requirements: []
       minimum_group_size: null
       minimum_order: null
       minimum_sales: null
-      other_restrictions:
-        - Franchise rules and participation vary by location; third-party delivery excluded unless stated.
-      editorial_summary: Verified nonprofits; Schools; Booster clubs; Recognized community groups
+      other_restrictions: []
+      editorial_summary: null
     timing:
-      status: known
-      notes:
-        - Advance online request required; 1–3 business day approval window.
-        - Year-round
-      setup_lead_time: null
-      campaign_duration: null
-      fulfillment_time: null
-      funds_available_time: null
-      payout_time: null
-      payout_schedules: []
+      status: researched-unknown
+      notes: []
     logistics:
-      status: known
-      notes:
-        - Franchise rules and participation vary by location; third-party delivery excluded unless stated.
+      status: researched-unknown
+      notes: []
     outcomes:
       - cash
 geography:
@@ -208,7 +186,7 @@ status:
   inactive_reason: null
 verification:
   level: partially-verified
-  review_status: current
+  review_status: needs-recheck
   completeness: standard
   first_researched_at: '2026-11-26'
   reviewed_by: Wake County supplied research
@@ -219,12 +197,23 @@ verification:
       url: https://www.noodles.com/
       title: 'Noodles & Company: program source supplied by Wake County research'
       checked_at: '2026-11-26'
-      status: current
+      status: needs-recheck
       supports:
         - path: programs
           status: current
           notes: Imported from supplied research wc_006; brand program evidence does not confirm every store.
       notes: Research inventory wc_006. Local participation and uncertain terms retain their qualifications.
+    - id: src_591006
+      type: official-program-page
+      url: https://www.noodles.com/fundraising/
+      title: Current official fundraising page
+      checked_at: '2026-11-28'
+      status: current
+      supports:
+        - path: programs
+          status: current
+          notes: Current Fundraiser Night page states 20% and links Versaic; the imported 25–30% rate and separate 50% voucher model are not supported here.
+      notes: Current Fundraiser Night page states 20% and links Versaic; the imported 25–30% rate and separate 50% voucher model are not supported here.
 provenance:
   discovered_via:
     - editorial-research

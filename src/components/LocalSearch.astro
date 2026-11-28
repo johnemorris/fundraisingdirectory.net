@@ -5,8 +5,8 @@ const index=await getLocalIndex();
 const sections=[['nearby','Confirmed nearby opportunities'],['dependent','Location-dependent opportunities'],['national','Applicable national and online programs'],['inKind','In-kind support (not cash fundraising)']];
 ---
 <section class="local-search" aria-labelledby="local-search-title">
-  <h2 id="local-search-title">Find a fundraising opportunity near your group</h2>
-  <p>Start with a US ZIP code. Nearby means straight-line distance from a Census ZIP-area representative point—not driving distance. Our location research starts in Wake County, NC, and is incomplete.</p>
+  <h2 id="local-search-title">Search by ZIP</h2>
+  <p>Use a US ZIP code to check nearby options. Distances are approximate straight lines from a ZIP-area point, not driving routes. Our Wake County coverage is incomplete.</p>
   <form action="/providers/local/" method="get" data-local-form>
     <label for="local-zip">US ZIP code<input id="local-zip" name="zip" inputmode="numeric" autocomplete="postal-code" pattern="[0-9]{5}" maxlength="5" placeholder="27604" required /></label>
     <label for="local-radius">Radius<select id="local-radius" name="radius">{RADIUS_OPTIONS.map(radius=><option value={radius} selected={radius===10}>{radius} miles</option>)}</select></label>
@@ -15,7 +15,7 @@ const sections=[['nearby','Confirmed nearby opportunities'],['dependent','Locati
   <p class="local-status" data-local-status role="status">Enter a ZIP to check nearby locations and service territories. National options below can be researched from anywhere in the US.</p>
   <p>Confirm the event date, approved location, minimums and booking rules with the provider. A confirmed program is not proof that every store participates. Seasonal dates describe a planning window, not guaranteed availability.</p>
   <noscript><p>Interactive ZIP matching needs JavaScript. <a href="/local/wake-county-nc/">Read the Wake County guide and sourced location list</a>, or use the national program links below. No ZIP search results are implied without matching.</p></noscript>
-  {sections.map(([key,title])=><section class="result-group" aria-labelledby={`local-${key}-title`}><h3 id={`local-${key}-title`}>{title}</h3><p data-local-count={key}>{key==='national'?'National programs still have eligibility and geographic restrictions.':'Enter a ZIP to check this section.'}</p><ul data-local-results={key}>{key==='national'&&index.programs.filter(program=>program.national).map(program=><li><h4><a href={program.href}>{program.providerName}: {program.name}</a></h4><p>{program.summary}</p><p>Verification recorded {program.verified}. Read program eligibility in the profile.</p></li>)}</ul></section>)}
+  {sections.map(([key,title])=><section class="result-group" aria-labelledby={`local-${key}-title`}><h3 id={`local-${key}-title`}>{title}</h3><p data-local-count={key}>{key==='national'?'National programs still have eligibility and geographic restrictions.':'Enter a ZIP to check this section.'}</p><ul data-local-results={key}>{key==='national'&&index.programs.filter(program=>program.national).map(program=><li><h4><a href={program.href}>{program.providerName}: {program.name}</a></h4><p>{program.summary}</p><p>Verification recorded {program.verified}. Read program eligibility in the profile.</p></li>)}</ul>{key==='dependent'&&<details class="portal-options" data-local-portals hidden><summary data-local-portals-summary>Brand booking portals</summary><p>These are program-level research leads. No nearby participating store is established by these suggestions.</p><ul data-local-portal-results /></details>}</section>)}
   <p class="data-note">ZIP reference: US Census 2025 Gazetteer and 2020 county intersections. Some valid postal ZIPs, including some PO Box/new ZIP codes, have no ZCTA. Cross-county ZIP areas can span markets. <a href="/data/zcta/manifest.json">Geographic data provenance and coverage</a>.</p>
   <script type="application/json" data-local-index set:html={JSON.stringify(index).replaceAll('<','\\u003c')} />
 </section>
@@ -28,9 +28,26 @@ const sections=[['nearby','Confirmed nearby opportunities'],['dependent','Locati
   const index:LocalIndex=JSON.parse(document.querySelector('[data-local-index]')!.textContent!);
   let generation=0;
   const create=<T extends keyof HTMLElementTagNameMap>(tag:T,text?:string)=>{const el=document.createElement(tag);if(text)el.textContent=text;return el;};
+  // Keep the no-JS national list visible; enhance it with a native disclosure
+  // when nearby results would otherwise be followed by a long second catalog.
+  const nationalList=document.querySelector('[data-local-results=national]')!;
+  const nationalOptions=create('details');nationalOptions.open=true;
+  nationalOptions.append(create('summary','Browse national and online programs'));
+  nationalList.before(nationalOptions);nationalOptions.append(nationalList);
   function renderGroup(key:string, results:LocalResult[]) {
     const list=document.querySelector(`[data-local-results=${key}]`)!;list.replaceChildren();
-    document.querySelector(`[data-local-count=${key}]`)!.textContent=results.length?`${results.length} ${results.length===1?'opportunity':'opportunities'}.`:'No matches in our current research. This is not evidence that no opportunities exist.';
+    const programs=new Set(results.map(result=>result.program.key)).size;
+    const locationCount=new Set(results.filter(result=>result.location).map(result=>result.location!.id)).size;
+    document.querySelector(`[data-local-count=${key}]`)!.textContent=results.length?`${programs} distinct ${programs===1?'program':'programs'}${locationCount?`; ${locationCount} distinct location/operator matches`:''}. Eligibility, approval and current terms still apply.`:'No matches in our current research. This is not evidence that no opportunities exist.';
+    const portalList=document.querySelector('[data-local-portal-results]')!;
+    if(key==='dependent'){
+      portalList.replaceChildren();
+      const portals=results.filter(result=>!result.location).length;
+      document.querySelector<HTMLElement>('[data-local-portals]')!.hidden=portals===0;
+      document.querySelector('[data-local-portals-summary]')!.textContent=`Brand booking portals (${portals}) — participation unverified locally`;
+    }
+    const groups=Map.groupBy(results,result=>result.program.key);
+    const primaryCards=new Map<string,{card:HTMLLIElement;others?:HTMLUListElement}>();
     for(const result of results){
       const {program,location}=result;const card=create('li');
       const heading=create('h4');const link=create('a',location?.name??`${program.providerName}: ${program.name}`);link.href=program.href;heading.append(link);card.append(heading);
@@ -39,18 +56,29 @@ const sections=[['nearby','Confirmed nearby opportunities'],['dependent','Locati
       card.append(create('p',result.reason));
       if(program.reviewStatus && program.reviewStatus!=='current')card.append(create('p','Research needs recheck. Confirm current participation and terms directly with the provider.'));
       if(location?.kind==='storefront')card.append(create('p',`${location.address}, ${location.city}, ${location.state} ${location.zip}`));
-      if(location)card.append(create('p',location.notes));else card.append(create('p',program.summary));
+      const details=create('details');details.append(create('summary','Booking, restrictions and sources'));card.append(details);
+      if(location)details.append(create('p',location.notes));else details.append(create('p',program.summary));
       if(location?.local_terms_override?.economics?.status==='known')for(const term of location.local_terms_override.economics.arrangements){
         const value=term.value.kind==='percentage'?`${term.value.percent}%`:term.value.kind==='variable'?term.value.description:'See the location source for the exact terms';
-        card.append(create('p',`Local terms: ${value}. ${term.basis??''}. ${term.conditions.join('; ')}. ${term.caveats.join('; ')}`));
+        details.append(create('p',`Local terms: ${value}. ${term.basis??''}. ${term.conditions.join('; ')}. ${term.caveats.join('; ')}`));
       }
       const schedule=location?.local_terms_override?.scheduling??program.local?.scheduling;
-      if(schedule)card.append(create('p',`Booking: ${schedule.booking}. ${schedule.notes}`));
-      if(program.local)card.append(create('p',`Seasonal availability: ${program.local.seasonal_notes}. ${result.season}`));
+      if(schedule)details.append(create('p',`Booking: ${schedule.booking}. ${schedule.notes}`));
+      if(program.local)details.append(create('p',`Seasonal availability: ${program.local.seasonal_notes}. ${result.season}`));
       card.append(create('p',`Verification recorded ${location?.verified_at??program.verified}. Confirm current terms before committing.`));
       const booking=create('a','Check availability with provider');booking.href=location?.booking_url??program.local?.booking_url??program.href;card.append(booking);
-      if(location){const sources=create('p','Location evidence: ');location.sources.forEach((source,i)=>{if(i)sources.append(document.createTextNode(' · '));const a=create('a',`${source.title} (${source.checked_at})`);a.href=source.url;sources.append(a);});card.append(sources);}
-      list.append(card);
+      if(location){const sources=create('p','Location evidence: ');location.sources.forEach((source,i)=>{if(i)sources.append(document.createTextNode(' · '));const a=create('a',`${source.title} (${source.checked_at})`);a.href=source.url;sources.append(a);});details.append(sources);}
+      const primary=primaryCards.get(program.key);
+      if(primary&&location){
+        if(!primary.others){
+          const more=create('details');more.append(create('summary',`Other locations for this program (${groups.get(program.key)!.length-1})`));
+          primary.others=create('ul');primary.others.className='other-location-list';more.append(primary.others);primary.card.append(more);
+        }
+        primary.others.append(card);
+      }else{
+        (key==='dependent'&&!location?portalList:list).append(card);
+        primaryCards.set(program.key,{card});
+      }
     }
   }
   async function search(params:URLSearchParams){
@@ -62,21 +90,33 @@ const sections=[['nearby','Confirmed nearby opportunities'],['dependent','Locati
       if(response.ok){const chunk=await response.json();point=chunk[zip]??null;}else if(response.status!==404)throw new Error('Geographic lookup is temporarily unavailable. Try again or browse the Wake County guide.');
       if(current!==generation)return;
       const results=matchLocal(index,zip,radius,point);
+      nationalOptions.open=results.nearby.length===0;
       for(const key of ['nearby','dependent','national','inKind'] as const)renderGroup(key,results[key]);
-      status.textContent=!point?`ZIP ${zip} is not represented in our Census reference. It may still be a valid postal ZIP. Try a neighboring ZIP or use the national programs below. No nearby match is inferred.`:results.covered?`ZIP area ${zip} intersects Wake County, our pilot market. Showing research within ${radius} miles and separate programs requiring location confirmation. Coverage is incomplete.`:`ZIP area ${zip} is outside our populated Wake County market. ${results.nearby.length?'Some researched locations are within your chosen radius.':'We have no confirmed nearby matches in this inventory.'} National options and relevant brand booking portals are separate below; this does not mean no local opportunities exist.`;
+      status.textContent=!point?`ZIP ${zip} is not represented in our Census reference. Some valid postal ZIPs have no ZIP area; check the code or try a neighboring ZIP. No distance is inferred. ${results.nearby.length?'Published ZIP-territory matches are shown, subject to operator approval.':'No confirmed local coverage is established in this inventory.'} National programs below still have eligibility restrictions.`:results.covered?`ZIP area ${zip} intersects Wake County, our pilot market. Showing research within ${radius} miles and separate programs requiring location confirmation. Coverage is incomplete.`:`ZIP area ${zip} is outside our populated Wake County market. ${results.nearby.length?'Some researched locations are within your chosen radius.':'We have no confirmed nearby matches in this inventory.'} National options and relevant brand booking portals are separate below; this does not mean no local opportunities exist.`;
       const url=new URL(location.href);url.search='';url.searchParams.set('zip',zip);url.searchParams.set('radius',String(radius));history.replaceState({},'',url);
+      return true;
     }catch(error){
       if(current!==generation)return;
+      document.querySelector<HTMLElement>('[data-local-portals]')!.hidden=true;
+      document.querySelector('[data-local-portal-results]')!.replaceChildren();
       for(const key of ['nearby','dependent','inKind']){
         document.querySelector(`[data-local-results=${key}]`)!.replaceChildren();
         document.querySelector(`[data-local-count=${key}]`)!.textContent='Search was not completed; no local matches are inferred.';
       }
       renderGroup('national',matchLocal(index,'',10,null).national);
+      nationalOptions.open=true;
       status.textContent=error instanceof Error?error.message:'Search unavailable. Try again.';
+      return false;
     }
   }
   const params=new URLSearchParams(location.search);zipInput.value=params.get('zip')??'';if(params.has('radius'))radiusInput.value=params.get('radius')!;
-  form.addEventListener('submit',event=>{event.preventDefault();void search(new URLSearchParams({zip:zipInput.value,radius:radiusInput.value}));});
+  form.addEventListener('submit',async event=>{
+    event.preventDefault();
+    if(await search(new URLSearchParams({zip:zipInput.value,radius:radiusInput.value}))){
+      const heading=document.getElementById('local-nearby-title')!;
+      heading.tabIndex=-1;heading.focus({preventScroll:true});heading.scrollIntoView({block:'start'});
+    }
+  });
   if(params.has('zip'))void search(params);
 </script>
 <style lang="scss">
@@ -88,11 +128,16 @@ const sections=[['nearby','Confirmed nearby opportunities'],['dependent','Locati
   input, select { width: 100%; min-height: 2.75rem; padding: .75rem; font: inherit; border: 1px solid var(--border); border-radius: .5rem; background: white; }
   .local-status { padding: 1rem; border-left: .25rem solid var(--teal); background: var(--surface-elevated); }
   .result-group { margin-top: 2rem; }
-  h3 { color: var(--ink); font-size: 1.5rem; }
+  h3 { color: var(--ink); font-size: 1.5rem; scroll-margin-top: 6rem; }
   ul { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,22rem),1fr)); gap: 1rem; list-style: none; padding: 0; }
   ul :global(li) { min-width: 0; padding: 1.25rem; border: 1px solid var(--border); border-radius: 1rem; background: var(--surface-elevated); overflow-wrap: anywhere; }
   ul :global(h4) { margin: 0 0 .75rem; color: var(--ink); font-size: 1.125rem; }
   ul :global(p) { line-height: 1.65; }
   ul :global(a) { display: inline-flex; min-height: 2.75rem; align-items: center; text-underline-offset: .2rem; }
+  ul :global(summary), .portal-options > summary { cursor: pointer; min-height: 2.75rem; padding-block: .75rem; font-weight: 700; line-height: 1.5; }
+  .local-search > .result-group :global(details > summary) { cursor: pointer; min-height: 2.75rem; padding-block: .75rem; font-weight: 700; line-height: 1.5; }
+  ul :global(details[open]) { border-top: 1px solid var(--border); }
+  .portal-options { margin-block: 1rem; }
+  .local-search :global(.other-location-list) { display: grid; gap: .75rem; padding: 0; list-style: none; }
   .data-note { color: var(--text-muted); font-size: .875rem; }
 </style>

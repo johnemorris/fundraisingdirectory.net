@@ -15,7 +15,7 @@ identity:
   legal_name: null
   aliases: []
   website: https://www.americanpridexpress.com/
-  fundraising_url: https://www.americanpridexpress.com/
+  fundraising_url: https://americanpridexpress.com/about-us/fundraising/
   logo: null
 classification:
   methods:
@@ -31,7 +31,7 @@ programs:
   - id: prog_500080
     name: Local Nonprofit & Charity Carwash Fundraising
     slug: local-nonprofit-and-charity-carwash-fundraising
-    url: https://www.americanpridexpress.com/
+    url: https://americanpridexpress.com/about-us/fundraising/
     method: product-sales
     products_services: []
     channels:
@@ -49,7 +49,7 @@ programs:
       reach: regional-network
       markets:
         - wake-county-nc
-      booking_url: https://www.americanpridexpress.com/
+      booking_url: https://americanpridexpress.com/about-us/fundraising/
       scheduling:
         booking: required
         days: []
@@ -59,6 +59,7 @@ programs:
       participation_notes: Local Wake County operator only.
       source_ids:
         - src_500040
+        - src_591040
       research_id: wc_040
     economics_mode: program-specific
     economics:
@@ -81,15 +82,15 @@ programs:
       editorial_summary: Schools; Sports teams; Nonprofits; Charities
     timing:
       status: known
-      notes:
-        - Local operator scheduling.
-        - Year-round
       setup_lead_time: null
       campaign_duration: null
       fulfillment_time: null
       funds_available_time: null
       payout_time: null
       payout_schedules: []
+      notes:
+        - Local operator scheduling.
+        - Year-round
     logistics:
       status: known
       notes:
@@ -139,6 +140,17 @@ verification:
           status: current
           notes: Imported from supplied research wc_040; brand program evidence does not confirm every store.
       notes: Research inventory wc_040. Local participation and uncertain terms retain their qualifications.
+    - id: src_591040
+      type: official-program-page
+      url: https://americanpridexpress.com/about-us/fundraising/
+      title: Official custom fundraising inquiry
+      checked_at: '2026-11-28'
+      status: current
+      supports:
+        - path: programs
+          status: current
+          notes: Program/source recheck only; individual location confirmation is stored separately.
+      notes: Program/source recheck only; individual location confirmation is stored separately.
 provenance:
   discovered_via:
     - editorial-research

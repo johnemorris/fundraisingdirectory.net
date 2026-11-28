@@ -1,0 +1,650 @@
+{
+  "provider_slug": "panera-bread-fundraising",
+  "locations": [
+    {
+      "id": "loc_panera_apex_beaver_creek_commons",
+      "provider_slug": "panera-bread-fundraising",
+      "program_id": "prog_000071",
+      "participation_basis": "booking-directory",
+      "name": "Panera Apex - Beaver Creek Commons",
+      "participation": "confirmed",
+      "sources": [
+        {
+          "url": "https://fundraising.panerabread.com/locations/apex-beaver-creek-commons",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://fundraising.panerabread.com/locations/apex-beaver-creek-commons",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://fundraising.panerabread.com/locations/apex-beaver-creek-commons",
+      "notes": "Listed as a participating cafe in the official fundraising directory. Select a format and obtain approval; the profile’s general terms do not establish this cafe’s rate.",
+      "kind": "storefront",
+      "address": "1001 Beaver Creek Commons Dr",
+      "city": "Apex",
+      "state": "NC",
+      "zip": "27502",
+      "coordinates": {
+        "lat": 35.744504,
+        "lng": -78.8725437,
+        "precision": "official-point",
+        "source_url": "https://fundraising.panerabread.com/locations/apex-beaver-creek-commons",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_panera_cary_kildare_farms_road_off_tryon_road",
+      "provider_slug": "panera-bread-fundraising",
+      "program_id": "prog_000071",
+      "participation_basis": "booking-directory",
+      "name": "Panera Cary - Kildare Farms Road off Tryon Road",
+      "participation": "confirmed",
+      "sources": [
+        {
+          "url": "https://fundraising.panerabread.com/locations/cary-kildare-farms-road-off-tryon-road",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://fundraising.panerabread.com/locations/cary-kildare-farms-road-off-tryon-road",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://fundraising.panerabread.com/locations/cary-kildare-farms-road-off-tryon-road",
+      "notes": "Listed as a participating cafe in the official fundraising directory. Select a format and obtain approval; the profile’s general terms do not establish this cafe’s rate.",
+      "kind": "storefront",
+      "address": "2002 Kildaire Farm Rd",
+      "city": "Cary",
+      "state": "NC",
+      "zip": "27518",
+      "coordinates": {
+        "lat": 35.7385432,
+        "lng": -78.78085829999999,
+        "precision": "official-point",
+        "source_url": "https://fundraising.panerabread.com/locations/cary-kildare-farms-road-off-tryon-road",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_panera_cary_parkside_town_commons",
+      "provider_slug": "panera-bread-fundraising",
+      "program_id": "prog_000071",
+      "participation_basis": "booking-directory",
+      "name": "Panera Cary - Parkside Town Commons",
+      "participation": "confirmed",
+      "sources": [
+        {
+          "url": "https://fundraising.panerabread.com/locations/cary-parkside-town-commons",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://fundraising.panerabread.com/locations/cary-parkside-town-commons",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://fundraising.panerabread.com/locations/cary-parkside-town-commons",
+      "notes": "Listed as a participating cafe in the official fundraising directory. Select a format and obtain approval; the profile’s general terms do not establish this cafe’s rate.",
+      "kind": "storefront",
+      "address": "1004 Parkside Main Street",
+      "city": "Cary",
+      "state": "NC",
+      "zip": "27519",
+      "coordinates": {
+        "lat": 35.8461628,
+        "lng": -78.8864349,
+        "precision": "official-point",
+        "source_url": "https://fundraising.panerabread.com/locations/cary-parkside-town-commons",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_panera_cary_walnut_st_dillard_dr",
+      "provider_slug": "panera-bread-fundraising",
+      "program_id": "prog_000071",
+      "participation_basis": "booking-directory",
+      "name": "Panera Cary - Walnut St @ Dillard Dr",
+      "participation": "confirmed",
+      "sources": [
+        {
+          "url": "https://fundraising.panerabread.com/locations/cary-walnut-st-dillard-dr",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://fundraising.panerabread.com/locations/cary-walnut-st-dillard-dr",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://fundraising.panerabread.com/locations/cary-walnut-st-dillard-dr",
+      "notes": "Listed as a participating cafe in the official fundraising directory. Select a format and obtain approval; the profile’s general terms do not establish this cafe’s rate.",
+      "kind": "storefront",
+      "address": "2234 Walnut St",
+      "city": "Cary",
+      "state": "NC",
+      "zip": "27511",
+      "coordinates": {
+        "lat": 35.7554686,
+        "lng": -78.74252849999999,
+        "precision": "official-point",
+        "source_url": "https://fundraising.panerabread.com/locations/cary-walnut-st-dillard-dr",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_panera_fuquay_varina_n_main_st_judd_pkwy",
+      "provider_slug": "panera-bread-fundraising",
+      "program_id": "prog_000071",
+      "participation_basis": "booking-directory",
+      "name": "Panera Fuquay Varina - N Main St @ Judd Pkwy",
+      "participation": "confirmed",
+      "sources": [
+        {
+          "url": "https://fundraising.panerabread.com/locations/fuquay-varina-n-main-st-judd-pkwy",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://fundraising.panerabread.com/locations/fuquay-varina-n-main-st-judd-pkwy",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://fundraising.panerabread.com/locations/fuquay-varina-n-main-st-judd-pkwy",
+      "notes": "Listed as a participating cafe in the official fundraising directory. Select a format and obtain approval; the profile’s general terms do not establish this cafe’s rate.",
+      "kind": "storefront",
+      "address": "1330 N Main St",
+      "city": "Fuquay Varina",
+      "state": "NC",
+      "zip": "27526",
+      "coordinates": {
+        "lat": 35.591447,
+        "lng": -78.778081,
+        "precision": "official-point",
+        "source_url": "https://fundraising.panerabread.com/locations/fuquay-varina-n-main-st-judd-pkwy",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_panera_garner_nc_hwy_42_east_of_i_40",
+      "provider_slug": "panera-bread-fundraising",
+      "program_id": "prog_000071",
+      "participation_basis": "booking-directory",
+      "name": "Panera Garner - NC Hwy 42 (East of I-40)",
+      "participation": "confirmed",
+      "sources": [
+        {
+          "url": "https://fundraising.panerabread.com/locations/garner-nc-hwy-42-east-of-i-40",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://fundraising.panerabread.com/locations/garner-nc-hwy-42-east-of-i-40",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://fundraising.panerabread.com/locations/garner-nc-hwy-42-east-of-i-40",
+      "notes": "Listed as a participating cafe in the official fundraising directory. Select a format and obtain approval; the profile’s general terms do not establish this cafe’s rate.",
+      "kind": "storefront",
+      "address": "5158 Nc Hwy 42",
+      "city": "Garner",
+      "state": "NC",
+      "zip": "27529",
+      "coordinates": {
+        "lat": 35.6098637,
+        "lng": -78.5600963,
+        "precision": "official-point",
+        "source_url": "https://fundraising.panerabread.com/locations/garner-nc-hwy-42-east-of-i-40",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_panera_garner_white_oak",
+      "provider_slug": "panera-bread-fundraising",
+      "program_id": "prog_000071",
+      "participation_basis": "booking-directory",
+      "name": "Panera Garner - White Oak",
+      "participation": "confirmed",
+      "sources": [
+        {
+          "url": "https://fundraising.panerabread.com/locations/garner-white-oak",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://fundraising.panerabread.com/locations/garner-white-oak",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://fundraising.panerabread.com/locations/garner-white-oak",
+      "notes": "Listed as a participating cafe in the official fundraising directory. Select a format and obtain approval; the profile’s general terms do not establish this cafe’s rate.",
+      "kind": "storefront",
+      "address": "15 Cabela Drive",
+      "city": "Garner",
+      "state": "NC",
+      "zip": "27529",
+      "coordinates": {
+        "lat": 35.69765659999999,
+        "lng": -78.5870654,
+        "precision": "official-point",
+        "source_url": "https://fundraising.panerabread.com/locations/garner-white-oak",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_panera_holly_springs_holly_springs_towne_center",
+      "provider_slug": "panera-bread-fundraising",
+      "program_id": "prog_000071",
+      "participation_basis": "booking-directory",
+      "name": "Panera Holly Springs - Holly Springs Towne Center",
+      "participation": "confirmed",
+      "sources": [
+        {
+          "url": "https://fundraising.panerabread.com/locations/holly-springs-holly-springs-towne-center",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://fundraising.panerabread.com/locations/holly-springs-holly-springs-towne-center",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://fundraising.panerabread.com/locations/holly-springs-holly-springs-towne-center",
+      "notes": "Listed as a participating cafe in the official fundraising directory. Select a format and obtain approval; the profile’s general terms do not establish this cafe’s rate.",
+      "kind": "storefront",
+      "address": "231 Grand Hill Place",
+      "city": "Holly Springs",
+      "state": "NC",
+      "zip": "27540",
+      "coordinates": {
+        "lat": 35.6652117,
+        "lng": -78.8447673,
+        "precision": "official-point",
+        "source_url": "https://fundraising.panerabread.com/locations/holly-springs-holly-springs-towne-center",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_panera_knightdale_knightdale_blvd_parkstone_towne_blvd",
+      "provider_slug": "panera-bread-fundraising",
+      "program_id": "prog_000071",
+      "participation_basis": "booking-directory",
+      "name": "Panera Knightdale - Knightdale Blvd @ Parkstone Towne Blvd",
+      "participation": "confirmed",
+      "sources": [
+        {
+          "url": "https://fundraising.panerabread.com/locations/knightdale-knightdale-blvd-parkstone-towne-blvd",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://fundraising.panerabread.com/locations/knightdale-knightdale-blvd-parkstone-towne-blvd",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://fundraising.panerabread.com/locations/knightdale-knightdale-blvd-parkstone-towne-blvd",
+      "notes": "Listed as a participating cafe in the official fundraising directory. Select a format and obtain approval; the profile’s general terms do not establish this cafe’s rate.",
+      "kind": "storefront",
+      "address": "6800 Knightdale Blvd",
+      "city": "Knightdale",
+      "state": "NC",
+      "zip": "27545",
+      "coordinates": {
+        "lat": 35.7970987,
+        "lng": -78.5019927,
+        "precision": "official-point",
+        "source_url": "https://fundraising.panerabread.com/locations/knightdale-knightdale-blvd-parkstone-towne-blvd",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_panera_morrisville_park_west_village",
+      "provider_slug": "panera-bread-fundraising",
+      "program_id": "prog_000071",
+      "participation_basis": "booking-directory",
+      "name": "Panera Morrisville - Park West Village",
+      "participation": "confirmed",
+      "sources": [
+        {
+          "url": "https://fundraising.panerabread.com/locations/morrisville-park-west-village",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://fundraising.panerabread.com/locations/morrisville-park-west-village",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://fundraising.panerabread.com/locations/morrisville-park-west-village",
+      "notes": "Listed as a participating cafe in the official fundraising directory. Select a format and obtain approval; the profile’s general terms do not establish this cafe’s rate.",
+      "kind": "storefront",
+      "address": "1100 Village Market Place",
+      "city": "Morrisville",
+      "state": "NC",
+      "zip": "27560",
+      "coordinates": {
+        "lat": 35.8061573,
+        "lng": -78.813266,
+        "precision": "official-point",
+        "source_url": "https://fundraising.panerabread.com/locations/morrisville-park-west-village",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_panera_raleigh_alexander_promenade_pl_near_brier_creek_pkwy",
+      "provider_slug": "panera-bread-fundraising",
+      "program_id": "prog_000071",
+      "participation_basis": "booking-directory",
+      "name": "Panera Raleigh - Alexander Promenade Pl near Brier Creek Pkwy",
+      "participation": "confirmed",
+      "sources": [
+        {
+          "url": "https://fundraising.panerabread.com/locations/raleigh-alexander-promenade-pl-near-brier-creek-pkwy",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://fundraising.panerabread.com/locations/raleigh-alexander-promenade-pl-near-brier-creek-pkwy",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://fundraising.panerabread.com/locations/raleigh-alexander-promenade-pl-near-brier-creek-pkwy",
+      "notes": "Listed as a participating cafe in the official fundraising directory. Select a format and obtain approval; the profile’s general terms do not establish this cafe’s rate.",
+      "kind": "storefront",
+      "address": "7840 Alexander Promenade Place",
+      "city": "Raleigh",
+      "state": "NC",
+      "zip": "27617",
+      "coordinates": {
+        "lat": 35.9136769,
+        "lng": -78.7798761,
+        "precision": "official-point",
+        "source_url": "https://fundraising.panerabread.com/locations/raleigh-alexander-promenade-pl-near-brier-creek-pkwy",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_panera_raleigh_capital_blvd_near_old_wake_forest_rd",
+      "provider_slug": "panera-bread-fundraising",
+      "program_id": "prog_000071",
+      "participation_basis": "booking-directory",
+      "name": "Panera Raleigh - Capital Blvd near Old Wake Forest Rd",
+      "participation": "confirmed",
+      "sources": [
+        {
+          "url": "https://fundraising.panerabread.com/locations/raleigh-capital-blvd-near-old-wake-forest-rd",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://fundraising.panerabread.com/locations/raleigh-capital-blvd-near-old-wake-forest-rd",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://fundraising.panerabread.com/locations/raleigh-capital-blvd-near-old-wake-forest-rd",
+      "notes": "Listed as a participating cafe in the official fundraising directory. Select a format and obtain approval; the profile’s general terms do not establish this cafe’s rate.",
+      "kind": "storefront",
+      "address": "6123 Capital Blvd",
+      "city": "Raleigh",
+      "state": "NC",
+      "zip": "27616",
+      "coordinates": {
+        "lat": 35.8696356,
+        "lng": -78.5827522,
+        "precision": "official-point",
+        "source_url": "https://fundraising.panerabread.com/locations/raleigh-capital-blvd-near-old-wake-forest-rd",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_panera_raleigh_landmark_at_lake_boone_trail",
+      "provider_slug": "panera-bread-fundraising",
+      "program_id": "prog_000071",
+      "participation_basis": "booking-directory",
+      "name": "Panera Raleigh - Landmark at Lake Boone Trail",
+      "participation": "confirmed",
+      "sources": [
+        {
+          "url": "https://fundraising.panerabread.com/locations/raleigh-landmark-at-lake-boone-trail",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://fundraising.panerabread.com/locations/raleigh-landmark-at-lake-boone-trail",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://fundraising.panerabread.com/locations/raleigh-landmark-at-lake-boone-trail",
+      "notes": "Listed as a participating cafe in the official fundraising directory. Select a format and obtain approval; the profile’s general terms do not establish this cafe’s rate.",
+      "kind": "storefront",
+      "address": "2410 Landmark Drive",
+      "city": "Raleigh",
+      "state": "NC",
+      "zip": "27607",
+      "coordinates": {
+        "lat": 35.8159177,
+        "lng": -78.6975054,
+        "precision": "official-point",
+        "source_url": "https://fundraising.panerabread.com/locations/raleigh-landmark-at-lake-boone-trail",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_panera_raleigh_market_at_colonnade",
+      "provider_slug": "panera-bread-fundraising",
+      "program_id": "prog_000071",
+      "participation_basis": "booking-directory",
+      "name": "Panera Raleigh - Market At Colonnade",
+      "participation": "confirmed",
+      "sources": [
+        {
+          "url": "https://fundraising.panerabread.com/locations/raleigh-market-at-colonnade",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://fundraising.panerabread.com/locations/raleigh-market-at-colonnade",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://fundraising.panerabread.com/locations/raleigh-market-at-colonnade",
+      "notes": "Listed as a participating cafe in the official fundraising directory. Select a format and obtain approval; the profile’s general terms do not establish this cafe’s rate.",
+      "kind": "storefront",
+      "address": "8511 Colonnade Center Dr",
+      "city": "Raleigh",
+      "state": "NC",
+      "zip": "27615",
+      "coordinates": {
+        "lat": 35.8981375,
+        "lng": -78.6502012,
+        "precision": "official-point",
+        "source_url": "https://fundraising.panerabread.com/locations/raleigh-market-at-colonnade",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_panera_wake_forest_northpark_dr_dr_calvin_jones_hwy_route_98",
+      "provider_slug": "panera-bread-fundraising",
+      "program_id": "prog_000071",
+      "participation_basis": "booking-directory",
+      "name": "Panera Wake Forest - Northpark Dr @ Dr Calvin Jones Hwy/Route 98",
+      "participation": "confirmed",
+      "sources": [
+        {
+          "url": "https://fundraising.panerabread.com/locations/wake-forest-northpark-dr-dr-calvin-jones-hwy-route-98",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://fundraising.panerabread.com/locations/wake-forest-northpark-dr-dr-calvin-jones-hwy-route-98",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://fundraising.panerabread.com/locations/wake-forest-northpark-dr-dr-calvin-jones-hwy-route-98",
+      "notes": "Listed as a participating cafe in the official fundraising directory. Select a format and obtain approval; the profile’s general terms do not establish this cafe’s rate.",
+      "kind": "storefront",
+      "address": "11665 Northpark Drive",
+      "city": "Wake Forest",
+      "state": "NC",
+      "zip": "27587",
+      "coordinates": {
+        "lat": 35.9645167,
+        "lng": -78.5435032,
+        "precision": "official-point",
+        "source_url": "https://fundraising.panerabread.com/locations/wake-forest-northpark-dr-dr-calvin-jones-hwy-route-98",
+        "checked_at": "2026-11-28"
+      }
+    }
+  ]
+}

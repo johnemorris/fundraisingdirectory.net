@@ -15,7 +15,7 @@ identity:
   legal_name: null
   aliases: []
   website: https://www.scnbnc.com/
-  fundraising_url: https://www.scnbnc.com/
+  fundraising_url: https://www.scnbnc.com/fundraising/
   logo: null
 classification:
   methods:
@@ -32,7 +32,7 @@ programs:
   - id: prog_500030
     name: Smithfield's Fundraising / Spirit Nights
     slug: smithfield-s-fundraising-spirit-nights
-    url: https://www.scnbnc.com/
+    url: https://www.scnbnc.com/fundraising/
     method: restaurant-business-partnerships
     products_services: []
     channels:
@@ -50,7 +50,7 @@ programs:
       reach: regional-network
       markets:
         - wake-county-nc
-      booking_url: https://www.scnbnc.com/
+      booking_url: https://www.scnbnc.com/fundraising/
       scheduling:
         booking: required
         days:
@@ -66,6 +66,7 @@ programs:
       participation_notes: Organization selects preferred store location(s) and 3 candidate Mon–Wed dates; store management approval required; supporters must declare organization to cashier at checkout.
       source_ids:
         - src_500015
+        - src_591015
       research_id: wc_015
     economics_mode: program-specific
     economics:
@@ -97,15 +98,15 @@ programs:
       editorial_summary: Local schools; Nonprofits; Sports teams; Civic organizations (W-9 required for payout)
     timing:
       status: known
-      notes:
-        - Monday through Wednesday in designated 3-hour windows (e.g., 11 a.m.–2 p.m., 2–5 p.m., or 5–8 p.m.).
-        - Year-round
       setup_lead_time: null
       campaign_duration: null
       fulfillment_time: null
       funds_available_time: null
       payout_time: null
       payout_schedules: []
+      notes:
+        - Monday through Wednesday in designated 3-hour windows (e.g., 11 a.m.–2 p.m., 2–5 p.m., or 5–8 p.m.).
+        - Year-round
     logistics:
       status: known
       notes:
@@ -155,6 +156,17 @@ verification:
           status: current
           notes: Imported from supplied research wc_015; brand program evidence does not confirm every store.
       notes: Research inventory wc_015. Local participation and uncertain terms retain their qualifications.
+    - id: src_591015
+      type: official-program-page
+      url: https://www.scnbnc.com/fundraising/
+      title: Official fundraiser form and participating store selector
+      checked_at: '2026-11-28'
+      status: current
+      supports:
+        - path: programs
+          status: current
+          notes: Program/source recheck only; individual location confirmation is stored separately.
+      notes: Program/source recheck only; individual location confirmation is stored separately.
 provenance:
   discovered_via:
     - editorial-research

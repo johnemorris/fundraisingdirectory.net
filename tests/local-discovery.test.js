@@ -8,6 +8,8 @@ import {locationSchema, validateLocalReferences} from '../src/data/localRecords.
 import {readCatalog, readLocations, validateBatch} from '../scripts/local-fundraising/intake.ts';
 import {haversineMiles, parseLocalQuery, matchLocal, seasonalStatus} from '../src/lib/localMatching.ts';
 import {inspectSource, normalizeSourceText} from '../scripts/local-fundraising/check-sources.ts';
+import {summarizeLocalCoverage} from '../src/lib/localCoverage.ts';
+import {serializeFinderProvider} from '../src/data/finderProviders.ts';
 import {processIntakeRecords, loadExistingProviders} from '../src/lib/provider-intake/index.ts';
 const providers=await readCatalog(); const locations=await readLocations();
 const program=(slug)=>{const p=providers.find(p=>p.identity.slug===slug);return {key:p.identity.slug+':'+p.programs[0].id,providerSlug:p.identity.slug,providerName:p.identity.name,programId:p.programs[0].id,name:p.programs[0].name,href:`/providers/${p.identity.slug}/`,summary:p.programs[0].summary,verified:p.status.last_verified_at,local:p.programs[0].local_discovery,national:false,states:p.geography.states};};
@@ -84,7 +86,7 @@ test('radius changes real results and Apex does not inherit Raleigh financial te
 });
 test('unresolved mobile territories never get guessed distances or exclusive ZIP assignments',async()=>{
  const result=matchLocal(baseIndex,'27604',50,await zip('27604'));
- const ops=result.dependent.filter(r=>r.location?.kind==='territory');assert.equal(ops.length,2);assert.ok(ops.every(r=>r.distance===undefined));
+ const ops=result.dependent.filter(r=>r.location?.kind==='territory');assert.equal(ops.length,3);assert.ok(ops.every(r=>r.distance===undefined));
  assert.ok(!result.nearby.some(r=>r.location.kind==='territory'));
 });
 test('explicit territory ZIP coverage is reusable and closed/unverified locations are excluded',async()=>{
@@ -142,4 +144,46 @@ test('source checks flag changed, broken, stale and script-only pages without ch
 });
 test('matching stays inexpensive for the static pilot',async()=>{
  const point=await zip('27604');const before=performance.now();for(let i=0;i<1000;i++)matchLocal(baseIndex,'27604',25,point,'2026-11-28');assert.ok(performance.now()-before<2000);
+});
+
+const fullIndex={locations,programs:providers.filter(p=>p.status.lifecycle==='active').flatMap(p=>p.programs.filter(g=>g.local_discovery&&g.local_discovery.program_status!=='unverified').map(g=>({...program(p.identity.slug),programId:g.id,key:p.identity.slug+':'+g.id,name:g.name,local:g.local_discovery,national:g.local_discovery.reach==='national-online'})))};
+test('coverage counts distinct formats, storefronts and unresolved operators separately',()=>{
+ const summary=summarizeLocalCoverage(fullIndex);
+ assert.equal(summary.locations,55);assert.equal(summary.confirmedStorefronts,44);assert.equal(summary.mappedConfirmedStorefronts,43);
+ assert.equal(summary.dependentStorefronts,8);assert.equal(summary.unresolvedOperators,3);assert.equal(summary.verifiedTerritories,0);
+ assert.equal(summary.supportedPrograms.length,15);assert.equal(summary.supportedBrands,12);
+ const categories=new Map([['lowes-foods','retail'],['autobell-car-wash','services'],['tidal-wave-auto-spa','services'],['stars-and-strikes','entertainment'],['sky-zone','entertainment'],['chuck-e-cheese','entertainment']]);
+ assert.equal(new Set(summary.supportedPrograms.map(p=>categories.get(p.providerSlug)??'food')).size,4);
+});
+test('one physical location can reference several formats without leaking local overrides',async()=>{
+ const stars=locations.find(l=>l.id==='loc_stars_raleigh');assert.deepEqual(stars.additional_program_ids,['prog_510371','prog_510372']);
+ const matches=matchLocal(fullIndex,'27604',10,await zip('27604')).nearby.filter(r=>r.location.id===stars.id);
+ assert.equal(matches.length,3);assert.equal(new Set(matches.map(r=>r.location.id)).size,1);
+ assert.equal(locationSchema.safeParse({...stars,additional_program_ids:[stars.program_id]}).success,false);
+ const raleigh=locations.find(l=>l.id==='loc_skyzone_raleigh');assert.equal(locationSchema.safeParse({...raleigh,additional_program_ids:['prog_510371']}).success,false);
+ assert.throws(()=>validateLocalReferences(providers,[{...stars,additional_program_ids:['prog_500022']}]),/provider\/program/);
+});
+test('fresh primary-source contradictions are excluded without pretending the brand closed',()=>{
+ const ht=providers.find(p=>p.identity.slug==='harris-teeter');assert.equal(ht.status.lifecycle,'uncertain');assert.equal(ht.programs[0].economics.status,'researched-unknown');
+ const noodles=providers.find(p=>p.identity.slug==='noodles-and-company');assert.match(noodles.programs[0].economics.arrangements[0].value.description,/^20%/);
+ const serialized=serializeFinderProvider(noodles);assert.equal(serialized.programs.length,1);assert.ok(!JSON.stringify(serialized).includes('50%'));
+ assert.ok(!fullIndex.programs.some(p=>p.providerSlug==='harris-teeter'||p.programId==='prog_510061'));
+});
+test('store existence alone never confirms the American Pride, Urban Air or North Hills records',async()=>{
+ for(const row of locations.filter(l=>['american-pride-xpress-carwash','urban-air-adventure-park','kendra-scott'].includes(l.provider_slug)))assert.equal(row.participation,'location-dependent');
+ const matches=matchLocal(fullIndex,'27571',10,await zip('27571'));
+ const lowes=matches.nearby.filter(r=>r.location.id==='loc_lowes_rolesville');assert.equal(lowes.length,2);assert.ok(lowes.every(r=>r.reason.includes('shopping/redemption')));
+});
+test('review ledger reconciles all original candidates and all 18 source alerts',async()=>{
+ const review=JSON.parse(await readFile('reports/local-fundraising-coverage-review-2026-11.json','utf8'));
+ assert.equal(review.candidates.length,44);assert.equal(new Set(review.candidates.map(c=>c.research_id)).size,44);assert.equal(review.source_alerts.length,18);
+ const dispositions=review.source_alerts.reduce((counts,r)=>(counts[r.disposition]=(counts[r.disposition]??0)+1,counts),{});
+ assert.deepEqual(dispositions,{'monitor-limitation':13,'benign-content-change':3,'genuine-url-problem':2});
+ assert.equal(review.candidates.filter(c=>c.initial_disposition==='deferred').length,7);
+ assert.ok(review.candidates.find(c=>c.research_id==='wc_029').gap.includes('contradicts'));
+});
+test('reviewed locator points replace an ambiguous geocoder result without inventing a position',()=>{
+ const wf=locations.find(l=>l.id==='loc_jeremiahs_wake_forest');assert.equal(wf.coordinates.precision,'official-point');
+ assert.match(wf.coordinates.source_url,/storerocket\.io\/api\/user\//);assert.ok(wf.sources.some(s=>s.url==='https://jeremiahsice.com/locations/'&&s.supports.includes('geography')));
+ const veterans=locations.find(l=>l.id==='loc_smithfields_garner_veterans');assert.equal(veterans.coordinates,undefined);
 });

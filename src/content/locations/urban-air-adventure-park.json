@@ -1,0 +1,46 @@
+{
+  "provider_slug": "urban-air-adventure-park",
+  "locations": [
+    {
+      "id": "loc_urban_morrisville",
+      "provider_slug": "urban-air-adventure-park",
+      "program_id": "prog_510360",
+      "name": "Urban Air Morrisville",
+      "participation": "location-dependent",
+      "sources": [
+        {
+          "url": "https://www.urbanair.com/north-carolina-morrisville/",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://www.urbanair.com/north-carolina-morrisville/",
+          "title": "Program inquiry only",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "booking"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://www.urbanair.com/north-carolina-morrisville/",
+      "notes": "The official park page confirms the location. Local Spirit Night acceptance remains unverified; do not infer it from park existence.",
+      "kind": "storefront",
+      "address": "1020 WCC Lane",
+      "city": "Morrisville",
+      "state": "NC",
+      "zip": "27560",
+      "coordinates": {
+        "lat": 35.823483,
+        "lng": -78.8255621,
+        "precision": "official-point",
+        "source_url": "https://www.urbanair.com/north-carolina-morrisville/",
+        "checked_at": "2026-11-28"
+      }
+    }
+  ]
+}

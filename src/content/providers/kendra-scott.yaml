@@ -15,7 +15,7 @@ identity:
   legal_name: null
   aliases: []
   website: https://www.kendrascott.com/
-  fundraising_url: https://kendrascott.submittable.com/
+  fundraising_url: https://www.kendrascott.com/stores/directory/store?StoreID=265056
   logo: null
 classification:
   methods:
@@ -47,14 +47,14 @@ programs:
       reach: national-network
       markets:
         - wake-county-nc
-      booking_url: https://kendrascott.submittable.com/
+      booking_url: https://www.kendrascott.com/stores/directory/store?StoreID=265056
       scheduling:
         booking: required
         days: []
         time_blocks: []
         notes: Apply via Submittable at least 30 days in advance; limit 1 Kendra Gives Back event per organization per year.
       seasonal_notes: Year-round
-      participation_notes: In-store at participating boutiques or 48-hour online code; excludes engagement rings, hats/accessories, boots, blankets, curated collections.
+      participation_notes: In-store at participating boutiques or 48-hour online code; excludes engagement rings, hats/accessories, boots, blankets, curated collections. Current supplied Submittable portal is labeled DEMO; confirm the request process with the boutique.
       source_ids:
         - src_500027
       research_id: wc_027
@@ -88,15 +88,15 @@ programs:
       editorial_summary: Registered 501(c)(3) nonprofits aligned with women/youth empowerment (Health & Wellness, Education, Entrepreneurship); excludes political or single-faith groups
     timing:
       status: known
-      notes:
-        - Apply via Submittable at least 30 days in advance; limit 1 Kendra Gives Back event per organization per year.
-        - Year-round
       setup_lead_time: null
       campaign_duration: null
       fulfillment_time: null
       funds_available_time: null
       payout_time: null
       payout_schedules: []
+      notes:
+        - Apply via Submittable at least 30 days in advance; limit 1 Kendra Gives Back event per organization per year.
+        - Year-round
     logistics:
       status: known
       notes:
@@ -128,7 +128,7 @@ status:
   inactive_reason: null
 verification:
   level: partially-verified
-  review_status: current
+  review_status: needs-recheck
   completeness: standard
   first_researched_at: '2026-11-26'
   reviewed_by: Wake County supplied research
@@ -145,6 +145,17 @@ verification:
           status: current
           notes: Imported from supplied research wc_027; brand program evidence does not confirm every store.
       notes: Research inventory wc_027. Local participation and uncertain terms retain their qualifications.
+    - id: src_591027
+      type: official-program-page
+      url: https://kendrascott.submittable.com/
+      title: Supplied request portal currently labeled DEMO
+      checked_at: '2026-11-28'
+      status: current
+      supports:
+        - path: programs
+          status: current
+          notes: Do not assume this is a live production intake. Contact the North Hills boutique to confirm the current request process.
+      notes: Do not assume this is a live production intake. Contact the North Hills boutique to confirm the current request process.
 provenance:
   discovered_via:
     - editorial-research

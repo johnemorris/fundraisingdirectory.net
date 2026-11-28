@@ -66,7 +66,7 @@ const sharedEconomicsRows = provider.data.economics?.status === "known"
   : [];
 ---
 
-<SiteLayout title={`${identity.name} Fundraising Programs & Requirements | FundraisingDirectory.net`} description={content.summary} socialImage={false} bodyClass="provider-profile">
+<SiteLayout title={`${identity.name} Fundraising Programs & Requirements | FundraisingDirectory.net`} description={content.summary} socialImage={false} bodyClass="provider-profile" noindex={status.lifecycle !== 'active'}>
   <StructuredData value={breadcrumbData([{ label: "Home", href: "/" }, { label: "Fundraising Providers", href: "/providers/" }, { label: identity.name }], `/providers/${identity.slug}/`)} />
   <nav class="provider-breadcrumbs" aria-label="Breadcrumb">
     <ol>

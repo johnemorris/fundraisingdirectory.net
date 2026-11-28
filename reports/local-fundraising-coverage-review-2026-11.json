@@ -1,0 +1,1427 @@
+{
+  "reviewed_at": "2026-11-28",
+  "baseline_commit": "a872c46388b060ec00196f95e37bd9c7bc86b017",
+  "note": "Initial import ledger and original research remain historical inputs. Current evidence overrides unsupported claims without automatically refreshing record-level dates.",
+  "before": {
+    "candidates": 44,
+    "imported_or_reused_brands": 37,
+    "local_programs": 47,
+    "geographic_records": 9,
+    "confirmed_storefronts": 1,
+    "mapped_confirmed_storefronts": 1,
+    "unresolved_operators": 2,
+    "verified_territories": 0
+  },
+  "after": {
+    "canonical_providers": 84,
+    "active_providers": 83,
+    "canonical_programs": 117,
+    "local_brands": 36,
+    "local_programs": 46,
+    "geographic_records": 55,
+    "confirmed_storefronts": 44,
+    "mapped_confirmed_storefronts": 43,
+    "dependent_storefronts": 8,
+    "unresolved_operators": 3,
+    "verified_territories": 0,
+    "geographically_supported_distinct_programs": 15,
+    "supported_brands": 12,
+    "business_categories": [
+      "food",
+      "retail",
+      "entertainment",
+      "car-wash services"
+    ]
+  },
+  "source_alerts": [
+    {
+      "url": "https://community.pandaexpress.com/",
+      "original_status": "uncheckable",
+      "recheck": {
+        "url": "https://community.pandaexpress.com/",
+        "status": "uncheckable",
+        "http_status": 403,
+        "stale": false,
+        "note": "Access/rate limit; requires human review, not evidence of closure."
+      },
+      "disposition": "monitor-limitation",
+      "decision": "Direct client is blocked; official /fundraisers is readable through web retrieval and supports ordinary formats. Ambassador eligibility and compensation remain unverified.",
+      "replacement_or_supporting_source": "https://community.pandaexpress.com/fundraisers"
+    },
+    {
+      "url": "https://freddys.force4good.com/",
+      "original_status": "uncheckable",
+      "recheck": {
+        "url": "https://freddys.force4good.com/",
+        "status": "uncheckable",
+        "http_status": 403,
+        "stale": false,
+        "note": "Access/rate limit; requires human review, not evidence of closure."
+      },
+      "disposition": "monitor-limitation",
+      "decision": "403 does not establish closure or local participation. Retain qualified program; no Freddy’s location upgraded.",
+      "replacement_or_supporting_source": null
+    },
+    {
+      "url": "https://fundraising.jasonsdeli.com/",
+      "original_status": "uncheckable",
+      "recheck": {
+        "url": "https://fundraising.jasonsdeli.com/",
+        "status": "uncheckable",
+        "http_status": 403,
+        "stale": false,
+        "note": "Access/rate limit; requires human review, not evidence of closure."
+      },
+      "disposition": "monitor-limitation",
+      "decision": "403 to automated client. Official participating-location directory and Raleigh request pages were reviewed through web retrieval; two confirmed addresses added.",
+      "replacement_or_supporting_source": "https://fundraising.jasonsdeli.com/locations/near/north-carolina/raleigh"
+    },
+    {
+      "url": "https://marketing.chipotle.com/partner/fundraiser-request/",
+      "original_status": "uncheckable",
+      "recheck": {
+        "url": "https://marketing.chipotle.com/partner/fundraiser-request/",
+        "status": "uncheckable",
+        "http_status": 200,
+        "stale": false,
+        "note": "Empty, script-only or insufficient public content."
+      },
+      "disposition": "monitor-limitation",
+      "decision": "Script-only booking shell. Existing researched program retained; no Chipotle storefront inferred from the form shell.",
+      "replacement_or_supporting_source": null
+    },
+    {
+      "url": "https://starsandstrikes.com/locations/raleigh-nc/",
+      "original_status": "changed",
+      "recheck": {
+        "url": "https://starsandstrikes.com/locations/raleigh-nc/",
+        "status": "changed",
+        "hash": "b0ed54e167affe49d4c617dafe345161e8025f49c2c38cd78e8e63d55bc7ca5f",
+        "http_status": 200,
+        "stale": false
+      },
+      "disposition": "benign-content-change",
+      "decision": "Changing calendar/promotions do not alter the reviewed fundraising options. Raleigh is selectable in the current fundraiser form.",
+      "replacement_or_supporting_source": "https://starsandstrikes.com/events/fundraisers/"
+    },
+    {
+      "url": "https://starsandstrikes.com/our-locations/",
+      "original_status": "changed",
+      "recheck": {
+        "url": "https://starsandstrikes.com/our-locations/",
+        "status": "changed",
+        "hash": "387fb8c3800e34587658df98b19f58ec7421c4613b22d82bea5aa4e3b67d20fb",
+        "http_status": 200,
+        "stale": false
+      },
+      "disposition": "benign-content-change",
+      "decision": "Locator/chrome changes; Raleigh address agrees with official location page. Participation comes from the fundraiser selector, not this locator.",
+      "replacement_or_supporting_source": "https://starsandstrikes.com/events/fundraisers/"
+    },
+    {
+      "url": "https://www.barnesandnoble.com/",
+      "original_status": "uncheckable",
+      "recheck": {
+        "url": "https://www.barnesandnoble.com/",
+        "status": "uncheckable",
+        "stale": false,
+        "note": "Source exceeds 1 MiB review limit"
+      },
+      "disposition": "monitor-limitation",
+      "decision": "Homepage exceeds bounded fetch limit. Official Cary store page confirms a storefront only; no Bookfair participation upgrade was made.",
+      "replacement_or_supporting_source": "https://stores.barnesandnoble.com/store/3431"
+    },
+    {
+      "url": "https://www.bojangles.com/",
+      "original_status": "uncheckable",
+      "recheck": {
+        "url": "https://www.bojangles.com/",
+        "status": "uncheckable",
+        "http_status": 403,
+        "stale": false,
+        "note": "Access/rate limit; requires human review, not evidence of closure."
+      },
+      "disposition": "monitor-limitation",
+      "decision": "403 requires manual/source-specific review. No branch participation or uniform terms inferred.",
+      "replacement_or_supporting_source": null
+    },
+    {
+      "url": "https://www.cpk.com/",
+      "original_status": "uncheckable",
+      "recheck": {
+        "url": "https://www.cpk.com/",
+        "status": "uncheckable",
+        "stale": false,
+        "note": "fetch failed"
+      },
+      "disposition": "monitor-limitation",
+      "decision": "Network failure does not prove a closure. Wake storefront claim remains unsupported; no local record published.",
+      "replacement_or_supporting_source": null
+    },
+    {
+      "url": "https://www.dickssportinggoods.com/s/community-programs",
+      "original_status": "uncheckable",
+      "recheck": {
+        "url": "https://www.dickssportinggoods.com/s/community-programs",
+        "status": "uncheckable",
+        "http_status": 403,
+        "stale": false,
+        "note": "Access/rate limit; requires human review, not evidence of closure."
+      },
+      "disposition": "monitor-limitation",
+      "decision": "403 is an access limitation. Program remains separated as in-kind youth-sports support; no cash or local-store participation inferred.",
+      "replacement_or_supporting_source": null
+    },
+    {
+      "url": "https://www.jeremiahsice.com/fundraising",
+      "original_status": "uncheckable",
+      "recheck": {
+        "url": "https://www.jeremiahsice.com/fundraising",
+        "status": "uncheckable",
+        "stale": false,
+        "note": "fetch failed"
+      },
+      "disposition": "genuine-url-problem",
+      "decision": "Dead historical domain/path replaced by current official form. Wake Forest and Wendell Falls are selectable by address; official locator supplies coordinates.",
+      "replacement_or_supporting_source": "https://jeremiahsice.com/community-fundraising/"
+    },
+    {
+      "url": "https://www.kendrascott.com/",
+      "original_status": "uncheckable",
+      "recheck": {
+        "url": "https://www.kendrascott.com/",
+        "status": "uncheckable",
+        "stale": false,
+        "note": "Source exceeds 1 MiB review limit"
+      },
+      "disposition": "monitor-limitation",
+      "decision": "Homepage exceeds bounded fetch limit. Official North Hills identity reviewed. Separate supplied request portal is labeled DEMO; booking now points to boutique contact and participation remains unconfirmed.",
+      "replacement_or_supporting_source": "https://www.kendrascott.com/stores/directory/store?StoreID=265056"
+    },
+    {
+      "url": "https://www.publix.com/partners",
+      "original_status": "broken",
+      "recheck": {
+        "url": "https://www.publix.com/partners",
+        "status": "broken",
+        "http_status": 404,
+        "stale": false
+      },
+      "disposition": "genuine-url-problem",
+      "decision": "404 retained in provenance. Official participation PDF exists, but live enrollment was not established. Keep needs-recheck/contact fallback; no confirmed local pin.",
+      "replacement_or_supporting_source": "https://corporate.publix.com/community/requests/community-relations-contacts"
+    },
+    {
+      "url": "https://www.raisingcanescommunity.com/",
+      "original_status": "uncheckable",
+      "recheck": {
+        "url": "https://www.raisingcanescommunity.com/",
+        "status": "uncheckable",
+        "http_status": 403,
+        "stale": false,
+        "note": "Access/rate limit; requires human review, not evidence of closure."
+      },
+      "disposition": "monitor-limitation",
+      "decision": "403 does not prove program withdrawal. No restaurant promoted to confirmed local participation.",
+      "replacement_or_supporting_source": null
+    },
+    {
+      "url": "https://www.starsandstrikes.com/",
+      "original_status": "changed",
+      "recheck": {
+        "url": "https://www.starsandstrikes.com/",
+        "status": "changed",
+        "hash": "73876c88766b57b56448097da766fd2fdcd534670e70cfbd45672c12f141313c",
+        "http_status": 200,
+        "stale": false
+      },
+      "disposition": "benign-content-change",
+      "decision": "Rotating marketing/seasonal content changed the broad hash. Current fundraising page still documents three formats and includes Raleigh.",
+      "replacement_or_supporting_source": "https://starsandstrikes.com/events/fundraisers/"
+    },
+    {
+      "url": "https://www.texasroadhouse.com/",
+      "original_status": "uncheckable",
+      "recheck": {
+        "url": "https://www.texasroadhouse.com/",
+        "status": "uncheckable",
+        "http_status": 403,
+        "stale": false,
+        "note": "Access/rate limit; requires human review, not evidence of closure."
+      },
+      "disposition": "monitor-limitation",
+      "decision": "403; local-store-controlled terms remain unknown. No generic corporate claim converted to a participating location.",
+      "replacement_or_supporting_source": null
+    },
+    {
+      "url": "https://www.txrhgiftcards.com/",
+      "original_status": "uncheckable",
+      "recheck": {
+        "url": "https://www.txrhgiftcards.com/",
+        "status": "uncheckable",
+        "http_status": 403,
+        "stale": false,
+        "note": "Access/rate limit; requires human review, not evidence of closure."
+      },
+      "disposition": "monitor-limitation",
+      "decision": "403; organization campaign links do not establish directory commission or broad store participation.",
+      "replacement_or_supporting_source": null
+    },
+    {
+      "url": "https://www.zaxbys.com/",
+      "original_status": "uncheckable",
+      "recheck": {
+        "url": "https://www.zaxbys.com/",
+        "status": "uncheckable",
+        "http_status": 403,
+        "stale": false,
+        "note": "Access/rate limit; requires human review, not evidence of closure."
+      },
+      "disposition": "monitor-limitation",
+      "decision": "403; franchise participation remains unconfirmed and no local rate/pin is invented.",
+      "replacement_or_supporting_source": null
+    }
+  ],
+  "additional_findings": [
+    {
+      "provider": "harris-teeter",
+      "decision": "Legacy TIE school-linking is unverified; current official destination describes corporate round-up campaigns. Retain uncertain/noindex profile, exclude from active recommendations.",
+      "sources": [
+        "https://www.harristeeter.com/i/round-up",
+        "https://www.harristeeter.com/i/press-release-harris-teeter-launches-together-in-education-round-up-campaign-2026"
+      ]
+    },
+    {
+      "provider": "noodles-and-company",
+      "decision": "Current Fundraiser Night rate is 20%, not imported 25–30%. Separate 50% voucher format is unverified and excluded from Finder/local recommendations.",
+      "sources": [
+        "https://www.noodles.com/fundraising/"
+      ]
+    },
+    {
+      "provider": "kendra-scott",
+      "decision": "Supplied request portal is labeled DEMO. Use verified boutique contact, qualify local participation and keep needs-recheck.",
+      "sources": [
+        "https://kendrascott.submittable.com/",
+        "https://www.kendrascott.com/stores/directory/store?StoreID=265056"
+      ]
+    },
+    {
+      "provider": "lowes-foods",
+      "decision": "Current Cart 2 Class overview specifies Brown Bag purchases. Removed unestablished current payout threshold/annual re-linking assertions and separated Club Cash resale terms.",
+      "sources": [
+        "https://www.lowesfoods.com/cart2class",
+        "https://support.lowesfoods.com/hc/en-us/articles/21967916722189-What-is-Club-Cash",
+        "https://support.lowesfoods.com/hc/en-us/articles/21967981102605-How-do-I-get-started"
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "research_id": "wc_001",
+      "business": "Chipotle Mexican Grill",
+      "category": "national-restaurant-chains",
+      "initial_disposition": "reuse-existing",
+      "provider_slug": "chipotle-community-fundraising",
+      "initial_program_ids": [
+        "prog_000027"
+      ],
+      "current_lifecycle": "active",
+      "current_program_ids": [
+        "prog_000027"
+      ],
+      "excluded_unverified_program_ids": [],
+      "geographic_record_ids": [],
+      "confirmed_storefronts": 0,
+      "mapped_confirmed_storefronts": 0,
+      "location_dependent_storefronts": 0,
+      "unresolved_operators": 0,
+      "gap": "Brand program record has no normalized local participation evidence; do not treat as confirmed nearby.",
+      "evidence_urls": []
+    },
+    {
+      "research_id": "wc_002",
+      "business": "Panera Bread",
+      "category": "national-restaurant-chains",
+      "initial_disposition": "reuse-existing",
+      "provider_slug": "panera-bread-fundraising",
+      "initial_program_ids": [
+        "prog_000071"
+      ],
+      "current_lifecycle": "active",
+      "current_program_ids": [
+        "prog_000071"
+      ],
+      "excluded_unverified_program_ids": [],
+      "geographic_record_ids": [
+        "loc_panera_apex_beaver_creek_commons",
+        "loc_panera_cary_kildare_farms_road_off_tryon_road",
+        "loc_panera_cary_parkside_town_commons",
+        "loc_panera_cary_walnut_st_dillard_dr",
+        "loc_panera_fuquay_varina_n_main_st_judd_pkwy",
+        "loc_panera_garner_nc_hwy_42_east_of_i_40",
+        "loc_panera_garner_white_oak",
+        "loc_panera_holly_springs_holly_springs_towne_center",
+        "loc_panera_knightdale_knightdale_blvd_parkstone_towne_blvd",
+        "loc_panera_morrisville_park_west_village",
+        "loc_panera_raleigh_alexander_promenade_pl_near_brier_creek_pkwy",
+        "loc_panera_raleigh_capital_blvd_near_old_wake_forest_rd",
+        "loc_panera_raleigh_landmark_at_lake_boone_trail",
+        "loc_panera_raleigh_market_at_colonnade",
+        "loc_panera_wake_forest_northpark_dr_dr_calvin_jones_hwy_route_98"
+      ],
+      "confirmed_storefronts": 15,
+      "mapped_confirmed_storefronts": 15,
+      "location_dependent_storefronts": 0,
+      "unresolved_operators": 0,
+      "gap": "Current official participation evidence and coordinates are linked; event approval/eligibility still required.",
+      "evidence_urls": [
+        "https://fundraising.panerabread.com/locations/apex-beaver-creek-commons",
+        "https://fundraising.panerabread.com/locations/cary-kildare-farms-road-off-tryon-road",
+        "https://fundraising.panerabread.com/locations/cary-parkside-town-commons",
+        "https://fundraising.panerabread.com/locations/cary-walnut-st-dillard-dr",
+        "https://fundraising.panerabread.com/locations/fuquay-varina-n-main-st-judd-pkwy",
+        "https://fundraising.panerabread.com/locations/garner-nc-hwy-42-east-of-i-40",
+        "https://fundraising.panerabread.com/locations/garner-white-oak",
+        "https://fundraising.panerabread.com/locations/holly-springs-holly-springs-towne-center",
+        "https://fundraising.panerabread.com/locations/knightdale-knightdale-blvd-parkstone-towne-blvd",
+        "https://fundraising.panerabread.com/locations/morrisville-park-west-village",
+        "https://fundraising.panerabread.com/locations/raleigh-alexander-promenade-pl-near-brier-creek-pkwy",
+        "https://fundraising.panerabread.com/locations/raleigh-capital-blvd-near-old-wake-forest-rd",
+        "https://fundraising.panerabread.com/locations/raleigh-landmark-at-lake-boone-trail",
+        "https://fundraising.panerabread.com/locations/raleigh-market-at-colonnade",
+        "https://fundraising.panerabread.com/locations/wake-forest-northpark-dr-dr-calvin-jones-hwy-route-98"
+      ]
+    },
+    {
+      "research_id": "wc_003",
+      "business": "Panda Express",
+      "category": "national-restaurant-chains",
+      "initial_disposition": "publish",
+      "provider_slug": "panda-express",
+      "initial_program_ids": [
+        "prog_500006",
+        "prog_500007"
+      ],
+      "current_lifecycle": "active",
+      "current_program_ids": [
+        "prog_500006",
+        "prog_500007"
+      ],
+      "excluded_unverified_program_ids": [],
+      "geographic_record_ids": [],
+      "confirmed_storefronts": 0,
+      "mapped_confirmed_storefronts": 0,
+      "location_dependent_storefronts": 0,
+      "unresolved_operators": 0,
+      "gap": "Brand program record has no normalized local participation evidence; do not treat as confirmed nearby.",
+      "evidence_urls": []
+    },
+    {
+      "research_id": "wc_004",
+      "business": "Blaze Pizza",
+      "category": "national-restaurant-chains",
+      "initial_disposition": "publish",
+      "provider_slug": "blaze-pizza",
+      "initial_program_ids": [
+        "prog_500008"
+      ],
+      "current_lifecycle": "active",
+      "current_program_ids": [
+        "prog_500008"
+      ],
+      "excluded_unverified_program_ids": [],
+      "geographic_record_ids": [],
+      "confirmed_storefronts": 0,
+      "mapped_confirmed_storefronts": 0,
+      "location_dependent_storefronts": 0,
+      "unresolved_operators": 0,
+      "gap": "Brand program record has no normalized local participation evidence; do not treat as confirmed nearby.",
+      "evidence_urls": []
+    },
+    {
+      "research_id": "wc_005",
+      "business": "Red Robin",
+      "category": "national-restaurant-chains",
+      "initial_disposition": "publish",
+      "provider_slug": "red-robin",
+      "initial_program_ids": [
+        "prog_510050",
+        "prog_510051"
+      ],
+      "current_lifecycle": "active",
+      "current_program_ids": [
+        "prog_510050",
+        "prog_510051"
+      ],
+      "excluded_unverified_program_ids": [],
+      "geographic_record_ids": [],
+      "confirmed_storefronts": 0,
+      "mapped_confirmed_storefronts": 0,
+      "location_dependent_storefronts": 0,
+      "unresolved_operators": 0,
+      "gap": "Brand program record has no normalized local participation evidence; do not treat as confirmed nearby.",
+      "evidence_urls": []
+    },
+    {
+      "research_id": "wc_006",
+      "business": "Noodles & Company",
+      "category": "national-restaurant-chains",
+      "initial_disposition": "publish",
+      "provider_slug": "noodles-and-company",
+      "initial_program_ids": [
+        "prog_510060",
+        "prog_510061"
+      ],
+      "current_lifecycle": "active",
+      "current_program_ids": [
+        "prog_510060",
+        "prog_510061"
+      ],
+      "excluded_unverified_program_ids": [
+        "prog_510061"
+      ],
+      "geographic_record_ids": [],
+      "confirmed_storefronts": 0,
+      "mapped_confirmed_storefronts": 0,
+      "location_dependent_storefronts": 0,
+      "unresolved_operators": 0,
+      "gap": "Brand program record has no normalized local participation evidence; do not treat as confirmed nearby.",
+      "evidence_urls": []
+    },
+    {
+      "research_id": "wc_007",
+      "business": "Raising Cane's",
+      "category": "national-restaurant-chains",
+      "initial_disposition": "publish",
+      "provider_slug": "raising-cane-s",
+      "initial_program_ids": [
+        "prog_500014"
+      ],
+      "current_lifecycle": "active",
+      "current_program_ids": [
+        "prog_500014"
+      ],
+      "excluded_unverified_program_ids": [],
+      "geographic_record_ids": [],
+      "confirmed_storefronts": 0,
+      "mapped_confirmed_storefronts": 0,
+      "location_dependent_storefronts": 0,
+      "unresolved_operators": 0,
+      "gap": "Brand program record has no normalized local participation evidence; do not treat as confirmed nearby.",
+      "evidence_urls": []
+    },
+    {
+      "research_id": "wc_008",
+      "business": "Freddy's Frozen Custard & Steakburgers",
+      "category": "national-restaurant-chains",
+      "initial_disposition": "publish",
+      "provider_slug": "freddy-s-frozen-custard-and-steakburgers",
+      "initial_program_ids": [
+        "prog_500016"
+      ],
+      "current_lifecycle": "active",
+      "current_program_ids": [
+        "prog_500016"
+      ],
+      "excluded_unverified_program_ids": [],
+      "geographic_record_ids": [],
+      "confirmed_storefronts": 0,
+      "mapped_confirmed_storefronts": 0,
+      "location_dependent_storefronts": 0,
+      "unresolved_operators": 0,
+      "gap": "Brand program record has no normalized local participation evidence; do not treat as confirmed nearby.",
+      "evidence_urls": []
+    },
+    {
+      "research_id": "wc_009",
+      "business": "California Pizza Kitchen",
+      "category": "national-restaurant-chains",
+      "initial_disposition": "publish",
+      "provider_slug": "california-pizza-kitchen",
+      "initial_program_ids": [
+        "prog_500018"
+      ],
+      "current_lifecycle": "active",
+      "current_program_ids": [
+        "prog_500018"
+      ],
+      "excluded_unverified_program_ids": [],
+      "geographic_record_ids": [],
+      "confirmed_storefronts": 0,
+      "mapped_confirmed_storefronts": 0,
+      "location_dependent_storefronts": 0,
+      "unresolved_operators": 0,
+      "gap": "Brand program record has no normalized local participation evidence; do not treat as confirmed nearby.",
+      "evidence_urls": []
+    },
+    {
+      "research_id": "wc_010",
+      "business": "MOD Pizza",
+      "category": "national-restaurant-chains",
+      "initial_disposition": "publish",
+      "provider_slug": "mod-pizza",
+      "initial_program_ids": [
+        "prog_500020"
+      ],
+      "current_lifecycle": "active",
+      "current_program_ids": [
+        "prog_500020"
+      ],
+      "excluded_unverified_program_ids": [],
+      "geographic_record_ids": [],
+      "confirmed_storefronts": 0,
+      "mapped_confirmed_storefronts": 0,
+      "location_dependent_storefronts": 0,
+      "unresolved_operators": 0,
+      "gap": "Brand program record has no normalized local participation evidence; do not treat as confirmed nearby.",
+      "evidence_urls": []
+    },
+    {
+      "research_id": "wc_011",
+      "business": "Jason's Deli",
+      "category": "national-restaurant-chains",
+      "initial_disposition": "publish",
+      "provider_slug": "jason-s-deli",
+      "initial_program_ids": [
+        "prog_500022"
+      ],
+      "current_lifecycle": "active",
+      "current_program_ids": [
+        "prog_500022"
+      ],
+      "excluded_unverified_program_ids": [],
+      "geographic_record_ids": [
+        "loc_jasons_raleigh_brier_creek",
+        "loc_jasons_raleigh_spring_forest"
+      ],
+      "confirmed_storefronts": 2,
+      "mapped_confirmed_storefronts": 2,
+      "location_dependent_storefronts": 0,
+      "unresolved_operators": 0,
+      "gap": "Current official participation evidence and coordinates are linked; event approval/eligibility still required.",
+      "evidence_urls": [
+        "https://fundraising.jasonsdeli.com/locations/raleigh-brier-creek",
+        "https://fundraising.jasonsdeli.com/locations/raleigh-spring-forest"
+      ]
+    },
+    {
+      "research_id": "wc_012",
+      "business": "Buffalo Wild Wings",
+      "category": "national-restaurant-chains",
+      "initial_disposition": "publish",
+      "provider_slug": "buffalo-wild-wings",
+      "initial_program_ids": [
+        "prog_500024"
+      ],
+      "current_lifecycle": "active",
+      "current_program_ids": [
+        "prog_500024"
+      ],
+      "excluded_unverified_program_ids": [],
+      "geographic_record_ids": [],
+      "confirmed_storefronts": 0,
+      "mapped_confirmed_storefronts": 0,
+      "location_dependent_storefronts": 0,
+      "unresolved_operators": 0,
+      "gap": "Brand program record has no normalized local participation evidence; do not treat as confirmed nearby.",
+      "evidence_urls": []
+    },
+    {
+      "research_id": "wc_013",
+      "business": "Texas Roadhouse",
+      "category": "national-restaurant-chains",
+      "initial_disposition": "publish",
+      "provider_slug": "texas-roadhouse",
+      "initial_program_ids": [
+        "prog_510130",
+        "prog_510131"
+      ],
+      "current_lifecycle": "active",
+      "current_program_ids": [
+        "prog_510130",
+        "prog_510131"
+      ],
+      "excluded_unverified_program_ids": [],
+      "geographic_record_ids": [],
+      "confirmed_storefronts": 0,
+      "mapped_confirmed_storefronts": 0,
+      "location_dependent_storefronts": 0,
+      "unresolved_operators": 0,
+      "gap": "Brand program record has no normalized local participation evidence; do not treat as confirmed nearby.",
+      "evidence_urls": []
+    },
+    {
+      "research_id": "wc_014",
+      "business": "Chick-fil-A",
+      "category": "national-restaurant-chains",
+      "initial_disposition": "publish",
+      "provider_slug": "chick-fil-a",
+      "initial_program_ids": [
+        "prog_500028"
+      ],
+      "current_lifecycle": "active",
+      "current_program_ids": [
+        "prog_500028"
+      ],
+      "excluded_unverified_program_ids": [],
+      "geographic_record_ids": [],
+      "confirmed_storefronts": 0,
+      "mapped_confirmed_storefronts": 0,
+      "location_dependent_storefronts": 0,
+      "unresolved_operators": 0,
+      "gap": "Brand program record has no normalized local participation evidence; do not treat as confirmed nearby.",
+      "evidence_urls": []
+    },
+    {
+      "research_id": "wc_015",
+      "business": "Smithfield's Chicken 'N Bar-B-Q",
+      "category": "regional-restaurant-chains",
+      "initial_disposition": "publish",
+      "provider_slug": "smithfield-s-chicken-n-bar-b-q",
+      "initial_program_ids": [
+        "prog_500030"
+      ],
+      "current_lifecycle": "active",
+      "current_program_ids": [
+        "prog_500030"
+      ],
+      "excluded_unverified_program_ids": [],
+      "geographic_record_ids": [
+        "loc_smithfields_wake_forest",
+        "loc_smithfields_knightdale",
+        "loc_smithfields_morrisville",
+        "loc_smithfields_zebulon",
+        "loc_smithfields_garner_jones_sausage",
+        "loc_smithfields_garner_veterans",
+        "loc_smithfields_fuquay_varina"
+      ],
+      "confirmed_storefronts": 7,
+      "mapped_confirmed_storefronts": 6,
+      "location_dependent_storefronts": 0,
+      "unresolved_operators": 0,
+      "gap": "One confirmed address has no reliable coordinate and is excluded from radius matches.",
+      "evidence_urls": [
+        "https://www.scnbnc.com/employment/edit-stores/",
+        "https://www.scnbnc.com/fundraising/",
+        "https://www.scnbnc.com/"
+      ]
+    },
+    {
+      "research_id": "wc_016",
+      "business": "Goodberry's Frozen Custard",
+      "category": "regional-restaurant-chains",
+      "initial_disposition": "publish",
+      "provider_slug": "goodberry-s-frozen-custard",
+      "initial_program_ids": [
+        "prog_500032"
+      ],
+      "current_lifecycle": "active",
+      "current_program_ids": [
+        "prog_500032"
+      ],
+      "excluded_unverified_program_ids": [],
+      "geographic_record_ids": [
+        "loc_goodberrys_1146_kildaire_farm_rd",
+        "loc_goodberrys_2325_davis_dr",
+        "loc_goodberrys_1407_garner_station_blvd",
+        "loc_goodberrys_13260_strickland_rd",
+        "loc_goodberrys_2042_clark_ave",
+        "loc_goodberrys_2421_spring_forest_rd",
+        "loc_goodberrys_9700_strickland_rd",
+        "loc_goodberrys_11736_retail_dr"
+      ],
+      "confirmed_storefronts": 8,
+      "mapped_confirmed_storefronts": 8,
+      "location_dependent_storefronts": 0,
+      "unresolved_operators": 0,
+      "gap": "Current official participation evidence and coordinates are linked; event approval/eligibility still required.",
+      "evidence_urls": [
+        "https://www.goodberrys.com/community-involvement/"
+      ]
+    },
+    {
+      "research_id": "wc_017",
+      "business": "Bojangles",
+      "category": "regional-restaurant-chains",
+      "initial_disposition": "publish",
+      "provider_slug": "bojangles",
+      "initial_program_ids": [
+        "prog_510170",
+        "prog_510171"
+      ],
+      "current_lifecycle": "active",
+      "current_program_ids": [
+        "prog_510170",
+        "prog_510171"
+      ],
+      "excluded_unverified_program_ids": [],
+      "geographic_record_ids": [],
+      "confirmed_storefronts": 0,
+      "mapped_confirmed_storefronts": 0,
+      "location_dependent_storefronts": 0,
+      "unresolved_operators": 0,
+      "gap": "Brand program record has no normalized local participation evidence; do not treat as confirmed nearby.",
+      "evidence_urls": []
+    },
+    {
+      "research_id": "wc_018",
+      "business": "Biscuitville",
+      "category": "regional-restaurant-chains",
+      "initial_disposition": "publish",
+      "provider_slug": "biscuitville",
+      "initial_program_ids": [
+        "prog_500036"
+      ],
+      "current_lifecycle": "active",
+      "current_program_ids": [
+        "prog_500036"
+      ],
+      "excluded_unverified_program_ids": [],
+      "geographic_record_ids": [],
+      "confirmed_storefronts": 0,
+      "mapped_confirmed_storefronts": 0,
+      "location_dependent_storefronts": 0,
+      "unresolved_operators": 0,
+      "gap": "Brand program record has no normalized local participation evidence; do not treat as confirmed nearby.",
+      "evidence_urls": []
+    },
+    {
+      "research_id": "wc_019",
+      "business": "Zaxby's",
+      "category": "regional-restaurant-chains",
+      "initial_disposition": "publish",
+      "provider_slug": "zaxby-s",
+      "initial_program_ids": [
+        "prog_500038"
+      ],
+      "current_lifecycle": "active",
+      "current_program_ids": [
+        "prog_500038"
+      ],
+      "excluded_unverified_program_ids": [],
+      "geographic_record_ids": [],
+      "confirmed_storefronts": 0,
+      "mapped_confirmed_storefronts": 0,
+      "location_dependent_storefronts": 0,
+      "unresolved_operators": 0,
+      "gap": "Brand program record has no normalized local participation evidence; do not treat as confirmed nearby.",
+      "evidence_urls": []
+    },
+    {
+      "research_id": "wc_020",
+      "business": "Culver's",
+      "category": "regional-restaurant-chains",
+      "initial_disposition": "publish",
+      "provider_slug": "culver-s",
+      "initial_program_ids": [
+        "prog_500040"
+      ],
+      "current_lifecycle": "active",
+      "current_program_ids": [
+        "prog_500040"
+      ],
+      "excluded_unverified_program_ids": [],
+      "geographic_record_ids": [
+        "loc_culvers_apex",
+        "loc_culvers_wake_forest"
+      ],
+      "confirmed_storefronts": 1,
+      "mapped_confirmed_storefronts": 1,
+      "location_dependent_storefronts": 1,
+      "unresolved_operators": 0,
+      "gap": "Some storefronts are identity-only; participation needs direct confirmation.",
+      "evidence_urls": [
+        "https://www.culvers.com/locator",
+        "https://www.culvers.com/restaurants/wake-forest-nc-rogers-rd"
+      ]
+    },
+    {
+      "research_id": "wc_021",
+      "business": "Hwy 55 Burgers Shakes & Fries",
+      "category": "regional-restaurant-chains",
+      "initial_disposition": "deferred",
+      "provider_slug": null,
+      "initial_program_ids": [],
+      "current_lifecycle": "unpublished",
+      "current_program_ids": [],
+      "excluded_unverified_program_ids": [],
+      "geographic_record_ids": [],
+      "confirmed_storefronts": 0,
+      "mapped_confirmed_storefronts": 0,
+      "location_dependent_storefronts": 0,
+      "unresolved_operators": 0,
+      "gap": "Unverified program; do not publish as an opportunity.",
+      "evidence_urls": []
+    },
+    {
+      "research_id": "wc_022",
+      "business": "Bad Daddy's Burger Bar",
+      "category": "regional-restaurant-chains",
+      "initial_disposition": "deferred",
+      "provider_slug": null,
+      "initial_program_ids": [],
+      "current_lifecycle": "unpublished",
+      "current_program_ids": [],
+      "excluded_unverified_program_ids": [],
+      "geographic_record_ids": [],
+      "confirmed_storefronts": 0,
+      "mapped_confirmed_storefronts": 0,
+      "location_dependent_storefronts": 0,
+      "unresolved_operators": 0,
+      "gap": "No open fundraising program established; corporate/ad-hoc only.",
+      "evidence_urls": []
+    },
+    {
+      "research_id": "wc_023",
+      "business": "Two Roosters Ice Cream",
+      "category": "independent-restaurants",
+      "initial_disposition": "deferred",
+      "provider_slug": null,
+      "initial_program_ids": [],
+      "current_lifecycle": "unpublished",
+      "current_program_ids": [],
+      "excluded_unverified_program_ids": [],
+      "geographic_record_ids": [],
+      "confirmed_storefronts": 0,
+      "mapped_confirmed_storefronts": 0,
+      "location_dependent_storefronts": 0,
+      "unresolved_operators": 0,
+      "gap": "Unverified program; do not publish as an opportunity.",
+      "evidence_urls": []
+    },
+    {
+      "research_id": "wc_024",
+      "business": "Milton's Pizza & Pasta",
+      "category": "independent-restaurants",
+      "initial_disposition": "deferred",
+      "provider_slug": null,
+      "initial_program_ids": [],
+      "current_lifecycle": "unpublished",
+      "current_program_ids": [],
+      "excluded_unverified_program_ids": [],
+      "geographic_record_ids": [],
+      "confirmed_storefronts": 0,
+      "mapped_confirmed_storefronts": 0,
+      "location_dependent_storefronts": 0,
+      "unresolved_operators": 0,
+      "gap": "Unverified program; do not publish as an opportunity.",
+      "evidence_urls": []
+    },
+    {
+      "research_id": "wc_025",
+      "business": "Gonza Tacos y Tequila",
+      "category": "independent-restaurants",
+      "initial_disposition": "deferred",
+      "provider_slug": null,
+      "initial_program_ids": [],
+      "current_lifecycle": "unpublished",
+      "current_program_ids": [],
+      "excluded_unverified_program_ids": [],
+      "geographic_record_ids": [],
+      "confirmed_storefronts": 0,
+      "mapped_confirmed_storefronts": 0,
+      "location_dependent_storefronts": 0,
+      "unresolved_operators": 0,
+      "gap": "Unverified program; do not publish as an opportunity.",
+      "evidence_urls": []
+    },
+    {
+      "research_id": "wc_026",
+      "business": "Randy's Pizza",
+      "category": "independent-restaurants",
+      "initial_disposition": "deferred",
+      "provider_slug": null,
+      "initial_program_ids": [],
+      "current_lifecycle": "unpublished",
+      "current_program_ids": [],
+      "excluded_unverified_program_ids": [],
+      "geographic_record_ids": [],
+      "confirmed_storefronts": 0,
+      "mapped_confirmed_storefronts": 0,
+      "location_dependent_storefronts": 0,
+      "unresolved_operators": 0,
+      "gap": "Unverified program; do not publish as an opportunity.",
+      "evidence_urls": []
+    },
+    {
+      "research_id": "wc_027",
+      "business": "Kendra Scott",
+      "category": "retailers",
+      "initial_disposition": "publish",
+      "provider_slug": "kendra-scott",
+      "initial_program_ids": [
+        "prog_500054"
+      ],
+      "current_lifecycle": "active",
+      "current_program_ids": [
+        "prog_500054"
+      ],
+      "excluded_unverified_program_ids": [],
+      "geographic_record_ids": [
+        "loc_kendra_north_hills"
+      ],
+      "confirmed_storefronts": 0,
+      "mapped_confirmed_storefronts": 0,
+      "location_dependent_storefronts": 1,
+      "unresolved_operators": 0,
+      "gap": "Some storefronts are identity-only; participation needs direct confirmation.",
+      "evidence_urls": [
+        "https://www.kendrascott.com/stores/directory/store?StoreID=265056"
+      ]
+    },
+    {
+      "research_id": "wc_028",
+      "business": "Barnes & Noble",
+      "category": "retailers",
+      "initial_disposition": "publish",
+      "provider_slug": "barnes-and-noble",
+      "initial_program_ids": [
+        "prog_500056"
+      ],
+      "current_lifecycle": "active",
+      "current_program_ids": [
+        "prog_500056"
+      ],
+      "excluded_unverified_program_ids": [],
+      "geographic_record_ids": [],
+      "confirmed_storefronts": 0,
+      "mapped_confirmed_storefronts": 0,
+      "location_dependent_storefronts": 0,
+      "unresolved_operators": 0,
+      "gap": "Brand program record has no normalized local participation evidence; do not treat as confirmed nearby.",
+      "evidence_urls": []
+    },
+    {
+      "research_id": "wc_029",
+      "business": "Harris Teeter",
+      "category": "retailers",
+      "initial_disposition": "publish",
+      "provider_slug": "harris-teeter",
+      "initial_program_ids": [
+        "prog_500058"
+      ],
+      "current_lifecycle": "uncertain",
+      "current_program_ids": [
+        "prog_500058"
+      ],
+      "excluded_unverified_program_ids": [
+        "prog_500058"
+      ],
+      "geographic_record_ids": [],
+      "confirmed_storefronts": 0,
+      "mapped_confirmed_storefronts": 0,
+      "location_dependent_storefronts": 0,
+      "unresolved_operators": 0,
+      "gap": "Current official TIE destination contradicts school-linked model; removed from active recommendations.",
+      "evidence_urls": []
+    },
+    {
+      "research_id": "wc_030",
+      "business": "Publix",
+      "category": "retailers",
+      "initial_disposition": "publish",
+      "provider_slug": "publix",
+      "initial_program_ids": [
+        "prog_500060"
+      ],
+      "current_lifecycle": "active",
+      "current_program_ids": [
+        "prog_500060"
+      ],
+      "excluded_unverified_program_ids": [],
+      "geographic_record_ids": [],
+      "confirmed_storefronts": 0,
+      "mapped_confirmed_storefronts": 0,
+      "location_dependent_storefronts": 0,
+      "unresolved_operators": 0,
+      "gap": "Brand program record has no normalized local participation evidence; do not treat as confirmed nearby.",
+      "evidence_urls": []
+    },
+    {
+      "research_id": "wc_031",
+      "business": "Lowes Foods",
+      "category": "retailers",
+      "initial_disposition": "publish",
+      "provider_slug": "lowes-foods",
+      "initial_program_ids": [
+        "prog_500062"
+      ],
+      "current_lifecycle": "active",
+      "current_program_ids": [
+        "prog_500062",
+        "prog_590031"
+      ],
+      "excluded_unverified_program_ids": [],
+      "geographic_record_ids": [
+        "loc_lowes_rolesville"
+      ],
+      "confirmed_storefronts": 1,
+      "mapped_confirmed_storefronts": 1,
+      "location_dependent_storefronts": 0,
+      "unresolved_operators": 0,
+      "gap": "Current official participation evidence and coordinates are linked; event approval/eligibility still required.",
+      "evidence_urls": [
+        "https://www.lowesfoods.com/store-locator/store-226",
+        "https://www.lowesfoods.com/cart2class",
+        "https://support.lowesfoods.com/hc/en-us/articles/21967916722189-What-is-Club-Cash"
+      ]
+    },
+    {
+      "research_id": "wc_032",
+      "business": "Dick's Sporting Goods",
+      "category": "retailers",
+      "initial_disposition": "publish",
+      "provider_slug": "dick-s-sporting-goods",
+      "initial_program_ids": [
+        "prog_500064"
+      ],
+      "current_lifecycle": "active",
+      "current_program_ids": [
+        "prog_500064"
+      ],
+      "excluded_unverified_program_ids": [],
+      "geographic_record_ids": [],
+      "confirmed_storefronts": 0,
+      "mapped_confirmed_storefronts": 0,
+      "location_dependent_storefronts": 0,
+      "unresolved_operators": 0,
+      "gap": "Brand program record has no normalized local participation evidence; do not treat as confirmed nearby.",
+      "evidence_urls": []
+    },
+    {
+      "research_id": "wc_033",
+      "business": "Chuck E. Cheese",
+      "category": "entertainment-recreation",
+      "initial_disposition": "publish",
+      "provider_slug": "chuck-e-cheese",
+      "initial_program_ids": [
+        "prog_500066"
+      ],
+      "current_lifecycle": "active",
+      "current_program_ids": [
+        "prog_500066"
+      ],
+      "excluded_unverified_program_ids": [],
+      "geographic_record_ids": [
+        "loc_chuck_raleigh"
+      ],
+      "confirmed_storefronts": 1,
+      "mapped_confirmed_storefronts": 1,
+      "location_dependent_storefronts": 0,
+      "unresolved_operators": 0,
+      "gap": "Current official participation evidence and coordinates are linked; event approval/eligibility still required.",
+      "evidence_urls": [
+        "https://www.chuckecheese.com/raleigh-nc/",
+        "https://www.chuckecheese.com/raleigh-nc/events/community-group-fundraiser-events/"
+      ]
+    },
+    {
+      "research_id": "wc_034",
+      "business": "Dave & Buster's",
+      "category": "entertainment-recreation",
+      "initial_disposition": "publish",
+      "provider_slug": "dave-and-buster-s",
+      "initial_program_ids": [
+        "prog_510340",
+        "prog_510341"
+      ],
+      "current_lifecycle": "active",
+      "current_program_ids": [
+        "prog_510340",
+        "prog_510341"
+      ],
+      "excluded_unverified_program_ids": [],
+      "geographic_record_ids": [],
+      "confirmed_storefronts": 0,
+      "mapped_confirmed_storefronts": 0,
+      "location_dependent_storefronts": 0,
+      "unresolved_operators": 0,
+      "gap": "Brand program record has no normalized local participation evidence; do not treat as confirmed nearby.",
+      "evidence_urls": []
+    },
+    {
+      "research_id": "wc_035",
+      "business": "Sky Zone",
+      "category": "entertainment-recreation",
+      "initial_disposition": "publish",
+      "provider_slug": "sky-zone",
+      "initial_program_ids": [
+        "prog_500070"
+      ],
+      "current_lifecycle": "active",
+      "current_program_ids": [
+        "prog_500070"
+      ],
+      "excluded_unverified_program_ids": [],
+      "geographic_record_ids": [
+        "loc_skyzone_raleigh",
+        "loc_skyzone_apex"
+      ],
+      "confirmed_storefronts": 1,
+      "mapped_confirmed_storefronts": 1,
+      "location_dependent_storefronts": 1,
+      "unresolved_operators": 0,
+      "gap": "Some storefronts are identity-only; participation needs direct confirmation.",
+      "evidence_urls": [
+        "https://www.skyzone.com/raleigh/",
+        "https://www.skyzone.com/raleigh/fundraising/",
+        "https://www.skyzone.com/"
+      ]
+    },
+    {
+      "research_id": "wc_036",
+      "business": "Urban Air Adventure Park",
+      "category": "entertainment-recreation",
+      "initial_disposition": "publish",
+      "provider_slug": "urban-air-adventure-park",
+      "initial_program_ids": [
+        "prog_510360",
+        "prog_510361"
+      ],
+      "current_lifecycle": "active",
+      "current_program_ids": [
+        "prog_510360",
+        "prog_510361"
+      ],
+      "excluded_unverified_program_ids": [],
+      "geographic_record_ids": [
+        "loc_urban_morrisville"
+      ],
+      "confirmed_storefronts": 0,
+      "mapped_confirmed_storefronts": 0,
+      "location_dependent_storefronts": 1,
+      "unresolved_operators": 0,
+      "gap": "Some storefronts are identity-only; participation needs direct confirmation.",
+      "evidence_urls": [
+        "https://www.urbanair.com/north-carolina-morrisville/"
+      ]
+    },
+    {
+      "research_id": "wc_037",
+      "business": "Stars and Strikes",
+      "category": "entertainment-recreation",
+      "initial_disposition": "publish",
+      "provider_slug": "stars-and-strikes",
+      "initial_program_ids": [
+        "prog_510370",
+        "prog_510371",
+        "prog_510372"
+      ],
+      "current_lifecycle": "active",
+      "current_program_ids": [
+        "prog_510370",
+        "prog_510371",
+        "prog_510372"
+      ],
+      "excluded_unverified_program_ids": [],
+      "geographic_record_ids": [
+        "loc_stars_raleigh"
+      ],
+      "confirmed_storefronts": 1,
+      "mapped_confirmed_storefronts": 1,
+      "location_dependent_storefronts": 0,
+      "unresolved_operators": 0,
+      "gap": "Current official participation evidence and coordinates are linked; event approval/eligibility still required.",
+      "evidence_urls": [
+        "https://starsandstrikes.com/our-locations/",
+        "https://starsandstrikes.com/locations/raleigh-nc/",
+        "https://starsandstrikes.com/events/fundraisers/"
+      ]
+    },
+    {
+      "research_id": "wc_038",
+      "business": "Autobell Car Wash",
+      "category": "local-service-businesses",
+      "initial_disposition": "publish",
+      "provider_slug": "autobell-car-wash",
+      "initial_program_ids": [
+        "prog_500076"
+      ],
+      "current_lifecycle": "active",
+      "current_program_ids": [
+        "prog_500076"
+      ],
+      "excluded_unverified_program_ids": [],
+      "geographic_record_ids": [
+        "loc_autobell_wake_forest",
+        "loc_autobell_capital",
+        "loc_autobell_millbrook",
+        "loc_autobell_falls"
+      ],
+      "confirmed_storefronts": 4,
+      "mapped_confirmed_storefronts": 4,
+      "location_dependent_storefronts": 0,
+      "unresolved_operators": 0,
+      "gap": "Current official participation evidence and coordinates are linked; event approval/eligibility still required.",
+      "evidence_urls": [
+        "https://www.autobell.com/location/north-carolina/wake-forest/939-gateway-commons-circle/",
+        "https://www.autobell.com/fundraising/",
+        "https://www.autobell.com/location/north-carolina/raleigh/8500-capital-blvd/",
+        "https://www.autobell.com/location/north-carolina/raleigh/2108-e-millbrook-rd/",
+        "https://www.autobell.com/location/north-carolina/raleigh/8309-falls-of-neuse-rd/"
+      ]
+    },
+    {
+      "research_id": "wc_039",
+      "business": "Tidal Wave Auto Spa",
+      "category": "local-service-businesses",
+      "initial_disposition": "publish",
+      "provider_slug": "tidal-wave-auto-spa",
+      "initial_program_ids": [
+        "prog_500078"
+      ],
+      "current_lifecycle": "active",
+      "current_program_ids": [
+        "prog_500078"
+      ],
+      "excluded_unverified_program_ids": [],
+      "geographic_record_ids": [
+        "loc_tidal_apex"
+      ],
+      "confirmed_storefronts": 1,
+      "mapped_confirmed_storefronts": 1,
+      "location_dependent_storefronts": 0,
+      "unresolved_operators": 0,
+      "gap": "Current official participation evidence and coordinates are linked; event approval/eligibility still required.",
+      "evidence_urls": [
+        "https://www.tidalwaveautospa.com/location/apex-nc/"
+      ]
+    },
+    {
+      "research_id": "wc_040",
+      "business": "American Pride Xpress Carwash",
+      "category": "local-service-businesses",
+      "initial_disposition": "publish",
+      "provider_slug": "american-pride-xpress-carwash",
+      "initial_program_ids": [
+        "prog_500080"
+      ],
+      "current_lifecycle": "active",
+      "current_program_ids": [
+        "prog_500080"
+      ],
+      "excluded_unverified_program_ids": [],
+      "geographic_record_ids": [
+        "loc_american_glenwood",
+        "loc_american_new_bern",
+        "loc_american_six_forks",
+        "loc_american_garner"
+      ],
+      "confirmed_storefronts": 0,
+      "mapped_confirmed_storefronts": 0,
+      "location_dependent_storefronts": 4,
+      "unresolved_operators": 0,
+      "gap": "Some storefronts are identity-only; participation needs direct confirmation.",
+      "evidence_urls": [
+        "https://americanpridexpress.com/locations/glenwood-ave/",
+        "https://americanpridexpress.com/about-us/fundraising/",
+        "https://americanpridexpress.com/locations/car-wash-raleigh-nc-new-bern-ave/",
+        "https://americanpridexpress.com/locations/car-wash-raleigh-six-forks-rd/",
+        "https://americanpridexpress.com/locations/car-wash-garner-nc/"
+      ]
+    },
+    {
+      "research_id": "wc_041",
+      "business": "Nothing Bundt Cakes",
+      "category": "other-businesses",
+      "initial_disposition": "publish",
+      "provider_slug": "nothing-bundt-cakes",
+      "initial_program_ids": [
+        "prog_500082"
+      ],
+      "current_lifecycle": "active",
+      "current_program_ids": [
+        "prog_500082"
+      ],
+      "excluded_unverified_program_ids": [],
+      "geographic_record_ids": [],
+      "confirmed_storefronts": 0,
+      "mapped_confirmed_storefronts": 0,
+      "location_dependent_storefronts": 0,
+      "unresolved_operators": 0,
+      "gap": "Brand program record has no normalized local participation evidence; do not treat as confirmed nearby.",
+      "evidence_urls": []
+    },
+    {
+      "research_id": "wc_042",
+      "business": "Kona Ice",
+      "category": "other-businesses",
+      "initial_disposition": "publish",
+      "provider_slug": "kona-ice",
+      "initial_program_ids": [
+        "prog_510420",
+        "prog_510421"
+      ],
+      "current_lifecycle": "active",
+      "current_program_ids": [
+        "prog_510420",
+        "prog_510421"
+      ],
+      "excluded_unverified_program_ids": [],
+      "geographic_record_ids": [
+        "loc_kona_raleigh",
+        "loc_kona_western_wake",
+        "loc_kona_wendell"
+      ],
+      "confirmed_storefronts": 0,
+      "mapped_confirmed_storefronts": 0,
+      "location_dependent_storefronts": 0,
+      "unresolved_operators": 3,
+      "gap": "Operator fundraising verified, but no exclusive ZIP boundaries established.",
+      "evidence_urls": [
+        "https://www.kona-ice.com/local-site/kona-ice-of-raleigh/",
+        "https://www.kona-ice.com/local-site/kona-ice-of-western-wake/",
+        "https://www.kona-ice.com/local-site/kona-ice-of-wendell/"
+      ]
+    },
+    {
+      "research_id": "wc_043",
+      "business": "Jeremiah's Italian Ice",
+      "category": "other-businesses",
+      "initial_disposition": "publish",
+      "provider_slug": "jeremiah-s-italian-ice",
+      "initial_program_ids": [
+        "prog_500086"
+      ],
+      "current_lifecycle": "active",
+      "current_program_ids": [
+        "prog_500086"
+      ],
+      "excluded_unverified_program_ids": [],
+      "geographic_record_ids": [
+        "loc_jeremiahs_wake_forest",
+        "loc_jeremiahs_wendell_falls"
+      ],
+      "confirmed_storefronts": 2,
+      "mapped_confirmed_storefronts": 2,
+      "location_dependent_storefronts": 0,
+      "unresolved_operators": 0,
+      "gap": "Current official participation evidence and coordinates are linked; event approval/eligibility still required.",
+      "evidence_urls": [
+        "https://jeremiahsice.com/locations/wake-forest/",
+        "https://jeremiahsice.com/community-fundraising/",
+        "https://jeremiahsice.com/locations/",
+        "https://jeremiahsice.com/locations/wendell-falls-nc/"
+      ]
+    },
+    {
+      "research_id": "wc_044",
+      "business": "Pelican's SnoBalls",
+      "category": "other-businesses",
+      "initial_disposition": "deferred",
+      "provider_slug": null,
+      "initial_program_ids": [],
+      "current_lifecycle": "unpublished",
+      "current_program_ids": [],
+      "excluded_unverified_program_ids": [],
+      "geographic_record_ids": [],
+      "confirmed_storefronts": 0,
+      "mapped_confirmed_storefronts": 0,
+      "location_dependent_storefronts": 0,
+      "unresolved_operators": 0,
+      "gap": "Unverified program; do not publish as an opportunity.",
+      "evidence_urls": []
+    }
+  ]
+}

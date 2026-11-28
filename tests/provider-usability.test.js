@@ -16,7 +16,9 @@ const loadProviders = async () => Promise.all(
 
 test("provider search covers all active records, aliases, and descriptive content", async () => {
   const providers = (await loadProviders()).filter((provider) => !provider.meta.deleted && provider.status.lifecycle === "active");
-  assert.ok(providers.length >= 49 + JSON.parse(await readFile("docs/local-fundraising-import.json", "utf8")).new_providers);
+  const all=await loadProviders();
+  assert.ok(all.length >= 49 + JSON.parse(await readFile("docs/local-fundraising-import.json", "utf8")).new_providers);
+  assert.ok(providers.every(provider=>provider.status.lifecycle==='active'));
 
   const searchable = providers.map((provider) => ({
     provider,

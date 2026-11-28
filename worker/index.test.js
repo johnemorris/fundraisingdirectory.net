@@ -181,3 +181,18 @@ test("passes unknown paths through to asset 404 handling", async () => {
 
   assert.equal(response.status, 404);
 });
+
+test("staging prevents indexing on assets, redirects and 404s without changing production", async () => {
+  for(const path of ["/", "/Candy", "/not-a-real-route"]){
+    const staging=await worker.fetch(new Request('https://staging.example'+path),{ASSETS:assets,STAGING_NOINDEX:'true'});
+    assert.equal(staging.headers.get('X-Robots-Tag'),'noindex, nofollow, noarchive');
+    const production=await worker.fetch(new Request('https://fundraisingdirectory.net'+path),{ASSETS:assets});
+    assert.equal(production.headers.get('X-Robots-Tag'),null);
+    assert.equal(staging.status,production.status);
+  }
+  const robots=await worker.fetch(new Request('https://staging.example/robots.txt'),{ASSETS:assets,STAGING_NOINDEX:'true'});
+  assert.match(await robots.text(),/Disallow: \//);
+  const compressedAssets={fetch:async()=>new Response('old robots',{headers:{'Content-Encoding':'gzip','Content-Length':'999','ETag':'old'}})};
+  const replacement=await worker.fetch(new Request('https://staging.example/robots.txt'),{ASSETS:compressedAssets,STAGING_NOINDEX:'true'});
+  assert.equal(replacement.headers.get('Content-Encoding'),null);assert.equal(replacement.headers.get('Content-Length'),null);assert.equal(replacement.headers.get('ETag'),null);
+});

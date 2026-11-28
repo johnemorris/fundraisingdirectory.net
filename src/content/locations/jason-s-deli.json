@@ -1,0 +1,91 @@
+{
+  "provider_slug": "jason-s-deli",
+  "locations": [
+    {
+      "id": "loc_jasons_raleigh_brier_creek",
+      "provider_slug": "jason-s-deli",
+      "program_id": "prog_500022",
+      "participation_basis": "booking-directory",
+      "name": "Jason’s Deli Raleigh Brier Creek",
+      "participation": "confirmed",
+      "sources": [
+        {
+          "url": "https://fundraising.jasonsdeli.com/locations/raleigh-brier-creek",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://fundraising.jasonsdeli.com/locations/raleigh-brier-creek",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://fundraising.jasonsdeli.com/locations/raleigh-brier-creek",
+      "notes": "Listed in the official participating-location directory. Confirm date and format; approval is required and catering/delivery are excluded unless separately agreed.",
+      "kind": "storefront",
+      "address": "8421 Brier Creek Pkwy",
+      "city": "Raleigh",
+      "state": "NC",
+      "zip": "27617",
+      "coordinates": {
+        "lat": 35.907336662182,
+        "lng": -78.785654109758,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=8421+Brier+Creek+Pkwy%2C+Raleigh%2C+NC+27617&benchmark=Public_AR_Current&format=json",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_jasons_raleigh_spring_forest",
+      "provider_slug": "jason-s-deli",
+      "program_id": "prog_500022",
+      "participation_basis": "booking-directory",
+      "name": "Jason’s Deli Raleigh Spring Forest",
+      "participation": "confirmed",
+      "sources": [
+        {
+          "url": "https://fundraising.jasonsdeli.com/locations/raleigh-spring-forest",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://fundraising.jasonsdeli.com/locations/raleigh-spring-forest",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://fundraising.jasonsdeli.com/locations/raleigh-spring-forest",
+      "notes": "Listed in the official participating-location directory. Confirm date and format; approval is required and catering/delivery are excluded unless separately agreed.",
+      "kind": "storefront",
+      "address": "909 Spring Forest Rd",
+      "city": "Raleigh",
+      "state": "NC",
+      "zip": "27609",
+      "coordinates": {
+        "lat": 35.867054180424,
+        "lng": -78.622557663563,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=909+Spring+Forest+Rd%2C+Raleigh%2C+NC+27609&benchmark=Public_AR_Current&format=json",
+        "checked_at": "2026-11-28"
+      }
+    }
+  ]
+}

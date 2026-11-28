@@ -15,7 +15,7 @@ identity:
   legal_name: null
   aliases: []
   website: https://www.autobell.com/
-  fundraising_url: https://www.autobell.com/
+  fundraising_url: https://www.autobell.com/fundraising/
   logo: null
 classification:
   methods:
@@ -31,7 +31,7 @@ programs:
   - id: prog_500076
     name: Autobell Car Wash Fundraising Program
     slug: autobell-car-wash-fundraising-program
-    url: https://www.autobell.com/
+    url: https://www.autobell.com/fundraising/
     method: product-sales
     products_services: []
     channels:
@@ -49,7 +49,7 @@ programs:
       reach: regional-network
       markets:
         - wake-county-nc
-      booking_url: https://www.autobell.com/
+      booking_url: https://www.autobell.com/fundraising/
       scheduling:
         booking: required
         days: []
@@ -59,6 +59,7 @@ programs:
       participation_notes: Cards redeemable at Autobell locations; structure (Pre-Sell, Pre-Paid, Partial Payment) depends on whether organization is new or returning.
       source_ids:
         - src_500038
+        - src_591038
       research_id: wc_038
     economics_mode: program-specific
     economics:
@@ -90,15 +91,15 @@ programs:
       editorial_summary: Schools; Nonprofits; Community groups
     timing:
       status: known
-      notes:
-        - Coordinate directly via Autobell Fundraising page.
-        - Year-round
       setup_lead_time: null
       campaign_duration: null
       fulfillment_time: null
       funds_available_time: null
       payout_time: null
       payout_schedules: []
+      notes:
+        - Coordinate directly via Autobell Fundraising page.
+        - Year-round
     logistics:
       status: known
       notes:
@@ -148,6 +149,17 @@ verification:
           status: current
           notes: Imported from supplied research wc_038; brand program evidence does not confirm every store.
       notes: Research inventory wc_038. Local participation and uncertain terms retain their qualifications.
+    - id: src_591038
+      type: official-program-page
+      url: https://www.autobell.com/fundraising/
+      title: Official card fundraising program
+      checked_at: '2026-11-28'
+      status: current
+      supports:
+        - path: programs
+          status: current
+          notes: Program/source recheck only; individual location confirmation is stored separately.
+      notes: Program/source recheck only; individual location confirmation is stored separately.
 provenance:
   discovered_via:
     - editorial-research

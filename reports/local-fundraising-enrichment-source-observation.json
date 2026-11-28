@@ -1,0 +1,400 @@
+{
+  "checked_at": "2026-11-28T13:15:47.879Z",
+  "note": "Machine observation only. No provider, location, source verification date or factual status is changed. Changes require editorial review. Hashes can change because of site chrome; blocked pages are not closures.",
+  "results": [
+    {
+      "url": "https://biscuitville.com/",
+      "status": "unchanged",
+      "hash": "c58d7c1d792591fbe6d002a46b68d717a3ce89f301fd938e0e5bb386bb72c478",
+      "http_status": 200,
+      "stale": false
+    },
+    {
+      "url": "https://community.chipotle.com/",
+      "status": "unchanged",
+      "hash": "58fe71ce8ded99fdedc680f6abe1e5130b3f7857c0f33d3d2e24eb65b430492a",
+      "http_status": 200,
+      "stale": false
+    },
+    {
+      "url": "https://community.pandaexpress.com/",
+      "status": "uncheckable",
+      "http_status": 403,
+      "stale": false,
+      "note": "Access/rate limit; requires human review, not evidence of closure."
+    },
+    {
+      "url": "https://corporate.publix.com/about-publix/publix-faq/-/media/CD9820B7C63D4659943B89A43F653537.ashx",
+      "status": "unchanged",
+      "hash": "3b5cfd18e1c0718e9ba02a3f5b3c79a4395db23b8e536518eba5e39c9202d760",
+      "http_status": 200,
+      "stale": false
+    },
+    {
+      "url": "https://corporate.publix.com/community/requests/community-relations-contacts",
+      "status": "unchanged",
+      "hash": "31da2151f97f9acdbe9efbbc6028c2b76765bbdd529972290f464106379f39a7",
+      "http_status": 200,
+      "stale": false
+    },
+    {
+      "url": "https://dickssportinggoods.versaic.com/",
+      "status": "unchanged",
+      "hash": "dcad11df4f954fc3c7a53760195c59c000f5abf4882a3f9ed68eba6dd0a6f7f9",
+      "http_status": 200,
+      "stale": false
+    },
+    {
+      "url": "https://freddys.force4good.com/",
+      "status": "uncheckable",
+      "http_status": 403,
+      "stale": false,
+      "note": "Access/rate limit; requires human review, not evidence of closure."
+    },
+    {
+      "url": "https://fundraising.jasonsdeli.com/",
+      "status": "uncheckable",
+      "http_status": 403,
+      "stale": false,
+      "note": "Access/rate limit; requires human review, not evidence of closure."
+    },
+    {
+      "url": "https://fundraising.panerabread.com/",
+      "status": "unchanged",
+      "hash": "98c5a5a2841cb7314b34514508d0a723b8cc5b8b72c51f0b143bd0879ce72285",
+      "http_status": 200,
+      "stale": false
+    },
+    {
+      "url": "https://fundraising.panerabread.com/faq",
+      "status": "unchanged",
+      "hash": "5a9c13f8c51c2cca3a88db2e7d6d463d17be09fd1eec459fd9bcf5f403f7f201",
+      "http_status": 200,
+      "stale": false
+    },
+    {
+      "url": "https://fundraising.panerabread.com/locations",
+      "status": "unchanged",
+      "hash": "6aa314731db8cb550399445415ea2bbd34c2516e7c0a560b70705cd73dc0866d",
+      "http_status": 200,
+      "stale": false
+    },
+    {
+      "url": "https://fundraising.panerabread.com/locations/sacramento-cw-net-plaza",
+      "status": "unchanged",
+      "hash": "6c6f30dfd40119280c73210ba802294747e17aaede96ef5f2499e7b344d67f85",
+      "http_status": 200,
+      "stale": false
+    },
+    {
+      "url": "https://fundraising.panerabread.com/terms-conditions",
+      "status": "unchanged",
+      "hash": "f2e4e646171d31b2bbb95c74b1d0c20fdb8846ae389c30072e2b26e78019931d",
+      "http_status": 200,
+      "stale": false
+    },
+    {
+      "url": "https://jeremiahsice.com/community-fundraising/",
+      "status": "unchanged",
+      "hash": "551aea31fc659b8b133a9bc056d2116f2acb4c9f2b7bc843a90cb558c34b3b33",
+      "http_status": 200,
+      "stale": false
+    },
+    {
+      "url": "https://jeremiahsice.com/locations/",
+      "status": "unchanged",
+      "hash": "ddaf9643027273208b8610ff2ed18beb671f8cc6a26b4ad46514e7967ed68626",
+      "http_status": 200,
+      "stale": false
+    },
+    {
+      "url": "https://kendrascott.submittable.com/",
+      "status": "unchanged",
+      "hash": "cf716dda7b51ba53c722be1ca2f3e21fb8d0322fe88a6d6758198076aa772b30",
+      "http_status": 200,
+      "stale": false
+    },
+    {
+      "url": "https://marketing.chipotle.com/fundraisers/faq",
+      "status": "unchanged",
+      "hash": "bed35fb5d61b20cac9dcb693a47edac3eaf7b9e2107ff2a3b5ba2cd504594a74",
+      "http_status": 200,
+      "stale": false
+    },
+    {
+      "url": "https://marketing.chipotle.com/partner/fundraiser-request/",
+      "status": "uncheckable",
+      "http_status": 200,
+      "stale": false,
+      "note": "Empty, script-only or insufficient public content."
+    },
+    {
+      "url": "https://modpizza.com/",
+      "status": "unchanged",
+      "hash": "8a84babf3172d347c2dc841bceac08fac231de9242e0840b19e1873e2132f739",
+      "http_status": 200,
+      "stale": false
+    },
+    {
+      "url": "https://starsandstrikes.com/locations/raleigh-nc/",
+      "status": "changed",
+      "hash": "b0ed54e167affe49d4c617dafe345161e8025f49c2c38cd78e8e63d55bc7ca5f",
+      "http_status": 200,
+      "stale": false
+    },
+    {
+      "url": "https://starsandstrikes.com/our-locations/",
+      "status": "changed",
+      "hash": "387fb8c3800e34587658df98b19f58ec7421c4613b22d82bea5aa4e3b67d20fb",
+      "http_status": 200,
+      "stale": false
+    },
+    {
+      "url": "https://www.americanpridexpress.com/",
+      "status": "unchanged",
+      "hash": "3c4e37f35249c30533da1e6fc5dd5b587f26fbe62b0725d2341270876e0400ec",
+      "http_status": 200,
+      "stale": false
+    },
+    {
+      "url": "https://www.autobell.com/",
+      "status": "unchanged",
+      "hash": "133b8922c72f23cc34ebb7cd75f4553fe6e81d7a2a522e72ad693e52dab8775f",
+      "http_status": 200,
+      "stale": false
+    },
+    {
+      "url": "https://www.barnesandnoble.com/",
+      "status": "uncheckable",
+      "stale": false,
+      "note": "Source exceeds 1 MiB review limit"
+    },
+    {
+      "url": "https://www.blazepizza.com/",
+      "status": "unchanged",
+      "hash": "ff17c0b508fa7edf8e19ba0ead0ee1136a4c4a902660bc07fe44592c083fcb77",
+      "http_status": 200,
+      "stale": false
+    },
+    {
+      "url": "https://www.bojangles.com/",
+      "status": "uncheckable",
+      "http_status": 403,
+      "stale": false,
+      "note": "Access/rate limit; requires human review, not evidence of closure."
+    },
+    {
+      "url": "https://www.buffalowildwings.com/",
+      "status": "unchanged",
+      "hash": "cb64121d4572426f5524374e50773bd73a6ec502a52b2cb3dd3e632140d7458b",
+      "http_status": 200,
+      "stale": false
+    },
+    {
+      "url": "https://www.chick-fil-a.com/",
+      "status": "unchanged",
+      "hash": "d6ddf358bf6078b43f92722bbd761957cace1b4d61eb5323ccc41e6b2c7f5480",
+      "http_status": 200,
+      "stale": false
+    },
+    {
+      "url": "https://www.chuckecheese.com/",
+      "status": "unchanged",
+      "hash": "3f8af9adcf3b013fbe384aa2e056e54a98fe077beeed200563e99cdf8e2762d9",
+      "http_status": 200,
+      "stale": false
+    },
+    {
+      "url": "https://www.cpk.com/",
+      "status": "uncheckable",
+      "stale": false,
+      "note": "fetch failed"
+    },
+    {
+      "url": "https://www.culvers.com/locator",
+      "status": "unchanged",
+      "hash": "1d08977e1a3a0581d907171f8f58c354a308eb8de99b620ebe45dfeb25d6d0fa",
+      "http_status": 200,
+      "stale": false
+    },
+    {
+      "url": "https://www.daveandbusters.com/",
+      "status": "unchanged",
+      "hash": "ec045a88bce14d820c24ffb767630d29f3b2036ac6114019d4d6c66e89328384",
+      "http_status": 200,
+      "stale": false
+    },
+    {
+      "url": "https://www.dickssportinggoods.com/s/community-programs",
+      "status": "uncheckable",
+      "http_status": 403,
+      "stale": false,
+      "note": "Access/rate limit; requires human review, not evidence of closure."
+    },
+    {
+      "url": "https://www.goodberrys.com/",
+      "status": "unchanged",
+      "hash": "b56190d80432b5ce4e4c7c1c12a7d45184fef3780af80a1ef0f343bde14e883c",
+      "http_status": 200,
+      "stale": false
+    },
+    {
+      "url": "https://www.harristeeter.com/together-in-education",
+      "status": "changed",
+      "hash": "47832c2c03af2f1a0f05988418915af7ff16b8fe87eef49a37b003d7ad162540",
+      "http_status": 200,
+      "stale": false
+    },
+    {
+      "url": "https://www.jeremiahsice.com/fundraising",
+      "status": "uncheckable",
+      "stale": false,
+      "note": "fetch failed"
+    },
+    {
+      "url": "https://www.kendrascott.com/",
+      "status": "uncheckable",
+      "stale": false,
+      "note": "Source exceeds 1 MiB review limit"
+    },
+    {
+      "url": "https://www.kona-ice.com/",
+      "status": "unchanged",
+      "hash": "7ab5d4038074f76df75cef14ff196dfeaab4f9ffdba634d6a2ac9a1d1082d764",
+      "http_status": 200,
+      "stale": false
+    },
+    {
+      "url": "https://www.kona-ice.com/local-site/kona-ice-of-raleigh/",
+      "status": "unchanged",
+      "hash": "07372cc2d70fe7dcefa36f54d5e07a1a854b4e91f97977c7362f6693e9817046",
+      "http_status": 200,
+      "stale": false
+    },
+    {
+      "url": "https://www.kona-ice.com/local-site/kona-ice-of-western-wake/",
+      "status": "unchanged",
+      "hash": "4a6ffa0aaa7d0da60fcab4ad4cefac0506db5aaea0c3604afba4a90e1c3c3e53",
+      "http_status": 200,
+      "stale": false
+    },
+    {
+      "url": "https://www.lowesfoods.com/",
+      "status": "unchanged",
+      "hash": "26aa25499eaff26bb502539995cc2d36abae420edd66d4785331e47f4f858393",
+      "http_status": 200,
+      "stale": false
+    },
+    {
+      "url": "https://www.noodles.com/",
+      "status": "unchanged",
+      "hash": "7ea658f36247b16c58803d8b47b623d1380dd0ce837d11b985550748fc95ba9f",
+      "http_status": 200,
+      "stale": false
+    },
+    {
+      "url": "https://www.nothingbundtcakes.com/",
+      "status": "unchanged",
+      "hash": "a5a12888c3ef4e2f72bf13e5e4d18c77da8fa8989070f61da376be7b1354ec11",
+      "http_status": 200,
+      "stale": false
+    },
+    {
+      "url": "https://www.publix.com/partners",
+      "status": "broken",
+      "http_status": 404,
+      "stale": false
+    },
+    {
+      "url": "https://www.raisingcanescommunity.com/",
+      "status": "uncheckable",
+      "http_status": 403,
+      "stale": false,
+      "note": "Access/rate limit; requires human review, not evidence of closure."
+    },
+    {
+      "url": "https://www.redrobin.com/",
+      "status": "unchanged",
+      "hash": "09f06a78ed91d17b16181881982027e4490994c189903a939343da24664a822a",
+      "http_status": 200,
+      "stale": false
+    },
+    {
+      "url": "https://www.scnbnc.com/",
+      "status": "unchanged",
+      "hash": "eb6d6538ddd49255733e4f1df04efcb64094bb5c485e15aaa1ac29f102545e38",
+      "http_status": 200,
+      "stale": false
+    },
+    {
+      "url": "https://www.skyzone.com/",
+      "status": "unchanged",
+      "hash": "94fae1913f3c3c23d7896bf390690bd77c91d9d10e841cf4099dab1179c0a8c6",
+      "http_status": 200,
+      "stale": false
+    },
+    {
+      "url": "https://www.skyzone.com/raleigh/",
+      "status": "unchanged",
+      "hash": "56a91671a208cbebd1552d83feac45c7496b1f82dceb1f19f7c109cb42995bcd",
+      "http_status": 200,
+      "stale": false
+    },
+    {
+      "url": "https://www.skyzone.com/raleigh/fundraising/",
+      "status": "unchanged",
+      "hash": "25975d60491128d2521afc60a86cca8147ee534df77eff83c6cd55514ae1f101",
+      "http_status": 200,
+      "stale": false
+    },
+    {
+      "url": "https://www.starsandstrikes.com/",
+      "status": "changed",
+      "hash": "73876c88766b57b56448097da766fd2fdcd534670e70cfbd45672c12f141313c",
+      "http_status": 200,
+      "stale": false
+    },
+    {
+      "url": "https://www.texasroadhouse.com/",
+      "status": "uncheckable",
+      "http_status": 403,
+      "stale": false,
+      "note": "Access/rate limit; requires human review, not evidence of closure."
+    },
+    {
+      "url": "https://www.tidalwaveautospa.com/",
+      "status": "unchanged",
+      "hash": "4d12db2524df751f88a023ea98ff16486a605446b668bd0d15b09428bc8ced06",
+      "http_status": 200,
+      "stale": false
+    },
+    {
+      "url": "https://www.txrhgiftcards.com/",
+      "status": "uncheckable",
+      "http_status": 403,
+      "stale": false,
+      "note": "Access/rate limit; requires human review, not evidence of closure."
+    },
+    {
+      "url": "https://www.urbanair.com/",
+      "status": "unchanged",
+      "hash": "18a7a163d6649806c03843f5bc8510a428d8c51d97d365611313b773b2d0e6d3",
+      "http_status": 200,
+      "stale": false
+    },
+    {
+      "url": "https://www.urbanair.com/donations/",
+      "status": "unchanged",
+      "hash": "29224cbcf7b8d8c56219a064bb255bdd5c464ddce760c8239ee25728b5274523",
+      "http_status": 200,
+      "stale": false
+    },
+    {
+      "url": "https://www.zaxbys.com/",
+      "status": "uncheckable",
+      "http_status": 403,
+      "stale": false,
+      "note": "Access/rate limit; requires human review, not evidence of closure."
+    }
+  ]
+}

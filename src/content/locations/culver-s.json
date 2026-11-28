@@ -46,12 +46,9 @@
       "id": "loc_culvers_wake_forest",
       "provider_slug": "culver-s",
       "program_id": "prog_500040",
+      "participation_basis": "location-program-page",
       "name": "Culver's Wake Forest",
-      "market": "wake-county-nc",
-      "participation": "location-dependent",
-      "verified_at": "2026-11-26",
-      "booking_url": "https://www.culvers.com/locator",
-      "notes": "Address from supplied research; Share Night participation and terms require this franchise's approval. Research wc_020.",
+      "participation": "confirmed",
       "sources": [
         {
           "url": "https://www.culvers.com/locator",
@@ -68,18 +65,33 @@
           "supports": [
             "booking"
           ]
+        },
+        {
+          "url": "https://www.culvers.com/restaurants/wake-forest-nc-rogers-rd",
+          "title": "Official Wake Forest calendar and address",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity",
+            "participation",
+            "geography",
+            "booking"
+          ]
         }
       ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://www.culvers.com/restaurants/wake-forest-nc-rogers-rd",
+      "notes": "The official local calendar advertises Heritage Elementary School Share Night on December 2, 2026. This confirms the format is hosted here, not availability for another group. Ask this restaurant about eligibility, dates and written terms.",
       "kind": "storefront",
       "address": "2819 Rogers Rd",
       "city": "Wake Forest",
       "state": "NC",
       "zip": "27587",
       "coordinates": {
-        "lat": 35.953405726701,
-        "lng": -78.526427135915,
-        "precision": "census-address-match",
-        "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2819+Rogers+Rd+Wake+Forest+NC+27587&benchmark=Public_AR_Current&format=json",
+        "lat": 35.95310592651367,
+        "lng": -78.52442932128906,
+        "precision": "official-point",
+        "source_url": "https://www.culvers.com/restaurants/wake-forest-nc-rogers-rd",
         "checked_at": "2026-11-28"
       }
     }

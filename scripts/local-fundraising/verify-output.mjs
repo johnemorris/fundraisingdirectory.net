@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
+import {summarizeLocalCoverage} from '../../src/lib/localCoverage.ts';
 const local=await readFile('dist/providers/local/index.html','utf8');
 const hub=await readFile('dist/local/wake-county-nc/index.html','utf8');
 const sitemap=await readFile('dist/sitemap.xml','utf8');
@@ -14,13 +15,20 @@ const payload=JSON.parse(local.match(/<script type="application\/json" data-loca
 // Initial inventory is a minimum, not an ingestion ceiling for future records.
 assert.ok(payload.locations.length>=9);
 const brands=new Set(payload.programs.filter(p=>p.local?.markets.includes('wake-county-nc')).map(p=>p.providerSlug));
-assert.ok(brands.size>=37);
-assert.ok(payload.programs.filter(p=>p.local).length>=47);
+assert.ok(brands.size>=36);
+assert.ok(payload.programs.filter(p=>p.local).length>=46);
 assert.ok(!payload.programs.some(p=>p.local?.program_status==='unverified'));
+assert.ok(!payload.programs.some(p=>p.providerSlug==='harris-teeter'||p.programId==='prog_510061'));
+const coverage=summarizeLocalCoverage(payload);
+assert.ok(coverage.supportedPrograms.length>=15);
+assert.ok(coverage.mappedConfirmedStorefronts>=43);
 assert.ok(payload.locations.some(l=>l.id==='loc_skyzone_raleigh'&&l.participation==='confirmed'));
 assert.ok(!payload.locations.some(l=>l.id==='loc_skyzone_apex'&&l.participation==='confirmed'));
 const graphs=[...hub.matchAll(/<script type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)].map(m=>JSON.parse(m[1]));
 assert.ok(graphs.some(g=>g['@type']==='ItemList'&&g.numberOfItems===brands.size));
 assert.ok(graphs.some(g=>g['@type']==='BreadcrumbList'));
 assert.ok(hub.includes('Raleigh')&&hub.includes('Apex')&&hub.includes('not applied to Apex'));
+const harris=await readFile('dist/providers/harris-teeter/index.html','utf8');
+assert.ok(harris.includes('content="noindex, follow"'));
+assert.ok(!sitemap.includes('/providers/harris-teeter/'));
 console.log(`Local SEO/output passed: one indexable pilot hub, noindex search, ${brands.size} pilot brands / ${payload.programs.filter(p=>p.local).length} local programs / ${payload.locations.length} locations; ${payload.programs.filter(p=>p.national).length} separately eligible national programs. Local payload ${Buffer.byteLength(JSON.stringify(payload))} bytes.`);

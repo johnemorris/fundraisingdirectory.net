@@ -5,13 +5,27 @@
       "id": "loc_smithfields_wake_forest",
       "provider_slug": "smithfield-s-chicken-n-bar-b-q",
       "program_id": "prog_500030",
-      "name": "Smithfield's Wake Forest",
-      "market": "wake-county-nc",
-      "participation": "location-dependent",
-      "verified_at": "2026-11-26",
-      "booking_url": "https://www.scnbnc.com/",
-      "notes": "Address from supplied research; management must approve a store and one of the proposed Monday–Wednesday dates. Research wc_015.",
+      "participation_basis": "booking-directory",
+      "name": "Smithfield’s Wake Forest – 12504 Capital Blvd",
+      "participation": "confirmed",
       "sources": [
+        {
+          "url": "https://www.scnbnc.com/employment/edit-stores/",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://www.scnbnc.com/fundraising/",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        },
         {
           "url": "https://www.scnbnc.com/",
           "title": "Business location source (see research ID)",
@@ -19,16 +33,12 @@
           "supports": [
             "identity"
           ]
-        },
-        {
-          "url": "https://www.scnbnc.com/",
-          "title": "Program participation research",
-          "checked_at": "2026-11-26",
-          "supports": [
-            "booking"
-          ]
         }
       ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://www.scnbnc.com/fundraising/",
+      "notes": "Selectable in the official fundraiser form (Zebulon is labeled Wakelon). Three proposed Monday–Wednesday dates, management approval and a W-9 are required.",
       "kind": "storefront",
       "address": "12504 Capital Blvd",
       "city": "Wake Forest",
@@ -38,7 +48,258 @@
         "lat": 35.986393002476,
         "lng": -78.535060534738,
         "precision": "census-address-match",
-        "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=12504+Capital+Blvd+Wake+Forest+NC+27587&benchmark=Public_AR_Current&format=json",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=12504+Capital+Blvd%2C+Wake+Forest%2C+NC+27587&benchmark=Public_AR_Current&format=json",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_smithfields_knightdale",
+      "provider_slug": "smithfield-s-chicken-n-bar-b-q",
+      "program_id": "prog_500030",
+      "participation_basis": "booking-directory",
+      "name": "Smithfield’s Knightdale – 7304 Knightdale Blvd",
+      "participation": "confirmed",
+      "sources": [
+        {
+          "url": "https://www.scnbnc.com/employment/edit-stores/",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://www.scnbnc.com/fundraising/",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://www.scnbnc.com/fundraising/",
+      "notes": "Selectable in the official fundraiser form (Zebulon is labeled Wakelon). Three proposed Monday–Wednesday dates, management approval and a W-9 are required.",
+      "kind": "storefront",
+      "address": "7304 Knightdale Blvd",
+      "city": "Knightdale",
+      "state": "NC",
+      "zip": "27545",
+      "coordinates": {
+        "lat": 35.798327815705,
+        "lng": -78.484667977541,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=7304+Knightdale+Blvd%2C+Knightdale%2C+NC+27545&benchmark=Public_AR_Current&format=json",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_smithfields_morrisville",
+      "provider_slug": "smithfield-s-chicken-n-bar-b-q",
+      "program_id": "prog_500030",
+      "participation_basis": "booking-directory",
+      "name": "Smithfield’s Morrisville – 3578 Davis Dr",
+      "participation": "confirmed",
+      "sources": [
+        {
+          "url": "https://www.scnbnc.com/employment/edit-stores/",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://www.scnbnc.com/fundraising/",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://www.scnbnc.com/fundraising/",
+      "notes": "Selectable in the official fundraiser form (Zebulon is labeled Wakelon). Three proposed Monday–Wednesday dates, management approval and a W-9 are required.",
+      "kind": "storefront",
+      "address": "3578 Davis Dr",
+      "city": "Morrisville",
+      "state": "NC",
+      "zip": "27560",
+      "coordinates": {
+        "lat": 35.818818960329,
+        "lng": -78.847632168054,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=3578+Davis+Dr%2C+Morrisville%2C+NC+27560&benchmark=Public_AR_Current&format=json",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_smithfields_zebulon",
+      "provider_slug": "smithfield-s-chicken-n-bar-b-q",
+      "program_id": "prog_500030",
+      "participation_basis": "booking-directory",
+      "name": "Smithfield’s Zebulon – 121 Wakelon St",
+      "participation": "confirmed",
+      "sources": [
+        {
+          "url": "https://www.scnbnc.com/employment/edit-stores/",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://www.scnbnc.com/fundraising/",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://www.scnbnc.com/fundraising/",
+      "notes": "Selectable in the official fundraiser form (Zebulon is labeled Wakelon). Three proposed Monday–Wednesday dates, management approval and a W-9 are required.",
+      "kind": "storefront",
+      "address": "121 Wakelon St",
+      "city": "Zebulon",
+      "state": "NC",
+      "zip": "27597",
+      "coordinates": {
+        "lat": 35.833246009265,
+        "lng": -78.315488806069,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=121+Wakelon+St%2C+Zebulon%2C+NC+27597&benchmark=Public_AR_Current&format=json",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_smithfields_garner_jones_sausage",
+      "provider_slug": "smithfield-s-chicken-n-bar-b-q",
+      "program_id": "prog_500030",
+      "participation_basis": "booking-directory",
+      "name": "Smithfield’s Garner – 4000 Jones Sausage Rd",
+      "participation": "confirmed",
+      "sources": [
+        {
+          "url": "https://www.scnbnc.com/employment/edit-stores/",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://www.scnbnc.com/fundraising/",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://www.scnbnc.com/fundraising/",
+      "notes": "Selectable in the official fundraiser form (Zebulon is labeled Wakelon). Three proposed Monday–Wednesday dates, management approval and a W-9 are required.",
+      "kind": "storefront",
+      "address": "4000 Jones Sausage Rd",
+      "city": "Garner",
+      "state": "NC",
+      "zip": "27529",
+      "coordinates": {
+        "lat": 35.726397584467,
+        "lng": -78.58001876048,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=4000+Jones+Sausage+Rd%2C+Garner%2C+NC+27529&benchmark=Public_AR_Current&format=json",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_smithfields_garner_veterans",
+      "provider_slug": "smithfield-s-chicken-n-bar-b-q",
+      "program_id": "prog_500030",
+      "participation_basis": "booking-directory",
+      "name": "Smithfield’s Garner – 5180 Veterans Pkwy",
+      "participation": "confirmed",
+      "sources": [
+        {
+          "url": "https://www.scnbnc.com/employment/edit-stores/",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://www.scnbnc.com/fundraising/",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://www.scnbnc.com/fundraising/",
+      "notes": "Selectable in the official fundraiser form (Zebulon is labeled Wakelon). Three proposed Monday–Wednesday dates, management approval and a W-9 are required.",
+      "kind": "storefront",
+      "address": "5180 Veterans Pkwy",
+      "city": "Garner",
+      "state": "NC",
+      "zip": "27529"
+    },
+    {
+      "id": "loc_smithfields_fuquay_varina",
+      "provider_slug": "smithfield-s-chicken-n-bar-b-q",
+      "program_id": "prog_500030",
+      "participation_basis": "booking-directory",
+      "name": "Smithfield’s Fuquay Varina – 1440 E Broad St",
+      "participation": "confirmed",
+      "sources": [
+        {
+          "url": "https://www.scnbnc.com/employment/edit-stores/",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://www.scnbnc.com/fundraising/",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://www.scnbnc.com/fundraising/",
+      "notes": "Selectable in the official fundraiser form (Zebulon is labeled Wakelon). Three proposed Monday–Wednesday dates, management approval and a W-9 are required.",
+      "kind": "storefront",
+      "address": "1440 E Broad St",
+      "city": "Fuquay Varina",
+      "state": "NC",
+      "zip": "27526",
+      "coordinates": {
+        "lat": 35.594690945729,
+        "lng": -78.775269058094,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1440+E+Broad+St%2C+Fuquay+Varina%2C+NC+27526&benchmark=Public_AR_Current&format=json",
         "checked_at": "2026-11-28"
       }
     }

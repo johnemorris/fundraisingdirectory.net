@@ -15,7 +15,7 @@ identity:
   legal_name: null
   aliases: []
   website: https://community.pandaexpress.com/
-  fundraising_url: https://community.pandaexpress.com/
+  fundraising_url: https://community.pandaexpress.com/fundraisers
   logo: null
 classification:
   methods:
@@ -50,7 +50,7 @@ programs:
       reach: national-network
       markets:
         - wake-county-nc
-      booking_url: https://community.pandaexpress.com/
+      booking_url: https://community.pandaexpress.com/fundraisers
       scheduling:
         booking: required
         days: []
@@ -60,6 +60,7 @@ programs:
       participation_notes: Single-location approval for Neighborhood Fundraiser; gift cards and School Lunch orders excluded; no on-site/parking-lot flyering.
       source_ids:
         - src_500003
+        - src_591003
       research_id: wc_003
     economics_mode: program-specific
     economics:
@@ -127,7 +128,7 @@ programs:
       reach: national-online
       markets:
         - wake-county-nc
-      booking_url: https://community.pandaexpress.com/
+      booking_url: https://community.pandaexpress.com/fundraisers
       scheduling:
         booking: required
         days: []
@@ -137,6 +138,7 @@ programs:
       participation_notes: Single-location approval for Neighborhood Fundraiser; gift cards and School Lunch orders excluded; no on-site/parking-lot flyering.
       source_ids:
         - src_500003
+        - src_591003
       research_id: wc_003
     economics_mode: program-specific
     economics:
@@ -225,6 +227,17 @@ verification:
           status: current
           notes: Imported from supplied research wc_003; brand program evidence does not confirm every store.
       notes: Research inventory wc_003. Local participation and uncertain terms retain their qualifications.
+    - id: src_591003
+      type: official-program-page
+      url: https://community.pandaexpress.com/fundraisers
+      title: Current official Neighborhood and Virtual fundraiser overview
+      checked_at: '2026-11-28'
+      status: current
+      supports:
+        - path: programs
+          status: current
+          notes: Ordinary 20% Neighborhood and 28% Virtual formats reviewed; no third-party publisher or Ambassador compensation terms established.
+      notes: This does not establish a referral boost, publisher eligibility or commission.
 provenance:
   discovered_via:
     - editorial-research
@@ -241,9 +254,9 @@ commercial_research:
   commission_structure: null
   cookie_duration_days: null
   eligibility_requirements: null
-  checked_at: null
+  checked_at: '2026-11-28'
   approved_destination_url: null
-  internal_notes: No referral eligibility or commercial relationship established by this import.
+  internal_notes: Primary fundraiser overview, public FAQ and legal link reviewed. No public primary terms establish the inventory’s Community Ambassador claim, third-party publisher eligibility, compensation, attribution or a referral boost. Ordinary fundraiser proceeds go to the approved organization and do not establish directory commission. No enrollment, outreach or commercial link added.
 affiliation:
   type: none
   disclosure_required: false

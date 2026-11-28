@@ -1,0 +1,48 @@
+{
+  "provider_slug": "chuck-e-cheese",
+  "locations": [
+    {
+      "id": "loc_chuck_raleigh",
+      "provider_slug": "chuck-e-cheese",
+      "program_id": "prog_500066",
+      "participation_basis": "location-program-page",
+      "name": "Chuck E. Cheese Raleigh",
+      "participation": "confirmed",
+      "sources": [
+        {
+          "url": "https://www.chuckecheese.com/raleigh-nc/",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://www.chuckecheese.com/raleigh-nc/events/community-group-fundraiser-events/",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://www.chuckecheese.com/raleigh-nc/events/fundraisers/request-your-fundraiser/",
+      "notes": "The Raleigh page explicitly offers school and community FUNdraisers. Eligible group, date and qualifying sales still require approval.",
+      "kind": "storefront",
+      "address": "3501-131 Capitol Blvd.",
+      "city": "Raleigh",
+      "state": "NC",
+      "zip": "27604",
+      "coordinates": {
+        "lat": 35.828809,
+        "lng": -78.586755,
+        "precision": "official-point",
+        "source_url": "https://www.chuckecheese.com/raleigh-nc/",
+        "checked_at": "2026-11-28"
+      }
+    }
+  ]
+}
