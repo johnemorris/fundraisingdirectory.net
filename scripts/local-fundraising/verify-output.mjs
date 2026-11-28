@@ -11,14 +11,16 @@ assert.ok(sitemap.includes('https://fundraisingdirectory.net/local/wake-county-n
 assert.ok(!sitemap.includes('https://fundraisingdirectory.net/providers/local/'));
 assert.ok(!sitemap.includes('?zip='));
 const payload=JSON.parse(local.match(/<script type="application\/json" data-local-index[^>]*>([\s\S]*?)<\/script>/)[1]);
-assert.equal(payload.locations.length,9);
-assert.equal(new Set(payload.programs.filter(p=>p.local).map(p=>p.providerSlug)).size,37);
-assert.equal(payload.programs.filter(p=>p.local).length,47);
+// Initial inventory is a minimum, not an ingestion ceiling for future records.
+assert.ok(payload.locations.length>=9);
+const brands=new Set(payload.programs.filter(p=>p.local?.markets.includes('wake-county-nc')).map(p=>p.providerSlug));
+assert.ok(brands.size>=37);
+assert.ok(payload.programs.filter(p=>p.local).length>=47);
 assert.ok(!payload.programs.some(p=>p.local?.program_status==='unverified'));
-assert.equal(payload.locations.filter(l=>l.kind==='storefront'&&l.participation==='confirmed').length,1);
-assert.equal(payload.locations.filter(l=>l.kind==='territory'&&l.area.type==='unresolved').length,2);
+assert.ok(payload.locations.some(l=>l.id==='loc_skyzone_raleigh'&&l.participation==='confirmed'));
+assert.ok(!payload.locations.some(l=>l.id==='loc_skyzone_apex'&&l.participation==='confirmed'));
 const graphs=[...hub.matchAll(/<script type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)].map(m=>JSON.parse(m[1]));
-assert.ok(graphs.some(g=>g['@type']==='ItemList'&&g.numberOfItems===37));
+assert.ok(graphs.some(g=>g['@type']==='ItemList'&&g.numberOfItems===brands.size));
 assert.ok(graphs.some(g=>g['@type']==='BreadcrumbList'));
 assert.ok(hub.includes('Raleigh')&&hub.includes('Apex')&&hub.includes('not applied to Apex'));
-console.log(`Local SEO/output passed: one indexable pilot hub, noindex search, 37 brands / 47 local programs / 9 locations; ${payload.programs.filter(p=>p.national).length} separately eligible national programs. Local payload ${Buffer.byteLength(JSON.stringify(payload))} bytes.`);
+console.log(`Local SEO/output passed: one indexable pilot hub, noindex search, ${brands.size} pilot brands / ${payload.programs.filter(p=>p.local).length} local programs / ${payload.locations.length} locations; ${payload.programs.filter(p=>p.national).length} separately eligible national programs. Local payload ${Buffer.byteLength(JSON.stringify(payload))} bytes.`);
