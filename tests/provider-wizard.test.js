@@ -76,7 +76,7 @@ test("provider profile keeps logos secondary to its full-width identity row", as
     readFile("src/pages/providers/[slug].astro", "utf8"),
     readFile("src/styles/providers.css", "utf8"),
     readFile("src/components/ProviderVisual.astro", "utf8"),
-    readFile("src/components/ProviderLogo.astro", "utf8"),
+    readFile("src/components/BrandLogo.astro", "utf8"),
   ]);
   assert.ok(page.indexOf('class="provider-identity"') < page.indexOf('class="provider-hero-main"'));
   assert.match(page, /identity\.name\.length > 14/);
@@ -87,13 +87,13 @@ test("provider profile keeps logos secondary to its full-width identity row", as
   assert.match(styles, /hyphens:\s*none/);
   assert.doesNotMatch(visual, /initials|provider-identity-art|provider-visual-fallback/);
   assert.match(visual, /object-fit:\s*contain/);
-  assert.ok(page.indexOf("<ProviderLogo") > page.indexOf('class="hero-summary"'));
-  assert.ok(page.indexOf("<ProviderLogo") < page.indexOf('class="hero-methods"'));
+  assert.ok(page.indexOf("<BrandLogo") > page.indexOf('class="hero-summary"'));
+  assert.ok(page.indexOf("<BrandLogo") < page.indexOf('class="hero-methods"'));
   assert.match(page, /const hasVisual = Boolean\(visual\)/);
-  assert.match(logo, /width:\s*9rem/);
-  assert.match(logo, /height:\s*3\.75rem/);
+  assert.match(logo, /width:\s*10rem/);
+  assert.match(logo, /height:\s*7rem/);
   assert.match(logo, /object-fit:\s*contain/);
-  assert.match(logo, /object-position:\s*center/);
+  assert.match(logo, /data-logo-state/);
   const ctaGroup = page.match(/<div class="external-cta-group">([\s\S]*?)<\/div>/)?.[1] ?? "";
   assert.match(ctaGroup, /external-note/);
   assert.match(ctaGroup, /verified-date/);

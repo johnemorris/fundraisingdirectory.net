@@ -10,6 +10,7 @@ meta:
   deleted_by: null
   deletion_reason: null
 identity:
+  brand_id: brand-noodles-and-company
   name: Noodles & Company
   slug: noodles-and-company
   legal_name: null

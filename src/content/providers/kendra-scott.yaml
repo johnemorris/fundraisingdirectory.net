@@ -10,6 +10,7 @@ meta:
   deleted_by: null
   deletion_reason: null
 identity:
+  brand_id: brand-kendra-scott
   name: Kendra Scott
   slug: kendra-scott
   legal_name: null

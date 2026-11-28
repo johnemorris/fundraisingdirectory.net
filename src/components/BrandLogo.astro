@@ -1,0 +1,19 @@
+---
+import { brandAsset, brandsById } from '../data/branding';
+interface Props { brandId?: string; name?: string; variant?: 'primary' | 'compact' | 'light' | 'dark'; decorative?: boolean }
+const { brandId, name = brandsById.get(brandId ?? '')?.name ?? 'Provider', variant = 'primary', decorative = true } = Astro.props;
+const asset = brandAsset(brandId, variant);
+---
+<span class="brand-logo" data-brand-logo={brandId} data-surface={asset?.surface ?? 'light'} data-logo-state={asset ? 'ready' : 'missing'}>
+  {asset && <img data-brand-image src={asset.path} width={asset.width} height={asset.height} alt={decorative ? '' : `${name} logo`} loading="lazy" decoding="async" />}
+  <span class="brand-logo-fallback" aria-hidden={decorative ? 'true' : undefined}>{decorative ? 'Logo unavailable' : `${name} — logo unavailable`}</span>
+</span>
+<style lang="scss">
+  .brand-logo { display: inline-flex; flex: none; align-items: center; justify-content: center; width: 10rem; height: 7rem; max-width: 100%; padding: 1rem; box-sizing: border-box; border: .0625rem solid var(--border); border-radius: .625rem; background: white; vertical-align: middle; }
+  .brand-logo[data-surface='dark'][data-logo-state='ready'] { background: var(--navy, #082b45); }
+  img { display: block; width: 100%; height: 100%; object-fit: contain; }
+  .brand-logo-fallback { display: none; color: var(--text-muted); font-size: .75rem; line-height: 1.4; text-align: center; }
+  .brand-logo[data-logo-state='missing'] { background: var(--surface-alternate); width: auto; height: auto; min-height: 2rem; padding: .5rem .75rem; }
+  .brand-logo[data-logo-state='missing'] img { display: none; }
+  .brand-logo[data-logo-state='missing'] .brand-logo-fallback { display: block; }
+</style>

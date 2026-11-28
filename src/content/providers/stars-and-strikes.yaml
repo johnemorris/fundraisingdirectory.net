@@ -10,6 +10,7 @@ meta:
   deleted_by: null
   deletion_reason: null
 identity:
+  brand_id: brand-stars-and-strikes
   name: Stars and Strikes
   slug: stars-and-strikes
   legal_name: null

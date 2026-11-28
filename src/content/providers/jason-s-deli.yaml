@@ -10,6 +10,7 @@ meta:
   deleted_by: null
   deletion_reason: null
 identity:
+  brand_id: brand-jason-s-deli
   name: Jason's Deli
   slug: jason-s-deli
   legal_name: null

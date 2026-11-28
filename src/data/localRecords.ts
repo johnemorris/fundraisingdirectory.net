@@ -1,6 +1,6 @@
 import { z } from 'astro/zod';
 import { localDateSchema, schedulingSchema, bookingUrlSchema } from './localMetadata.ts';
-import { programEconomicsSchema, type CanonicalProvider } from './providerSchema.ts';
+import { programEconomicsSchema, programRequirementsSchema, type CanonicalProvider } from './providerSchema.ts';
 export const localSourceSchema = z.object({
   url: z.string().url(), title: z.string().min(1), checked_at: localDateSchema,
   supports: z.array(z.enum(['identity', 'participation', 'geography', 'terms', 'booking'])).min(1),
@@ -16,7 +16,7 @@ const base = {
   verified_at: localDateSchema,
   booking_url: bookingUrlSchema,
   notes: z.string().min(1),
-  local_terms_override: z.object({ economics: programEconomicsSchema.optional(), scheduling: schedulingSchema.optional(), notes: z.array(z.string().min(1)) }).optional(),
+  local_terms_override: z.object({ economics: programEconomicsSchema.optional(), requirements: programRequirementsSchema.optional(), scheduling: schedulingSchema.optional(), notes: z.array(z.string().min(1)) }).optional(),
 };
 export const locationSchema = z.discriminatedUnion('kind', [
   z.object({ ...base, kind: z.literal('storefront'), address: z.string().min(1), city: z.string().min(1), state: z.string().regex(/^[A-Z]{2}$/), zip: z.string().regex(/^\d{5}$/),

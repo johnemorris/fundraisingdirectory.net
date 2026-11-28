@@ -10,6 +10,7 @@ meta:
   deleted_by: null
   deletion_reason: null
 identity:
+  brand_id: brand-smithfield-s-chicken-n-bar-b-q
   name: Smithfield's Chicken 'N Bar-B-Q
   slug: smithfield-s-chicken-n-bar-b-q
   legal_name: null

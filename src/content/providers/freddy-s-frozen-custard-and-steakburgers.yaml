@@ -10,6 +10,7 @@ meta:
   deleted_by: null
   deletion_reason: null
 identity:
+  brand_id: brand-freddy-s-frozen-custard-and-steakburgers
   name: Freddy's Frozen Custard & Steakburgers
   slug: freddy-s-frozen-custard-and-steakburgers
   legal_name: null

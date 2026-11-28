@@ -1,6 +1,7 @@
 ---
 import SiteHeader from "../components/SiteHeader.astro";
 import SiteFooter from "../components/SiteFooter.astro";
+import BrandLogoTemplates from "../components/BrandLogoTemplates.astro";
 import Analytics from "../components/Analytics.astro";
 import AnalyticsConsent from "../components/AnalyticsConsent.astro";
 import StructuredData from "../components/StructuredData.astro";
@@ -74,7 +75,12 @@ const {
     <SiteHeader />
 
     <slot />
+    {["/finder/", "/providers/", "/providers/local/", "/providers/schools/", "/providers/cookie-dough/", "/search/"].includes(Astro.url.pathname) && <BrandLogoTemplates />}
     <SiteFooter />
     <AnalyticsConsent />
+    <script>
+      import { initializeBrandLogoFallbacks } from '../lib/brandLogo';
+      initializeBrandLogoFallbacks();
+    </script>
   </body>
 </html>

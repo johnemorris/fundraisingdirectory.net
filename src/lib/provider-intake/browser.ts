@@ -84,6 +84,7 @@ export function buildIntakeRecord(draft: Record<string, any>): Record<string, un
     website: text(draft.identity?.website),
     fundraising_url: text(draft.identity?.fundraising_url),
     logo: text(draft.identity?.logo),
+    brand_id: text(draft.identity?.brand_id),
   }) ?? {};
 
   const classification = definedObject({

@@ -1,6 +1,6 @@
 ---
 import { getCollection } from "astro:content";
-import ProviderLogo from "../../components/ProviderLogo.astro";
+import BrandLogo from "../../components/BrandLogo.astro";
 import ProviderBottomCta from "../../components/ProviderBottomCta.astro";
 import ProviderProgramCard from "../../components/ProviderProgramCard.astro";
 import ProviderVisual from "../../components/ProviderVisual.astro";
@@ -103,7 +103,7 @@ const sharedEconomicsRows = provider.data.economics?.status === "known"
         </div>
         <div class="provider-hero-main">
           <p class="hero-summary">{content.summary}</p>
-          {identity.logo && <ProviderLogo providerName={identity.name} src={identity.logo} />}
+          <BrandLogo brandId={identity.brand_id} name={identity.name} />
           <div class="hero-methods" aria-label="Fundraising methods">
             {classification.methods.map((method) => <a class={semanticClass("method", method)} href={`/providers/?method=${method}`}>{formatProviderLabel(method)}</a>)}
           </div>

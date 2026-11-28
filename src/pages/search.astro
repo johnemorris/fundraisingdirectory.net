@@ -9,7 +9,7 @@ import type { SearchRecord } from "../lib/siteSearch";
 const providers = (await getCollection("providers")).filter(({ data }) => !data.meta.deleted && data.status.lifecycle === "active");
 const topics = await getCollection("topics");
 const records: SearchRecord[] = [
-  ...providers.map(({ data }) => ({ title: data.identity.name, href: `/providers/${data.identity.slug}/`, type: "Provider" as const, text: buildProviderSearchText(data) })),
+  ...providers.map(({ data }) => ({ title: data.identity.name, href: `/providers/${data.identity.slug}/`, providerSlug: data.identity.slug, type: "Provider" as const, text: buildProviderSearchText(data) })),
   ...topics.filter(({ data }) => topicPublication[data.legacyPath]?.indexing === "index").map(({ data, body }) => ({ title: legacyRoutes.find((route) => route.path === data.legacyPath)!.title, href: `/${data.legacyPath}.html`, type: "Guide" as const, text: body ?? "" })),
 ];
 ---
@@ -28,6 +28,7 @@ const records: SearchRecord[] = [
   </main>
 </SiteLayout>
 <script>
+  import { cloneBrandLogo } from "../lib/brandLogo";
   import { searchSite, type SearchRecord } from "../lib/siteSearch";
   const records: SearchRecord[] = JSON.parse(document.querySelector("[data-site-search-records]")?.textContent ?? "[]");
   const input = document.querySelector<HTMLInputElement>("#site-query")!;
@@ -36,7 +37,7 @@ const records: SearchRecord[] = [
     const matches = searchSite(records, input.value);
     document.querySelector("[data-search-status]")!.textContent = input.value.trim() ? `${matches.length} results. Providers and published guides are labeled below.` : "Enter a topic to search published guides and active providers.";
     results.replaceChildren();
-    matches.forEach((record) => { const li = document.createElement("li"); const a = document.createElement("a"); a.href = record.href; a.textContent = record.title; const type = document.createElement("span"); type.textContent = record.type; li.append(type, a); results.append(li); });
+    matches.forEach((record) => { const li = document.createElement("li"); const a = document.createElement("a"); a.href = record.href; a.textContent = record.title; const type = document.createElement("span"); type.textContent = record.type; if(record.providerSlug)li.append(cloneBrandLogo(record.providerSlug));li.append(type, a); results.append(li); });
     const url = new URL(location.href); input.value.trim() ? url.searchParams.set("q", input.value.trim()) : url.searchParams.delete("q"); history.replaceState({}, "", url);
   };
   input.value = new URLSearchParams(location.search).get("q")?.slice(0, 160) ?? "";

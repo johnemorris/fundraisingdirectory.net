@@ -10,6 +10,7 @@ meta:
   deleted_by: null
   deletion_reason: null
 identity:
+  brand_id: brand-texas-roadhouse
   name: Texas Roadhouse
   slug: texas-roadhouse
   legal_name: null

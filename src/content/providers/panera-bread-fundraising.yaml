@@ -10,6 +10,7 @@ meta:
   deleted_by: null
   deletion_reason: null
 identity:
+  brand_id: brand-panera-bread-fundraising
   name: "Panera Bread Fundraising"
   slug: "panera-bread-fundraising"
   legal_name: "Panera Bread"

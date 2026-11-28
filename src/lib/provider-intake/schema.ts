@@ -113,6 +113,7 @@ export const intakeRecordSchema = z.object({
   record_type: z.enum(RECORD_TYPES),
   origin: z.enum(DRAFT_ORIGINS),
   identity: z.object({
+    brand_id: z.string().regex(/^brand-[a-z0-9-]+$/).optional(),
     name: z.string().min(1).optional(),
     slug: slugSchema.optional(),
     aliases: z.array(z.string().min(1)).optional(),

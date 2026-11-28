@@ -10,6 +10,7 @@ meta:
   deleted_by: null
   deletion_reason: null
 identity:
+  brand_id: brand-urban-air-adventure-park
   name: Urban Air Adventure Park
   slug: urban-air-adventure-park
   legal_name: null

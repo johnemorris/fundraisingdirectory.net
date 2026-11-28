@@ -20,6 +20,7 @@ const records = Astro.props.providers.map(({ data }) => comparisonRecord(data));
   <script type="application/json" data-comparison-records set:html={JSON.stringify({ records, fields: COMPARISON_FIELDS }).replaceAll("<", "\\u003c")} />
 </section>
 <script>
+  import { cloneBrandLogo } from "../lib/brandLogo";
   import { normalizeComparisonSelection } from "../lib/comparisonSelection";
   type ComparisonRecord = { slug: string; name: string; href: string; fields: string[][] };
   const payload = document.querySelector("[data-comparison-records]");
@@ -49,7 +50,7 @@ const records = Astro.props.providers.map(({ data }) => comparisonRecord(data));
       const chosen = selected.map((slug) => records.find((record) => record.slug === slug)!);
       const head = document.querySelector("[data-compare-head]")!; head.replaceChildren();
       const header = document.createElement("tr"); const first = document.createElement("th"); first.scope = "col"; first.textContent = "Field"; header.append(first);
-      chosen.forEach((record) => { const th = document.createElement("th"); th.scope = "col"; const a = document.createElement("a"); a.href = record.href; a.textContent = record.name; th.append(a); header.append(th); }); head.append(header);
+      chosen.forEach((record) => { const th = document.createElement("th"); th.scope = "col"; const a = document.createElement("a"); a.href = record.href; a.textContent = record.name; th.append(cloneBrandLogo(record.slug), a); header.append(th); }); head.append(header);
       const body = document.querySelector("[data-compare-body]")!; body.replaceChildren();
       fields.forEach((field: string, index: number) => { const tr = document.createElement("tr"); const th = document.createElement("th"); th.scope = "row"; th.textContent = field; tr.append(th); chosen.forEach((record) => { const td = document.createElement("td"); record.fields[index].forEach((text: string) => { const p = document.createElement("p"); p.textContent = text; td.append(p); }); tr.append(td); }); body.append(tr); });
       if (!chosen.length) view.hidden = true;

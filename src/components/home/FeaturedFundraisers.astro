@@ -1,4 +1,5 @@
 ---
+import BrandLogo from "../BrandLogo.astro";
 import type { CollectionEntry } from "astro:content";
 import ProviderVisual from "../ProviderVisual.astro";
 import type { PlacementType } from "../../data/homepage";
@@ -37,6 +38,7 @@ const methods = [...new Set(programs.map((program) => formatProviderLabel(progra
         <p class="eyebrow eyebrow-light">Featured provider</p>
         {placementLabel && <span class:list={["placement-badge", `placement-${placement}`]}>{placementLabel}</span>}
       </div>
+      <BrandLogo brandId={provider.data.identity.brand_id} name={provider.data.identity.name} />
       <h2 id="featured-title">{identity.name}</h2>
       <p class="featured-provider-summary">{content.summary}</p>
       <dl class="featured-provider-facts">

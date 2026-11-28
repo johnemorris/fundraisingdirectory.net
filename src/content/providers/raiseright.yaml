@@ -10,6 +10,7 @@ meta:
   deleted_by: null
   deletion_reason: null
 identity:
+  brand_id: brand-raiseright
   name: "RaiseRight"
   slug: "raiseright"
   legal_name: null

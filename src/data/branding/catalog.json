@@ -1,0 +1,986 @@
+[
+  {
+    "id": "brand-99pledges",
+    "name": "99Pledges",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-american-pride-xpress-carwash",
+    "name": "American Pride Xpress Carwash",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-autobell-car-wash",
+    "name": "Autobell Car Wash",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-barnes-and-noble",
+    "name": "Barnes & Noble",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-betterworld",
+    "name": "BetterWorld",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-biscuitville",
+    "name": "Biscuitville",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-blaze-pizza",
+    "name": "Blaze Pizza",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-bojangles",
+    "name": "Bojangles",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-bonfire",
+    "name": "Bonfire",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-booster",
+    "name": "Booster",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-box-tops-for-education",
+    "name": "Box Tops for Education",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-buffalo-wild-wings",
+    "name": "Buffalo Wild Wings",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-california-pizza-kitchen",
+    "name": "California Pizza Kitchen",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-cars-vehicle-donation",
+    "name": "CARS",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-charleston-wrap",
+    "name": "Charleston Wrap",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-chick-fil-a",
+    "name": "Chick-fil-A",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-chipotle-community-fundraising",
+    "name": "Chipotle Community Fundraising",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [
+        {
+          "url": "https://newsroom.chipotle.com/media-kits",
+          "checked_at": "2026-11-28",
+          "notes": "Official media kit requires registration. No account created, no asset copied."
+        }
+      ],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-chuck-e-cheese",
+    "name": "Chuck E. Cheese",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "restricted",
+      "basis": [
+        {
+          "url": "https://www.chuckecheese.com/copyright-and-trademarks/",
+          "checked_at": "2026-11-28",
+          "notes": "Website permits personal noncommercial use; other reproduction requires written authorization."
+        }
+      ],
+      "restrictions": "No logo published. Obtain written authorization for directory use before ingesting assets."
+    }
+  },
+  {
+    "id": "brand-culver-s",
+    "name": "Culver's",
+    "variants": {
+      "primary": {
+        "path": "/brands/brand-culver-s/primary.png",
+        "width": 1500,
+        "height": 900,
+        "sha256": "459aa1c65262e1180067fb57be5c6e6d0405f2cfbc8b5bc947d87ba43f690a72",
+        "surface": "light",
+        "source": {
+          "url": "https://cdn.culvers.com/media-center/media-assets/Culvers-Logos.zip",
+          "checked_at": "2026-11-28",
+          "notes": "Unaltered official signature PNG from Blue/White folders of Culver’s media archive."
+        }
+      },
+      "dark": {
+        "path": "/brands/brand-culver-s/dark.png",
+        "width": 1500,
+        "height": 900,
+        "sha256": "0214ecb920f7e4050b813ab524f17cd2e37f66e5335447beaf36c055e9c1ccd3",
+        "surface": "dark",
+        "source": {
+          "url": "https://cdn.culvers.com/media-center/media-assets/Culvers-Logos.zip",
+          "checked_at": "2026-11-28",
+          "notes": "Unaltered official signature PNG from Blue/White folders of Culver’s media archive."
+        }
+      }
+    },
+    "colors": [],
+    "usage": {
+      "status": "editorial-media",
+      "basis": [
+        {
+          "url": "https://www.culvers.com/media/media-assets",
+          "checked_at": "2026-11-28",
+          "notes": "Official media gallery supplies approved logos for media/press use. Editorial identification of the business; no affiliation implied."
+        },
+        {
+          "url": "https://cdn.culvers.com/media-center/media-assets/Culvers-Logos.zip",
+          "checked_at": "2026-11-28",
+          "notes": "Signature logo guidelines: no distortion, rotation or recoloring; tagline same color; quarter-inch clearspace; tagline logo at least 1.25 × 0.6 inches. Reviewed supplied PDF visually."
+        }
+      ],
+      "restrictions": "Editorial identification only. Preserve supplied mark and tagline, aspect ratio, clearspace and minimum size. Do not imply sponsorship or endorsement."
+    }
+  },
+  {
+    "id": "brand-custom-ink-fundraising",
+    "name": "Custom Ink Fundraising",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-dave-and-buster-s",
+    "name": "Dave & Buster's",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-dick-s-sporting-goods",
+    "name": "Dick's Sporting Goods",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-donorbox",
+    "name": "Donorbox",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-donorschoose",
+    "name": "DonorsChoose",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-double-good",
+    "name": "Double Good",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-double-the-donation",
+    "name": "Double the Donation",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-dutch-mill-bulbs",
+    "name": "Dutch Mill Bulbs",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-eteamsponsor",
+    "name": "eTeamSponsor",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-every-org",
+    "name": "Every.org",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-freddy-s-frozen-custard-and-steakburgers",
+    "name": "Freddy's Frozen Custard & Steakburgers",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-fundingfactory",
+    "name": "FundingFactory",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-fundraise-up",
+    "name": "Fundraise Up",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-fundraising-com",
+    "name": "Fundraising.com",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-funds2orgs",
+    "name": "Funds2Orgs",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-give-inkind",
+    "name": "Give InKind",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-givebutter",
+    "name": "Givebutter",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [
+        {
+          "url": "https://givebutter.com/press",
+          "checked_at": "2026-11-28",
+          "notes": "Official press kit links to a Google document requiring sign-in in this environment. Usage and asset delivery remain unverified; no account access attempted."
+        }
+      ],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-giving-bean",
+    "name": "Giving Bean",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-globalgiving",
+    "name": "GlobalGiving",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-gofundme",
+    "name": "GoFundMe",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-goodberry-s-frozen-custard",
+    "name": "Goodberry's Frozen Custard",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-graham-pelton",
+    "name": "Graham-Pelton",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-grantstation",
+    "name": "GrantStation",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-groupraise",
+    "name": "GroupRaise",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-harris-teeter",
+    "name": "Harris Teeter",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-help-hope-live",
+    "name": "Help Hope Live",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-instrumentl",
+    "name": "Instrumentl",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-jason-s-deli",
+    "name": "Jason's Deli",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-jeremiah-s-italian-ice",
+    "name": "Jeremiah's Italian Ice",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-kendra-scott",
+    "name": "Kendra Scott",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-kona-ice",
+    "name": "Kona Ice",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-krispy-kreme-fundraising",
+    "name": "Krispy Kreme Fundraising",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-little-caesars-fundraising",
+    "name": "Little Caesars Fundraising",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-lowes-foods",
+    "name": "Lowes Foods",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-mod-pizza",
+    "name": "MOD Pizza",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-noodles-and-company",
+    "name": "Noodles & Company",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-nothing-bundt-cakes",
+    "name": "Nothing Bundt Cakes",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-onecause",
+    "name": "OneCause",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-panda-express",
+    "name": "Panda Express",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-panera-bread-fundraising",
+    "name": "Panera Bread Fundraising",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [
+        {
+          "url": "https://www.panerabread.com/en-us/press/press-room.html",
+          "checked_at": "2026-11-28",
+          "notes": "Press room links to a public PR bank; business logo files were not obtainable in this review. Brand Portal redirects to a private agency/vendor collection. Fundraising header art includes program wording and was not adopted as canonical business art."
+        }
+      ],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-patronicity",
+    "name": "Patronicity",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-pledge-it",
+    "name": "Pledge It",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-publix",
+    "name": "Publix",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-raiseright",
+    "name": "RaiseRight",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-raising-cane-s",
+    "name": "Raising Cane's",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-read-a-thon",
+    "name": "Read-A-Thon",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-red-robin",
+    "name": "Red Robin",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-savearound",
+    "name": "SaveAround",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-savers-fundrive",
+    "name": "Savers FUNDrive",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-shopraise",
+    "name": "ShopRaise",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-sky-zone",
+    "name": "Sky Zone",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-smithfield-s-chicken-n-bar-b-q",
+    "name": "Smithfield's Chicken 'N Bar-B-Q",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-snap-raise",
+    "name": "Snap! Raise",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-stars-and-strikes",
+    "name": "Stars and Strikes",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-streamlabs-charity",
+    "name": "Streamlabs Charity",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-supportnow",
+    "name": "SupportNow",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-texas-roadhouse",
+    "name": "Texas Roadhouse",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-tidal-wave-auto-spa",
+    "name": "Tidal Wave Auto Spa",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-tiltify",
+    "name": "Tiltify",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-urban-air-adventure-park",
+    "name": "Urban Air Adventure Park",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-waggle",
+    "name": "Waggle",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-worlds-finest-chocolate",
+    "name": "World's Finest Chocolate",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-yougivegoods",
+    "name": "YouGiveGoods",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-zaxby-s",
+    "name": "Zaxby's",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  },
+  {
+    "id": "brand-zeffy",
+    "name": "Zeffy",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+    }
+  }
+]

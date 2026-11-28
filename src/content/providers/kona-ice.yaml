@@ -10,6 +10,7 @@ meta:
   deleted_by: null
   deletion_reason: null
 identity:
+  brand_id: brand-kona-ice
   name: Kona Ice
   slug: kona-ice
   legal_name: null

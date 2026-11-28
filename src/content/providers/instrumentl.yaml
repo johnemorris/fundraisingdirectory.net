@@ -10,6 +10,7 @@ meta:
   deleted_by: null
   deletion_reason: null
 identity:
+  brand_id: brand-instrumentl
   name: "Instrumentl"
   slug: "instrumentl"
   legal_name: null

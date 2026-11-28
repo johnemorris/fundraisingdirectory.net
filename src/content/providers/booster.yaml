@@ -10,6 +10,7 @@ meta:
   deleted_by: null
   deletion_reason: null
 identity:
+  brand_id: brand-booster
   name: "Booster"
   slug: "booster"
   legal_name: null

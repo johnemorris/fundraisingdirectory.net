@@ -10,6 +10,7 @@ meta:
   deleted_by: null
   deletion_reason: null
 identity:
+  brand_id: brand-raising-cane-s
   name: Raising Cane's
   slug: raising-cane-s
   legal_name: null

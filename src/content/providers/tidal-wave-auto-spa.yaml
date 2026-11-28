@@ -10,6 +10,7 @@ meta:
   deleted_by: null
   deletion_reason: null
 identity:
+  brand_id: brand-tidal-wave-auto-spa
   name: Tidal Wave Auto Spa
   slug: tidal-wave-auto-spa
   legal_name: null

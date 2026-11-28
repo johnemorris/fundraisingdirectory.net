@@ -10,6 +10,7 @@ meta:
   deleted_by: null
   deletion_reason: null
 identity:
+  brand_id: brand-goodberry-s-frozen-custard
   name: Goodberry's Frozen Custard
   slug: goodberry-s-frozen-custard
   legal_name: null

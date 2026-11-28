@@ -12,14 +12,42 @@ page.on('pageerror',error=>errors.push(error.message));page.on('request',r=>requ
 const visit=async path=>{const response=await page.goto(base+path);assert.equal(response.status(),200);await page.waitForTimeout(100);};
 const check=async label=>{const sizes=await page.evaluate(()=>({viewport:innerWidth,scroll:document.documentElement.scrollWidth}));assert.ok(sizes.scroll<=sizes.viewport+1,label);observations.push({label,...sizes});};
 try{
+ await visit('/providers/local/?campaign=owner-review');
+ await page.waitForFunction(()=>document.querySelector('[data-local-status]').textContent.includes('27610'));
+ assert.equal(await page.locator('#local-zip').inputValue(),'27610');assert.equal(await page.locator('#local-radius').inputValue(),'50');
+ assert.equal(new URL(page.url()).searchParams.get('campaign'),'owner-review');
+ const slugs=await page.locator('[data-local-brand]').evaluateAll(nodes=>nodes.map(n=>n.dataset.localBrand));assert.equal(new Set(slugs).size,slugs.length);
+ await page.locator('#local-zip').fill('27587');await page.locator('#local-zip').press('Enter');
+ await page.waitForFunction(()=>document.querySelector('[data-local-status]').textContent.includes('27587'));
+ assert.equal(new URL(page.url()).searchParams.get('campaign'),'owner-review');
+ const culver=page.locator('[data-local-brand="culver-s"]');await culver.scrollIntoViewIfNeeded();
+ await page.waitForFunction(()=>document.querySelector('[data-local-brand="culver-s"] img')?.naturalWidth>0);
+ assert.equal(await culver.locator('[data-brand-logo]').getAttribute('data-logo-state'),'ready');
+ assert.equal(await culver.locator('img').getAttribute('alt'),'');
+ assert.ok(await page.locator('[data-local-brand="panera-bread-fundraising"] [data-logo-state="missing"]').count());
+ await page.route('**/brands/brand-culver-s/primary.png',route=>route.fulfill({status:404,body:'Missing'}));
+ await visit('/providers/local/?zip=27587&radius=50');await page.locator('[data-local-brand="culver-s"]').scrollIntoViewIfNeeded();await page.waitForFunction(()=>document.querySelector('[data-local-brand="culver-s"] [data-logo-state="missing"]'));
+ assert.ok(await page.locator('[data-local-brand="culver-s"] .brand-logo-fallback').isVisible());
+ await page.unroute('**/brands/brand-culver-s/primary.png');
  await visit('/providers/local/?zip=27604&radius=10');
  await page.waitForFunction(()=>!document.querySelector('[data-local-status]').textContent.includes('Looking up'));
  assert.match(await page.locator('[data-local-status]').innerText(),/intersects Wake County/);
  assert.ok(await page.locator('[data-local-results=nearby] > li').count()>=10);
- assert.match(await page.locator('[data-local-results=nearby]').innerText(),/Sky Zone Raleigh/);
- assert.ok(await page.locator('[data-local-results=nearby] h4').filter({hasText:'Sky Zone Raleigh'}).count()===1);
+ assert.match(await page.locator('[data-local-results=nearby]').innerText(),/Sky Zone/);
+ assert.ok(await page.locator('[data-local-results=nearby] h4').filter({hasText:'Sky Zone'}).count()===1);
  assert.match(await page.locator('[data-local-results=dependent]').innerText(),/Kona Ice/);
  assert.match(await page.locator('[data-local-results=inKind]').innerText(),/Biscuitville/);
+ const stars=page.locator('[data-local-brand="stars-and-strikes"]');
+ const formatSelect=stars.locator('[data-local-program]');
+ const initialTerms=await stars.locator('[data-local-terms]').innerText();
+ await formatSelect.focus();await formatSelect.selectOption({index:1});
+ assert.notEqual(await stars.locator('[data-local-terms]').innerText(),initialTerms);
+ assert.equal(await page.locator('[data-local-brand="stars-and-strikes"]').count(),1);
+ assert.equal(await page.evaluate(()=>document.activeElement.hasAttribute('data-local-program')),true);
+ for(const select of await page.locator('[data-local-results] select').all()) {
+   assert.ok(await select.getAttribute('aria-label'));
+   if(await select.isVisible())assert.ok((await select.boundingBox()).height>=44);
+ }
  const nationalDisclosure=page.locator('[data-local-results=national]').locator('..');
  assert.equal(await nationalDisclosure.getAttribute('open'),null);
  await nationalDisclosure.locator(':scope > summary').focus();await page.keyboard.press('Enter');
@@ -31,15 +59,26 @@ try{
  await page.locator('#local-zip').fill('27502');await page.locator('#local-radius').selectOption('50');await page.getByRole('button',{name:'Find opportunities',exact:true}).click();
  await page.waitForFunction(()=>document.querySelector('[data-local-status]').textContent.includes('27502'));
  assert.equal(await page.evaluate(()=>document.activeElement.id),'local-nearby-title');
- assert.match(await page.locator('[data-local-results=dependent]').innerText(),/Sky Zone Apex/);
- const apex=page.locator('[data-local-results=dependent] li').filter({has:page.getByRole('heading',{name:'Sky Zone Apex',exact:true})});assert.doesNotMatch(await apex.innerText(),/Local terms: 20%/);
+ const sky=page.locator('[data-local-brand="sky-zone"]');
+ assert.equal(await sky.getAttribute('data-local-section'),'nearby');
+ assert.match(await sky.locator('[data-local-maps]').innerText(),/Raleigh/);
+ assert.match(await sky.locator('.local-financial').innerText(),/20%/);
+ const localIndex=await page.locator('[data-local-index]').evaluate(e=>JSON.parse(e.textContent));
+ const apexRecord=localIndex.locations.find(l=>l.provider_slug==='sky-zone'&&l.participation==='location-dependent');
+ await sky.locator('[data-local-location]').selectOption(apexRecord.id);
+ assert.equal(await sky.getAttribute('data-local-section'),'dependent');
+ assert.match(await sky.locator('[data-local-maps]').innerText(),/Apex/);
+ assert.doesNotMatch(await sky.locator('.local-financial').innerText(),/20%/);
+ assert.equal(await sky.locator('[data-local-booking]').getAttribute('href'),apexRecord.booking_url);
+ assert.equal(await sky.locator('[data-local-checked]').innerText(),'Last checked '+apexRecord.verified_at);
+ assert.equal(await page.evaluate(()=>document.activeElement.hasAttribute('data-local-location')),true);
  await page.locator('#local-zip').fill('10001');await page.getByRole('button',{name:'Find opportunities',exact:true}).click();await page.waitForFunction(()=>document.querySelector('[data-local-status]').textContent.includes('10001'));
  assert.match(await page.locator('[data-local-status]').innerText(),/outside our populated/);assert.equal(await page.locator('[data-local-results=nearby] li').count(),0);assert.ok(await page.locator('[data-local-results=national] li').count()>0);
  await page.screenshot({path:`${output}/mobile-outside-market.png`});
  await page.locator('#local-zip').fill('00000');await page.getByRole('button',{name:'Find opportunities',exact:true}).click();await page.waitForFunction(()=>document.querySelector('[data-local-status]').textContent.includes('not represented'));
  assert.equal(await page.locator('[data-local-results=nearby] li').count(),0);assert.match(await page.locator('[data-local-status]').innerText(),/Some valid postal ZIPs/);
  await visit('/providers/local/?zip=abcde&radius=999');assert.match(await page.locator('[data-local-status]').innerText(),/five-digit/);
- await visit('/providers/local/');await page.locator('#local-zip').focus();await page.keyboard.type('27604');await page.keyboard.press('Tab');assert.equal(await page.evaluate(()=>document.activeElement.id),'local-radius');await page.keyboard.press('Tab');await page.keyboard.press('Enter');await page.waitForFunction(()=>document.querySelector('[data-local-status]').textContent.includes('27604'));
+ await visit('/providers/local/');await page.locator('#local-zip').fill('27604');await page.locator('#local-zip').focus();await page.keyboard.press('Tab');assert.equal(await page.evaluate(()=>document.activeElement.id),'local-radius');await page.keyboard.press('Tab');await page.keyboard.press('Enter');await page.waitForFunction(()=>document.querySelector('[data-local-status]').textContent.includes('27604'));
  // A failed second lookup must not leave the previous ZIP's matches visible.
  await page.route('**/data/zcta/100.json',route=>route.fulfill({status:503,body:'Unavailable'}));
  await page.locator('#local-zip').fill('10001');await page.getByRole('button',{name:'Find opportunities',exact:true}).click();
@@ -47,28 +86,32 @@ try{
  assert.equal(await page.locator('[data-local-results=nearby] li').count(),0);
  assert.ok(await page.locator('[data-local-results=national] li').count()>0);
  await page.unroute('**/data/zcta/100.json');
- const checks=[['27587','Wake Forest','Culver'],['27571','Rolesville','Lowes Foods of Rolesville'],['27604','Raleigh','Sky Zone Raleigh'],['27511','Cary','Goodberry'],['27502','Apex','Tidal Wave Apex'],['27529','Garner','Smithfield'],['27545','Knightdale','Smithfield'],['27597','Zebulon','Zebulon'],['27591','Wendell','Jeremiah'],['27540','Holly Springs','Panera'],['27701','adjacent Durham','Panera'],['27577','adjacent Johnston',null],['10001','out of market',null],['27588','unsupported postal ZIP',null],['00000','unsupported reference code',null]];
+ const checks=[['27587','Wake Forest','Culver'],['27571','Rolesville','Lowes Foods'],['27604','Raleigh','Sky Zone'],['27511','Cary','Goodberry'],['27502','Apex','Tidal Wave'],['27529','Garner','Smithfield'],['27545','Knightdale','Smithfield'],['27597','Zebulon','Zebulon'],['27591','Wendell','Jeremiah'],['27540','Holly Springs','Panera'],['27701','adjacent Durham','Panera'],['27577','adjacent Johnston',null],['10001','out of market',null],['27588','unsupported postal ZIP',null],['00000','unsupported reference code',null]];
  for(const [zip,label,expected]of checks){
    await visit(`/providers/local/?zip=${zip}&radius=10`);await page.waitForFunction(()=>!document.querySelector('[data-local-status]').textContent.includes('Looking up'));
    const status=await page.locator('[data-local-status]').innerText();const nearby=page.locator('[data-local-results=nearby]');
    if(expected)assert.ok((await nearby.textContent()).includes(expected),label);else assert.equal(await nearby.locator('h4').count(),0,label);
    assert.ok(await page.locator('[data-local-results=national] > li').count()>0);
    assert.ok(!(await nearby.textContent()).includes('Harris Teeter'));
-   scenarios.push({zip,label,radius:10,visibleProgramCards:await nearby.locator(':scope > li').count(),allLocationMatches:await nearby.locator('h4').count(),status});
+   scenarios.push({zip,label,radius:10,visibleBusinessCards:await nearby.locator(':scope > li').count(),status});
  }
  await visit('/providers/local/?zip=27604&radius=10');await page.waitForFunction(()=>document.querySelector('[data-local-status]').textContent.includes('27604'));
- const otherLocations=page.locator('[data-local-results=nearby] details').filter({has:page.locator('summary').filter({hasText:'Other locations for this program'})}).first();
- await otherLocations.locator(':scope > summary').focus();await page.keyboard.press('Enter');assert.ok(await otherLocations.getAttribute('open')!==null);await check('expanded location disclosure');
- await page.screenshot({path:`${output}/mobile-expanded-locations.png`,fullPage:false});
+ const locationSelector=page.locator('[data-local-results=nearby] [data-local-location]').first();
+ const beforeMap=await locationSelector.locator('xpath=ancestor::li').locator('[data-local-maps]').getAttribute('href');
+ await locationSelector.focus();
+ const alternate=await locationSelector.evaluate(select=>[...select.options].find(option=>option.value!==select.value).value);
+ await locationSelector.selectOption(alternate);
+ assert.equal(await page.evaluate(()=>document.activeElement.hasAttribute('data-local-location')),true);
+ const afterMap=await page.locator('[data-local-results=nearby] [data-local-location]').first().locator('xpath=ancestor::li').locator('[data-local-maps]').getAttribute('href');
+ assert.notEqual(beforeMap,afterMap);await check('location selector updates address');
+ await page.screenshot({path:`${output}/mobile-selected-location.png`,fullPage:false});
  await visit('/');await page.locator('#home-local-zip').fill('27604');await page.getByRole('button',{name:'Find local opportunities',exact:true}).click();await page.waitForURL('**/providers/local/?**');assert.equal(new URL(page.url()).searchParams.get('zip'),'27604');
  await visit('/finder/?group=schools&method=product-sales&zip=27604');assert.ok((await page.locator('[data-finder-local]').first().getAttribute('href')).includes('zip=27604'));
- for(const width of [390,820,1280,1440]){await page.setViewportSize({width,height:1000});for(const path of ['/','/providers/local/','/local/wake-county-nc/','/providers/panda-express/','/providers/sky-zone/']){await visit(path);await check(`${width} ${path}`);if(width===390||width===1440)await page.screenshot({path:`${output}/${width}-${path==='/'?'home':path.split('/').filter(Boolean).join('-')}.png`});}}
- await page.setViewportSize({width:1440,height:1000});await visit('/providers/local/');await page.locator('[data-provider-menu-toggle]').focus();await page.keyboard.press('Enter');const nav=page.locator('#provider-discovery-menu');assert.ok(await nav.isVisible());assert.equal(await nav.getByRole('link',{name:'Local opportunities by ZIP'}).getAttribute('aria-current'),'page');await page.keyboard.press('Escape');assert.ok(await nav.isHidden());
+ for(const width of [390,820,1280,1440]){await page.setViewportSize({width,height:1000});for(const path of ['/','/providers/local/','/local/wake-county-nc/','/providers/panda-express/','/providers/sky-zone/','/providers/culver-s/','/providers/?compare=sky-zone&compare=culver-s','/finder/?group=schools&method=product-sales','/search/?q=culver']){await visit(path);await check(`${width} ${path}`);if(width===390||width===1440)await page.screenshot({path:`${output}/${width}-${path==='/'?'home':path.split('/').filter(Boolean).join('-')}.png`});}}
+ await page.setViewportSize({width:1440,height:1000});await visit('/providers/local/');await page.locator('[data-provider-menu-toggle]').focus();await page.keyboard.press('Enter');const nav=page.locator('#provider-discovery-menu');assert.ok(await nav.isVisible());assert.equal(await page.locator('.desktop-primary-nav > a').filter({hasText:'Local Fundraising'}).getAttribute('aria-current'),'page');await page.keyboard.press('Escape');assert.ok(await nav.isHidden());
  await visit('/providers/local/?zip=27587&radius=10');await page.waitForFunction(()=>document.querySelector('[data-local-status]').textContent.includes('27587'));await page.locator('#local-nearby-title').evaluate(e=>e.scrollIntoView({block:'start'}));await page.screenshot({path:`${output}/desktop-result-cards.png`});
- await visit('/local/wake-county-nc/');assert.ok(await page.locator('[data-provider-menu]').evaluate(e=>e.classList.contains('is-current-section')));
- await page.locator('[data-provider-menu-toggle]').focus();await page.keyboard.press('Enter');
- assert.equal(await page.locator('#provider-discovery-menu').getByRole('link',{name:'Local opportunities by ZIP'}).getAttribute('aria-current'),'location');
- await page.keyboard.press('Escape');
+ await visit('/local/wake-county-nc/');assert.equal(await page.locator('.desktop-primary-nav > a').filter({hasText:'Local Fundraising'}).getAttribute('aria-current'),'location');
+ assert.ok(!(await page.locator('[data-provider-menu]').evaluate(e=>e.classList.contains('is-current-section'))));
  const nojs=await browser.newContext({javaScriptEnabled:false,viewport:{width:390,height:844}});const n=await nojs.newPage();await n.goto(base+'/providers/local/?zip=27604');assert.ok(await n.getByRole('link',{name:'Read the Wake County guide and sourced location list'}).isVisible());assert.equal(await n.locator('[data-local-results=nearby] li').count(),0);await n.goto(base+'/local/wake-county-nc/');assert.ok(await n.locator('tbody tr').count()>=36);await n.locator('.table-wrap').focus();await n.keyboard.press('ArrowRight');await n.waitForTimeout(100);assert.ok(await n.locator('.table-wrap').evaluate(e=>e.scrollLeft>0));await nojs.close();
  const zipRequests=requests.filter(url=>/\/data\/zcta\//.test(url));assert.ok(zipRequests.length>0);assert.ok(zipRequests.every(url=>url.startsWith(base+'/data/zcta/')));assert.ok(!requests.some(url=>/google-analytics|googletagmanager|maps\.google|mapbox|geocoding.geo.census/.test(url)));
  assert.deepEqual(errors,[]);

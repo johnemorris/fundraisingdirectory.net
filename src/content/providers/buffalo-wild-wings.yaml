@@ -10,6 +10,7 @@ meta:
   deleted_by: null
   deletion_reason: null
 identity:
+  brand_id: brand-buffalo-wild-wings
   name: Buffalo Wild Wings
   slug: buffalo-wild-wings
   legal_name: null

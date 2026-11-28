@@ -93,6 +93,12 @@ The homepage, provider navigation, directory and optional Finder location step l
 No incremental paid infrastructure is required. Assets and computation use existing static hosting/browser resources; existing hosting quotas still apply. ZIP state is in the URL and same-origin asset request, so ordinary server logs and existing consent-controlled analytics policies still apply; there is no new third-party mapping or geolocation transmission. Do not describe ZIP entry as secret or anonymous. Monitoring runs consume normal network/build resources but need no paid API.
 
 
-## Staging review
+## Search presentation and branding
+
+Owner-directed refinements use the shared `src/data/localPilot.ts` defaults (27610 / 50 miles), preserving explicit parameters and Enter submission. Local results render one card per canonical business, with program/location selectors; the selected location controls address/Maps link, approximate ZIP-area distance, terms, eligibility, participation, booking URL and last-checked date. Selecting an unconfirmed location moves the card to the location-dependent group. National formats remain distinct, and no participation is inferred from a logo or an address. Source evidence and factual verification dates are unchanged. Google Maps is an ordinary outbound address link, not an embedded service or a search-time network request.
+
+Brand identities, reviewed assets, permissions and acquisition/validation workflow are documented in [provider-branding.md](provider-branding.md). Provider, program and location records share canonical business branding without asset copies. Missing or restricted marks have neutral fallbacks; acquiring every logo is not a publication requirement.
+
+## Staging release procedure
 
 A separate `fundraisingdirectory-net-staging` Worker is configured under `env.staging`, with no production routes or data bindings. Build with `STATUS_LOCATION=preview` so analytics is inactive, then use the project-local `wrangler deploy --env staging` after the requested validation and commit. The staging URL is public. Its environment-only `STAGING_NOINDEX` wrapper sets `X-Robots-Tag` on pages, redirects and errors, and serves a disallowing robots file; production responses retain their existing behavior. Compatibility settings remain aligned with the existing project, and staging-only logs/traces are sampled at 10%. Rebuild and approve production separately; never promote by omitting the environment flag.

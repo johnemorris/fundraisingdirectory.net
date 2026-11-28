@@ -10,6 +10,7 @@ meta:
   deleted_by: null
   deletion_reason: null
 identity:
+  brand_id: brand-savearound
   name: "SaveAround"
   slug: "savearound"
   legal_name: "Enjoy The City North, Inc."

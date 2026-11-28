@@ -36,7 +36,7 @@ test('all legacy provider schemas remain valid and existing facts are unchanged'
  };
  for(const slug of ['chipotle-community-fundraising','panera-bread-fundraising']){
   const now=structuredClone(providers.find(p=>p.identity.slug===slug));
-  now.programs.forEach(p=>delete p.local_discovery);now.verification.sources=now.verification.sources.filter(s=>!s.id.startsWith('src_500'));
+  delete now.identity.brand_id;now.programs.forEach(p=>delete p.local_discovery);now.verification.sources=now.verification.sources.filter(s=>!s.id.startsWith('src_500'));
   assert.equal(createHash('sha256').update(JSON.stringify(providerSchema.parse(now))).digest('hex'),baseline[slug]);
  }
 });

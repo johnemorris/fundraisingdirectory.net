@@ -231,6 +231,7 @@ const providerJson = JSON.stringify(providers).replaceAll("<", "\\u003c");
 </main>
 
 <script>
+  import { cloneBrandLogo } from "../../lib/brandLogo";
   import { rankMethodMatches, rankProviderMatches } from "../../lib/finderScoring.js";
   import { formatProviderLabel } from "../../data/providerLabels";
 
@@ -511,7 +512,7 @@ const providerJson = JSON.stringify(providers).replaceAll("<", "\\u003c");
         wrap.append(element("dt", undefined, term), element("dd", undefined, value));
         facts.append(wrap);
       });
-      cardLink.append(top, program, reasons, facts);
+      cardLink.append(cloneBrandLogo(match.providerSlug), top, program, reasons, facts);
       if (match.matchedConstraints.length) {
         const constraints = element("div", "finder-matched-constraints");
         match.matchedConstraints.forEach((value) => constraints.append(element("span", undefined, value)));

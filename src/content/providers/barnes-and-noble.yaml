@@ -10,6 +10,7 @@ meta:
   deleted_by: null
   deletion_reason: null
 identity:
+  brand_id: brand-barnes-and-noble
   name: Barnes & Noble
   slug: barnes-and-noble
   legal_name: null

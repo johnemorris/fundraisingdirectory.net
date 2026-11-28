@@ -1,4 +1,5 @@
 ---
+import BrandLogo from "../BrandLogo.astro";
 import { getCollection } from "astro:content";
 import { legacyRoutes } from "../../data/legacyRoutes";
 import { providerProfilePath } from "../../data/providerLinks";
@@ -26,6 +27,7 @@ const seasonCards = seasons.map((season) => {
       const provider = providersBySlug.get(entry.providerSlug);
       if (!provider) throw new Error(`Missing active provider for seasonal discovery: ${entry.providerSlug}`);
       return {
+        brandId: provider.data.identity.brand_id,
         title: provider.data.identity.name,
         href: providerProfilePath(provider.data.identity.slug),
         kind: entry.seasonality === "seasonal" ? "Seasonal window" : "Year-round fit",
@@ -63,6 +65,7 @@ const seasonCards = seasons.map((season) => {
               {season.quickLinks.map((item) => (
                 <li>
                   <a href={item.href}>
+                    {"brandId" in item && <BrandLogo brandId={item.brandId} name={item.title} />}
                     <small>{item.kind}</small>
                     <strong>{item.title} <span aria-hidden="true">→</span></strong>
                   </a>

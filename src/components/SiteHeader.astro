@@ -17,10 +17,10 @@ const currentMethod = PROVIDER_METHOD_NAVIGATION.find((item) => currentMethods.i
 const legacyRoute = legacyRoutes.find((route) => `/${route.path}.html` === currentPath);
 const currentProviderChildKey = currentOrganization?.key ?? (!currentGroup ? currentMethod?.key : undefined);
 const isLocalHub = currentPath.startsWith('/local/');
-const localCurrent = currentPath === SITE_ROUTES.local ? 'page' : isLocalHub ? 'location' : undefined;
-const isProviderSection = currentPath.startsWith(SITE_ROUTES.directory) || isLocalHub;
+const isLocalSection = currentPath === SITE_ROUTES.local || isLocalHub;
+const isProviderSection = currentPath.startsWith(SITE_ROUTES.directory) && !isLocalSection;
 const exactPrimary = PRIMARY_NAVIGATION.find((item) => item.href === currentPath);
-const currentTopKey = isProviderSection
+const currentTopKey = isLocalSection ? 'local' : isProviderSection
   ? "providers"
   : exactPrimary?.key
     ? exactPrimary.key
@@ -48,7 +48,6 @@ const primaryCurrent = (key: string, href: string) => key !== currentTopKey ? un
           <div class="provider-menu-group provider-menu-view-all">
             <p>View all</p>
             <a href={SITE_ROUTES.directory}><span>All Fundraising Providers</span><span aria-hidden="true">→</span></a>
-            <a href={SITE_ROUTES.local} aria-current={localCurrent}>Local opportunities by ZIP</a>
           </div>
           <div class="provider-menu-columns">
             <div class="provider-menu-group">
@@ -80,7 +79,6 @@ const primaryCurrent = (key: string, href: string) => key !== currentTopKey ? un
           <details class:list={["mobile-provider-disclosure", { "is-current-section": currentTopKey === "providers" }]} data-mobile-provider-menu>
             <summary aria-label={currentTopKey === "providers" ? "Fundraising Providers, current section" : undefined}>Fundraising Providers <span aria-hidden="true">⌄</span></summary>
             <div class="mobile-provider-links">
-              <a href={SITE_ROUTES.local} aria-current={localCurrent}>Local opportunities by ZIP</a>
               <a href={SITE_ROUTES.directory} aria-current={providerParentIsPage ? "page" : currentTopKey === "providers" && !currentProviderChildKey ? "location" : undefined}>All Fundraising Providers</a>
               <p>By organization</p>
               {PROVIDER_ORGANIZATION_NAVIGATION.map((item) => (

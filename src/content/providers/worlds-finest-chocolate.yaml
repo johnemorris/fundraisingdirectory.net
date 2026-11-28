@@ -10,6 +10,7 @@ meta:
   deleted_by: null
   deletion_reason: null
 identity:
+  brand_id: brand-worlds-finest-chocolate
   name: "World's Finest Chocolate"
   slug: "worlds-finest-chocolate"
   legal_name: null

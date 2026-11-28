@@ -10,6 +10,7 @@ meta:
   deleted_by: null
   deletion_reason: null
 identity:
+  brand_id: brand-lowes-foods
   name: Lowes Foods
   slug: lowes-foods
   legal_name: null

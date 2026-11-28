@@ -465,6 +465,7 @@ export const providerSchema = z.object({
     }
   }),
   identity: z.object({
+    brand_id: z.string().regex(/^brand-[a-z0-9-]+$/).optional(),
     name: z.string().min(1),
     slug: z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/),
     legal_name: nullableText,

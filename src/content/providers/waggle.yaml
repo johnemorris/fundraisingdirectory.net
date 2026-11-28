@@ -10,6 +10,7 @@ meta:
   deleted_by: null
   deletion_reason: null
 identity:
+  brand_id: brand-waggle
   legal_name: null
   aliases: []
   fundraising_url: "https://www.waggle.org/about-us/how-we-work"

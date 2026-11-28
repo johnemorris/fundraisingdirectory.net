@@ -10,6 +10,7 @@ meta:
   deleted_by: null
   deletion_reason: null
 identity:
+  brand_id: brand-chick-fil-a
   name: Chick-fil-A
   slug: chick-fil-a
   legal_name: null
