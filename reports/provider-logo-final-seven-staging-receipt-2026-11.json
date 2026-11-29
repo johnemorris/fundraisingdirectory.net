@@ -1,0 +1,45 @@
+{
+  "checked_at": "2026-11-29T20:20:51.527Z",
+  "code_sha": "893bc36e3b34e6184139af8402287b54217b7332",
+  "staging_origin": "https://fundraisingdirectory-net-staging.red-pond-a702.workers.dev",
+  "staging_deployment_id": "b2b5c45d-5e45-4345-aabf-cf30b2408149",
+  "staging_version_id": "18694453-e926-484b-92c1-c434663395d5",
+  "status": {
+    "service": "FundraisingDirectory.net",
+    "version": "893bc36e",
+    "buildTime": "2026-11-29T20:19:41.855Z",
+    "statusCode": 200,
+    "status": "OK",
+    "location": "preview"
+  },
+  "integrated": 84,
+  "usage_reviews": 6,
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "robots": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/branding-review/",
+      "status": 200,
+      "robots": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/providers/local/?zip=27610&radius=50",
+      "status": 200,
+      "robots": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/missing-logo-final-seven-check",
+      "status": 404,
+      "robots": "noindex, nofollow, noarchive"
+    }
+  ],
+  "production_unchanged": true,
+  "production_deployment_id": "ea5c1112-2764-416b-a914-52f94eafcce1",
+  "production_version_id": "cedafadb-60a1-4bc9-9925-417397d8197d",
+  "production_gallery_status": 404,
+  "preview_analytics_inactive": true,
+  "footer_matches": true
+}
