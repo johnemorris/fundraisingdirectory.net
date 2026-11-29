@@ -58,14 +58,14 @@ try{
  await page.screenshot({path:`${output}/mobile-result-cards.png`});
  await page.locator('#local-zip').fill('27502');await page.locator('#local-radius').selectOption('50');await page.getByRole('button',{name:'Find opportunities',exact:true}).click();
  await page.waitForFunction(()=>document.querySelector('[data-local-status]').textContent.includes('27502'));
- assert.equal(await page.evaluate(()=>document.activeElement.id),'local-nearby-title');
+ await page.waitForFunction(()=>document.activeElement.id==='local-nearby-title');assert.equal(await page.evaluate(()=>document.activeElement.id),'local-nearby-title');
  const sky=page.locator('[data-local-brand="sky-zone"]');
  assert.equal(await sky.getAttribute('data-local-section'),'nearby');
  assert.match(await sky.locator('[data-local-maps]').innerText(),/Raleigh/);
  assert.match(await sky.locator('.local-financial').innerText(),/20%/);
  const localIndex=await page.locator('[data-local-index]').evaluate(e=>JSON.parse(e.textContent));
  const apexRecord=localIndex.locations.find(l=>l.provider_slug==='sky-zone'&&l.participation==='location-dependent');
- await sky.locator('[data-local-location]').selectOption(apexRecord.id);
+ await sky.locator('[data-local-location]').click();await sky.locator(`[data-location-value="${apexRecord.id}"]`).click();
  assert.equal(await sky.getAttribute('data-local-section'),'dependent');
  assert.match(await sky.locator('[data-local-maps]').innerText(),/Apex/);
  assert.doesNotMatch(await sky.locator('.local-financial').innerText(),/20%/);
@@ -99,8 +99,8 @@ try{
  const locationSelector=page.locator('[data-local-results=nearby] [data-local-location]').first();
  const beforeMap=await locationSelector.locator('xpath=ancestor::li').locator('[data-local-maps]').getAttribute('href');
  await locationSelector.focus();
- const alternate=await locationSelector.evaluate(select=>[...select.options].find(option=>option.value!==select.value).value);
- await locationSelector.selectOption(alternate);
+ await locationSelector.click();
+ const alternative=locationSelector.locator('xpath=ancestor::li').locator('[role="option"][aria-selected="false"]').first();await alternative.click();
  assert.equal(await page.evaluate(()=>document.activeElement.hasAttribute('data-local-location')),true);
  const afterMap=await page.locator('[data-local-results=nearby] [data-local-location]').first().locator('xpath=ancestor::li').locator('[data-local-maps]').getAttribute('href');
  assert.notEqual(beforeMap,afterMap);await check('location selector updates address');

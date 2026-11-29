@@ -9,10 +9,11 @@ export const brandAssetSchema = z.object({
 });
 export const brandSchema = z.object({
   id: z.string().regex(/^brand-[a-z0-9-]+$/), name: z.string().min(1),
+  category: z.enum(['dining','retail','recreation','services','fundraising']).default('fundraising'),
   variants: z.object({ primary: brandAssetSchema.optional(), compact: brandAssetSchema.optional(), light: brandAssetSchema.optional(), dark: brandAssetSchema.optional() }),
   colors: z.array(z.object({ value: z.string().regex(/^#[a-fA-F0-9]{6}$/), role: z.string().min(1), source: provenance })),
-  usage: z.object({ status: z.enum(['editorial-media', 'permission-recorded', 'pending', 'restricted']), basis: z.array(provenance), restrictions: z.string().min(1) }),
+  usage: z.object({ status: z.enum(['editorial-media', 'editorial-identification', 'permission-recorded', 'pending', 'restricted']), basis: z.array(provenance), restrictions: z.string().min(1) }),
 }).superRefine((brand, ctx) => {
-  if (Object.keys(brand.variants).length && (!['editorial-media', 'permission-recorded'].includes(brand.usage.status) || !brand.usage.basis.length)) ctx.addIssue({ code: 'custom', message: 'Published assets require a reviewed usage basis' });
+  if (Object.keys(brand.variants).length && (!['editorial-media', 'editorial-identification', 'permission-recorded'].includes(brand.usage.status) || !brand.usage.basis.length)) ctx.addIssue({ code: 'custom', message: 'Published assets require a reviewed usage basis' });
 });
 export type BrandRecord = z.infer<typeof brandSchema>;

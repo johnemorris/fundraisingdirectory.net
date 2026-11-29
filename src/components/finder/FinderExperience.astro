@@ -526,7 +526,9 @@ const providerJson = JSON.stringify(providers).replaceAll("<", "\\u003c");
     return matches.length;
   };
 
-  const updateLocalLinks = (zip: string) => document.querySelectorAll<HTMLAnchorElement>("[data-finder-local]").forEach(link => { link.href = /^\d{5}$/.test(zip) ? `/providers/local/?zip=${encodeURIComponent(zip)}&radius=${LOCAL_PILOT.radius}` : "/providers/local/"; });
+  const updateLocalLinks = (zip: string) => document.querySelectorAll<HTMLAnchorElement>("[data-finder-local]").forEach(link => {
+    const url=new URL('/providers/local/',location.origin);url.search=location.search;if(zip.trim())url.searchParams.set('zip',zip.trim());else url.searchParams.delete('zip');url.searchParams.set('radius',String(LOCAL_PILOT.radius));url.hash='local-results';link.href=url.href;
+  });
   form?.querySelector<HTMLInputElement>('[name="zip"]')?.addEventListener('input', event => updateLocalLinks((event.target as HTMLInputElement).value));
   const render = () => {
     if (!form || !providerData) return;

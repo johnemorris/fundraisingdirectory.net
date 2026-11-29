@@ -20,7 +20,8 @@
     "local:intake": "node scripts/local-fundraising/intake.ts",
     "local:check-sources": "node scripts/local-fundraising/check-sources.ts",
     "branding:validate": "node scripts/branding/validate.ts",
-    "branding:ingest": "node scripts/branding/ingest.ts"
+    "branding:ingest": "node scripts/branding/ingest.ts",
+    "branding:backlog": "node scripts/branding/backlog.ts"
   },
   "dependencies": {
     "astro": "^7.2.4",

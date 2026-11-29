@@ -1,8 +1,10 @@
 import { getCollection } from 'astro:content';
+import { brandsById } from './branding.ts';
 import { validateLocalReferences } from './localRecords.ts';
 import type { LocalIndex } from '../lib/localMatching.ts';
 import { resolveProgramEconomics, type CanonicalProgram } from './providerSchema.ts';
-import { formatEconomicArrangement, formatLegalStatus, formatAgeRange, formatGradeRange } from './providerPresentation.ts';
+import { formatEconomicValue, formatEconomicArrangement, formatLegalStatus, formatAgeRange, formatGradeRange } from './providerPresentation.ts';
+const financialRow = (term: Parameters<typeof formatEconomicArrangement>[0]) => ({...formatEconomicArrangement(term),type:term.type,amount:formatEconomicValue(term.value)});
 const eligibility = (r: CanonicalProgram['requirements']) => r.status !== 'known' ? ['Eligibility details are not established; check with the provider.'] : [
   r.editorial_summary, ...r.legal_status.map(formatLegalStatus), formatAgeRange(r.age_range), formatGradeRange(r.grade_range),
   ...r.participation_requirements, ...r.other_restrictions,
@@ -21,11 +23,11 @@ export async function getLocalIndex(): Promise<LocalIndex> {
     const national=program.local_discovery?.reach==='national-online' || (!program.local_discovery && !program.geographic_restriction?.location_participation_required && provider.geography.scope.includes('us-nationwide') && program.channels.includes('online') && ['direct-donations','crowdfunding','peer-to-peer','grant-seeking'].includes(program.method));
     if(!national&&!program.local_discovery) return [];
     const economics=resolveProgramEconomics(provider,program,{includeExpired:true});
-    const terms=economics?.status==='known'?economics.arrangements.map(formatEconomicArrangement):[];
+    const terms=economics?.status==='known'?economics.arrangements.map(financialRow):[];
     const localLocations=locations.filter(l=>l.provider_slug===provider.identity.slug && l.program_id===program.id);
-    const locationTerms=Object.fromEntries(localLocations.filter(l=>l.local_terms_override?.economics).map(l=>[l.id,l.local_terms_override!.economics!.arrangements.map(formatEconomicArrangement)]));
+    const locationTerms=Object.fromEntries(localLocations.filter(l=>l.local_terms_override?.economics).map(l=>[l.id,l.local_terms_override!.economics!.arrangements.map(financialRow)]));
     const locationEligibility=Object.fromEntries(localLocations.filter(l=>l.local_terms_override?.requirements).map(l=>[l.id,eligibility(l.local_terms_override!.requirements!)]));
-    return [{terms,eligibility:eligibility(program.requirements),locationTerms,locationEligibility,key:`${provider.identity.slug}:${program.id}`,providerSlug:provider.identity.slug,providerName:provider.identity.name,programId:program.id,name:program.name,href:`/providers/${provider.identity.slug}/`,summary:program.summary,verified:provider.status.last_verified_at,local:program.local_discovery,national,states:provider.geography.states,reviewStatus:provider.verification.review_status}];
+    return [{category:brandsById.get(provider.identity.brand_id??'')?.category??'fundraising',terms,eligibility:eligibility(program.requirements),locationTerms,locationEligibility,key:`${provider.identity.slug}:${program.id}`,providerSlug:provider.identity.slug,providerName:provider.identity.name,programId:program.id,name:program.name,href:`/providers/${provider.identity.slug}/`,summary:program.summary,verified:provider.status.last_verified_at,local:program.local_discovery,national,states:provider.geography.states,reviewStatus:provider.verification.review_status}];
   })).sort((a,b)=>a.providerName.localeCompare(b.providerName)||a.name.localeCompare(b.name));
   return {programs,locations};
 }

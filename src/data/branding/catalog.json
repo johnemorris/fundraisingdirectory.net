@@ -8,7 +8,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "fundraising"
   },
   {
     "id": "brand-american-pride-xpress-carwash",
@@ -19,7 +20,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "services"
   },
   {
     "id": "brand-autobell-car-wash",
@@ -28,9 +30,16 @@
     "colors": [],
     "usage": {
       "status": "pending",
-      "basis": [],
+      "basis": [
+        {
+          "url": "https://www.autobell.com/",
+          "checked_at": "2026-11-28",
+          "notes": "Official page references CMS logo PNGs dated 2024/02 and 2024/05; both returned HTTP 410. Locate a current official file and review actual usage terms. No explicit prohibition inferred from this retrieval gap."
+        }
+      ],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "services"
   },
   {
     "id": "brand-barnes-and-noble",
@@ -41,7 +50,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "retail"
   },
   {
     "id": "brand-betterworld",
@@ -52,7 +62,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "fundraising"
   },
   {
     "id": "brand-biscuitville",
@@ -63,7 +74,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "dining"
   },
   {
     "id": "brand-blaze-pizza",
@@ -74,7 +86,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "dining"
   },
   {
     "id": "brand-bojangles",
@@ -85,7 +98,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "dining"
   },
   {
     "id": "brand-bonfire",
@@ -96,7 +110,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "fundraising"
   },
   {
     "id": "brand-booster",
@@ -107,7 +122,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "fundraising"
   },
   {
     "id": "brand-box-tops-for-education",
@@ -118,7 +134,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "fundraising"
   },
   {
     "id": "brand-buffalo-wild-wings",
@@ -129,7 +146,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "dining"
   },
   {
     "id": "brand-california-pizza-kitchen",
@@ -140,7 +158,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "dining"
   },
   {
     "id": "brand-cars-vehicle-donation",
@@ -151,7 +170,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "fundraising"
   },
   {
     "id": "brand-charleston-wrap",
@@ -162,7 +182,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "fundraising"
   },
   {
     "id": "brand-chick-fil-a",
@@ -173,7 +194,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "dining"
   },
   {
     "id": "brand-chipotle-community-fundraising",
@@ -190,7 +212,8 @@
         }
       ],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "dining"
   },
   {
     "id": "brand-chuck-e-cheese",
@@ -207,7 +230,8 @@
         }
       ],
       "restrictions": "No logo published. Obtain written authorization for directory use before ingesting assets."
-    }
+    },
+    "category": "recreation"
   },
   {
     "id": "brand-culver-s",
@@ -254,7 +278,8 @@
         }
       ],
       "restrictions": "Editorial identification only. Preserve supplied mark and tagline, aspect ratio, clearspace and minimum size. Do not imply sponsorship or endorsement."
-    }
+    },
+    "category": "dining"
   },
   {
     "id": "brand-custom-ink-fundraising",
@@ -265,7 +290,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "fundraising"
   },
   {
     "id": "brand-dave-and-buster-s",
@@ -276,7 +302,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "recreation"
   },
   {
     "id": "brand-dick-s-sporting-goods",
@@ -287,7 +314,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "retail"
   },
   {
     "id": "brand-donorbox",
@@ -298,7 +326,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "fundraising"
   },
   {
     "id": "brand-donorschoose",
@@ -309,7 +338,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "fundraising"
   },
   {
     "id": "brand-double-good",
@@ -320,7 +350,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "fundraising"
   },
   {
     "id": "brand-double-the-donation",
@@ -331,7 +362,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "fundraising"
   },
   {
     "id": "brand-dutch-mill-bulbs",
@@ -342,7 +374,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "fundraising"
   },
   {
     "id": "brand-eteamsponsor",
@@ -353,7 +386,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "fundraising"
   },
   {
     "id": "brand-every-org",
@@ -364,7 +398,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "fundraising"
   },
   {
     "id": "brand-freddy-s-frozen-custard-and-steakburgers",
@@ -375,7 +410,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "dining"
   },
   {
     "id": "brand-fundingfactory",
@@ -386,7 +422,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "fundraising"
   },
   {
     "id": "brand-fundraise-up",
@@ -397,7 +434,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "fundraising"
   },
   {
     "id": "brand-fundraising-com",
@@ -408,7 +446,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "fundraising"
   },
   {
     "id": "brand-funds2orgs",
@@ -419,7 +458,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "fundraising"
   },
   {
     "id": "brand-give-inkind",
@@ -430,7 +470,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "fundraising"
   },
   {
     "id": "brand-givebutter",
@@ -447,7 +488,8 @@
         }
       ],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "fundraising"
   },
   {
     "id": "brand-giving-bean",
@@ -458,7 +500,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "fundraising"
   },
   {
     "id": "brand-globalgiving",
@@ -469,7 +512,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "fundraising"
   },
   {
     "id": "brand-gofundme",
@@ -480,17 +524,38 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "fundraising"
   },
   {
     "id": "brand-goodberry-s-frozen-custard",
     "name": "Goodberry's Frozen Custard",
-    "variants": {},
+    "category": "dining",
+    "variants": {
+      "primary": {
+        "path": "/brands/brand-goodberry-s-frozen-custard/primary.png",
+        "width": 1846,
+        "height": 829,
+        "sha256": "865ae62b1b42804cb49910752ac9d1723fb52ded5e5ef4f946aaf4d18dc0b5c0",
+        "source": {
+          "url": "https://www.goodberrys.com/wp-content/uploads/2023/02/Goodberrys_logo.png",
+          "checked_at": "2026-11-28",
+          "notes": "Authentic official-site business logo. Downloaded unmodified; reviewed visually. Used only for independent editorial identification."
+        },
+        "surface": "light"
+      }
+    },
     "colors": [],
     "usage": {
-      "status": "pending",
-      "basis": [],
-      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+      "status": "editorial-identification",
+      "basis": [
+        {
+          "url": "https://www.goodberrys.com/",
+          "checked_at": "2026-11-28",
+          "notes": "Official business identity reviewed. No public logo-specific reuse guidance was located; this is an editorial identification decision, not a claim of express permission."
+        }
+      ],
+      "restrictions": "Unmodified business identification only in this independent directory. No endorsement, sponsorship, trademark ownership or express reuse license asserted. Do not use as site branding or advertising. Honor any subsequently identified restriction."
     }
   },
   {
@@ -502,7 +567,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "fundraising"
   },
   {
     "id": "brand-grantstation",
@@ -513,7 +579,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "fundraising"
   },
   {
     "id": "brand-groupraise",
@@ -524,7 +591,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "fundraising"
   },
   {
     "id": "brand-harris-teeter",
@@ -535,7 +603,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "retail"
   },
   {
     "id": "brand-help-hope-live",
@@ -546,7 +615,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "fundraising"
   },
   {
     "id": "brand-instrumentl",
@@ -557,7 +627,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "fundraising"
   },
   {
     "id": "brand-jason-s-deli",
@@ -568,7 +639,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "dining"
   },
   {
     "id": "brand-jeremiah-s-italian-ice",
@@ -579,7 +651,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "dining"
   },
   {
     "id": "brand-kendra-scott",
@@ -590,7 +663,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "retail"
   },
   {
     "id": "brand-kona-ice",
@@ -601,7 +675,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "dining"
   },
   {
     "id": "brand-krispy-kreme-fundraising",
@@ -612,7 +687,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "fundraising"
   },
   {
     "id": "brand-little-caesars-fundraising",
@@ -623,7 +699,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "fundraising"
   },
   {
     "id": "brand-lowes-foods",
@@ -634,7 +711,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "retail"
   },
   {
     "id": "brand-mod-pizza",
@@ -645,7 +723,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "dining"
   },
   {
     "id": "brand-noodles-and-company",
@@ -656,7 +735,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "dining"
   },
   {
     "id": "brand-nothing-bundt-cakes",
@@ -667,7 +747,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "dining"
   },
   {
     "id": "brand-onecause",
@@ -678,7 +759,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "fundraising"
   },
   {
     "id": "brand-panda-express",
@@ -689,7 +771,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "dining"
   },
   {
     "id": "brand-panera-bread-fundraising",
@@ -706,7 +789,8 @@
         }
       ],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "dining"
   },
   {
     "id": "brand-patronicity",
@@ -717,7 +801,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "fundraising"
   },
   {
     "id": "brand-pledge-it",
@@ -728,7 +813,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "fundraising"
   },
   {
     "id": "brand-publix",
@@ -739,7 +825,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "retail"
   },
   {
     "id": "brand-raiseright",
@@ -750,7 +837,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "fundraising"
   },
   {
     "id": "brand-raising-cane-s",
@@ -761,7 +849,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "dining"
   },
   {
     "id": "brand-read-a-thon",
@@ -772,7 +861,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "fundraising"
   },
   {
     "id": "brand-red-robin",
@@ -783,7 +873,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "dining"
   },
   {
     "id": "brand-savearound",
@@ -794,7 +885,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "fundraising"
   },
   {
     "id": "brand-savers-fundrive",
@@ -805,7 +897,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "fundraising"
   },
   {
     "id": "brand-shopraise",
@@ -816,7 +909,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "fundraising"
   },
   {
     "id": "brand-sky-zone",
@@ -827,17 +921,38 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "recreation"
   },
   {
     "id": "brand-smithfield-s-chicken-n-bar-b-q",
     "name": "Smithfield's Chicken 'N Bar-B-Q",
-    "variants": {},
+    "category": "dining",
+    "variants": {
+      "primary": {
+        "path": "/brands/brand-smithfield-s-chicken-n-bar-b-q/primary.png",
+        "width": 471,
+        "height": 84,
+        "sha256": "cdcceea93c07b24a10164d93d4061f82e119fd0f58f6cf2bd867981a2081aa40",
+        "source": {
+          "url": "https://www.scnbnc.com/wp-content/uploads/2024/02/SCNB_FlagLogo-1.png",
+          "checked_at": "2026-11-28",
+          "notes": "Authentic official-site business logo. Downloaded unmodified; reviewed visually. Used only for independent editorial identification."
+        },
+        "surface": "light"
+      }
+    },
     "colors": [],
     "usage": {
-      "status": "pending",
-      "basis": [],
-      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+      "status": "editorial-identification",
+      "basis": [
+        {
+          "url": "https://www.scnbnc.com/",
+          "checked_at": "2026-11-28",
+          "notes": "Official business identity reviewed. No public logo-specific reuse guidance was located; this is an editorial identification decision, not a claim of express permission."
+        }
+      ],
+      "restrictions": "Unmodified business identification only in this independent directory. No endorsement, sponsorship, trademark ownership or express reuse license asserted. Do not use as site branding or advertising. Honor any subsequently identified restriction."
     }
   },
   {
@@ -849,7 +964,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "fundraising"
   },
   {
     "id": "brand-stars-and-strikes",
@@ -860,7 +976,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "recreation"
   },
   {
     "id": "brand-streamlabs-charity",
@@ -871,7 +988,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "fundraising"
   },
   {
     "id": "brand-supportnow",
@@ -882,7 +1000,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "fundraising"
   },
   {
     "id": "brand-texas-roadhouse",
@@ -893,17 +1012,38 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "dining"
   },
   {
     "id": "brand-tidal-wave-auto-spa",
     "name": "Tidal Wave Auto Spa",
-    "variants": {},
+    "category": "services",
+    "variants": {
+      "primary": {
+        "path": "/brands/brand-tidal-wave-auto-spa/primary.png",
+        "width": 416,
+        "height": 222,
+        "sha256": "8906bad7e0a4434273bc0de00e8c758d5f336dea3e3306a002c0fd1a2aa52bb4",
+        "source": {
+          "url": "https://www.tidalwaveautospa.com/wp-content/uploads/2023/06/header-logo%402x.png",
+          "checked_at": "2026-11-28",
+          "notes": "Authentic official-site business logo. Downloaded unmodified; reviewed visually. Used only for independent editorial identification."
+        },
+        "surface": "light"
+      }
+    },
     "colors": [],
     "usage": {
-      "status": "pending",
-      "basis": [],
-      "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
+      "status": "editorial-identification",
+      "basis": [
+        {
+          "url": "https://www.tidalwaveautospa.com/terms-and-conditions/",
+          "checked_at": "2026-11-28",
+          "notes": "Official page identifies registered trademarks; published terms concern wash memberships and do not grant an editorial logo license. Trademark ownership retained."
+        }
+      ],
+      "restrictions": "Unmodified business identification only in this independent directory. No endorsement, sponsorship, trademark ownership or express reuse license asserted. Do not use as site branding or advertising. Honor any subsequently identified restriction."
     }
   },
   {
@@ -915,7 +1055,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "fundraising"
   },
   {
     "id": "brand-urban-air-adventure-park",
@@ -926,7 +1067,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "recreation"
   },
   {
     "id": "brand-waggle",
@@ -937,7 +1079,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "fundraising"
   },
   {
     "id": "brand-worlds-finest-chocolate",
@@ -948,7 +1091,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "fundraising"
   },
   {
     "id": "brand-yougivegoods",
@@ -959,7 +1103,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "fundraising"
   },
   {
     "id": "brand-zaxby-s",
@@ -970,7 +1115,8 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "dining"
   },
   {
     "id": "brand-zeffy",
@@ -981,6 +1127,7 @@
       "status": "pending",
       "basis": [],
       "restrictions": "No reviewed reusable asset yet. Use the neutral fallback; do not copy a website mark without reviewing provenance and usage."
-    }
+    },
+    "category": "fundraising"
   }
 ]

@@ -2,11 +2,18 @@ import { matchLocal, parseLocalQuery, type LocalIndex, type ZipPoint } from './l
 import { groupLocalCards, localCardState, type LocalChoice, type LocalSection } from './localCards';
 import { cloneBrandLogo } from './brandLogo';
 import { localSearchParams } from '../data/localPilot';
+import { createLocationSelector } from './locationSelector';
+import { locationOption, financialLabel, headlineTerms, participationLabel, termDateLabel, programLabel as displayProgramName, termHeadline } from './localPresentation';
+import { BUSINESS_CATEGORIES } from '../data/businessCategories';
 import { dateWindowState, dateWindowStatus } from './dateWindow';
 
 const element = <T extends keyof HTMLElementTagNameMap>(tag:T, text?:string, className?:string) => {
   const node=document.createElement(tag); if(text)node.textContent=text; if(className)node.className=className; return node;
 };
+async function settleNavigation() {
+  if(document.readyState!=='complete')await new Promise<void>(resolve=>window.addEventListener('load',()=>resolve(),{once:true}));
+  await new Promise<void>(resolve=>requestAnimationFrame(()=>requestAnimationFrame(()=>resolve())));
+}
 export function initializeLocalSearch() {
   const form=document.querySelector<HTMLFormElement>('[data-local-form]')!;
   const status=document.querySelector<HTMLElement>('[data-local-status]')!;
@@ -19,57 +26,96 @@ export function initializeLocalSearch() {
   nationalOptions.append(element('summary','Browse national and online programs'));
   lists.national.before(nationalOptions);nationalOptions.append(lists.national);
   let generation=0;
+  let disposers:(()=>void)[]=[];
+  let category='all';
+  let rendering=false;
+  let searchedZip='',searchedRadius=0;
+  const filterButtons=[...document.querySelectorAll<HTMLButtonElement>('button[data-local-category]')];
+  function applyCategory() {
+    if(rendering)return;
+    const cards=[...document.querySelectorAll<HTMLElement>('[data-local-brand]')];
+    for(const card of cards)card.hidden=category!=='all'&&card.dataset.localCategory!==category;
+    for(const button of filterButtons){
+      const key=button.dataset.localCategory!;
+      const total=cards.filter(card=>key==='all'||card.dataset.localCategory===key).length;
+      button.setAttribute('aria-pressed',String(key===category));
+      button.querySelector('[data-category-count]')!.textContent=String(total);
+    }
+    counts();
+    const visible=cards.filter(card=>!card.hidden).length;
+    document.querySelector('[data-local-total]')!.textContent=`${visible} ${visible===1?'business':'businesses'} shown${category==='all'?'':` · ${BUSINESS_CATEGORIES[category as keyof typeof BUSINESS_CATEGORIES].label}`}`;
+    if(![...lists.nearby.children,...lists.dependent.children].some(node=>!(node as HTMLElement).hidden))nationalOptions.open=true;
+  }
+  function readCategory(params:URLSearchParams){category=params.get('category')??'all';if(!Object.hasOwn(BUSINESS_CATEGORIES,category))category='all';}
+  function focusResults(){
+    const group=sections.find(key=>[...lists[key].children].some(node=>!(node as HTMLElement).hidden))??'nearby';
+    if(group==='national')nationalOptions.open=true;
+    const heading=document.getElementById(`local-${group}-title`)!;heading.tabIndex=-1;
+    heading.focus({preventScroll:true});heading.scrollIntoView({block:'start',behavior:'instant'});
+  }
+  filterButtons.forEach(button=>button.addEventListener('click',()=>{
+    category=button.dataset.localCategory!;applyCategory();const url=new URL(location.href);
+    if(category==='all')url.searchParams.delete('category');else url.searchParams.set('category',category);
+    history.pushState({},'',url);
+  }));
   function counts() {
     for(const key of sections){
-      const count=lists[key].children.length;
-      document.querySelector(`[data-local-count=${key}]`)!.textContent=count?`${count} ${count===1?'business':'businesses'}. Choose a program or location within each card; approval and eligibility still apply.`:'No matches in our current research. This is not evidence that no opportunities exist.';
+      const count=[...lists[key].children].filter(node=>!(node as HTMLElement).hidden).length;
+      document.querySelector(`[data-local-count=${key}]`)!.textContent=count?`${count} ${count===1?'business':'businesses'}${searchedZip?` · ${searchedZip} · ${searchedRadius} mi`:''}${key==='national'&&!lists.nearby.children.length?' · Local coverage is not established for this ZIP.':''}`:'No matches in this selection. Try another category or radius.';
     }
   }
   function render(results:ReturnType<typeof matchLocal>, zip:string) {
+    rendering=true;
+    disposers.forEach(dispose=>dispose());disposers=[];
     sections.forEach(key=>lists[key].replaceChildren());
     for(const choices of groupLocalCards(results)) {
-      const card=element('li',undefined,'local-card');card.dataset.localBrand=choices[0].program.providerSlug;
+      const card=element('li',undefined,'local-card');card.dataset.localBrand=choices[0].program.providerSlug;card.dataset.localCategory=choices[0].program.category??'fundraising';
       const header=element('header',undefined,'local-card-header');header.append(cloneBrandLogo(choices[0].program.providerSlug));
       const heading=element('h4'), profile=element('a',choices[0].program.providerName);profile.href=choices[0].program.href;heading.append(profile);header.append(heading);card.append(header);
       const programKeys=[...new Set(choices.map(c=>c.program.key))];
       const programLabel=element('label','Fundraising program');
       const programSelect=element('select');programSelect.dataset.localProgram='';programSelect.setAttribute('aria-label',`Program for ${choices[0].program.providerName}`);
-      for(const key of programKeys){const c=choices.find(c=>c.program.key===key)!;const o=element('option',c.program.name);o.value=key;programSelect.append(o);}
+      for(const key of programKeys){const c=choices.find(c=>c.program.key===key)!;const o=element('option',displayProgramName(c.program.name,c.program.providerName));o.value=key;programSelect.append(o);}
       if(programKeys.length>1){programLabel.append(programSelect);card.append(programLabel);}
       const body=element('div',undefined,'local-card-body');card.append(body);
+      let locationControl:ReturnType<typeof createLocationSelector>|undefined;
+      disposers.push(()=>locationControl?.destroy());
       function select(choice:LocalChoice, focus?:'program'|'location') {
         const {program,location}=choice, state=localCardState(choice);
-        programSelect.value=program.key;body.replaceChildren();card.dataset.localSection=choice.section;
-        if(programKeys.length===1)body.append(element('p',program.name,'local-program-name'));
-        const warning=element('p',choice.reason,choice.section==='dependent'?'local-warning':'local-participation');warning.dataset.localParticipation=state.status;body.append(warning);
+        programSelect.value=program.key;locationControl?.destroy();locationControl=undefined;body.replaceChildren();card.dataset.localSection=choice.section;
+        if(programKeys.length===1)body.append(element('p',displayProgramName(program.name,program.providerName),'local-program-name'));
+        const warning=element('p',participationLabel(choice),choice.section==='dependent'?'local-warning':'local-participation');warning.dataset.localParticipation=state.status;body.append(warning);
         const address=element('div',undefined,'local-address');
         const locations=choices.filter(c=>c.program.key===program.key && c.location);
-        let locationSelect:HTMLSelectElement|undefined;
         if(locations.length>1){
-          const label=element('label','Location');locationSelect=element('select');locationSelect.dataset.localLocation='';locationSelect.setAttribute('aria-label',`Location for ${program.providerName}`);
-          for(const c of locations){const o=element('option',`${c.location!.name}${c.distance!==undefined?` · approx. ${c.distance.toFixed(1)} mi`:''}${c.section==='dependent'?' · participation unconfirmed':''}`);o.value=c.location!.id;locationSelect.append(o);}
-          locationSelect.value=location?.id??locations[0].location!.id;label.append(locationSelect);address.append(label);
-          locationSelect.addEventListener('change',()=>select(locations.find(c=>c.location!.id===locationSelect!.value)!,'location'));
+          locationControl=createLocationSelector(`location-${program.providerSlug}`,program.providerName,locations.map(locationOption),location?.id??locations[0].location!.id,value=>select(locations.find(c=>c.location!.id===value)!,'location'));
+          address.append(locationControl.element);
         }
         if(state.address){const a=element('a',state.address);a.href=state.mapsUrl!;a.dataset.localMaps='';address.append(a);}
         else if(location)address.append(element('p',location.name));
         if(state.distance!==undefined)address.append(element('p',`Approx. ${state.distance.toFixed(1)} mi from ZIP ${zip} area`,'local-distance'));
         body.append(address);
         const financial=element('div',undefined,'local-financial');financial.dataset.localTerms='';
-        if(!state.terms.length)financial.append(element('p','Financial terms not established here. See the profile and confirm with the provider.'));
+        if(!state.terms.length)financial.append(element('p','Ask the provider for current financial terms.'));
         const financialConditions=element('div');
-        for(const term of state.terms){
+        const summaryTerms=headlineTerms(state.terms);
+        for(const term of summaryTerms){
           const row=element('div');const dated=dateWindowStatus(term.effectiveWindow,new Date().toISOString().slice(0,10));
           if(dated)row.dataset.datedStatus=dated;
-          row.append(element('strong',`${term.label}: ${term.value}`));
+          row.append(element('strong',`${financialLabel(term)}: ${termHeadline(term)}`));
+          if(term.effectiveWindow)row.append(element('p',termDateLabel(term)));
           if(dated)row.append(element('p',dateWindowState(term.effectiveWindow,new Date().toISOString().slice(0,10))!,'local-warning'));
-          const conditions=[term.basis,...term.conditions,...term.caveats].filter(Boolean).join(' · ');
-          if(conditions)financialConditions.append(element('p',`${term.label}: ${conditions}`));
           financial.append(row);
         }
+        for(const term of state.terms){
+          const conditions=[term.basis,...term.conditions,...term.caveats].filter(Boolean).join(' · ');
+          const window=term.effectiveWindow;
+          financialConditions.append(element('p',`${financialLabel(term)}: ${term.value}${window?` (${termDateLabel(term)}; ${dateWindowState(window,new Date().toISOString().slice(0,10))})`:''}. ${conditions}`));
+        }
         body.append(financial);
-        const details=element('details');details.append(element('summary','Eligibility, booking and sources'));
+        const details=element('details');details.append(element('summary','Full terms & eligibility'));
         if(financialConditions.children.length){financialConditions.prepend(element('strong','Financial conditions'));details.append(financialConditions);}
+        details.append(element('p',program.name),element('p',choice.reason));
         const eligibility=element('div');eligibility.dataset.localEligibility='';state.eligibility.forEach(text=>eligibility.append(element('p',text)));details.append(eligibility);
         if(location)details.append(element('p',location.notes));else details.append(element('p',program.summary));
         location?.local_terms_override?.notes.forEach(note=>details.append(element('p',note)));
@@ -82,34 +128,48 @@ export function initializeLocalSearch() {
         const booking=element('a','Check availability →','button button-primary');booking.href=state.booking;booking.dataset.localBooking='';footer.append(checked,booking);body.append(footer);
         if(card.parentElement!==lists[choice.section])lists[choice.section].append(card);
         if(choice.section==='national'&&focus)nationalOptions.open=true;
-        counts();if(focus==='location')locationSelect?.focus();if(focus==='program')programSelect.focus();
+        applyCategory();if(focus==='location')locationControl?.trigger.focus();if(focus==='program')programSelect.focus();if(focus)document.querySelector('[data-local-action-status]')!.textContent=`${program.providerName}: ${location?locationOption(choice).label:program.name}. ${participationLabel(choice)}.`;
       }
       programSelect.addEventListener('change',()=>select(choices.find(c=>c.program.key===programSelect.value)!,'program'));
       select(choices[0]);
     }
-    counts();nationalOptions.open=results.nearby.length===0;
+    rendering=false;nationalOptions.open=results.nearby.length===0;applyCategory();
   }
-  async function search(params:URLSearchParams){
+  async function search(params:URLSearchParams, mode:'replace'|'push'|'none'='replace', handoff=false){
     const current=++generation;
+    filterButtons.forEach(button=>button.disabled=true);document.getElementById('local-results')!.setAttribute('aria-busy','true');
     try{
-      const {zip,radius}=parseLocalQuery(localSearchParams(params));status.textContent='Looking up ZIP-area data…';
+      const {zip,radius}=parseLocalQuery(localSearchParams(params));readCategory(params);status.textContent='Looking up ZIP-area data…';
+      zipInput.removeAttribute('aria-invalid');radiusInput.removeAttribute('aria-invalid');
       const response=await fetch(`/data/zcta/${zip.slice(0,3)}.json`);let point:ZipPoint|null=null;
       if(response.ok){const chunk=await response.json();point=chunk[zip]??null;}else if(response.status!==404)throw new Error('Geographic lookup is temporarily unavailable. Try again or browse the Wake County guide.');
       if(current!==generation)return;
-      const results=matchLocal(index,zip,radius,point);render(results,zip);
-      status.textContent=!point?`ZIP ${zip} is not represented in our Census reference. Some valid postal ZIPs have no ZIP area; check the code or try a neighboring ZIP. No distance is inferred. ${results.nearby.length?'Published ZIP-territory matches are shown, subject to operator approval.':'No confirmed local coverage is established in this inventory.'} National programs below still have eligibility restrictions.`:results.covered?`ZIP area ${zip} intersects Wake County, our pilot market. Showing research within ${radius} miles and separate programs requiring location confirmation. Coverage is incomplete.`:`ZIP area ${zip} is outside our populated Wake County market. ${results.nearby.length?'Some researched locations are within your chosen radius.':'We have no confirmed nearby matches in this inventory.'} National options and relevant brand booking portals are separate below; this does not mean no local opportunities exist.`;
-      const url=new URL(location.href);url.searchParams.set('zip',zip);url.searchParams.set('radius',String(radius));history.replaceState({},'',url);return true;
+      searchedZip=zip;searchedRadius=radius;const results=matchLocal(index,zip,radius,point);render(results,zip);
+      status.textContent=!point?`ZIP ${zip} is not represented in our Census reference. Some valid postal ZIPs have no ZIP area; check the code or try a neighboring ZIP. No distance is inferred. ${results.nearby.length?'Published ZIP-territory matches are shown, subject to operator approval.':'No confirmed local coverage is established in this inventory.'} National programs below still have eligibility restrictions.`:results.covered?`ZIP area ${zip} intersects Wake County, our pilot market. Showing research within ${radius} miles, with location-dependent and nationwide options separately.`:`ZIP area ${zip} is outside our populated Wake County market. ${results.nearby.length?'Some researched locations are within your chosen radius.':'We have no confirmed nearby matches in this inventory.'} National options and relevant brand booking portals are separate below; this does not mean no local opportunities exist.`;
+      const url=new URL(location.href);url.search=new URLSearchParams(params).toString();url.searchParams.set('zip',zip);url.searchParams.set('radius',String(radius));
+      if(handoff)url.hash='local-results';if(mode!=='none')history[mode==='push'?'pushState':'replaceState']({},'',url);
+      if(handoff){await settleNavigation();if(current===generation)focusResults();}return true;
     }catch(error){
       if(current!==generation)return;
+      searchedZip='';searchedRadius=0;
       render(matchLocal(index,'',10,null),'');
       for(const key of ['nearby','dependent','inKind'] as const){lists[key].replaceChildren();document.querySelector(`[data-local-count=${key}]`)!.textContent='Search was not completed; no local matches are inferred.';}
-      nationalOptions.open=true;status.textContent=error instanceof Error?error.message:'Search unavailable. Try again.';return false;
-    }
+      applyCategory();
+      nationalOptions.open=true;status.textContent=error instanceof Error?error.message:'Search unavailable. Try again.';
+      const validZip=/^\d{5}$/.test(params.get('zip')??'');if(!validZip)zipInput.setAttribute('aria-invalid','true');
+      const invalidRadius=error instanceof Error&&error.message.startsWith('Choose a radius');if(invalidRadius)radiusInput.setAttribute('aria-invalid','true');
+      if(handoff){await settleNavigation();if(current!==generation)return false;const target=!validZip?zipInput:invalidRadius?radiusInput:status;target.tabIndex=target===status?-1:target.tabIndex;target.focus({preventScroll:true});form.scrollIntoView({block:'start',behavior:'instant'});}return false;
+    }finally{if(current===generation){filterButtons.forEach(button=>button.disabled=false);document.getElementById('local-results')!.setAttribute('aria-busy','false');}}
   }
+  document.querySelector<HTMLFieldSetElement>('.category-filters')!.hidden=false;
   const params=localSearchParams(new URLSearchParams(location.search));zipInput.value=params.get('zip')!;radiusInput.value=params.get('radius')!;
   form.addEventListener('submit',async event=>{
     event.preventDefault();const params=new URLSearchParams(location.search);params.set('zip',zipInput.value);params.set('radius',radiusInput.value);
-    if(await search(params)){const heading=document.getElementById('local-nearby-title')!;heading.tabIndex=-1;heading.focus({preventScroll:true});heading.scrollIntoView({block:'start'});}
+    await search(params,'push',true);
   });
-  void search(params);
+  window.addEventListener('popstate',()=>{
+    const params=localSearchParams(new URLSearchParams(location.search));zipInput.value=params.get('zip')!;radiusInput.value=params.get('radius')!;
+    void search(params,'none',location.hash==='#local-results');
+  });
+  void search(params,'replace',location.hash==='#local-results');
 }

@@ -90,8 +90,8 @@ test("provider profile keeps logos secondary to its full-width identity row", as
   assert.ok(page.indexOf("<BrandLogo") > page.indexOf('class="hero-summary"'));
   assert.ok(page.indexOf("<BrandLogo") < page.indexOf('class="hero-methods"'));
   assert.match(page, /const hasVisual = Boolean\(visual\)/);
-  assert.match(logo, /width:\s*10rem/);
-  assert.match(logo, /height:\s*7rem/);
+  assert.match(logo, /width:\s*9rem/);
+  assert.match(logo, /height:\s*6rem/);
   assert.match(logo, /object-fit:\s*contain/);
   assert.match(logo, /data-logo-state/);
   const ctaGroup = page.match(/<div class="external-cta-group">([\s\S]*?)<\/div>/)?.[1] ?? "";

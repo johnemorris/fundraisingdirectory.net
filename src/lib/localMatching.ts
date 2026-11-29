@@ -2,13 +2,14 @@ import type { LocalLocation } from '../data/localRecords.ts';
 import type { LocalDiscovery } from '../data/localMetadata.ts';
 export type ZipPoint = [number, number, string[]];
 export interface LocalProgram {
+  category?: import('../data/businessCategories.ts').BusinessCategory;
   key: string; providerSlug: string; providerName: string; programId: string; name: string; href: string;
   summary: string; verified: string; local?: LocalDiscovery; national: boolean; states: string[];
   reviewStatus?: string;
   terms?: LocalTerm[]; eligibility?: string[];
   locationTerms?: Record<string, LocalTerm[]>; locationEligibility?: Record<string, string[]>;
 }
-export interface LocalTerm { label: string; value: string; basis?: string | null; conditions: string[]; caveats: string[]; effectiveWindow?: {start_date?: string | null; end_date?: string | null} | null }
+export interface LocalTerm { label: string; value: string; type?:string; amount?:string; basis?: string | null; conditions: string[]; caveats: string[]; effectiveWindow?: {start_date?: string | null; end_date?: string | null} | null }
 export interface LocalIndex { programs: LocalProgram[]; locations: LocalLocation[] }
 export interface LocalResult { program: LocalProgram; location?: LocalLocation; distance?: number; reason: string; season: string }
 export const RADIUS_OPTIONS = [5, 10, 25, 50] as const;
