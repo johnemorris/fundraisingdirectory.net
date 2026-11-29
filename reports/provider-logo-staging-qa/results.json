@@ -1,0 +1,24 @@
+{
+  "result": "PASS",
+  "origin": "https://fundraisingdirectory-net-staging.red-pond-a702.workers.dev",
+  "checks": [
+    "84 gallery entries; 77 decoded local logos; seven review icons; accessible filters; desktop/mobile layout",
+    "1440px /providers/local/?zip=27610&radius=50#local-results: 45 decoded logos, no horizontal overflow",
+    "1440px /providers/: 77 decoded logos, no horizontal overflow",
+    "1440px /providers/panda-express/: 1 decoded logos, no horizontal overflow",
+    "1440px /finder/?group=schools&method=events-activities: 4 decoded logos, no horizontal overflow",
+    "1440px /providers/?compare=panera-bread-fundraising&compare=culver-s: 79 decoded logos, no horizontal overflow",
+    "1440px /search/?q=panera: 1 decoded logos, no horizontal overflow",
+    "1440px /: 8 decoded logos, no horizontal overflow",
+    "390px /providers/local/?zip=27610&radius=50#local-results: 45 decoded logos, no horizontal overflow",
+    "390px /providers/: 79 decoded logos, no horizontal overflow",
+    "390px /providers/panda-express/: 1 decoded logos, no horizontal overflow",
+    "390px /finder/?group=schools&method=events-activities: 4 decoded logos, no horizontal overflow",
+    "390px /providers/?compare=panera-bread-fundraising&compare=culver-s: 79 decoded logos, no horizontal overflow",
+    "390px /search/?q=panera: 1 decoded logos, no horizontal overflow",
+    "390px /: 8 decoded logos, no horizontal overflow",
+    "Gallery excluded from sitemap; all seven private review assets return 404",
+    "Standalone owner artifact: all 84 acquired assets decode, including seven held for review"
+  ],
+  "pageErrors": []
+}

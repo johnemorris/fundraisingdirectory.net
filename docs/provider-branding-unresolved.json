@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T17:51:55.863Z",
+  "generated_at": "2026-11-29T17:54:59.795Z",
   "note": "Unresolved assets are editorial tasks, not assertions that logo use is prohibited. Explicit restrictions remain separate from undelivered/unreviewed assets.",
   "unresolved": [
     {
@@ -7,7 +7,8 @@
       "name": "Bojangles",
       "category": "dining",
       "status": "restricted",
-      "next_action": "Obtain the required authorization or retain the category icon.",
+      "acquisition_status": "review-needed",
+      "next_action": "Review the recorded explicit restriction with the owner; retain the acquired review asset and category icon until resolved.",
       "existing_review": [
         {
           "url": "https://bojangles.com/terms-of-use/",
@@ -21,7 +22,8 @@
       "name": "Charleston Wrap",
       "category": "fundraising",
       "status": "restricted",
-      "next_action": "Obtain the required authorization or retain the category icon.",
+      "acquisition_status": "review-needed",
+      "next_action": "Review the recorded explicit restriction with the owner; retain the acquired review asset and category icon until resolved.",
       "existing_review": [
         {
           "url": "https://charlestonwrap.com/terms-conditions/",
@@ -35,7 +37,8 @@
       "name": "Chuck E. Cheese",
       "category": "recreation",
       "status": "restricted",
-      "next_action": "Obtain the required authorization or retain the category icon.",
+      "acquisition_status": "review-needed",
+      "next_action": "Review the recorded explicit restriction with the owner; retain the acquired review asset and category icon until resolved.",
       "existing_review": [
         {
           "url": "https://www.chuckecheese.com/copyright-and-trademarks/",
@@ -49,7 +52,8 @@
       "name": "Every.org",
       "category": "fundraising",
       "status": "restricted",
-      "next_action": "Obtain the required authorization or retain the category icon.",
+      "acquisition_status": "review-needed",
+      "next_action": "Review the recorded explicit restriction with the owner; retain the acquired review asset and category icon until resolved.",
       "existing_review": [
         {
           "url": "https://www.every.org/terms",
@@ -63,7 +67,8 @@
       "name": "Give InKind",
       "category": "fundraising",
       "status": "restricted",
-      "next_action": "Obtain the required authorization or retain the category icon.",
+      "acquisition_status": "review-needed",
+      "next_action": "Review the recorded explicit restriction with the owner; retain the acquired review asset and category icon until resolved.",
       "existing_review": [
         {
           "url": "https://www.giveinkind.com/terms-service",
@@ -77,7 +82,8 @@
       "name": "Harris Teeter",
       "category": "retail",
       "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
+      "acquisition_status": "review-needed",
+      "next_action": "Confirm the current official identity before promoting the acquired mark; this is not a licensing prohibition.",
       "existing_review": [
         {
           "url": "https://www.harristeeter.com/i/press-release-harris-teeter-makes-good-on-new-marketing-campaign-slogan-in-food-with-love",
@@ -91,7 +97,8 @@
       "name": "Jason's Deli",
       "category": "dining",
       "status": "restricted",
-      "next_action": "Obtain the required authorization or retain the category icon.",
+      "acquisition_status": "review-needed",
+      "next_action": "Review the recorded explicit restriction with the owner; retain the acquired review asset and category icon until resolved.",
       "existing_review": [
         {
           "url": "https://www.jasonsdeli.com/terms-and-conditions/",
