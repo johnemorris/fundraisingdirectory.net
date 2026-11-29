@@ -1,6 +1,7 @@
 import { readFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { brandSchema } from '../../src/data/brandSchema.ts';
+import { inspectSvg, inspectWebp, validateImageIntegrity } from './assets.ts';
 export function inspectAsset(bytes: Buffer, path: string) {
   if (bytes.length > 250_000) throw new Error(`Oversized logo: ${path}`);
   if (bytes.length < 24) throw new Error('Truncated logo file');
@@ -8,12 +9,9 @@ export function inspectAsset(bytes: Buffer, path: string) {
     if (bytes.subarray(0, 8).toString('hex') !== '89504e470d0a1a0a') throw new Error('Invalid PNG');
     return { width: bytes.readUInt32BE(16), height: bytes.readUInt32BE(20) };
   }
-  if (!path.endsWith('.svg')) throw new Error('Use reviewed PNG or safe SVG assets');
-  const svg = bytes.toString('utf8');
-  if (!/^\s*(?:<\?xml[^>]*>\s*)?<svg\b/i.test(svg) || /<\s*(script|foreignObject|iframe|image|use)\b|\bon\w+\s*=|\b(?:href|src)\s*=|<!ENTITY|<!DOCTYPE|@import|url\(\s*['"]?(?!#)/i.test(svg)) throw new Error('Unsafe or externally dependent SVG');
-  const box = svg.match(/viewBox=["']\s*(-?[\d.]+)\s+(-?[\d.]+)\s+([\d.]+)\s+([\d.]+)\s*["']/);
-  if (!box) throw new Error('SVG needs an explicit viewBox');
-  return { width: Number(box[3]), height: Number(box[4]) };
+  if(path.endsWith('.webp'))return inspectWebp(bytes);
+  if(path.endsWith('.svg'))return inspectSvg(bytes);
+  throw new Error('Use reviewed PNG, WebP or safe SVG assets');
 }
 export async function validateBrands(raw: unknown[], providers: {identity:{slug:string;brand_id?:string}}[], read = (path:string) => readFile(`public${path}`)) {
   const brands = raw.map(record => brandSchema.parse(record));
@@ -30,6 +28,7 @@ export async function validateBrands(raw: unknown[], providers: {identity:{slug:
     if (dimensions.width !== asset.width || dimensions.height !== asset.height) throw new Error(`Logo dimensions differ: ${asset.path}`);
     const hash = createHash('sha256').update(bytes).digest('hex');
     if (hash !== asset.sha256) throw new Error(`Logo checksum differs: ${asset.path}`);
+    await validateImageIntegrity(bytes);
     if (hashes.has(hash) && hashes.get(hash) !== asset.path) throw new Error('Duplicate logo bytes; reuse a variant path');
     files.set(asset.path, brand.id); hashes.set(hash, asset.path);
   }

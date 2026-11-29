@@ -3,9 +3,12 @@ import { localDateSchema } from './localMetadata.ts';
 const provenance = z.object({ url: z.string().url(), checked_at: localDateSchema, notes: z.string().min(1) });
 export const brandAssetSchema = z.object({
   path: z.string().regex(/^\/brands\/brand-[a-z0-9-]+\/[a-z0-9-]+\.(svg|png|webp)$/),
-  width: z.number().int().positive(), height: z.number().int().positive(),
+  width: z.number().finite().positive(), height: z.number().finite().positive(),
   sha256: z.string().regex(/^[a-f0-9]{64}$/), source: provenance,
   surface: z.enum(['light', 'dark']),
+  acquired_at: localDateSchema.optional(),
+  original_sha256: z.string().regex(/^[a-f0-9]{64}$/).optional(),
+  optimization: z.object({method:z.string().min(1),original_bytes:z.number().int().positive(),output_bytes:z.number().int().positive()}).optional(),
 });
 export const brandSchema = z.object({
   id: z.string().regex(/^brand-[a-z0-9-]+$/), name: z.string().min(1),

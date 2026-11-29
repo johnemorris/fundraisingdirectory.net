@@ -43,6 +43,6 @@ test('compact participation labels distinguish request-directory, redemption, un
 });
 test('editorial identification is a distinct reviewed basis and explicit restrictions still block assets',async()=>{
  const catalog=JSON.parse(await readFile('src/data/branding/catalog.json','utf8'));const branded=catalog.find(b=>b.id==='brand-goodberry-s-frozen-custard');
- assert.equal(branded.usage.status,'editorial-identification');assert.match(branded.usage.basis[0].notes,/not a claim of express permission/);
+ assert.equal(branded.usage.status,'editorial-identification');assert.match(branded.usage.basis[0].notes,/no express license asserted/i);
  assert.equal(brandSchema.safeParse(branded).success,true);const restricted=structuredClone(branded);restricted.usage.status='restricted';assert.equal(brandSchema.safeParse(restricted).success,false);
 });

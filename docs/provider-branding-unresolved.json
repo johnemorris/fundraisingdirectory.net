@@ -1,152 +1,32 @@
 {
-  "generated_at": "2026-11-29T03:06:53.657Z",
+  "generated_at": "2026-11-29T17:51:55.863Z",
   "note": "Unresolved assets are editorial tasks, not assertions that logo use is prohibited. Explicit restrictions remain separate from undelivered/unreviewed assets.",
   "unresolved": [
-    {
-      "brand_id": "brand-99pledges",
-      "name": "99Pledges",
-      "category": "fundraising",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
-    {
-      "brand_id": "brand-american-pride-xpress-carwash",
-      "name": "American Pride Xpress Carwash",
-      "category": "services",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
-    {
-      "brand_id": "brand-autobell-car-wash",
-      "name": "Autobell Car Wash",
-      "category": "services",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": [
-        {
-          "url": "https://www.autobell.com/",
-          "checked_at": "2026-11-28",
-          "notes": "Official page references CMS logo PNGs dated 2024/02 and 2024/05; both returned HTTP 410. Locate a current official file and review actual usage terms. No explicit prohibition inferred from this retrieval gap."
-        }
-      ]
-    },
-    {
-      "brand_id": "brand-barnes-and-noble",
-      "name": "Barnes & Noble",
-      "category": "retail",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
-    {
-      "brand_id": "brand-betterworld",
-      "name": "BetterWorld",
-      "category": "fundraising",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
-    {
-      "brand_id": "brand-biscuitville",
-      "name": "Biscuitville",
-      "category": "dining",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
-    {
-      "brand_id": "brand-blaze-pizza",
-      "name": "Blaze Pizza",
-      "category": "dining",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
     {
       "brand_id": "brand-bojangles",
       "name": "Bojangles",
       "category": "dining",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
-    {
-      "brand_id": "brand-bonfire",
-      "name": "Bonfire",
-      "category": "fundraising",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
-    {
-      "brand_id": "brand-booster",
-      "name": "Booster",
-      "category": "fundraising",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
-    {
-      "brand_id": "brand-box-tops-for-education",
-      "name": "Box Tops for Education",
-      "category": "fundraising",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
-    {
-      "brand_id": "brand-buffalo-wild-wings",
-      "name": "Buffalo Wild Wings",
-      "category": "dining",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
-    {
-      "brand_id": "brand-california-pizza-kitchen",
-      "name": "California Pizza Kitchen",
-      "category": "dining",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
-    {
-      "brand_id": "brand-cars-vehicle-donation",
-      "name": "CARS",
-      "category": "fundraising",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
+      "status": "restricted",
+      "next_action": "Obtain the required authorization or retain the category icon.",
+      "existing_review": [
+        {
+          "url": "https://bojangles.com/terms-of-use/",
+          "checked_at": "2026-11-28",
+          "notes": "Terms state Bojangles marks may not be used without prior written permission. Logo acquired from official franchise website; flag for owner review before publication."
+        }
+      ]
     },
     {
       "brand_id": "brand-charleston-wrap",
       "name": "Charleston Wrap",
       "category": "fundraising",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
-    {
-      "brand_id": "brand-chick-fil-a",
-      "name": "Chick-fil-A",
-      "category": "dining",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
-    {
-      "brand_id": "brand-chipotle-community-fundraising",
-      "name": "Chipotle Community Fundraising",
-      "category": "dining",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
+      "status": "restricted",
+      "next_action": "Obtain the required authorization or retain the category icon.",
       "existing_review": [
         {
-          "url": "https://newsroom.chipotle.com/media-kits",
+          "url": "https://charlestonwrap.com/terms-conditions/",
           "checked_at": "2026-11-28",
-          "notes": "Official media kit requires registration. No account created, no asset copied."
+          "notes": "Terms restrict reproduction/display beyond permitted non-commercial/purchasing uses without authorization. Logo acquired from the official participant-registration portal; flag owner review."
         }
       ]
     },
@@ -160,199 +40,37 @@
         {
           "url": "https://www.chuckecheese.com/copyright-and-trademarks/",
           "checked_at": "2026-11-28",
-          "notes": "Website permits personal noncommercial use; other reproduction requires written authorization."
+          "notes": "Previously verified explicit policy restricts reproduction/display without written authorization. Acquired privately; requires owner review before publication."
         }
       ]
-    },
-    {
-      "brand_id": "brand-custom-ink-fundraising",
-      "name": "Custom Ink Fundraising",
-      "category": "fundraising",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
-    {
-      "brand_id": "brand-dave-and-buster-s",
-      "name": "Dave & Buster's",
-      "category": "recreation",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
-    {
-      "brand_id": "brand-dick-s-sporting-goods",
-      "name": "Dick's Sporting Goods",
-      "category": "retail",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
-    {
-      "brand_id": "brand-donorbox",
-      "name": "Donorbox",
-      "category": "fundraising",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
-    {
-      "brand_id": "brand-donorschoose",
-      "name": "DonorsChoose",
-      "category": "fundraising",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
-    {
-      "brand_id": "brand-double-good",
-      "name": "Double Good",
-      "category": "fundraising",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
-    {
-      "brand_id": "brand-double-the-donation",
-      "name": "Double the Donation",
-      "category": "fundraising",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
-    {
-      "brand_id": "brand-dutch-mill-bulbs",
-      "name": "Dutch Mill Bulbs",
-      "category": "fundraising",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
-    {
-      "brand_id": "brand-eteamsponsor",
-      "name": "eTeamSponsor",
-      "category": "fundraising",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
     },
     {
       "brand_id": "brand-every-org",
       "name": "Every.org",
       "category": "fundraising",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
-    {
-      "brand_id": "brand-freddy-s-frozen-custard-and-steakburgers",
-      "name": "Freddy's Frozen Custard & Steakburgers",
-      "category": "dining",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
-    {
-      "brand_id": "brand-fundingfactory",
-      "name": "FundingFactory",
-      "category": "fundraising",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
-    {
-      "brand_id": "brand-fundraise-up",
-      "name": "Fundraise Up",
-      "category": "fundraising",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
-    {
-      "brand_id": "brand-fundraising-com",
-      "name": "Fundraising.com",
-      "category": "fundraising",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
-    {
-      "brand_id": "brand-funds2orgs",
-      "name": "Funds2Orgs",
-      "category": "fundraising",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
+      "status": "restricted",
+      "next_action": "Obtain the required authorization or retain the category icon.",
+      "existing_review": [
+        {
+          "url": "https://www.every.org/terms",
+          "checked_at": "2026-11-29",
+          "notes": "You may not copy, download, use, redesign, reconfigure, or retransmit anything from the Site without Every.org’s express prior written consent."
+        }
+      ]
     },
     {
       "brand_id": "brand-give-inkind",
       "name": "Give InKind",
       "category": "fundraising",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
-    {
-      "brand_id": "brand-givebutter",
-      "name": "Givebutter",
-      "category": "fundraising",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
+      "status": "restricted",
+      "next_action": "Obtain the required authorization or retain the category icon.",
       "existing_review": [
         {
-          "url": "https://givebutter.com/press",
-          "checked_at": "2026-11-28",
-          "notes": "Official press kit links to a Google document requiring sign-in in this environment. Usage and asset delivery remain unverified; no account access attempted."
+          "url": "https://www.giveinkind.com/terms-service",
+          "checked_at": "2026-11-29",
+          "notes": "Sections 6.1 and 6.3 explicitly state accessing the site does not authorize logo use and restrict content copying/display without prior written permission."
         }
       ]
-    },
-    {
-      "brand_id": "brand-giving-bean",
-      "name": "Giving Bean",
-      "category": "fundraising",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
-    {
-      "brand_id": "brand-globalgiving",
-      "name": "GlobalGiving",
-      "category": "fundraising",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
-    {
-      "brand_id": "brand-gofundme",
-      "name": "GoFundMe",
-      "category": "fundraising",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
-    {
-      "brand_id": "brand-graham-pelton",
-      "name": "Graham-Pelton",
-      "category": "fundraising",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
-    {
-      "brand_id": "brand-grantstation",
-      "name": "GrantStation",
-      "category": "fundraising",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
-    {
-      "brand_id": "brand-groupraise",
-      "name": "GroupRaise",
-      "category": "fundraising",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
     },
     {
       "brand_id": "brand-harris-teeter",
@@ -360,317 +78,27 @@
       "category": "retail",
       "status": "pending",
       "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
-    {
-      "brand_id": "brand-help-hope-live",
-      "name": "Help Hope Live",
-      "category": "fundraising",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
-    {
-      "brand_id": "brand-instrumentl",
-      "name": "Instrumentl",
-      "category": "fundraising",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
+      "existing_review": [
+        {
+          "url": "https://www.harristeeter.com/i/press-release-harris-teeter-makes-good-on-new-marketing-campaign-slogan-in-food-with-love",
+          "checked_at": "2026-11-29",
+          "notes": "Identity currency review: official contact portal supplies legacy artwork; official retailer release describes a 2023 refreshed mark. Public press download redirects to login. Not a claimed licensing prohibition."
+        }
+      ]
     },
     {
       "brand_id": "brand-jason-s-deli",
       "name": "Jason's Deli",
       "category": "dining",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
-    {
-      "brand_id": "brand-jeremiah-s-italian-ice",
-      "name": "Jeremiah's Italian Ice",
-      "category": "dining",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
-    {
-      "brand_id": "brand-kendra-scott",
-      "name": "Kendra Scott",
-      "category": "retail",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
-    {
-      "brand_id": "brand-kona-ice",
-      "name": "Kona Ice",
-      "category": "dining",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
-    {
-      "brand_id": "brand-krispy-kreme-fundraising",
-      "name": "Krispy Kreme Fundraising",
-      "category": "fundraising",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
-    {
-      "brand_id": "brand-little-caesars-fundraising",
-      "name": "Little Caesars Fundraising",
-      "category": "fundraising",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
-    {
-      "brand_id": "brand-lowes-foods",
-      "name": "Lowes Foods",
-      "category": "retail",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
-    {
-      "brand_id": "brand-mod-pizza",
-      "name": "MOD Pizza",
-      "category": "dining",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
-    {
-      "brand_id": "brand-noodles-and-company",
-      "name": "Noodles & Company",
-      "category": "dining",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
-    {
-      "brand_id": "brand-nothing-bundt-cakes",
-      "name": "Nothing Bundt Cakes",
-      "category": "dining",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
-    {
-      "brand_id": "brand-onecause",
-      "name": "OneCause",
-      "category": "fundraising",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
-    {
-      "brand_id": "brand-panda-express",
-      "name": "Panda Express",
-      "category": "dining",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
-    {
-      "brand_id": "brand-panera-bread-fundraising",
-      "name": "Panera Bread Fundraising",
-      "category": "dining",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
+      "status": "restricted",
+      "next_action": "Obtain the required authorization or retain the category icon.",
       "existing_review": [
         {
-          "url": "https://www.panerabread.com/en-us/press/press-room.html",
-          "checked_at": "2026-11-28",
-          "notes": "Press room links to a public PR bank; business logo files were not obtainable in this review. Brand Portal redirects to a private agency/vendor collection. Fundraising header art includes program wording and was not adopted as canonical business art."
+          "url": "https://www.jasonsdeli.com/terms-and-conditions/",
+          "checked_at": "2026-11-29",
+          "notes": "We do not permit third parties to use Jason’s Deli Intellectual Property in any manner ... for any other purpose, commercial or otherwise, without our prior express written permission."
         }
       ]
-    },
-    {
-      "brand_id": "brand-patronicity",
-      "name": "Patronicity",
-      "category": "fundraising",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
-    {
-      "brand_id": "brand-pledge-it",
-      "name": "Pledge It",
-      "category": "fundraising",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
-    {
-      "brand_id": "brand-publix",
-      "name": "Publix",
-      "category": "retail",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
-    {
-      "brand_id": "brand-raiseright",
-      "name": "RaiseRight",
-      "category": "fundraising",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
-    {
-      "brand_id": "brand-raising-cane-s",
-      "name": "Raising Cane's",
-      "category": "dining",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
-    {
-      "brand_id": "brand-read-a-thon",
-      "name": "Read-A-Thon",
-      "category": "fundraising",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
-    {
-      "brand_id": "brand-red-robin",
-      "name": "Red Robin",
-      "category": "dining",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
-    {
-      "brand_id": "brand-savearound",
-      "name": "SaveAround",
-      "category": "fundraising",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
-    {
-      "brand_id": "brand-savers-fundrive",
-      "name": "Savers FUNDrive",
-      "category": "fundraising",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
-    {
-      "brand_id": "brand-shopraise",
-      "name": "ShopRaise",
-      "category": "fundraising",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
-    {
-      "brand_id": "brand-sky-zone",
-      "name": "Sky Zone",
-      "category": "recreation",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
-    {
-      "brand_id": "brand-snap-raise",
-      "name": "Snap! Raise",
-      "category": "fundraising",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
-    {
-      "brand_id": "brand-stars-and-strikes",
-      "name": "Stars and Strikes",
-      "category": "recreation",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
-    {
-      "brand_id": "brand-streamlabs-charity",
-      "name": "Streamlabs Charity",
-      "category": "fundraising",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
-    {
-      "brand_id": "brand-supportnow",
-      "name": "SupportNow",
-      "category": "fundraising",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
-    {
-      "brand_id": "brand-texas-roadhouse",
-      "name": "Texas Roadhouse",
-      "category": "dining",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
-    {
-      "brand_id": "brand-tiltify",
-      "name": "Tiltify",
-      "category": "fundraising",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
-    {
-      "brand_id": "brand-urban-air-adventure-park",
-      "name": "Urban Air Adventure Park",
-      "category": "recreation",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
-    {
-      "brand_id": "brand-waggle",
-      "name": "Waggle",
-      "category": "fundraising",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
-    {
-      "brand_id": "brand-worlds-finest-chocolate",
-      "name": "World's Finest Chocolate",
-      "category": "fundraising",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
-    {
-      "brand_id": "brand-yougivegoods",
-      "name": "YouGiveGoods",
-      "category": "fundraising",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
-    {
-      "brand_id": "brand-zaxby-s",
-      "name": "Zaxby's",
-      "category": "dining",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
-    {
-      "brand_id": "brand-zeffy",
-      "name": "Zeffy",
-      "category": "fundraising",
-      "status": "pending",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
     }
   ]
 }

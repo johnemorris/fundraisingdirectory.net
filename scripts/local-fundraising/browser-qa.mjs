@@ -24,11 +24,12 @@ try{
  await page.waitForFunction(()=>document.querySelector('[data-local-brand="culver-s"] img')?.naturalWidth>0);
  assert.equal(await culver.locator('[data-brand-logo]').getAttribute('data-logo-state'),'ready');
  assert.equal(await culver.locator('img').getAttribute('alt'),'');
- assert.ok(await page.locator('[data-local-brand="panera-bread-fundraising"] [data-logo-state="missing"]').count());
- await page.route('**/brands/brand-culver-s/primary.png',route=>route.fulfill({status:404,body:'Missing'}));
+ assert.ok(await page.locator('[data-local-brand="chuck-e-cheese"] [data-logo-state="missing"]').count());
+ const culverAssetUrl=new URL(await culver.locator('img').getAttribute('src'),base).href;
+ await page.route(culverAssetUrl,route=>route.fulfill({status:404,body:'Missing'}));
  await visit('/providers/local/?zip=27587&radius=50');await page.locator('[data-local-brand="culver-s"]').scrollIntoViewIfNeeded();await page.waitForFunction(()=>document.querySelector('[data-local-brand="culver-s"] [data-logo-state="missing"]'));
  assert.ok(await page.locator('[data-local-brand="culver-s"] .brand-logo-fallback').isVisible());
- await page.unroute('**/brands/brand-culver-s/primary.png');
+ await page.unroute(culverAssetUrl);
  await visit('/providers/local/?zip=27604&radius=10');
  await page.waitForFunction(()=>!document.querySelector('[data-local-status]').textContent.includes('Looking up'));
  assert.match(await page.locator('[data-local-status]').innerText(),/intersects Wake County/);

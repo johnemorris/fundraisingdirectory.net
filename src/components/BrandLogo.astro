@@ -8,7 +8,7 @@ const asset = brandAsset(brandId, variant);
 const category=brandsById.get(brandId??'')?.category??'fundraising';
 ---
 <span class="brand-logo" data-brand-logo={brandId} data-surface={asset?.surface ?? 'light'} data-logo-shape={asset&&asset.width/asset.height>=3?'wide':'standard'} data-logo-state={asset ? 'ready' : 'missing'}>
-  {asset && <img data-brand-image src={asset.path} width={asset.width} height={asset.height} alt={decorative ? '' : `${name} logo`} loading="lazy" decoding="async" />}
+  {asset && <img data-brand-image src={asset.path} width={Math.ceil(asset.width)} height={Math.ceil(asset.height)} alt={decorative ? '' : `${name} logo`} loading="lazy" decoding="async" />}
   <span class="brand-logo-fallback" role={decorative?undefined:'img'} aria-label={decorative?undefined:`${name} — ${BUSINESS_CATEGORIES[category].label}`} aria-hidden={decorative ? 'true' : undefined}><BusinessCategoryIcon category={category}/></span>
 </span>
 <style lang="scss">

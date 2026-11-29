@@ -1,0 +1,50 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+import BrandLogo from '../components/BrandLogo.astro';
+import {brands} from '../data/branding';
+import acquisition from '../../docs/provider-logo-acquisition.json';
+const records=new Map(acquisition.brands.map(record=>[record.brand_id,record]));
+const integrated=acquisition.brands.filter(record=>record.status==='integrated').length;
+---
+<SiteLayout title="Provider Logo Review | FundraisingDirectory.net" description="Owner review of official provider logos, acquisition sources and individual exceptions." noindex>
+  <main class="branding-review interior-shell">
+    <p class="eyebrow">Owner review · {acquisition.completed_at}</p>
+    <h1>Provider logo acquisition gallery</h1>
+    <p>{brands.length} businesses processed · {integrated} logos integrated · {brands.length-integrated} acquired assets held for owner review.</p>
+    <p>Marks identify independent businesses; they do not imply affiliation or endorsement. Review-only originals are kept outside public assets. The complete local gallery in the repository includes those marks for owner inspection.</p>
+    <form role="search" data-gallery-filter><label for="brand-gallery-query">Find a business<input id="brand-gallery-query" type="search" autocomplete="off" /></label><label for="brand-gallery-status">Acquisition status<select id="brand-gallery-status"><option value="all">All businesses</option><option value="integrated">Integrated logos</option><option value="review-needed">Owner review required</option></select></label></form>
+    <p role="status" data-gallery-count>{brands.length} businesses shown</p>
+    <div class="brand-gallery-grid">
+      {brands.map(brand=>{
+        const record=records.get(brand.id)!;
+        return <article data-gallery-brand={brand.id} data-gallery-name={brand.name.toLowerCase()} data-gallery-status={record.status}>
+          <div class="gallery-mark"><BrandLogo brandId={brand.id} name={brand.name} decorative={false}/></div>
+          <h2>{brand.name}</h2>
+          <p class:list={['acquisition-status',{'review-needed':record.status==='review-needed'}]}>{record.status==='integrated'?'Official logo integrated':'Acquired · owner review required'}</p>
+          <p>Acquired {record.acquired_at} · {record.asset?.path.split('.').at(-1)?.toUpperCase()} · {record.asset?`${(record.asset.optimization.output_bytes/1024).toFixed(1)} KB`:''}</p>
+          <details><summary>Source and review notes</summary><p>{record.notes}</p><p><a href={record.official_page}>Official website visited</a> · {record.source_url&&<a href={record.source_url}>Original asset source</a>}</p>{record.restrictions.map(restriction=><p><a href={restriction.url}>{restriction.notes??restriction.text??'Source restriction recorded for owner review.'}</a></p>)}<p>{record.asset?.optimization.method}</p></details>
+        </article>;
+      })}
+    </div>
+  </main>
+</SiteLayout>
+<script>
+  const form=document.querySelector<HTMLFormElement>('[data-gallery-filter]')!;
+  const input=form.querySelector<HTMLInputElement>('input')!,status=form.querySelector<HTMLSelectElement>('select')!;
+  const render=()=>{let count=0;document.querySelectorAll<HTMLElement>('[data-gallery-brand]').forEach(card=>{card.hidden=!card.dataset.galleryName!.includes(input.value.trim().toLowerCase())||(status.value!=='all'&&card.dataset.galleryStatus!==status.value);if(!card.hidden)count++;});document.querySelector('[data-gallery-count]')!.textContent=`${count} businesses shown`;};
+  form.addEventListener('submit',event=>{event.preventDefault();render();});input.addEventListener('input',render);status.addEventListener('change',render);
+</script>
+<style lang="scss">
+  .branding-review { padding-block:2rem 4rem; }
+  h1,h2 { color:var(--ink); } h1 { font-size:clamp(2rem,4vw,3rem); } h2 { font-size:1.125rem; margin-block:1rem .5rem; }
+  p { line-height:1.65; } form { display:flex; flex-wrap:wrap; gap:1rem; margin-block:1.5rem; }
+  label { display:grid; gap:.5rem; min-width:12rem; flex:1; }
+  input,select { font:inherit; padding:.75rem; border:.0625rem solid var(--border); border-radius:.5rem; min-height:2.75rem; }
+  .brand-gallery-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr)); gap:1rem; }
+  article { padding:1rem; background:white; border:.0625rem solid var(--border); border-radius:.75rem; min-width:0; overflow-wrap:anywhere; }
+  article[hidden] { display:none; } .gallery-mark { min-height:8rem; display:grid; place-items:center; }
+  .gallery-mark :global(.brand-logo[data-logo-state='ready']) { width:14rem; height:8rem; padding:1rem; }
+  .acquisition-status { font-weight:700; color:var(--ink); } .review-needed { border-left:.1875rem solid var(--teal); padding-left:.625rem; }
+  details p { font-size:.875rem; } summary { cursor:pointer; font-weight:650; padding-block:.75rem; min-height:2.75rem; }
+  a { text-underline-offset:.2rem; }
+</style>

@@ -21,7 +21,11 @@
     "local:check-sources": "node scripts/local-fundraising/check-sources.ts",
     "branding:validate": "node scripts/branding/validate.ts",
     "branding:ingest": "node scripts/branding/ingest.ts",
-    "branding:backlog": "node scripts/branding/backlog.ts"
+    "branding:backlog": "node scripts/branding/backlog.ts",
+    "branding:discover": "node scripts/branding/discover.mjs",
+    "branding:acquire": "node scripts/branding/acquire.ts",
+    "branding:gallery": "node scripts/branding/gallery.ts",
+    "branding:browser-qa": "node scripts/branding/browser-qa.mjs"
   },
   "dependencies": {
     "astro": "^7.2.4",

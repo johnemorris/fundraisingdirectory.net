@@ -17,7 +17,7 @@ test('one canonical business branding record per provider, with validated local 
 test('brand variants reuse the canonical asset and missing/restricted brands stay neutral',()=>{
  assert.ok(brandAsset('brand-culver-s','compact'));assert.match(brandAsset('brand-culver-s','dark').path,/dark.png$/);
  assert.equal(brandAsset('brand-chuck-e-cheese'),undefined);assert.equal(brandAsset('unknown'),undefined);
- assert.equal(brandAsset('brand-panera-bread-fundraising'),undefined);
+ assert.match(brandAsset('brand-panera-bread-fundraising').path,/primary\.svg$/);
 });
 test('asset provenance, reviewed usage and valid dates are mandatory',()=>{
  const b=structuredClone(catalog.find(b=>b.id==='brand-culver-s'));b.usage.basis=[];assert.equal(brandSchema.safeParse(b).success,false);
