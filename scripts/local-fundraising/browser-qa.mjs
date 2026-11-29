@@ -24,7 +24,7 @@ try{
  await page.waitForFunction(()=>document.querySelector('[data-local-brand="culver-s"] img')?.naturalWidth>0);
  assert.equal(await culver.locator('[data-brand-logo]').getAttribute('data-logo-state'),'ready');
  assert.equal(await culver.locator('img').getAttribute('alt'),'');
- assert.ok(await page.locator('[data-local-brand="chuck-e-cheese"] [data-logo-state="missing"]').count());
+ assert.ok(await page.locator('[data-local-brand="chuck-e-cheese"] [data-logo-state="ready"]').count());
  const culverAssetUrl=new URL(await culver.locator('img').getAttribute('src'),base).href;
  await page.route(culverAssetUrl,route=>route.fulfill({status:404,body:'Missing'}));
  await visit('/providers/local/?zip=27587&radius=50');await page.locator('[data-local-brand="culver-s"]').scrollIntoViewIfNeeded();await page.waitForFunction(()=>document.querySelector('[data-local-brand="culver-s"] [data-logo-state="missing"]'));

@@ -5,6 +5,7 @@ let acquisitions:any[]=[];try{acquisitions=JSON.parse(await readFile('docs/provi
 const report={
   generated_at:new Date().toISOString(),
   note:'Unresolved assets are editorial tasks, not assertions that logo use is prohibited. Explicit restrictions remain separate from undelivered/unreviewed assets.',
+  usage_reviews:acquisitions.filter((record:any)=>record.restrictions?.some((restriction:any)=>restriction.kind!=='identity-currency')).map((record:any)=>({brand_id:record.brand_id,name:record.name,acquisition_status:record.status,publication_decision:record.publication_decision,restrictions:record.restrictions})),
   unresolved:catalog.filter((brand:any)=>!Object.keys(brand.variants).length).map((brand:any)=>{
     const acquisition=acquisitions.find(record=>record.brand_id===brand.id);
     return {

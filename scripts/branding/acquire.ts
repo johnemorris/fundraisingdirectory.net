@@ -27,12 +27,14 @@ for(const row of manifest){
     if(row.original_path){
       if(row.reviewed!==true)throw new Error('Candidate must be explicitly reviewed before ingestion');
       if(!/^https?:\/\//.test(row.source_url??''))throw new Error('Original official asset source URL required');
-      const original=await readFile(row.original_path),asset=await optimizeOfficialAsset(original),review=row.status==='review-needed'||restrictions.length>0;
+      const ownerDirected=row.publication_decision?.basis==='owner-directed-editorial-identification'&&row.publication_decision?.notes;
+      const original=await readFile(row.original_path),asset=await optimizeOfficialAsset(original),review=row.status==='review-needed'||(restrictions.length>0&&!ownerDirected);
       const path=review?`brand-review-assets/${brand.id}/primary.${asset.extension}`:`public/brands/${brand.id}/primary.${asset.extension}`;
       files.set(path,asset.bytes);
       const source={url:row.source_url,checked_at:runDate,notes:row.notes||'Authentic logo acquired from the official business website; source artwork retained without redrawing.'};
       const metadata={path:path.replace(/^public/,''),width:asset.width,height:asset.height,sha256:createHash('sha256').update(asset.bytes).digest('hex'),surface:row.suggested_surface??'light',source,acquired_at:date,original_sha256:createHash('sha256').update(original).digest('hex'),optimization:{method:asset.method,original_bytes:original.length,output_bytes:asset.bytes.length}};
       Object.assign(record,{status:review?'review-needed':'integrated',asset:metadata});
+      if(ownerDirected)record.publication_decision=row.publication_decision;
       if(row.source_selector)record.source_selector=row.source_selector;
       if(row.raw_original_path){const raw=await readFile(row.raw_original_path);record.extraction={raw_sha256:createHash('sha256').update(raw).digest('hex'),raw_bytes:raw.length,crop:row.crop??null,presentation_styles_materialized:row.presentation_styles_materialized??false};}
       if(row.usage_notes_url)record.usage_notes_url=row.usage_notes_url;
@@ -40,7 +42,8 @@ for(const row of manifest){
         brand.variants.primary=metadata;
         const media=brand.usage.status==='editorial-media';
         const basis=[...(media?brand.usage.basis:[]),{url:row.official_page,checked_at:runDate,notes:'Public official business logo acquired for independent editorial identification. No media kit or affirmative permission required; no express license asserted beyond documented source guidance.'}];
-        brand.usage={status:media?'editorial-media':'editorial-identification',basis:[...new Map(basis.map(item=>[JSON.stringify(item),item])).values()],restrictions:media?brand.usage.restrictions:'Preserve the official proportions, colors and identity. Independent business identification only; no affiliation or endorsement implied. Any identified source-specific restriction is recorded in the acquisition ledger.'};
+        if(ownerDirected)basis.push({url:row.official_page,checked_at:runDate,notes:row.publication_decision.notes});
+        brand.usage={status:media?'editorial-media':'editorial-identification',basis:[...new Map(basis.map(item=>[JSON.stringify(item),item])).values()],restrictions:restrictions.length?restrictions.map((item:any)=>`${item.url}: ${item.notes??item.text}`).join('\n'):media?brand.usage.restrictions:'Preserve the official proportions, colors and identity. Independent business identification only; no affiliation or endorsement implied. Any identified source-specific restriction is recorded in the acquisition ledger.'};
       }else{
         brand.variants={};brand.usage={status:restricted?'restricted':'pending',basis:restrictions.filter((r:any)=>r.url).map((r:any)=>({url:r.url,checked_at:date,notes:r.notes??r.text??'Explicit source restriction requires owner review.'})),restrictions:row.notes||'Asset acquired privately; owner review required before visitor-page use.'};
       }

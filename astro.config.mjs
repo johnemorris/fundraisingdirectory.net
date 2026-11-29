@@ -15,6 +15,16 @@ const analyticsConfig = createAnalyticsBuildConfig({ env, location: buildMetadat
 
 // https://astro.build/config
 export default defineConfig({
+  integrations: buildMetadata.location === 'production' ? [] : [{
+    name: 'staging-branding-review',
+    hooks: {
+      'astro:config:setup': ({ injectRoute }) => injectRoute({
+        pattern: '/branding-review/',
+        entrypoint: './src/review/BrandingReview.astro',
+        prerender: true,
+      }),
+    },
+  }],
   vite: {
     define: {
       __ANALYTICS_CONFIG__: JSON.stringify(analyticsConfig),

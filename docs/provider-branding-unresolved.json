@@ -1,18 +1,19 @@
 {
-  "generated_at": "2026-11-29T17:54:59.795Z",
+  "generated_at": "2026-11-29T20:18:06.070Z",
   "note": "Unresolved assets are editorial tasks, not assertions that logo use is prohibited. Explicit restrictions remain separate from undelivered/unreviewed assets.",
-  "unresolved": [
+  "usage_reviews": [
     {
       "brand_id": "brand-bojangles",
       "name": "Bojangles",
-      "category": "dining",
-      "status": "restricted",
-      "acquisition_status": "review-needed",
-      "next_action": "Review the recorded explicit restriction with the owner; retain the acquired review asset and category icon until resolved.",
-      "existing_review": [
+      "acquisition_status": "integrated",
+      "publication_decision": {
+        "basis": "owner-directed-editorial-identification",
+        "decided_at": "2026-11-29",
+        "notes": "Owner explicitly directed integration of the seven authentic official logos, with actual usage restrictions documented separately for owner review. Editorial business identification only; no permission, affiliation or endorsement claimed."
+      },
+      "restrictions": [
         {
           "url": "https://bojangles.com/terms-of-use/",
-          "checked_at": "2026-11-28",
           "notes": "Terms state Bojangles marks may not be used without prior written permission. Logo acquired from official franchise website; flag for owner review before publication."
         }
       ]
@@ -20,14 +21,15 @@
     {
       "brand_id": "brand-charleston-wrap",
       "name": "Charleston Wrap",
-      "category": "fundraising",
-      "status": "restricted",
-      "acquisition_status": "review-needed",
-      "next_action": "Review the recorded explicit restriction with the owner; retain the acquired review asset and category icon until resolved.",
-      "existing_review": [
+      "acquisition_status": "integrated",
+      "publication_decision": {
+        "basis": "owner-directed-editorial-identification",
+        "decided_at": "2026-11-29",
+        "notes": "Owner explicitly directed integration of the seven authentic official logos, with actual usage restrictions documented separately for owner review. Editorial business identification only; no permission, affiliation or endorsement claimed."
+      },
+      "restrictions": [
         {
           "url": "https://charlestonwrap.com/terms-conditions/",
-          "checked_at": "2026-11-28",
           "notes": "Terms restrict reproduction/display beyond permitted non-commercial/purchasing uses without authorization. Logo acquired from the official participant-registration portal; flag owner review."
         }
       ]
@@ -35,14 +37,15 @@
     {
       "brand_id": "brand-chuck-e-cheese",
       "name": "Chuck E. Cheese",
-      "category": "recreation",
-      "status": "restricted",
-      "acquisition_status": "review-needed",
-      "next_action": "Review the recorded explicit restriction with the owner; retain the acquired review asset and category icon until resolved.",
-      "existing_review": [
+      "acquisition_status": "integrated",
+      "publication_decision": {
+        "basis": "owner-directed-editorial-identification",
+        "decided_at": "2026-11-29",
+        "notes": "Owner explicitly directed integration of the seven authentic official logos, with actual usage restrictions documented separately for owner review. Editorial business identification only; no permission, affiliation or endorsement claimed."
+      },
+      "restrictions": [
         {
           "url": "https://www.chuckecheese.com/copyright-and-trademarks/",
-          "checked_at": "2026-11-28",
           "notes": "Previously verified explicit policy restricts reproduction/display without written authorization. Acquired privately; requires owner review before publication."
         }
       ]
@@ -50,62 +53,51 @@
     {
       "brand_id": "brand-every-org",
       "name": "Every.org",
-      "category": "fundraising",
-      "status": "restricted",
-      "acquisition_status": "review-needed",
-      "next_action": "Review the recorded explicit restriction with the owner; retain the acquired review asset and category icon until resolved.",
-      "existing_review": [
+      "acquisition_status": "integrated",
+      "publication_decision": {
+        "basis": "owner-directed-editorial-identification",
+        "decided_at": "2026-11-29",
+        "notes": "Owner explicitly directed integration of the seven authentic official logos, with actual usage restrictions documented separately for owner review. Editorial business identification only; no permission, affiliation or endorsement claimed."
+      },
+      "restrictions": [
         {
           "url": "https://www.every.org/terms",
-          "checked_at": "2026-11-29",
-          "notes": "You may not copy, download, use, redesign, reconfigure, or retransmit anything from the Site without Every.org’s express prior written consent."
+          "text": "You may not copy, download, use, redesign, reconfigure, or retransmit anything from the Site without Every.org’s express prior written consent."
         }
       ]
     },
     {
       "brand_id": "brand-give-inkind",
       "name": "Give InKind",
-      "category": "fundraising",
-      "status": "restricted",
-      "acquisition_status": "review-needed",
-      "next_action": "Review the recorded explicit restriction with the owner; retain the acquired review asset and category icon until resolved.",
-      "existing_review": [
+      "acquisition_status": "integrated",
+      "publication_decision": {
+        "basis": "owner-directed-editorial-identification",
+        "decided_at": "2026-11-29",
+        "notes": "Owner explicitly directed integration of the seven authentic official logos, with actual usage restrictions documented separately for owner review. Editorial business identification only; no permission, affiliation or endorsement claimed."
+      },
+      "restrictions": [
         {
           "url": "https://www.giveinkind.com/terms-service",
-          "checked_at": "2026-11-29",
-          "notes": "Sections 6.1 and 6.3 explicitly state accessing the site does not authorize logo use and restrict content copying/display without prior written permission."
-        }
-      ]
-    },
-    {
-      "brand_id": "brand-harris-teeter",
-      "name": "Harris Teeter",
-      "category": "retail",
-      "status": "pending",
-      "acquisition_status": "review-needed",
-      "next_action": "Confirm the current official identity before promoting the acquired mark; this is not a licensing prohibition.",
-      "existing_review": [
-        {
-          "url": "https://www.harristeeter.com/i/press-release-harris-teeter-makes-good-on-new-marketing-campaign-slogan-in-food-with-love",
-          "checked_at": "2026-11-29",
-          "notes": "Identity currency review: official contact portal supplies legacy artwork; official retailer release describes a 2023 refreshed mark. Public press download redirects to login. Not a claimed licensing prohibition."
+          "text": "Sections 6.1 and 6.3 explicitly state accessing the site does not authorize logo use and restrict content copying/display without prior written permission."
         }
       ]
     },
     {
       "brand_id": "brand-jason-s-deli",
       "name": "Jason's Deli",
-      "category": "dining",
-      "status": "restricted",
-      "acquisition_status": "review-needed",
-      "next_action": "Review the recorded explicit restriction with the owner; retain the acquired review asset and category icon until resolved.",
-      "existing_review": [
+      "acquisition_status": "integrated",
+      "publication_decision": {
+        "basis": "owner-directed-editorial-identification",
+        "decided_at": "2026-11-29",
+        "notes": "Owner explicitly directed integration of the seven authentic official logos, with actual usage restrictions documented separately for owner review. Editorial business identification only; no permission, affiliation or endorsement claimed."
+      },
+      "restrictions": [
         {
           "url": "https://www.jasonsdeli.com/terms-and-conditions/",
-          "checked_at": "2026-11-29",
-          "notes": "We do not permit third parties to use Jason’s Deli Intellectual Property in any manner ... for any other purpose, commercial or otherwise, without our prior express written permission."
+          "text": "We do not permit third parties to use Jason’s Deli Intellectual Property in any manner ... for any other purpose, commercial or otherwise, without our prior express written permission."
         }
       ]
     }
-  ]
+  ],
+  "unresolved": []
 }

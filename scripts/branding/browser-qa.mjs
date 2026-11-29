@@ -20,16 +20,21 @@ try{
   assert.doesNotMatch(await page.locator('body').innerText(),/Logo unavailable/i);
  };
  await page.goto(origin+'/branding-review/');await rendered();
- assert.equal(await page.locator('[data-gallery-brand]').count(),84);assert.equal(await page.locator('img[data-brand-image]').count(),77);assert.equal(await page.locator('[data-logo-state=missing]').count(),7);
+ assert.equal(await page.locator('[data-gallery-brand]').count(),84);assert.equal(await page.locator('img[data-brand-image]').count(),84);assert.equal(await page.locator('[data-logo-state=missing]').count(),0);
  assert.match(await page.locator('meta[name=robots]').getAttribute('content'),/noindex/);
  assert.equal(await page.locator('img[data-brand-image]').evaluateAll(images=>images.every(image=>image.alt.endsWith(' logo'))),true);
  await page.screenshot({path:`${output}/desktop-gallery.png`});
+ const changed=ledger.brands.filter(record=>record.publication_decision?.basis==='owner-directed-editorial-identification');assert.equal(changed.length,7);
+ await page.locator('[data-gallery-brand]').evaluateAll((cards,ids)=>cards.forEach(card=>card.hidden=!ids.includes(card.dataset.galleryBrand)),changed.map(record=>record.brand_id));
+ await page.locator('.brand-gallery-grid').screenshot({path:`${output}/remaining-seven-logos.png`});
+ assert.equal(await page.locator('[data-gallery-brand=brand-harris-teeter] [data-brand-logo]').getAttribute('data-surface'),'dark');
+ assert.equal(await page.locator('[data-gallery-brand=brand-chuck-e-cheese] [data-brand-logo]').getAttribute('data-surface'),'dark');
  // Four compact contact sheets retain every rendered identity at a reviewable size.
  for(let start=0;start<84;start+=24){await page.locator('[data-gallery-brand]').evaluateAll((cards,start)=>cards.forEach((card,index)=>card.hidden=index<start||index>=start+24),start);await page.locator('.brand-gallery-grid').screenshot({path:`${output}/gallery-${start+1}-${Math.min(start+24,84)}.png`});}
- await page.locator('#brand-gallery-status').selectOption('review-needed');assert.equal(await page.locator('[data-gallery-brand]:visible').count(),7);
+ await page.locator('#brand-gallery-status').selectOption('usage-review');assert.equal(await page.locator('[data-gallery-brand]:visible').count(),6);
  await page.locator('#brand-gallery-status').focus();await page.keyboard.press('Tab');assert.ok(await page.locator(':focus').count());
  await page.locator('#brand-gallery-status').selectOption('all');await page.locator('#brand-gallery-query').fill('Panera');await page.locator('#brand-gallery-query').press('Enter');assert.equal(await page.locator('[data-gallery-brand]:visible').count(),1);
- await page.setViewportSize({width:390,height:844});await page.locator('#brand-gallery-query').fill('');assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));await page.screenshot({path:`${output}/mobile-gallery.png`});checks.push('84 gallery entries; 77 decoded local logos; seven review icons; accessible filters; desktop/mobile layout');
+ await page.setViewportSize({width:390,height:844});await page.locator('#brand-gallery-query').fill('');assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));await page.screenshot({path:`${output}/mobile-gallery.png`});checks.push('84 gallery entries and decoded local logos; six separate usage reviews; accessible filters; desktop/mobile layout');
  const paths=['/providers/local/?zip=27610&radius=50#local-results','/providers/','/providers/panda-express/','/finder/?group=schools&method=events-activities','/providers/?compare=panera-bread-fundraising&compare=culver-s','/search/?q=panera','/'];
  for(const width of [1440,390]){
   await page.setViewportSize({width,height:1000});
@@ -41,13 +46,15 @@ try{
   }
  }
  const map=await context.request.get(origin+'/sitemap.xml');assert.ok(!(await map.text()).includes('/branding-review/'));
- for(const record of ledger.brands.filter(row=>row.status==='review-needed'))assert.equal((await context.request.get(origin+'/'+record.asset.path)).status(),404,record.name);
- checks.push('Gallery excluded from sitemap; all seven private review assets return 404');
+ for(const record of changed){const extension=record.brand_id==='brand-chuck-e-cheese'?'svg':'webp';assert.equal((await context.request.get(`${origin}/brand-review-assets/${record.brand_id}/primary.${extension}`)).status(),404,record.name);}
+ checks.push('Gallery excluded from sitemap; no private review assets published');
+ for(const record of changed){await page.goto(origin+'/providers/'+record.brand_id.replace(/^brand-/,'')+'/');await rendered();assert.equal(await page.locator(`[data-brand-logo="${record.brand_id}"]`).getAttribute('data-logo-state'),'ready');}
+ checks.push('All seven completed brands render their authentic logos on existing provider profiles');
  // The owner artifact, unlike the staging route, includes all 84 acquired logos.
  await page.goto(pathToFileURL(resolve('reports/provider-brand-gallery-2026-11.html')).href);
  await page.waitForFunction(()=>[...document.images].every(image=>image.complete&&image.naturalWidth>0));assert.equal(await page.locator('img').count(),84);
  await page.setViewportSize({width:1440,height:1000});
  for(let start=0;start<84;start+=24){await page.locator('[data-review-brand]').evaluateAll((cards,start)=>cards.forEach((card,index)=>card.hidden=index<start||index>=start+24),start);await page.locator('main').screenshot({path:`${output}/owner-all-${start+1}-${Math.min(start+24,84)}.png`});}
- checks.push('Standalone owner artifact: all 84 acquired assets decode, including seven held for review');
- assert.deepEqual(errors,[]);await writeFile(`${output}/results.json`,JSON.stringify({result:'PASS',origin,checks,pageErrors:errors},null,2)+'\n');console.log(`Brand browser QA passed: ${checks.length} checks; all 84 owner assets and 77 visitor logos render.`);
+ checks.push('Standalone owner artifact: all 84 acquired assets decode');
+ assert.deepEqual(errors,[]);await writeFile(`${output}/results.json`,JSON.stringify({result:'PASS',origin,checks,pageErrors:errors},null,2)+'\n');console.log(`Brand browser QA passed: ${checks.length} checks; all 84 owner assets and 84 visitor logos render.`);
 }finally{await browser.close();}

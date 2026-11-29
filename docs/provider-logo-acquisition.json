@@ -270,8 +270,8 @@
       "official_page": "https://bojanglesfranchising.com/",
       "source_url": "https://bojanglesfranchising.com/wp-content/uploads/2023/03/Bojangles-red-1.png",
       "acquired_at": "2026-11-28",
-      "status": "review-needed",
-      "notes": "Authentic business logo selected from its official website header/footer. Original artwork retained; no redraw or recolor.",
+      "status": "integrated",
+      "notes": "Official business website and public official alternate revisited on 2026-11-29. The previously acquired logo is still displayed on the official franchise website. Original colors, proportions and identity retained. Main-site automated access remains challenged; no access-control bypass attempted.",
       "restrictions": [
         {
           "url": "https://bojangles.com/terms-of-use/",
@@ -288,10 +288,18 @@
           "url": "https://bojanglesfranchising.com/",
           "status": 200,
           "note": "Official alternate domain/page visited for canonical logo."
+        },
+        {
+          "url": "https://www.bojangles.com/",
+          "status": 403
+        },
+        {
+          "url": "https://bojanglesfranchising.com/",
+          "status": 200
         }
       ],
       "asset": {
-        "path": "brand-review-assets/brand-bojangles/primary.webp",
+        "path": "/brands/brand-bojangles/primary.webp",
         "width": 400,
         "height": 125,
         "sha256": "962ded907a6196164559e72819fab559ffb948e456823b047cd1fac481a7cb1e",
@@ -299,7 +307,7 @@
         "source": {
           "url": "https://bojanglesfranchising.com/wp-content/uploads/2023/03/Bojangles-red-1.png",
           "checked_at": "2026-11-29",
-          "notes": "Authentic business logo selected from its official website header/footer. Original artwork retained; no redraw or recolor."
+          "notes": "Official business website and public official alternate revisited on 2026-11-29. The previously acquired logo is still displayed on the official franchise website. Original colors, proportions and identity retained. Main-site automated access remains challenged; no access-control bypass attempted."
         },
         "acquired_at": "2026-11-28",
         "original_sha256": "727e51f7aa3a97d56b49cecebbdc8564f1ada107f39578b08d065e9c36bfd172",
@@ -308,6 +316,11 @@
           "original_bytes": 6785,
           "output_bytes": 5636
         }
+      },
+      "publication_decision": {
+        "basis": "owner-directed-editorial-identification",
+        "decided_at": "2026-11-29",
+        "notes": "Owner explicitly directed integration of the seven authentic official logos, with actual usage restrictions documented separately for owner review. Editorial business identification only; no permission, affiliation or endorsement claimed."
       }
     },
     {
@@ -544,8 +557,8 @@
       "official_page": "https://www.registercw.com/registrant/registration",
       "source_url": "https://www.registercw.com/_next/static/media/logo-black.156eb8c5.png",
       "acquired_at": "2026-11-28",
-      "status": "review-needed",
-      "notes": "Authentic business logo selected from its official website header/footer. Original artwork retained; no redraw or recolor.",
+      "status": "integrated",
+      "notes": "Official business website and public official alternate revisited on 2026-11-29. The previously acquired logo is still displayed on the official fundraiser registration header. Original colors, proportions and identity retained. Main-site automated access remains challenged; no access-control bypass attempted.",
       "restrictions": [
         {
           "url": "https://charlestonwrap.com/terms-conditions/",
@@ -562,10 +575,18 @@
           "url": "https://www.registercw.com/registrant/registration",
           "status": 200,
           "note": "Official alternate domain/page visited for canonical logo."
+        },
+        {
+          "url": "https://charlestonwrap.com/",
+          "status": 403
+        },
+        {
+          "url": "https://www.registercw.com/registrant/registration",
+          "status": 200
         }
       ],
       "asset": {
-        "path": "brand-review-assets/brand-charleston-wrap/primary.webp",
+        "path": "/brands/brand-charleston-wrap/primary.webp",
         "width": 518,
         "height": 112,
         "sha256": "e42b230bfb2f59eeb8c4793532c1eddd2e571cba9d003106c6b4f3c500ada626",
@@ -573,7 +594,7 @@
         "source": {
           "url": "https://www.registercw.com/_next/static/media/logo-black.156eb8c5.png",
           "checked_at": "2026-11-29",
-          "notes": "Authentic business logo selected from its official website header/footer. Original artwork retained; no redraw or recolor."
+          "notes": "Official business website and public official alternate revisited on 2026-11-29. The previously acquired logo is still displayed on the official fundraiser registration header. Original colors, proportions and identity retained. Main-site automated access remains challenged; no access-control bypass attempted."
         },
         "acquired_at": "2026-11-28",
         "original_sha256": "a3990945c7c1ba8e4b8e23567f629fa1ceccec6a60caa8552fa6675bd672b85c",
@@ -582,6 +603,11 @@
           "original_bytes": 17727,
           "output_bytes": 4338
         }
+      },
+      "publication_decision": {
+        "basis": "owner-directed-editorial-identification",
+        "decided_at": "2026-11-29",
+        "notes": "Owner explicitly directed integration of the seven authentic official logos, with actual usage restrictions documented separately for owner review. Editorial business identification only; no permission, affiliation or endorsement claimed."
       }
     },
     {
@@ -662,8 +688,8 @@
       "official_page": "https://www.chuckecheese.com/",
       "source_url": "https://www.chuckecheese.com/",
       "acquired_at": "2026-11-28",
-      "status": "review-needed",
-      "notes": "Authentic business logo selected from its official website header/footer. Original artwork retained; no redraw or recolor. Inline SVG nodes exported with computed inherited presentation styles; raw SVG retained in raw-*.svg. Preserve geometry and colors during sanitization.",
+      "status": "integrated",
+      "notes": "Current official homepage header SVG revisited and exported with computed presentation styles; original vector paths, colors and proportions retained. Both desktop and footer variants were available; canonical header identity selected. The header includes white lettering; a navy component backing preserves its complete wordmark without recoloring.",
       "restrictions": [
         {
           "url": "https://www.chuckecheese.com/copyright-and-trademarks/",
@@ -675,26 +701,35 @@
           "url": "https://www.chuckecheese.com/",
           "status": 200,
           "error": null
+        },
+        {
+          "url": "https://www.chuckecheese.com/",
+          "status": 200
         }
       ],
       "asset": {
-        "path": "brand-review-assets/brand-chuck-e-cheese/primary.svg",
+        "path": "/brands/brand-chuck-e-cheese/primary.svg",
         "width": 222,
         "height": 80,
         "sha256": "4e053f053001105c45405a6402eed22f488e10619650314ba6f705ed5f279f9a",
-        "surface": "light",
+        "surface": "dark",
         "source": {
           "url": "https://www.chuckecheese.com/",
           "checked_at": "2026-11-29",
-          "notes": "Authentic business logo selected from its official website header/footer. Original artwork retained; no redraw or recolor. Inline SVG nodes exported with computed inherited presentation styles; raw SVG retained in raw-*.svg. Preserve geometry and colors during sanitization."
+          "notes": "Current official homepage header SVG revisited and exported with computed presentation styles; original vector paths, colors and proportions retained. Both desktop and footer variants were available; canonical header identity selected. The header includes white lettering; a navy component backing preserves its complete wordmark without recoloring."
         },
         "acquired_at": "2026-11-28",
-        "original_sha256": "461a8f6ed0552233581cb0f9e2419b4b89f5d613f071ea8e1b19c061901ac6d9",
+        "original_sha256": "a09615ca67e18dfeb9967a8c0e5193338e0b8b5683c585af08a1f50b7a2eb8e0",
         "optimization": {
           "method": "SVG sanitized; CSS inlined; structural optimization at five-decimal precision",
-          "original_bytes": 16983,
+          "original_bytes": 16550,
           "output_bytes": 14916
         }
+      },
+      "publication_decision": {
+        "basis": "owner-directed-editorial-identification",
+        "decided_at": "2026-11-29",
+        "notes": "Owner explicitly directed integration of the seven authentic official logos, with actual usage restrictions documented separately for owner review. Editorial business identification only; no permission, affiliation or endorsement claimed."
       },
       "source_selector": "svg.cec-logo",
       "extraction": {
@@ -1103,8 +1138,8 @@
       "official_page": "https://blog.every.org/",
       "source_url": "https://res-4.cloudinary.com/everydotorg/image/upload/q_auto/v1/ghost-blog-images/dmxobe54qj4fg6a2giow.png",
       "acquired_at": "2026-11-29",
-      "status": "review-needed",
-      "notes": "Actual Every.org header wordmark displayed by its official blog; main website served a security checkpoint. White wordmark and green mark require dark backing. Acquired for owner review only.",
+      "status": "integrated",
+      "notes": "Official business website and public official alternate revisited on 2026-11-29. The previously acquired logo is still displayed on the official blog header. Original colors, proportions and identity retained. Main-site automated access remains challenged; no access-control bypass attempted.",
       "restrictions": [
         {
           "url": "https://www.every.org/terms",
@@ -1123,10 +1158,18 @@
         {
           "url": "https://res-4.cloudinary.com/everydotorg/image/upload/q_auto/v1/ghost-blog-images/dmxobe54qj4fg6a2giow.png",
           "outcome": "7001 bytes acquired"
+        },
+        {
+          "url": "https://www.every.org/",
+          "status": 429
+        },
+        {
+          "url": "https://blog.every.org/",
+          "status": 200
         }
       ],
       "asset": {
-        "path": "brand-review-assets/brand-every-org/primary.webp",
+        "path": "/brands/brand-every-org/primary.webp",
         "width": 960,
         "height": 224,
         "sha256": "6311fe9fef675b3cf5d18c22252482953b56b64e5a7bd810f0ce59e3d9ea865b",
@@ -1134,7 +1177,7 @@
         "source": {
           "url": "https://res-4.cloudinary.com/everydotorg/image/upload/q_auto/v1/ghost-blog-images/dmxobe54qj4fg6a2giow.png",
           "checked_at": "2026-11-29",
-          "notes": "Actual Every.org header wordmark displayed by its official blog; main website served a security checkpoint. White wordmark and green mark require dark backing. Acquired for owner review only."
+          "notes": "Official business website and public official alternate revisited on 2026-11-29. The previously acquired logo is still displayed on the official blog header. Original colors, proportions and identity retained. Main-site automated access remains challenged; no access-control bypass attempted."
         },
         "acquired_at": "2026-11-29",
         "original_sha256": "3b1e1edeb227f463179105b116900abf0da475a3f807602e530684f5de3b4f4d",
@@ -1143,6 +1186,11 @@
           "original_bytes": 7001,
           "output_bytes": 5806
         }
+      },
+      "publication_decision": {
+        "basis": "owner-directed-editorial-identification",
+        "decided_at": "2026-11-29",
+        "notes": "Owner explicitly directed integration of the seven authentic official logos, with actual usage restrictions documented separately for owner review. Editorial business identification only; no permission, affiliation or endorsement claimed."
       }
     },
     {
@@ -1347,8 +1395,8 @@
       "official_page": "https://help.giveinkind.com/en/",
       "source_url": "https://downloads.intercomcdn.com/i/o/166174/ebe151e0ca16de1bbd700dcd/f7a5ab70bc05729f8970b344efcecd3f.png",
       "acquired_at": "2026-11-29",
-      "status": "review-needed",
-      "notes": "Actual business header logo on official help center, linked by its main website. Main site served DataDome challenge and press site had SSL failure. Acquired for owner review only.",
+      "status": "integrated",
+      "notes": "Official business website and public official alternate revisited on 2026-11-29. The previously acquired logo is still displayed on the official help-center header. Original colors, proportions and identity retained. Main-site automated access remains challenged; no access-control bypass attempted.",
       "restrictions": [
         {
           "url": "https://www.giveinkind.com/terms-service",
@@ -1367,10 +1415,18 @@
         {
           "url": "https://downloads.intercomcdn.com/i/o/166174/ebe151e0ca16de1bbd700dcd/f7a5ab70bc05729f8970b344efcecd3f.png",
           "outcome": "12036 bytes acquired"
+        },
+        {
+          "url": "https://www.giveinkind.com/",
+          "status": 403
+        },
+        {
+          "url": "https://help.giveinkind.com/en/",
+          "status": 200
         }
       ],
       "asset": {
-        "path": "brand-review-assets/brand-give-inkind/primary.webp",
+        "path": "/brands/brand-give-inkind/primary.webp",
         "width": 417,
         "height": 140,
         "sha256": "64d8a2f036cd4230cb0b14bf846d90c40d089e0d043375867ad0346d172c07ca",
@@ -1378,7 +1434,7 @@
         "source": {
           "url": "https://downloads.intercomcdn.com/i/o/166174/ebe151e0ca16de1bbd700dcd/f7a5ab70bc05729f8970b344efcecd3f.png",
           "checked_at": "2026-11-29",
-          "notes": "Actual business header logo on official help center, linked by its main website. Main site served DataDome challenge and press site had SSL failure. Acquired for owner review only."
+          "notes": "Official business website and public official alternate revisited on 2026-11-29. The previously acquired logo is still displayed on the official help-center header. Original colors, proportions and identity retained. Main-site automated access remains challenged; no access-control bypass attempted."
         },
         "acquired_at": "2026-11-29",
         "original_sha256": "9d916daeffe66a5151c0bd85d56d0b503d7f958b2b9c305534dd9ebfb203689c",
@@ -1387,6 +1443,11 @@
           "original_bytes": 12036,
           "output_bytes": 5550
         }
+      },
+      "publication_decision": {
+        "basis": "owner-directed-editorial-identification",
+        "decided_at": "2026-11-29",
+        "notes": "Owner explicitly directed integration of the seven authentic official logos, with actual usage restrictions documented separately for owner review. Editorial business identification only; no permission, affiliation or endorsement claimed."
       }
     },
     {
@@ -1709,18 +1770,12 @@
     {
       "brand_id": "brand-harris-teeter",
       "name": "Harris Teeter",
-      "official_page": "https://contact.harristeeter.com/",
-      "source_url": "https://524a46f620ebf7430cbb-ff351be97d87d912351fdd9d3302ac8b.ssl.cf1.rackcdn.com/e99d899222782b47e0720b0b233f028b-PNG.PNG",
+      "official_page": "https://www.harristeeter.com/stores/grocery/nc/cary/stonebridge-village/097/00331",
+      "source_url": "https://www.kroger.com/content/v2/binary/image/harristeeterlogo-white--harristeeterlogo-white.svg",
       "acquired_at": "2026-11-29",
-      "status": "review-needed",
-      "notes": "Authentic official-contact-portal logo acquired. This portal still labels artwork Neighborhood Food & Pharmacy, while official March 2023 release describes a refreshed Your Neighborhood Market identity. Primary site failed HTTP/2 transport; linked press ShareFile archive requires sign-in. Current-vs-legacy identity needs owner review before choosing this as primary.",
-      "restrictions": [
-        {
-          "url": "https://www.harristeeter.com/i/press-release-harris-teeter-makes-good-on-new-marketing-campaign-slogan-in-food-with-love",
-          "text": "Identity currency review: official contact portal supplies legacy artwork; official retailer release describes a 2023 refreshed mark. Public press download redirects to login. Not a claimed licensing prohibition.",
-          "kind": "identity-currency"
-        }
-      ],
+      "status": "integrated",
+      "notes": "Current official store page links the parent-company CDN white Harris Teeter / Your Neighborhood Market SVG. The original vector paths, white color and proportions are unchanged; only the oversized transparent 576-square export canvas is reduced to viewBox 59 243 455 89, with clear margin around all artwork. Dark backing preserves contrast. This replaces the older contact-portal asset and resolves the identity-currency question.",
+      "restrictions": [],
       "attempts": [
         {
           "url": "https://www.harristeeter.com/together-in-education",
@@ -1733,26 +1788,60 @@
         {
           "url": "https://524a46f620ebf7430cbb-ff351be97d87d912351fdd9d3302ac8b.ssl.cf1.rackcdn.com/e99d899222782b47e0720b0b233f028b-PNG.PNG",
           "outcome": "31373 bytes acquired"
+        },
+        {
+          "url": "https://www.harristeeter.com/",
+          "outcome": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.harristeeter.com/\nCall log:\n\u001b[2m  - navigating to \"https://www.harristeeter.com/\", waiting until \"domcontentloaded\"\u001b[22m\n"
+        },
+        {
+          "url": "https://www.harristeeter.com/stores/grocery/nc/cary/stonebridge-village/097/00331",
+          "outcome": "Official store page supplies both multicolor Harris Teeter logo and white Your Neighborhood Market identity."
+        },
+        {
+          "url": "https://www.kroger.com/content/v2/binary/image/harristeeterlogo-white--harristeeterlogo-white.svg",
+          "status": 200,
+          "bytes": 12737
+        },
+        {
+          "url": "https://www.harristeeter.com/cdn/images/multiColor-3yMN113.svg",
+          "status": 200,
+          "bytes": 7685
         }
       ],
       "asset": {
-        "path": "brand-review-assets/brand-harris-teeter/primary.webp",
-        "width": 1296,
-        "height": 308,
-        "sha256": "af7bfdab4385a3e4af7508f9f3611d9030517e4c55199fd47ac73de1f155080b",
-        "surface": "light",
+        "path": "/brands/brand-harris-teeter/primary.svg",
+        "width": 455,
+        "height": 89,
+        "sha256": "49385d059bf713bf062518e9fe7994eec79f058356dd920c58c8ac5264cee323",
+        "surface": "dark",
         "source": {
-          "url": "https://524a46f620ebf7430cbb-ff351be97d87d912351fdd9d3302ac8b.ssl.cf1.rackcdn.com/e99d899222782b47e0720b0b233f028b-PNG.PNG",
+          "url": "https://www.kroger.com/content/v2/binary/image/harristeeterlogo-white--harristeeterlogo-white.svg",
           "checked_at": "2026-11-29",
-          "notes": "Authentic official-contact-portal logo acquired. This portal still labels artwork Neighborhood Food & Pharmacy, while official March 2023 release describes a refreshed Your Neighborhood Market identity. Primary site failed HTTP/2 transport; linked press ShareFile archive requires sign-in. Current-vs-legacy identity needs owner review before choosing this as primary."
+          "notes": "Current official store page links the parent-company CDN white Harris Teeter / Your Neighborhood Market SVG. The original vector paths, white color and proportions are unchanged; only the oversized transparent 576-square export canvas is reduced to viewBox 59 243 455 89, with clear margin around all artwork. Dark backing preserves contrast. This replaces the older contact-portal asset and resolves the identity-currency question."
         },
         "acquired_at": "2026-11-29",
-        "original_sha256": "936080171a5ab18ca7259f8ec1a428b1b37a33fb2fd41c87236f2dfc1a06967b",
+        "original_sha256": "f0de4744ade0889d7029921971e91deb544a91f78aedb427b70486964ed96d10",
         "optimization": {
-          "method": "WEBP lossless encoding; metadata removed",
-          "original_bytes": 31373,
-          "output_bytes": 15424
+          "method": "SVG sanitized; CSS inlined; structural optimization at five-decimal precision",
+          "original_bytes": 12739,
+          "output_bytes": 11029
         }
+      },
+      "publication_decision": {
+        "basis": "owner-directed-editorial-identification",
+        "decided_at": "2026-11-29",
+        "notes": "Owner explicitly directed integration of the seven authentic official logos, with actual usage restrictions documented separately for owner review. Editorial business identification only; no permission, affiliation or endorsement claimed."
+      },
+      "source_selector": "official store page linked Harris Teeter logo",
+      "extraction": {
+        "raw_sha256": "67cf6c308d7004ea4d088b2b24ff9f61eed6b371f359b1ea1a67d10db61dc2f6",
+        "raw_bytes": 12737,
+        "crop": {
+          "type": "transparent-export-canvas-only",
+          "original_viewBox": "0 0 576 576",
+          "output_viewBox": "59 243 455 89"
+        },
+        "presentation_styles_materialized": false
       }
     },
     {
@@ -1841,8 +1930,8 @@
       "official_page": "https://www.jasonsdeli.com/",
       "source_url": "https://a.storyblok.com/f/303518/x/00187a3e5d/teacher-appreciation-flyer-may-2025.pdf",
       "acquired_at": "2026-11-29",
-      "status": "review-needed",
-      "notes": "Authentic current red oval wordmark extracted from the upper-right corner of the official May 2025 Teacher Appreciation flyer. Original official vector artwork rasterized at 500 dpi and cropped precisely; no paths, colors, proportions or wording redrawn or altered. Original official PDF source and extraction provenance are recorded. Website and fundraising portal challenge automated access. Explicit terms restriction requires owner review before public use.",
+      "status": "integrated",
+      "notes": "Official homepage revisited; Cloudflare still challenges automated access. Reusing the authentic red oval identity extracted intact from the official May 2025 flyer; no contrary current official identity found. Artwork, proportions and colors are unchanged. Header delivery could not be independently rendered in this run; source limitation is recorded separately from logo availability.",
       "restrictions": [
         {
           "url": "https://www.jasonsdeli.com/terms-and-conditions/",
@@ -1873,10 +1962,18 @@
         {
           "url": "https://a.storyblok.com/f/303518/x/00187a3e5d/teacher-appreciation-flyer-may-2025.pdf",
           "outcome": "Official flyer downloaded; logo extracted intact; visual review passed"
+        },
+        {
+          "url": "https://www.jasonsdeli.com/",
+          "status": 403
+        },
+        {
+          "url": "https://a.storyblok.com/f/303518/x/00187a3e5d/teacher-appreciation-flyer-may-2025.pdf",
+          "outcome": "Previously acquired official PDF/logo retained; official fundraising page revisited through web source reader."
         }
       ],
       "asset": {
-        "path": "brand-review-assets/brand-jason-s-deli/primary.webp",
+        "path": "/brands/brand-jason-s-deli/primary.webp",
         "width": 1584,
         "height": 625,
         "sha256": "5dcc7957fd8a7902b46fccad403e28b751fe91a4d933e41c8b41c0cc17ffc655",
@@ -1884,7 +1981,7 @@
         "source": {
           "url": "https://a.storyblok.com/f/303518/x/00187a3e5d/teacher-appreciation-flyer-may-2025.pdf",
           "checked_at": "2026-11-29",
-          "notes": "Authentic current red oval wordmark extracted from the upper-right corner of the official May 2025 Teacher Appreciation flyer. Original official vector artwork rasterized at 500 dpi and cropped precisely; no paths, colors, proportions or wording redrawn or altered. Original official PDF source and extraction provenance are recorded. Website and fundraising portal challenge automated access. Explicit terms restriction requires owner review before public use."
+          "notes": "Official homepage revisited; Cloudflare still challenges automated access. Reusing the authentic red oval identity extracted intact from the official May 2025 flyer; no contrary current official identity found. Artwork, proportions and colors are unchanged. Header delivery could not be independently rendered in this run; source limitation is recorded separately from logo availability."
         },
         "acquired_at": "2026-11-29",
         "original_sha256": "de3937d91330a14cf740d822e2c01cde05496fa16f8779fdcd6b019e31f76710",
@@ -1893,6 +1990,11 @@
           "original_bytes": 52188,
           "output_bytes": 16168
         }
+      },
+      "publication_decision": {
+        "basis": "owner-directed-editorial-identification",
+        "decided_at": "2026-11-29",
+        "notes": "Owner explicitly directed integration of the seven authentic official logos, with actual usage restrictions documented separately for owner review. Editorial business identification only; no permission, affiliation or endorsement claimed."
       }
     },
     {

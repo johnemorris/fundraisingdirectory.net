@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {readFile,access,readdir} from 'node:fs/promises';
+import {readFile,access} from 'node:fs/promises';
 import {createHash} from 'node:crypto';
 import sharp from 'sharp';
 import {sanitizeSvg,inspectSvg,optimizeOfficialAsset,validateImageIntegrity} from '../scripts/branding/assets.ts';
@@ -17,12 +17,17 @@ test('all 84 canonical businesses have visited official sources and acquired aut
   assert.equal(createHash('sha256').update(bytes).digest('hex'),record.asset.sha256);assert.ok(record.asset.optimization.output_bytes<=250000);
  }
 });
-test('explicit restrictions and identity-review assets are retained privately, never visitor logo candidates',async()=>{
- const review=ledger.brands.filter(r=>r.status==='review-needed');assert.equal(review.length,7);
- assert.deepEqual(review.map(r=>r.brand_id).sort(),['brand-bojangles','brand-charleston-wrap','brand-chuck-e-cheese','brand-every-org','brand-give-inkind','brand-harris-teeter','brand-jason-s-deli'].sort());
- for(const record of review){assert.match(record.asset.path,/^brand-review-assets\//);await access(record.asset.path);assert.equal(brandAsset(record.brand_id),undefined);await assert.rejects(()=>access('public/'+record.asset.path));}
- const files=(await readdir('brand-review-assets',{recursive:true,withFileTypes:true})).filter(entry=>entry.isFile()).map(entry=>`${entry.parentPath}/${entry.name}`);assert.deepEqual(files.sort(),review.map(record=>record.asset.path).sort());
- assert.equal(ledger.brands.filter(r=>r.status==='integrated').length,77);
+test('all acquired assets integrate while the six explicit usage restrictions remain separately recorded',async()=>{
+ assert.equal(ledger.brands.filter(r=>r.status==='integrated').length,84);
+ assert.equal(ledger.brands.filter(r=>r.status==='review-needed').length,0);
+ const restrictions=ledger.brands.filter(r=>r.restrictions.length);
+ assert.deepEqual(restrictions.map(r=>r.brand_id).sort(),['brand-bojangles','brand-charleston-wrap','brand-chuck-e-cheese','brand-every-org','brand-give-inkind','brand-jason-s-deli'].sort());
+ for(const record of ledger.brands){assert.match(record.asset.path,/^\/brands\//);assert.ok(brandAsset(record.brand_id));await access('public'+record.asset.path);}
+ for(const record of restrictions){assert.equal(record.publication_decision.basis,'owner-directed-editorial-identification');assert.ok(record.publication_decision.notes);assert.ok(record.restrictions.every(r=>r.url));}
+ assert.equal(brandAsset('brand-chuck-e-cheese').surface,'dark','Official white wordmark requires a contrasting backing');
+});
+test('Harris Teeter uses the current official market identity, retaining source and transparent-canvas provenance',()=>{
+ const record=ledger.brands.find(r=>r.brand_id==='brand-harris-teeter');assert.match(record.source_url,/kroger\.com.*harristeeterlogo-white/);assert.equal(record.asset.surface,'dark');assert.equal(record.restrictions.length,0);assert.equal(record.extraction.crop.output_viewBox,'59 243 455 89');assert.ok(record.extraction.raw_sha256);assert.match(record.notes,/resolves the identity/);
 });
 test('SVG sanitizer removes active content while preserving official geometry, color and local definitions',async()=>{
  const input=Buffer.from('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 40"><script>alert(1)</script><foreignObject><p>unsafe</p></foreignObject><defs><path id="mark" d="M0 0h80v30H0z"/></defs><use href="#mark" fill="#f04a31" onclick="alert(1)"/></svg>');
