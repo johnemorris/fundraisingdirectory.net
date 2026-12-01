@@ -134,10 +134,11 @@ try {
     await dated.close();
   }
   for (const [slug,before,after] of [['givebutter','2026-12-02T10:59:59Z','2026-12-02T11:00:00Z'],['globalgiving','2026-12-02T16:59:59Z','2026-12-02T17:00:01Z']]) {
-    const dated=await browser.newContext();const p=await dated.newPage();await p.clock.install({time:new Date(before)});
+    const dated=await browser.newContext();const p=await dated.newPage();await p.clock.install({time:new Date(Date.parse(before)-10_000)});await p.clock.pauseAt(new Date(before));
     await p.goto(base+'/providers/'+slug+'/');assert.equal(await p.locator('[data-dated-terms]').first().getAttribute('data-dated-status'),'active');
     await p.clock.setSystemTime(new Date(after));await p.clock.fastForward(60_001);
     assert.equal(await p.locator('[data-dated-terms]').first().getAttribute('data-dated-status'),'expired');
+    await p.clock.resume();
     await p.goto(base+'/ideas/');assert.equal(await p.locator(`[data-dated-terms]:has(a[href="/providers/${slug}/"])`).getAttribute('data-dated-status'),'expired');
     await p.goto(base+'/providers/local/?zip=27604&radius=10');await p.waitForFunction(()=>document.querySelector('#local-results').getAttribute('aria-busy')==='false');
     assert.equal(await p.locator(`[data-local-brand="${slug}"] .local-promotion`).count(),0);

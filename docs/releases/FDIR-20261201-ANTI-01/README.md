@@ -1,5 +1,9 @@
 # FDIR-20261201-ANTI-01 — pilot city search selector
 
+**Staging verified:** runtime SHA `f8f44a92` (`f8f44a92ac0ed6d12b698d3156f3c86b44bea03d`), Worker version `7c540e92-8cc5-4f02-ae8c-2f909e78b38d`.
+
+Review: [Homepage city selector](https://fundraisingdirectory-net-staging.red-pond-a702.workers.dev/#local-entry-title) · [Local discovery with Durham selected](https://fundraisingdirectory-net-staging.red-pond-a702.workers.dev/providers/local/?zip=27701&radius=25) · [Logo gallery and usage notes](https://fundraisingdirectory-net-staging.red-pond-a702.workers.dev/branding-review/).
+
 December 1, 2026. Continues the December Growth Release runtime `2e6824d4` on `codex/december-growth-release`; the starting checkout also contains its documentation-only closeout `be2af45`. Scope is this selector, the three outstanding official logos, regression fixes and staging only. Main, production, provider/program facts, geographic participation records and dependencies are unchanged.
 
 ## Implemented
@@ -25,6 +29,8 @@ The existing centralized acquisition workflow performed dry-run validation, revi
 Brand inventory is now **100/100 authentic hosted business logos, 101 registered asset variants, zero missing assets**. All seven previously recorded usage conditions remain separate owner-review items. Existing 97 hosted brand records/assets are preserved. No factual provider or location verification dates were advanced.
 
 ## Validation and review
+
+**PASS:** 180/180 automated tests; preview and production-mode builds; 15 dedicated city-browser observations, 38 local-search viewport checks, 18 branding checks and 25 broader browser observations. Live staging verified all 100 profiles, 101 exact asset hashes, the unchanged 111-record geographic payload, 128 sitemap URLs, 39 legacy routes and 78 redirect variants. No page errors were recorded. An existing time-sensitive browser fixture was made deterministic so network loading cannot cross its one-second pre-expiration test instant; this is a QA-only correction.
 
 [validation-results.json](validation-results.json) contains final automated, browser and staging receipts. The dedicated regression script is `scripts/local-fundraising/city-browser-qa.mjs`; it exercises every mapping on both forms, city/manual-ZIP synchronization, unchanged radius/defaults, keyboard controls, homepage handoff, unrelated query parameters, history/reload, nationwide ZIP entry, five viewport widths, all three newly hosted logos and no-JavaScript behavior. The broader existing local, branding and audit suites are also run.
 
