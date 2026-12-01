@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
-import { locationOption, financialLabel, headlineTerms, participationLabel, termDateLabel, programLabel } from '../src/lib/localPresentation.ts';
+import { locationOption, financialLabel, benefitLabel, termHeadline, headlineTerms, participationLabel, termDateLabel, programLabel } from '../src/lib/localPresentation.ts';
 import { brandSchema } from '../src/data/brandSchema.ts';
 import { readLocations } from '../scripts/local-fundraising/intake.ts';
 const locations=await readLocations();
@@ -45,4 +45,21 @@ test('editorial identification is a distinct reviewed basis and explicit restric
  const catalog=JSON.parse(await readFile('src/data/branding/catalog.json','utf8'));const branded=catalog.find(b=>b.id==='brand-goodberry-s-frozen-custard');
  assert.equal(branded.usage.status,'editorial-identification');assert.match(branded.usage.basis[0].notes,/no express license asserted/i);
  assert.equal(brandSchema.safeParse(branded).success,true);const restricted=structuredClone(branded);restricted.usage.status='restricted';assert.equal(brandSchema.safeParse(restricted).success,false);
+});
+
+test('benefit labels distinguish qualifying sales, donations, proceeds and resale profit without changing values',()=>{
+ assert.equal(benefitLabel(term('restaurant-give-back','20%')),'Of qualifying sales');
+ assert.equal(benefitLabel({...term('proceeds','90%'),basis:'Qualifying donations received'}),'Of qualifying donations');
+ assert.equal(benefitLabel({...term('proceeds','20%'),basis:'Raleigh qualifying ticket sales'}),'Of qualifying ticket sales');
+ assert.equal(benefitLabel(term('proceeds','80%')),'Of proceeds retained');
+ assert.equal(benefitLabel(term('product-sale-profit','$5 per item')),'Profit on sales');
+ assert.equal(benefitLabel(term('revenue-share','80%')),'Share of funds raised');
+ assert.equal(benefitLabel(term('other','Ask the provider')),'How it works');
+});
+
+test('narrative benefit summaries preserve material uncertainty and keep full source values intact',()=>{
+ const source={...term('other','Share of a reward pool; no fixed earning rate is stated.'),amount:'Share of a reward pool; no fixed earning rate is stated.'};
+ assert.equal(termHeadline(source),source.amount);
+ assert.equal(termHeadline({...source,amount:'50% gross profit before expenses. Research reports no expiration.'}),'50% gross profit before expenses.');
+ assert.equal(source.value,'Share of a reward pool; no fixed earning rate is stated.');
 });

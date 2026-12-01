@@ -8,7 +8,10 @@ export function programLabel(name:string,business:string) {
 }
 export function termHeadline(term:LocalTerm) {
   const value=term.amount??term.value;
-  return term.type==='other'?value.split(';')[0]:value;
+  if(term.type!=='other')return value;
+  const sentence=value.split(/(?<=[.!?])\s+(?=[A-Z])/)[0];
+  // Keep material uncertainty visible; complete conditions always remain in the disclosure.
+  return /no fixed|requires? a quote|unknown|not established/i.test(sentence)?sentence:sentence.split(';')[0];
 }
 export function locationOption(choice:LocalChoice) {
   const location=choice.location!;
@@ -19,10 +22,16 @@ export function locationOption(choice:LocalChoice) {
 }
 export const financialLabel = (term:LocalTerm) => ({
   'upfront-cost':'Cost to get started','platform-fee':'Platform cost','processing-fee':'Payment processing','transaction-fee':'Transaction cost',
-  'restaurant-give-back':"Your group's share",proceeds:"Your group receives",'revenue-share':"Your group's share",'fixed-payout':'Your group receives',
+  'restaurant-give-back':'Of qualifying sales',proceeds:'Of proceeds retained','revenue-share':'Share of funds raised','fixed-payout':'Your group receives',
   'product-sale-profit':'Profit on sales','product-sale-margin':'Product margin','minimum-payout':'Minimum payout','minimum-order':'Minimum purchase',
   'minimum-sales':'Sales needed to qualify',other:'How it works',
 } as Record<string,string>)[term.type??''] ?? term.label;
+export function benefitLabel(term:LocalTerm) {
+  if(term.type==='proceeds'&&/donations?/i.test(term.basis??''))return 'Of qualifying donations';
+  if(term.type==='proceeds'&&/ticket sales/i.test(term.basis??''))return 'Of qualifying ticket sales';
+  if(term.type==='proceeds'&&/\bsales\b/i.test(term.basis??''))return 'Of qualifying sales';
+  return financialLabel(term);
+}
 export function headlineTerms(terms:LocalTerm[], today=new Date().toISOString().slice(0,10)) {
   const undated=terms.filter(term=>!term.effectiveWindow);
   const rank=(term:LocalTerm)=>['restaurant-give-back','proceeds','revenue-share','product-sale-profit','product-sale-margin','fixed-payout','other'].includes(term.type??'')?0:['minimum-sales','minimum-order'].includes(term.type??'')?1:2;

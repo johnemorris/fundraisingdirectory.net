@@ -6,7 +6,9 @@ export function initializeBrandLogoFallbacks() {
   },true);
   document.querySelectorAll<HTMLImageElement>('img[data-brand-image]').forEach(image=>{if(image.complete&&!image.naturalWidth)markMissing(image);});
 }
-export function cloneBrandLogo(providerSlug: string): DocumentFragment {
+export function cloneBrandLogo(providerSlug: string, size?: 'default' | 'card' | 'compact' | 'profile'): DocumentFragment {
   const template = document.querySelector<HTMLTemplateElement>(`template[data-brand-template="${CSS.escape(providerSlug)}"]`) ?? document.querySelector<HTMLTemplateElement>('template[data-brand-template="fallback"]');
-  return template?.content.cloneNode(true) as DocumentFragment ?? document.createDocumentFragment();
+  const clone=template?.content.cloneNode(true) as DocumentFragment ?? document.createDocumentFragment();
+  if(size)clone.querySelector<HTMLElement>('[data-brand-logo]')?.setAttribute('data-logo-size',size);
+  return clone;
 }

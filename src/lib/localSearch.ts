@@ -3,7 +3,7 @@ import { groupLocalCards, localCardState, type LocalChoice, type LocalSection } 
 import { cloneBrandLogo } from './brandLogo';
 import { localSearchParams } from '../data/localPilot';
 import { createLocationSelector } from './locationSelector';
-import { locationOption, financialLabel, headlineTerms, participationLabel, termDateLabel, programLabel as displayProgramName, termHeadline } from './localPresentation';
+import { locationOption, financialLabel, benefitLabel, headlineTerms, participationLabel, termDateLabel, programLabel as displayProgramName, termHeadline } from './localPresentation';
 import { BUSINESS_CATEGORIES } from '../data/businessCategories';
 import { dateWindowState, dateWindowStatus } from './dateWindow';
 
@@ -70,41 +70,52 @@ export function initializeLocalSearch() {
     sections.forEach(key=>lists[key].replaceChildren());
     for(const choices of groupLocalCards(results)) {
       const card=element('li',undefined,'local-card');card.dataset.localBrand=choices[0].program.providerSlug;card.dataset.localCategory=choices[0].program.category??'fundraising';
-      const header=element('header',undefined,'local-card-header');header.append(cloneBrandLogo(choices[0].program.providerSlug));
+      const header=element('header',undefined,'local-card-header');header.append(cloneBrandLogo(choices[0].program.providerSlug,'card'));
       const heading=element('h4'), profile=element('a',choices[0].program.providerName);profile.href=choices[0].program.href;heading.append(profile);header.append(heading);card.append(header);
       const programKeys=[...new Set(choices.map(c=>c.program.key))];
       const programLabel=element('label','Fundraising program');
       const programSelect=element('select');programSelect.dataset.localProgram='';programSelect.setAttribute('aria-label',`Program for ${choices[0].program.providerName}`);
       for(const key of programKeys){const c=choices.find(c=>c.program.key===key)!;const o=element('option',displayProgramName(c.program.name,c.program.providerName));o.value=key;programSelect.append(o);}
-      if(programKeys.length>1){programLabel.append(programSelect);card.append(programLabel);}
+      if(programKeys.length>1)programLabel.append(programSelect);
       const body=element('div',undefined,'local-card-body');card.append(body);
       let locationControl:ReturnType<typeof createLocationSelector>|undefined;
       disposers.push(()=>locationControl?.destroy());
       function select(choice:LocalChoice, focus?:'program'|'location') {
         const {program,location}=choice, state=localCardState(choice);
         programSelect.value=program.key;locationControl?.destroy();locationControl=undefined;body.replaceChildren();card.dataset.localSection=choice.section;
-        if(programKeys.length===1)body.append(element('p',displayProgramName(program.name,program.providerName),'local-program-name'));
-        const warning=element('p',participationLabel(choice),choice.section==='dependent'?'local-warning':'local-participation');warning.dataset.localParticipation=state.status;body.append(warning);
+        const programRegion=element('div',undefined,'local-program-region');
+        if(programKeys.length===1)programRegion.append(element('p',displayProgramName(program.name,program.providerName),'local-program-name'));else programRegion.append(programLabel);
+        const warning=element('p',participationLabel(choice),choice.section==='dependent'?'local-warning':'local-participation');warning.dataset.localParticipation=state.status;programRegion.append(warning);body.append(programRegion);
         const address=element('div',undefined,'local-address');
         const locations=choices.filter(c=>c.program.key===program.key && c.location);
         if(locations.length>1){
           locationControl=createLocationSelector(`location-${program.providerSlug}`,program.providerName,locations.map(locationOption),location?.id??locations[0].location!.id,value=>select(locations.find(c=>c.location!.id===value)!,'location'));
           address.append(locationControl.element);
         }
+        if(!locationControl){
+          address.append(element('span','Location','location-label'));
+          if(state.distance!==undefined){const row=element('p',undefined,'single-location-row');row.append(element('span',location?.kind==='storefront'?location.city:location?.name??'Program availability'),element('span',`Approx. ${state.distance.toFixed(1)} mi`,'location-option-distance'));address.append(row);}
+        }
         if(state.address){const a=element('a',state.address);a.href=state.mapsUrl!;a.dataset.localMaps='';address.append(a);}
         else if(location)address.append(element('p',location.name));
-        if(state.distance!==undefined)address.append(element('p',`Approx. ${state.distance.toFixed(1)} mi from ZIP ${zip} area`,'local-distance'));
+        else address.append(element('p',choice.section==='national'?'Online or nationwide':program.local?.reach==='national-network'?'Check participating locations':'Confirm service area with the provider'));
         body.append(address);
         const financial=element('div',undefined,'local-financial');financial.dataset.localTerms='';
         if(!state.terms.length)financial.append(element('p','Ask the provider for current financial terms.'));
         const financialConditions=element('div');
         const summaryTerms=headlineTerms(state.terms);
-        for(const term of summaryTerms){
-          const row=element('div');const dated=dateWindowStatus(term.effectiveWindow,new Date().toISOString().slice(0,10));
-          if(dated)row.dataset.datedStatus=dated;
-          row.append(element('strong',`${financialLabel(term)}: ${termHeadline(term)}`));
-          if(term.effectiveWindow)row.append(element('p',termDateLabel(term)));
-          if(dated)row.append(element('p',dateWindowState(term.effectiveWindow,new Date().toISOString().slice(0,10))!,'local-warning'));
+        const standard=summaryTerms.filter(term=>!term.effectiveWindow),promotions=summaryTerms.filter(term=>term.effectiveWindow);
+        standard.forEach((term,i)=>{
+          const row=element('div',undefined,i===0?'local-benefit':'local-financial-support');
+          if(i===0){const value=element('strong',termHeadline(term),'local-benefit-value');if(term.type==='other'&&value.textContent!.length>65)value.dataset.narrative='true';row.append(element('span',benefitLabel(term),'local-benefit-label'),value);}
+          else row.append(element('p',`${financialLabel(term)}: ${termHeadline(term)}`));
+          financial.append(row);
+        });
+        for(const term of promotions){
+          const row=element('section',undefined,'local-promotion'),today=new Date().toISOString().slice(0,10),dated=dateWindowStatus(term.effectiveWindow,today);
+          row.dataset.datedStatus=dated??'';
+          row.append(element('strong',`Seasonal offer · ${termHeadline(term)}`),element('span',benefitLabel(term),'promotion-basis'),element('p',termDateLabel(term)));
+          if(dated)row.append(element('p',dateWindowState(term.effectiveWindow,today)!,'local-warning'));
           financial.append(row);
         }
         for(const term of state.terms){
