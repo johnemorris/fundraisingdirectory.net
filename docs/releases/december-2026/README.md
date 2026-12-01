@@ -1,5 +1,7 @@
 # December 2026 growth release — staging review
 
+**Deployed and verified:** [December staging](https://fundraisingdirectory-net-staging.red-pond-a702.workers.dev). Runtime source commit `2e6824d4e53149904fe410953e0a54ec0543cc03`; Worker version `81faeb1b-fd02-4c75-b89d-f68a5133a396`. Public staging responses carry `noindex, nofollow, noarchive`; production remains unchanged.
+
 Owner-authorized scope: December growth release, staging only. Production comparison: `4798765e667e79284cb183b29ffd64c051575d0e`; starting checkout: `33963720f8cbbc1bd460e81a5c9386c9a8e46d9a`. Branch: `codex/december-growth-release`. Neither main nor production is modified. Existing December [local research](../../research/december-2026/local-expansion/README.md) and [monetization report](../../research/december-2026/monetization-and-provider-opportunities.md) are retained as research snapshots and reused here. Targeted official logo acquisition and Census address checks supplement those findings.
 
 ## Inventory and publication decisions
@@ -83,6 +85,8 @@ Fundraising.com, Donorbox, Read-A-Thon and Instrumentl now have sourced internal
 The full monetization report remains the backlog for additional publishers and formats. Fundraise Up, GiveSignup/RunSignup, Custom Ink, Streamlabs Ultra, Barnes & Noble and other qualified leads require their stated acceptance, rate, product-exclusion or contract checks before activation. Panda and participant-only programs do not establish independent-publisher compensation. Regal, AMC, ThriftBooks, Give Lively, Instacart, Mixbook and other proposed formats retain the report’s explicit intake questions; missing prices, exclusions, cost/processing details, ownership or location evidence are not invented. The classroom wishlist, Chuck E. Cheese location tier boundary, Booster destination review, changing RaiseRight bonuses and stale ABC referral offer remain research work. This release does not claim every proposed research lead is publication-ready.
 
 ## Validation and staging
+
+**Final result: PASS.** All 178 automated tests passed. Both build modes passed; live staging verified all 100 profiles, 98 asset checksums, the exact 111-record local payload, 128 sitemap URLs, 39 legacy routes and 78 direct redirect variants. All three staging browser suites passed: 38 local-search viewport checks, 18 branding checks and 25 broader viewport/date observations. Exact Giving Tuesday cutoffs were tested on already-open pages as well as seasonal and local-search views. Initial propagation briefly exposed the previous build; all final checks passed against the new version.
 
 Final results and the staging deployment receipt are recorded in [validation-results.json](validation-results.json). Validation covers automated tests, baseline preservation, idempotent intake, preview/production build modes, SEO/indexing, local evidence, branding integrity, responsive layouts, accessibility interactions, exact expiration boundaries, Finder, comparison, search, consent, legacy redirects and no-JavaScript fallbacks. Production-mode build validation uses the repository’s test Measurement ID only; staging is rebuilt with analytics inactive. No test identifier is deployed as a real production analytics configuration.
 
