@@ -1,0 +1,31 @@
+{
+  "verdict": "GO",
+  "production_url": "https://fundraisingdirectory.net",
+  "full_sha": "4798765e667e79284cb183b29ffd64c051575d0e",
+  "short_sha": "4798765e",
+  "merge_sha": "114e54b5e13f262463ad11a251333208dab51f39",
+  "tests": 173,
+  "production_pages": 139,
+  "logos": 84,
+  "brand_files": 85,
+  "profiles": 84,
+  "geographic_records": 55,
+  "sitemap_urls": 112,
+  "legacy_routes": 39,
+  "redirect_variants": 78,
+  "browser": {
+    "audit": 23,
+    "local_viewports": 38,
+    "zip_scenarios": 15,
+    "interaction": 14,
+    "card": 6
+  },
+  "gallery_status": 404,
+  "footer": "0.0.1.4798765e",
+  "environment": "production",
+  "cloudflare_version": "68b9a016-81f5-4a60-b73a-de755de00a46",
+  "traffic_percentage": 100,
+  "restrictions_preserved": 6,
+  "material_regressions": 0,
+  "rollback_required": false
+}
