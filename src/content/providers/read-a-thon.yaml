@@ -1,10 +1,10 @@
 meta:
-  id: "prov_000036"
+  id: prov_000036
   schema_version: 2
-  created_at: "2026-09-20"
-  created_by: "user_000001"
-  modified_at: "2026-09-20"
-  modified_by: "user_000001"
+  created_at: '2026-09-20'
+  created_by: user_000001
+  modified_at: '2026-12-01'
+  modified_by: user_000001
   deleted: false
   deleted_at: null
   deleted_by: null
@@ -264,15 +264,15 @@ provenance:
     name: null
     url: null
 commercial_research:
-  affiliate_status: "unknown"
-  affiliate_program_url: null
+  affiliate_status: available
+  affiliate_program_url: https://www.read-a-thon.com/referral/terms
   affiliate_network: null
-  commission_structure: null
+  commission_structure: 2% qualifying net donations, $1,000 campaign minimum and $1,000 referral cap; one referred transaction.
   cookie_duration_days: null
-  eligibility_requirements: null
-  checked_at: null
+  eligibility_requirements: Independent school relationship and written permission for public directory links required.
+  checked_at: '2026-12-01'
   approved_destination_url: null
-  internal_notes: null
+  internal_notes: December research only. No application or approval; no tracking URL issued.
 affiliation:
   type: "none"
   disclosure_required: false

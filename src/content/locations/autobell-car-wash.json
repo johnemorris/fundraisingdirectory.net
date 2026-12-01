@@ -172,6 +172,62 @@
         "source_url": "https://www.autobell.com/location/north-carolina/raleigh/8309-falls-of-neuse-rd/",
         "checked_at": "2026-11-28"
       }
+    },
+    {
+      "id": "loc_dec26_065",
+      "provider_slug": "autobell-car-wash",
+      "program_id": "prog_500076",
+      "participation_basis": "location-program-page",
+      "name": "Autobell Car Wash — Durham NC-55",
+      "participation": "confirmed",
+      "sources": [
+        {
+          "url": "https://www.autobell.com/location/north-carolina/durham/5206-nc-55/",
+          "title": "Autobell Durham fundraising",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "identity",
+            "participation",
+            "booking",
+            "terms"
+          ]
+        },
+        {
+          "url": "https://www.autobell.com/fundraising/",
+          "title": "Autobell fundraising landing",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "booking",
+            "terms"
+          ]
+        }
+      ],
+      "market": "durham-county-nc",
+      "verified_at": "2026-12-01",
+      "booking_url": "https://www.autobell.com/fundraising/",
+      "notes": "Store-specific fundraising statement confirms participation; economics pending. December research dec26_065. County is a desk-reviewed research market; exact event/location approval remains required. Census address match; county 37063.",
+      "local_terms_override": {
+        "economics": {
+          "status": "researched-unknown",
+          "arrangements": [],
+          "notes": []
+        },
+        "notes": [
+          "Do not inherit brand economics as verified store-specific terms."
+        ]
+      },
+      "kind": "storefront",
+      "address": "5206 NC-55",
+      "city": "Durham",
+      "state": "NC",
+      "zip": "27713",
+      "coordinates": {
+        "lat": 35.893312444711,
+        "lng": -78.897027442512,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/geographies/onelineaddress?address=5206+NC-55%2C+Durham%2C+NC+27713&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+        "checked_at": "2026-12-01"
+      }
     }
   ]
 }

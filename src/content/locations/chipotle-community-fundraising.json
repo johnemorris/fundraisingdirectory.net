@@ -1,0 +1,59 @@
+{
+  "provider_slug": "chipotle-community-fundraising",
+  "locations": [
+    {
+      "id": "loc_dec26_054",
+      "provider_slug": "chipotle-community-fundraising",
+      "program_id": "prog_000027",
+      "name": "Chipotle — Smithfield",
+      "participation": "location-dependent",
+      "sources": [
+        {
+          "url": "https://locations.chipotle.com/nc/smithfield/120-s-equity-dr",
+          "title": "Chipotle Smithfield",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "identity",
+            "booking",
+            "terms"
+          ]
+        },
+        {
+          "url": "https://marketing.chipotle.com/fundraisers/faq",
+          "title": "Chipotle official FAQ",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "booking",
+            "terms"
+          ]
+        }
+      ],
+      "market": "johnston-county-nc",
+      "verified_at": "2026-12-01",
+      "booking_url": "https://marketing.chipotle.com/partner/fundraiser-request/",
+      "notes": "Program exists; this exact location has not been established as a participant. Obtain store approval and written terms. December research dec26_054. County is a desk-reviewed research market; exact event/location approval remains required. Census address match; county 37101.",
+      "local_terms_override": {
+        "economics": {
+          "status": "researched-unknown",
+          "arrangements": [],
+          "notes": []
+        },
+        "notes": [
+          "Do not inherit brand economics as verified store-specific terms."
+        ]
+      },
+      "kind": "storefront",
+      "address": "120 S Equity Dr",
+      "city": "Smithfield",
+      "state": "NC",
+      "zip": "27577",
+      "coordinates": {
+        "lat": 35.506510609041,
+        "lng": -78.322025581037,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/geographies/onelineaddress?address=120+S+Equity+Dr%2C+Smithfield%2C+NC+27577&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+        "checked_at": "2026-12-01"
+      }
+    }
+  ]
+}

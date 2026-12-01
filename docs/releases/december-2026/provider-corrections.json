@@ -1,0 +1,37 @@
+[
+  {
+    "provider": "little-caesars-fundraising",
+    "status": "partially-resolved",
+    "reason": "Current Classic Meal Deal lists $7 organization profit for that product. Other SKU/bundle margins require the current schedule; historical $6/$7 conflict is not universally resolved."
+  },
+  {
+    "provider": "noodles-and-company",
+    "status": "qualified-resolution",
+    "reason": "$10 digital bowl vouchers with 50% organization giveback before processing/check deductions; redeemable only at participating locations in Minnesota, Montana, Nebraska, North Dakota and South Dakota."
+  },
+  {
+    "provider": "harris-teeter",
+    "status": "needs-recheck-retained",
+    "reason": "Ended named-beneficiary round-up does not prove open school linking."
+  },
+  {
+    "provider": "kendra-scott",
+    "status": "needs-recheck-retained",
+    "reason": "Live intake and local contract not established."
+  },
+  {
+    "provider": "panera-bread-fundraising",
+    "status": "needs-recheck-retained",
+    "reason": "Conflicting payout timing and eligibility remain; December promotion already bounded in baseline."
+  },
+  {
+    "provider": "publix",
+    "status": "needs-recheck-retained",
+    "reason": "404 landing; surviving school PDF does not prove open enrollment."
+  },
+  {
+    "provider": "worlds-finest-chocolate",
+    "status": "needs-recheck-retained",
+    "reason": "Exactly 200-case margin remains unstated."
+  }
+]

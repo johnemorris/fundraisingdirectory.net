@@ -55,6 +55,53 @@
         "source_url": "https://www.lowesfoods.com/store-locator/store-226",
         "checked_at": "2026-11-28"
       }
+    },
+    {
+      "id": "loc_dec26_056",
+      "provider_slug": "lowes-foods",
+      "program_id": "prog_590031",
+      "name": "Lowes Foods — Clayton",
+      "participation": "location-dependent",
+      "sources": [
+        {
+          "url": "https://www.lowesfoods.com/Store-Locator/Store-169",
+          "title": "Lowes Foods Clayton",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "identity",
+            "booking",
+            "terms"
+          ]
+        },
+        {
+          "url": "https://support.lowesfoods.com/hc/en-us/articles/21967916722189-What-is-Club-Cash",
+          "title": "Lowes Foods Club Cash",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "booking",
+            "terms"
+          ]
+        }
+      ],
+      "market": "johnston-county-nc",
+      "verified_at": "2026-12-01",
+      "booking_url": "https://support.lowesfoods.com/hc/en-us/articles/21967981102605-How-do-I-get-started",
+      "notes": "Corporate card program confirmed; local fulfillment and school eligibility must be checked. December research dec26_056. County is a desk-reviewed research market; exact event/location approval remains required.",
+      "local_terms_override": {
+        "economics": {
+          "status": "researched-unknown",
+          "arrangements": [],
+          "notes": []
+        },
+        "notes": [
+          "Do not inherit brand economics as verified store-specific terms."
+        ]
+      },
+      "kind": "storefront",
+      "address": "11711 Clayton Boulevard",
+      "city": "Clayton",
+      "state": "NC",
+      "zip": "27520"
     }
   ]
 }

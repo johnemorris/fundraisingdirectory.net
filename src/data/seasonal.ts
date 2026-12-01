@@ -39,7 +39,7 @@ export const SEASONAL_PLANS: readonly SeasonalPlan[] = [
     eyebrow: "Spring planning",
     title: "Spring fundraising (March – May)",
     timingGuidance:
-      "Spring campaigns align with outdoor sports, end-of-year school events, and spring planting windows. Launch 3–4 weeks before graduation, field days, or spring-break schedules, and confirm shipping cutoffs early for seasonal live plants.",
+      "Spring campaigns align with outdoor sports, end-of-year school events, and spring planting windows. Begin spring order planning in December; coordinate school calendars and confirm the current catalog before promising delivery.",
     guides: [
       {
         legacyPath: "Baseball-Fundraising",
@@ -62,7 +62,7 @@ export const SEASONAL_PLANS: readonly SeasonalPlan[] = [
       {
         providerSlug: "dutch-mill-bulbs",
         seasonality: "seasonal",
-        note: "Genuine spring selling window for flower bulbs and plants via brochure or direct-ship online orders (2–3 week campaigns).",
+        note: "Recurring spring selling season runs December 1–May 15; spring shipping is mid-March–June. Confirm the current year’s catalog and delivery cutoffs.",
       },
       {
         providerSlug: "99pledges",
@@ -201,7 +201,7 @@ export const SEASONAL_PLANS: readonly SeasonalPlan[] = [
     eyebrow: "Winter planning",
     title: "Winter fundraising (December – February)",
     timingGuidance:
-      "Winter seasons are often shorter and weather can disrupt in-person pickups. Favor digital passes, direct-shipped coffee or popcorn, indoor dining nights, and year-end giving tools with clear cutoff dates.",
+      "December year-end appeals and indoor fundraising need clear holiday cutoffs. Winter weather can disrupt in-person pickups. Favor digital passes, direct-shipped coffee or popcorn, indoor dining nights, and year-end giving tools with clear cutoff dates.",
     guides: [
       {
         legacyPath: "Basketball-Fundraising",
@@ -245,9 +245,16 @@ export const SEASONAL_PLANS: readonly SeasonalPlan[] = [
         note: "Year-round online new-goods drives well suited to winter food, coat, and supply drives.",
       },
       {
+        providerSlug: "globalgiving",
+        seasonality: "year-round",
+        note: "2026 Giving Tuesday incentives run December 1 at midnight EST–December 2 at noon EST for already eligible vetted projects. A $500,000 proportional pool and $15,000 in bonus prizes are not a guaranteed match; the new-project deadline has passed. Read full eligibility terms.",
+        promotionWindow: { start_date: "2026-12-01T00:00:00-05:00", end_date: "2026-12-02T12:00:00-05:00" },
+      },
+      {
         providerSlug: "givebutter",
         seasonality: "year-round",
-        note: "Year-round nonprofit platform for winter galas, year-end appeals, and online auctions.",
+        note: "Year-round platform. The 2026 Giving Tuesday 1% match covers qualifying online donations December 1 at midnight ET–December 2 at 5:59 a.m. ET; verified nonprofit and Wallet requirements apply, with exclusions. See the provider’s full dated terms.",
+        promotionWindow: { start_date: "2026-12-01T00:00:00-05:00", end_date: "2026-12-02T05:59:59.999-05:00" },
       },
     ],
   },

@@ -1,0 +1,315 @@
+{
+  "provider_slug": "city-barbeque",
+  "locations": [
+    {
+      "id": "loc_dec26_022",
+      "provider_slug": "city-barbeque",
+      "program_id": "prog_590033",
+      "name": "City Barbeque — Cary",
+      "participation": "location-dependent",
+      "sources": [
+        {
+          "url": "https://catering.citybbq.com/online/viewAllLocations",
+          "title": "City Barbeque official catering locations",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "identity",
+            "booking",
+            "terms"
+          ]
+        },
+        {
+          "url": "https://www.citybbq.com/community",
+          "title": "City Barbeque community",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "booking",
+            "terms"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-12-01",
+      "booking_url": "https://citybbq.force4good.com/",
+      "notes": "Program exists; this exact location has not been established as a participant. Obtain store approval and written terms. December research dec26_022. County is a desk-reviewed research market; exact event/location approval remains required. Census address match; county 37183.",
+      "local_terms_override": {
+        "economics": {
+          "status": "researched-unknown",
+          "arrangements": [],
+          "notes": []
+        },
+        "notes": [
+          "Do not inherit brand economics as verified store-specific terms."
+        ]
+      },
+      "kind": "storefront",
+      "address": "1305 Kildaire Farm Road",
+      "city": "Cary",
+      "state": "NC",
+      "zip": "27511",
+      "coordinates": {
+        "lat": 35.761288171414,
+        "lng": -78.783303866752,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/geographies/onelineaddress?address=1305+Kildaire+Farm+Road%2C+Cary%2C+NC+27511&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+        "checked_at": "2026-12-01"
+      }
+    },
+    {
+      "id": "loc_dec26_023",
+      "provider_slug": "city-barbeque",
+      "program_id": "prog_590033",
+      "name": "City Barbeque — Durham",
+      "participation": "location-dependent",
+      "sources": [
+        {
+          "url": "https://catering.citybbq.com/online/viewAllLocations",
+          "title": "City Barbeque official catering locations",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "identity",
+            "booking",
+            "terms"
+          ]
+        },
+        {
+          "url": "https://www.citybbq.com/community",
+          "title": "City Barbeque community",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "booking",
+            "terms"
+          ]
+        }
+      ],
+      "market": "durham-county-nc",
+      "verified_at": "2026-12-01",
+      "booking_url": "https://citybbq.force4good.com/",
+      "notes": "Program exists; this exact location has not been established as a participant. Obtain store approval and written terms. December research dec26_023. County is a desk-reviewed research market; exact event/location approval remains required.",
+      "local_terms_override": {
+        "economics": {
+          "status": "researched-unknown",
+          "arrangements": [],
+          "notes": []
+        },
+        "notes": [
+          "Do not inherit brand economics as verified store-specific terms."
+        ]
+      },
+      "kind": "storefront",
+      "address": "208 N Carolina 54",
+      "city": "Durham",
+      "state": "NC",
+      "zip": "27713"
+    },
+    {
+      "id": "loc_dec26_024",
+      "provider_slug": "city-barbeque",
+      "program_id": "prog_590033",
+      "name": "City Barbeque — Garner",
+      "participation": "location-dependent",
+      "sources": [
+        {
+          "url": "https://catering.citybbq.com/online/viewAllLocations",
+          "title": "City Barbeque official catering locations",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "identity",
+            "booking",
+            "terms"
+          ]
+        },
+        {
+          "url": "https://www.citybbq.com/community",
+          "title": "City Barbeque community",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "booking",
+            "terms"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-12-01",
+      "booking_url": "https://citybbq.force4good.com/",
+      "notes": "Program exists; this exact location has not been established as a participant. Obtain store approval and written terms. December research dec26_024. County is a desk-reviewed research market; exact event/location approval remains required. Census address match; county 37183.",
+      "local_terms_override": {
+        "economics": {
+          "status": "researched-unknown",
+          "arrangements": [],
+          "notes": []
+        },
+        "notes": [
+          "Do not inherit brand economics as verified store-specific terms."
+        ]
+      },
+      "kind": "storefront",
+      "address": "110 Cabela Dr",
+      "city": "Garner",
+      "state": "NC",
+      "zip": "27529",
+      "coordinates": {
+        "lat": 35.698532458508,
+        "lng": -78.584142490303,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/geographies/onelineaddress?address=110+Cabela+Dr%2C+Garner%2C+NC+27529&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+        "checked_at": "2026-12-01"
+      }
+    },
+    {
+      "id": "loc_dec26_025",
+      "provider_slug": "city-barbeque",
+      "program_id": "prog_590033",
+      "name": "City Barbeque — Lake Boone Trail",
+      "participation": "location-dependent",
+      "sources": [
+        {
+          "url": "https://catering.citybbq.com/online/viewAllLocations",
+          "title": "City Barbeque official catering locations",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "identity",
+            "booking",
+            "terms"
+          ]
+        },
+        {
+          "url": "https://www.citybbq.com/community",
+          "title": "City Barbeque community",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "booking",
+            "terms"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-12-01",
+      "booking_url": "https://citybbq.force4good.com/",
+      "notes": "Program exists; this exact location has not been established as a participant. Obtain store approval and written terms. December research dec26_025. County is a desk-reviewed research market; exact event/location approval remains required. Census address match; county 37183.",
+      "local_terms_override": {
+        "economics": {
+          "status": "researched-unknown",
+          "arrangements": [],
+          "notes": []
+        },
+        "notes": [
+          "Do not inherit brand economics as verified store-specific terms."
+        ]
+      },
+      "kind": "storefront",
+      "address": "4122 Lake Boone Trail",
+      "city": "Raleigh",
+      "state": "NC",
+      "zip": "27607",
+      "coordinates": {
+        "lat": 35.815697926709,
+        "lng": -78.695615306821,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/geographies/onelineaddress?address=4122+Lake+Boone+Trail%2C+Raleigh%2C+NC+27607&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+        "checked_at": "2026-12-01"
+      }
+    },
+    {
+      "id": "loc_dec26_026",
+      "provider_slug": "city-barbeque",
+      "program_id": "prog_590033",
+      "name": "City Barbeque — Falls of Neuse",
+      "participation": "location-dependent",
+      "sources": [
+        {
+          "url": "https://catering.citybbq.com/online/viewAllLocations",
+          "title": "City Barbeque official catering locations",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "identity",
+            "booking",
+            "terms"
+          ]
+        },
+        {
+          "url": "https://www.citybbq.com/community",
+          "title": "City Barbeque community",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "booking",
+            "terms"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-12-01",
+      "booking_url": "https://citybbq.force4good.com/",
+      "notes": "Program exists; this exact location has not been established as a participant. Obtain store approval and written terms. December research dec26_026. County is a desk-reviewed research market; exact event/location approval remains required. Census address match; county 37183.",
+      "local_terms_override": {
+        "economics": {
+          "status": "researched-unknown",
+          "arrangements": [],
+          "notes": []
+        },
+        "notes": [
+          "Do not inherit brand economics as verified store-specific terms."
+        ]
+      },
+      "kind": "storefront",
+      "address": "9424 Falls of Neuse Rd Suite 108",
+      "city": "Raleigh",
+      "state": "NC",
+      "zip": "27615",
+      "coordinates": {
+        "lat": 35.902334938046,
+        "lng": -78.604449261732,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/geographies/onelineaddress?address=9424+Falls+of+Neuse+Rd+Suite+108%2C+Raleigh%2C+NC+27615&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+        "checked_at": "2026-12-01"
+      }
+    },
+    {
+      "id": "loc_dec26_027",
+      "provider_slug": "city-barbeque",
+      "program_id": "prog_590033",
+      "name": "City Barbeque — Wendell Falls",
+      "participation": "location-dependent",
+      "sources": [
+        {
+          "url": "https://catering.citybbq.com/online/viewAllLocations",
+          "title": "City Barbeque official catering locations",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "identity",
+            "booking",
+            "terms"
+          ]
+        },
+        {
+          "url": "https://www.citybbq.com/community",
+          "title": "City Barbeque community",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "booking",
+            "terms"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-12-01",
+      "booking_url": "https://citybbq.force4good.com/",
+      "notes": "Program exists; this exact location has not been established as a participant. Obtain store approval and written terms. December research dec26_027. County is a desk-reviewed research market; exact event/location approval remains required.",
+      "local_terms_override": {
+        "economics": {
+          "status": "researched-unknown",
+          "arrangements": [],
+          "notes": []
+        },
+        "notes": [
+          "Do not inherit brand economics as verified store-specific terms."
+        ]
+      },
+      "kind": "storefront",
+      "address": "2140 Treelight Way",
+      "city": "Wendell",
+      "state": "NC",
+      "zip": "27591"
+    }
+  ]
+}

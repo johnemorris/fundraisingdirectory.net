@@ -1,0 +1,61 @@
+{
+  "provider_slug": "buds-tavern",
+  "locations": [
+    {
+      "id": "loc_dec26_040",
+      "provider_slug": "buds-tavern",
+      "program_id": "prog_590042",
+      "participation_basis": "location-program-page",
+      "name": "Bud’s Tavern — Youngsville",
+      "participation": "confirmed",
+      "sources": [
+        {
+          "url": "https://www.budstavernnc.com/contact",
+          "title": "Bud’s Tavern contact",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "identity",
+            "booking",
+            "terms"
+          ]
+        },
+        {
+          "url": "https://www.budstavernnc.com/services-6",
+          "title": "Bud’s Tavern fundraiser requests",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "participation",
+            "booking",
+            "terms"
+          ]
+        }
+      ],
+      "market": "franklin-county-nc",
+      "verified_at": "2026-12-01",
+      "booking_url": "https://www.budstavernnc.com/contact",
+      "notes": "Independent operator explicitly solicits fundraiser requests. December research dec26_040. County is a desk-reviewed research market; exact event/location approval remains required. Census address match; county 37069.",
+      "local_terms_override": {
+        "economics": {
+          "status": "researched-unknown",
+          "arrangements": [],
+          "notes": []
+        },
+        "notes": [
+          "Do not inherit brand economics as verified store-specific terms."
+        ]
+      },
+      "kind": "storefront",
+      "address": "823 Youngsville Blvd S",
+      "city": "Youngsville",
+      "state": "NC",
+      "zip": "27596",
+      "coordinates": {
+        "lat": 36.00771918025,
+        "lng": -78.490400082344,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/geographies/onelineaddress?address=823+Youngsville+Blvd+S%2C+Youngsville%2C+NC+27596&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+        "checked_at": "2026-12-01"
+      }
+    }
+  ]
+}

@@ -169,8 +169,8 @@ programs:
           caveats:
             - "Offline gifts, cash, checks (including mobile check deposits), external transfers into Wallet, and refunded or disputed transactions are excluded; match rewards begin depositing into Givebutter Wallet on December 11, 2026"
           effective_window:
-            start_date: "2026-12-01"
-            end_date: "2026-12-02"
+            start_date: "2026-12-01T00:00:00-05:00"
+            end_date: "2026-12-02T05:59:59.999-05:00"
       notes:
         - "Auction payment settings can alter whether the tips-enabled waiver is available; auto-charged auction payments incur the published platform and processing fees."
     requirements:

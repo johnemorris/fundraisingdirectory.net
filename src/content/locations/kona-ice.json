@@ -90,6 +90,47 @@
         "counties": [],
         "notes": "No service boundary inferred from the operator name."
       }
+    },
+    {
+      "id": "loc_dec26_067",
+      "provider_slug": "kona-ice",
+      "program_id": "prog_510420",
+      "name": "Kona Ice — Kona Ice of Clayton",
+      "participation": "confirmed",
+      "sources": [
+        {
+          "url": "https://www.kona-ice.com/local-site/kona-ice-of-clayton/",
+          "title": "Kona Ice of Clayton operator fundraising",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "identity",
+            "participation",
+            "booking",
+            "terms"
+          ]
+        }
+      ],
+      "market": "johnston-county-nc",
+      "verified_at": "2026-12-01",
+      "booking_url": "https://www.kona-ice.com/local-site/kona-ice-of-clayton/",
+      "notes": "Confirmed fundraising operator; match to a customer county requires event-ZIP acceptance. Reuse canonical Kona Ice program and brand. December research dec26_067. County is a desk-reviewed research market; exact event/location approval remains required.",
+      "local_terms_override": {
+        "economics": {
+          "status": "researched-unknown",
+          "arrangements": [],
+          "notes": []
+        },
+        "notes": [
+          "Do not inherit brand economics as verified store-specific terms."
+        ]
+      },
+      "kind": "territory",
+      "area": {
+        "type": "unresolved",
+        "zips": [],
+        "counties": [],
+        "notes": "Operator booking requires event ZIP. No exclusive coverage published."
+      }
     }
   ]
 }

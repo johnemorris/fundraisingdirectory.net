@@ -1,0 +1,38 @@
+{
+  "result": "PASS",
+  "baseline": "4798765e667e79284cb183b29ffd64c051575d0e",
+  "before": {
+    "providers": 84,
+    "programs": 117,
+    "locations": 55,
+    "brands": 84
+  },
+  "after": {
+    "providers": 100,
+    "programs": 135,
+    "locations": 111,
+    "brands": 100
+  },
+  "decisions": {
+    "opportunities": 67,
+    "imported": 56,
+    "deferred": 11,
+    "newIdentities": 20,
+    "created": 16,
+    "deferredIdentities": 4,
+    "reused": 13
+  },
+  "preserved": {
+    "existingLocations": 55,
+    "providerIdentities": 84,
+    "brandRecords": 84,
+    "allProgramIds": true,
+    "allAffiliations": true
+  },
+  "checks": [
+    "No original location mutated or removed",
+    "Existing provider/program/brand identities retained",
+    "All 67 opportunities and 20 potential new identities reconciled",
+    "No affiliate destination activated"
+  ]
+}

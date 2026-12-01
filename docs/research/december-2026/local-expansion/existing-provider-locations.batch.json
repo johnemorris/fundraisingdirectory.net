@@ -1,0 +1,464 @@
+{
+  "providers": [],
+  "locations": [
+    {
+      "id": "loc_dec26_001",
+      "kind": "storefront",
+      "provider_slug": "panera-bread-fundraising",
+      "program_id": "prog_000071",
+      "name": "Panera Bread – Clayton – Highway 42",
+      "address": "81 District Way",
+      "city": "Clayton",
+      "state": "NC",
+      "zip": "27527",
+      "market": "johnston-county-nc",
+      "participation": "confirmed",
+      "participation_basis": "booking-directory",
+      "verified_at": "2026-12-01",
+      "booking_url": "https://fundraising.panerabread.com/locations/clayton-hwy-42-ne-flowers-pkwy",
+      "notes": "December research dec26_001. Official fundraising listing confirms participation, not an approved event or current date inventory. County assignment is provisional until exact geography review. Do not inherit a missing local rate from the national provider.",
+      "sources": [
+        {
+          "url": "https://fundraising.panerabread.com/locations/clayton-hwy-42-ne-flowers-pkwy",
+          "title": "Panera Clayton – Highway 42",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "identity",
+            "participation",
+            "booking",
+            "terms"
+          ]
+        }
+      ],
+      "local_terms_override": {
+        "economics": {
+          "status": "known",
+          "arrangements": [
+            {
+              "type": "restaurant-give-back",
+              "value": {
+                "kind": "percentage",
+                "percent": 25
+              },
+              "basis": "Qualifying net event sales",
+              "conditions": [
+                "Minimum $150 net qualifying sales.",
+                "Event approval and confirmation email required."
+              ],
+              "caveats": [
+                "No current calendar availability verified."
+              ]
+            }
+          ],
+          "notes": []
+        },
+        "notes": [
+          "25% qualifying net sales; $150 minimum."
+        ]
+      }
+    },
+    {
+      "id": "loc_dec26_002",
+      "kind": "storefront",
+      "provider_slug": "panera-bread-fundraising",
+      "program_id": "prog_000071",
+      "name": "Panera Bread – Smithfield – E Market",
+      "address": "1716 E Market St",
+      "city": "Smithfield",
+      "state": "NC",
+      "zip": "27577",
+      "market": "johnston-county-nc",
+      "participation": "confirmed",
+      "participation_basis": "booking-directory",
+      "verified_at": "2026-12-01",
+      "booking_url": "https://fundraising.panerabread.com/locations/smithfield-e-market-st-west-of-i-95",
+      "notes": "December research dec26_002. Official fundraising listing confirms participation, not an approved event or current date inventory. County assignment is provisional until exact geography review. Do not inherit a missing local rate from the national provider.",
+      "sources": [
+        {
+          "url": "https://fundraising.panerabread.com/locations/smithfield-e-market-st-west-of-i-95",
+          "title": "Panera Smithfield – E Market",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "identity",
+            "participation",
+            "booking"
+          ]
+        },
+        {
+          "url": "https://fundraising.panerabread.com/",
+          "title": "Panera program overview",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "terms"
+          ]
+        }
+      ],
+      "local_terms_override": {
+        "economics": {
+          "status": "researched-unknown",
+          "arrangements": [],
+          "notes": []
+        },
+        "notes": [
+          "Current local financial terms not established. This override prevents inheritance of a brand rate as a verified local rate."
+        ]
+      }
+    },
+    {
+      "id": "loc_dec26_003",
+      "kind": "storefront",
+      "provider_slug": "panera-bread-fundraising",
+      "program_id": "prog_000071",
+      "name": "Panera Bread – Duke University – Broadhead Center",
+      "address": "416 Chapel Drive",
+      "city": "Durham",
+      "state": "NC",
+      "zip": "27708",
+      "market": "durham-county-nc",
+      "participation": "confirmed",
+      "participation_basis": "booking-directory",
+      "verified_at": "2026-12-01",
+      "booking_url": "https://fundraising.panerabread.com/locations/duke-university-the-broadhead-center-west-union-building-main-floor",
+      "notes": "December research dec26_003. Official fundraising listing confirms participation, not an approved event or current date inventory. County assignment is provisional until exact geography review. Do not inherit a missing local rate from the national provider.",
+      "sources": [
+        {
+          "url": "https://fundraising.panerabread.com/locations/duke-university-the-broadhead-center-west-union-building-main-floor",
+          "title": "Panera Duke University – Broadhead Center",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "identity",
+            "participation",
+            "booking",
+            "terms"
+          ]
+        }
+      ],
+      "local_terms_override": {
+        "economics": {
+          "status": "known",
+          "arrangements": [
+            {
+              "type": "restaurant-give-back",
+              "value": {
+                "kind": "percentage",
+                "percent": 25
+              },
+              "basis": "Qualifying net event sales",
+              "conditions": [
+                "Minimum $150 net qualifying sales.",
+                "Event approval and confirmation email required."
+              ],
+              "caveats": [
+                "No current calendar availability verified."
+              ]
+            }
+          ],
+          "notes": []
+        },
+        "notes": [
+          "25% qualifying net sales; $150 minimum. Campus access/hours require confirmation."
+        ]
+      }
+    },
+    {
+      "id": "loc_dec26_004",
+      "kind": "storefront",
+      "provider_slug": "panera-bread-fundraising",
+      "program_id": "prog_000071",
+      "name": "Panera Bread – Durham – Gateway Terrace",
+      "address": "3301 Watkins Rd",
+      "city": "Durham",
+      "state": "NC",
+      "zip": "27707",
+      "market": "durham-county-nc",
+      "participation": "confirmed",
+      "participation_basis": "booking-directory",
+      "verified_at": "2026-12-01",
+      "booking_url": "https://fundraising.panerabread.com/locations/durham-gateway-terrace-off-watkins-rd",
+      "notes": "December research dec26_004. Official fundraising listing confirms participation, not an approved event or current date inventory. County assignment is provisional until exact geography review. Do not inherit a missing local rate from the national provider.",
+      "sources": [
+        {
+          "url": "https://fundraising.panerabread.com/locations/near/north-carolina/durham",
+          "title": "Panera Durham participating fundraising directory",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "identity",
+            "participation",
+            "booking"
+          ]
+        },
+        {
+          "url": "https://fundraising.panerabread.com/",
+          "title": "Panera program overview",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "terms"
+          ]
+        }
+      ],
+      "local_terms_override": {
+        "economics": {
+          "status": "researched-unknown",
+          "arrangements": [],
+          "notes": []
+        },
+        "notes": [
+          "Current local financial terms not established. This override prevents inheritance of a brand rate as a verified local rate."
+        ]
+      }
+    },
+    {
+      "id": "loc_dec26_005",
+      "kind": "storefront",
+      "provider_slug": "panera-bread-fundraising",
+      "program_id": "prog_000071",
+      "name": "Panera Bread – Durham – Shoppes at Independence",
+      "address": "3800 N Roxboro St",
+      "city": "Durham",
+      "state": "NC",
+      "zip": "27704",
+      "market": "durham-county-nc",
+      "participation": "confirmed",
+      "participation_basis": "booking-directory",
+      "verified_at": "2026-12-01",
+      "booking_url": "https://fundraising.panerabread.com/locations/durham-shoppes-at-independence",
+      "notes": "December research dec26_005. Official fundraising listing confirms participation, not an approved event or current date inventory. County assignment is provisional until exact geography review. Do not inherit a missing local rate from the national provider.",
+      "sources": [
+        {
+          "url": "https://fundraising.panerabread.com/locations/durham-shoppes-at-independence",
+          "title": "Panera Durham – Shoppes at Independence",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "identity",
+            "participation",
+            "booking",
+            "terms"
+          ]
+        }
+      ],
+      "local_terms_override": {
+        "economics": {
+          "status": "known",
+          "arrangements": [
+            {
+              "type": "restaurant-give-back",
+              "value": {
+                "kind": "percentage",
+                "percent": 25
+              },
+              "basis": "Qualifying net event sales",
+              "conditions": [
+                "Minimum $150 net qualifying sales.",
+                "Event approval and confirmation email required."
+              ],
+              "caveats": [
+                "No current calendar availability verified."
+              ]
+            }
+          ],
+          "notes": []
+        },
+        "notes": [
+          "25% qualifying net sales; $150 minimum."
+        ]
+      }
+    },
+    {
+      "id": "loc_dec26_006",
+      "kind": "storefront",
+      "provider_slug": "panera-bread-fundraising",
+      "program_id": "prog_000071",
+      "name": "Panera Bread – Durham – Shops at Erwin Mill",
+      "address": "737 Ninth St",
+      "city": "Durham",
+      "state": "NC",
+      "zip": "27705",
+      "market": "durham-county-nc",
+      "participation": "confirmed",
+      "participation_basis": "booking-directory",
+      "verified_at": "2026-12-01",
+      "booking_url": "https://fundraising.panerabread.com/locations/durham-shops-at-erwin-mill",
+      "notes": "December research dec26_006. Official fundraising listing confirms participation, not an approved event or current date inventory. County assignment is provisional until exact geography review. Do not inherit a missing local rate from the national provider.",
+      "sources": [
+        {
+          "url": "https://fundraising.panerabread.com/locations/durham-shops-at-erwin-mill",
+          "title": "Panera Durham – Shops at Erwin Mill",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "identity",
+            "participation",
+            "booking"
+          ]
+        },
+        {
+          "url": "https://fundraising.panerabread.com/",
+          "title": "Panera program overview",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "terms"
+          ]
+        }
+      ],
+      "local_terms_override": {
+        "economics": {
+          "status": "researched-unknown",
+          "arrangements": [],
+          "notes": []
+        },
+        "notes": [
+          "Current local financial terms not established. This override prevents inheritance of a brand rate as a verified local rate."
+        ]
+      }
+    },
+    {
+      "id": "loc_dec26_007",
+      "kind": "storefront",
+      "provider_slug": "panera-bread-fundraising",
+      "program_id": "prog_000071",
+      "name": "Panera Bread – Durham – Streets at Southpoint",
+      "address": "6702 Fayetteville Road",
+      "city": "Durham",
+      "state": "NC",
+      "zip": "27713",
+      "market": "durham-county-nc",
+      "participation": "confirmed",
+      "participation_basis": "booking-directory",
+      "verified_at": "2026-12-01",
+      "booking_url": "https://fundraising.panerabread.com/locations/durham-the-streets-at-southpoint-level-1",
+      "notes": "December research dec26_007. Official fundraising listing confirms participation, not an approved event or current date inventory. County assignment is provisional until exact geography review. Do not inherit a missing local rate from the national provider.",
+      "sources": [
+        {
+          "url": "https://fundraising.panerabread.com/locations/durham-the-streets-at-southpoint-level-1",
+          "title": "Panera Durham – Streets at Southpoint",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "identity",
+            "participation",
+            "booking"
+          ]
+        },
+        {
+          "url": "https://fundraising.panerabread.com/",
+          "title": "Panera program overview",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "terms"
+          ]
+        }
+      ],
+      "local_terms_override": {
+        "economics": {
+          "status": "researched-unknown",
+          "arrangements": [],
+          "notes": []
+        },
+        "notes": [
+          "Current local financial terms not established. This override prevents inheritance of a brand rate as a verified local rate."
+        ]
+      }
+    },
+    {
+      "id": "loc_dec26_008",
+      "kind": "storefront",
+      "provider_slug": "panera-bread-fundraising",
+      "program_id": "prog_000071",
+      "name": "Panera Bread – Chapel Hill – W Franklin",
+      "address": "213 W Franklin St",
+      "city": "Chapel Hill",
+      "state": "NC",
+      "zip": "27516",
+      "market": "orange-county-nc",
+      "participation": "confirmed",
+      "participation_basis": "booking-directory",
+      "verified_at": "2026-12-01",
+      "booking_url": "https://fundraising.panerabread.com/locations/chapel-hill-w-franklin-st-west-of-columbia-st",
+      "notes": "December research dec26_008. Official fundraising listing confirms participation, not an approved event or current date inventory. County assignment is provisional until exact geography review. Do not inherit a missing local rate from the national provider.",
+      "sources": [
+        {
+          "url": "https://fundraising.panerabread.com/locations/chapel-hill-w-franklin-st-west-of-columbia-st",
+          "title": "Panera Chapel Hill – W Franklin",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "identity",
+            "participation",
+            "booking",
+            "terms"
+          ]
+        }
+      ],
+      "local_terms_override": {
+        "economics": {
+          "status": "known",
+          "arrangements": [
+            {
+              "type": "restaurant-give-back",
+              "value": {
+                "kind": "percentage",
+                "percent": 25
+              },
+              "basis": "Qualifying net event sales",
+              "conditions": [
+                "Minimum $150 net qualifying sales.",
+                "Event approval and confirmation email required."
+              ],
+              "caveats": [
+                "No current calendar availability verified."
+              ]
+            }
+          ],
+          "notes": []
+        },
+        "notes": [
+          "25% qualifying net sales; $150 minimum."
+        ]
+      }
+    },
+    {
+      "id": "loc_dec26_065",
+      "kind": "storefront",
+      "provider_slug": "autobell-car-wash",
+      "program_id": "prog_500076",
+      "name": "Autobell Car Wash – Durham NC-55",
+      "address": "5206 NC-55",
+      "city": "Durham",
+      "state": "NC",
+      "zip": "27713",
+      "market": "durham-county-nc",
+      "participation": "confirmed",
+      "participation_basis": "location-program-page",
+      "verified_at": "2026-12-01",
+      "booking_url": "https://www.autobell.com/fundraising/",
+      "notes": "December research dec26_065. Store-specific fundraising statement confirms participation; economics pending. County assignment is provisional until exact geography review. Do not inherit a missing local rate from the national provider.",
+      "sources": [
+        {
+          "url": "https://www.autobell.com/location/north-carolina/durham/5206-nc-55/",
+          "title": "Autobell Durham fundraising",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "identity",
+            "participation",
+            "booking"
+          ]
+        },
+        {
+          "url": "https://www.autobell.com/fundraising/",
+          "title": "Autobell fundraising landing",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "terms"
+          ]
+        }
+      ],
+      "local_terms_override": {
+        "economics": {
+          "status": "researched-unknown",
+          "arrangements": [],
+          "notes": []
+        },
+        "notes": [
+          "Current local financial terms not established. This override prevents inheritance of a brand rate as a verified local rate."
+        ]
+      }
+    }
+  ]
+}

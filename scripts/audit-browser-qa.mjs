@@ -125,13 +125,23 @@ try {
     const p = await dated.newPage(); await p.clock.install({ time: new Date(date) });
     await p.goto(base + '/providers/panera-bread-fundraising/');
     assert.match(await p.locator('[data-date-status]').innerText(), expected);
-    assert.equal(await p.locator('[data-dated-terms]').getAttribute('data-dated-status'), expectedStatus);
+    assert.equal(await p.locator('[data-dated-terms]').first().getAttribute('data-dated-status'), expectedStatus);
     assert.match(await p.locator('[data-dated-terms]').innerText(), /30%/);
     await p.goto(base + '/ideas/');
-    assert.match(await p.locator('[data-dated-terms] [data-date-status]').innerText(), expected);
-    assert.equal(await p.locator('[data-dated-terms]').getAttribute('data-dated-status'), expectedStatus);
-    observations.push({ paneraDate: date, status: await p.locator('[data-dated-terms] [data-date-status]').innerText() });
+    assert.match(await p.locator('[data-dated-terms] [data-date-status]').first().innerText(), expected);
+    assert.equal(await p.locator('[data-dated-terms]').first().getAttribute('data-dated-status'), expectedStatus);
+    observations.push({ paneraDate: date, status: await p.locator('[data-dated-terms] [data-date-status]').first().innerText() });
     await dated.close();
+  }
+  for (const [slug,before,after] of [['givebutter','2026-12-02T10:59:59Z','2026-12-02T11:00:00Z'],['globalgiving','2026-12-02T16:59:59Z','2026-12-02T17:00:01Z']]) {
+    const dated=await browser.newContext();const p=await dated.newPage();await p.clock.install({time:new Date(before)});
+    await p.goto(base+'/providers/'+slug+'/');assert.equal(await p.locator('[data-dated-terms]').first().getAttribute('data-dated-status'),'active');
+    await p.clock.setSystemTime(new Date(after));await p.clock.fastForward(60_001);
+    assert.equal(await p.locator('[data-dated-terms]').first().getAttribute('data-dated-status'),'expired');
+    await p.goto(base+'/ideas/');assert.equal(await p.locator(`[data-dated-terms]:has(a[href="/providers/${slug}/"])`).getAttribute('data-dated-status'),'expired');
+    await p.goto(base+'/providers/local/?zip=27604&radius=10');await p.waitForFunction(()=>document.querySelector('#local-results').getAttribute('aria-busy')==='false');
+    assert.equal(await p.locator(`[data-local-brand="${slug}"] .local-promotion`).count(),0);
+    observations.push({timestampProvider:slug,after,status:'expired on open page, seasonal list and local search'});await dated.close();
   }
   const nojs = await browser.newContext({ javaScriptEnabled: false });
   const fallback = await nojs.newPage(); await fallback.goto(base + '/providers/panera-bread-fundraising/');

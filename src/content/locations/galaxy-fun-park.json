@@ -1,0 +1,79 @@
+{
+  "provider_slug": "galaxy-fun-park",
+  "locations": [
+    {
+      "id": "loc_dec26_034",
+      "provider_slug": "galaxy-fun-park",
+      "program_id": "prog_590038",
+      "participation_basis": "location-program-page",
+      "name": "Galaxy Fun Park — Raleigh",
+      "participation": "confirmed",
+      "sources": [
+        {
+          "url": "https://galaxyfunpark.com/",
+          "title": "Galaxy Fun Park address",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "identity",
+            "booking",
+            "terms"
+          ]
+        },
+        {
+          "url": "https://galaxyfunpark.com/group-outings/fundraising-events/",
+          "title": "Galaxy Fun Park fundraising",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "participation",
+            "booking",
+            "terms"
+          ]
+        },
+        {
+          "url": "https://galaxyfunpark.com/group-outings/",
+          "title": "Galaxy general group rules",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "booking",
+            "terms"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-12-01",
+      "booking_url": "mailto:parties@galaxyfunpark.com",
+      "notes": "Local venue has a specific fundraiser package. December research dec26_034. County is a desk-reviewed research market; exact event/location approval remains required.",
+      "local_terms_override": {
+        "economics": {
+          "status": "known",
+          "arrangements": [
+            {
+              "type": "other",
+              "value": {
+                "kind": "variable",
+                "description": "15% of packages and cafe sales."
+              },
+              "basis": "Organization fundraising benefit; not publisher compensation",
+              "conditions": [
+                "Two-hour unlimited package; general group conditions require confirmation for this format.",
+                "Limited dates; weather deposit rescheduling within 90 days."
+              ],
+              "caveats": [
+                "Obtain written terms and exact location approval."
+              ]
+            }
+          ],
+          "notes": []
+        },
+        "notes": [
+          "Do not inherit brand economics as verified store-specific terms."
+        ]
+      },
+      "kind": "storefront",
+      "address": "14460 Falls of Neuse Rd",
+      "city": "Raleigh",
+      "state": "NC",
+      "zip": "27614"
+    }
+  ]
+}

@@ -1,3 +1,4 @@
+import { LOCAL_MARKETS } from '../data/localMarkets.ts';
 import type { LocalLocation } from '../data/localRecords.ts';
 import type { LocalDiscovery } from '../data/localMetadata.ts';
 export type ZipPoint = [number, number, string[]];
@@ -34,7 +35,7 @@ export function seasonalStatus(season: LocalDiscovery['seasonal'], date: string)
 const stateFips: Record<string,string> = {NC:'37',SC:'45',VA:'51',MD:'24',DE:'10',DC:'11',FL:'12',GA:'13',AL:'01',TN:'47',KY:'21'};
 export function matchLocal(index: LocalIndex, zip: string, radius: number, point: ZipPoint | null, today = new Date().toISOString().slice(0,10)) {
   const nearby: LocalResult[] = [], dependent: LocalResult[] = [], national: LocalResult[] = [], inKind: LocalResult[] = [];
-  const covered = point?.[2].includes('37183') ?? false;
+  const covered = Boolean(point && LOCAL_MARKETS.some(m => point[2].includes(m.fips)));
   const us = point ? !point[2].some(county => county.startsWith('72')) : true;
   for(const program of index.programs) {
     if(program.local?.program_status === 'unverified') continue;
@@ -62,7 +63,7 @@ export function matchLocal(index: LocalIndex, zip: string, radius: number, point
       } else {
         const matches=(location.area.type==='zip-list'&&location.area.zips.includes(zip)) || Boolean(point && location.area.type==='county-list'&&point[2].length>0&&point[2].every(c=>location.area.counties.includes(c)));
         if(matches && location.participation==='confirmed') {nearby.push({program,location,season,reason:'Published service territory matches this ZIP area; confirm event acceptance.'});hasLocationMatch=true;}
-        else if(covered && location.area.type==='unresolved') {dependent.push({program,location,season,reason:'Confirmed mobile operator; exact event-ZIP assignment is not verified. No distance or coverage boundary is inferred.'});hasLocationMatch=true;}
+        else if(point && LOCAL_MARKETS.some(m=>m.name.toLowerCase().replace(' county','-county-nc')===location.market && point[2].includes(m.fips)) && location.area.type==='unresolved') {dependent.push({program,location,season,reason:'Confirmed mobile operator; exact event-ZIP assignment is not verified. No distance or coverage boundary is inferred.'});hasLocationMatch=true;}
       }
     }
     if(regionApplies && !hasLocationMatch) dependent.push({program,season,reason:program.local.participation_notes});

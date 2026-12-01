@@ -1,10 +1,10 @@
 meta:
-  id: "prov_000040"
+  id: prov_000040
   schema_version: 2
-  created_at: "2026-09-20"
-  created_by: "user_000001"
-  modified_at: "2026-09-20"
-  modified_by: "user_000001"
+  created_at: '2026-09-20'
+  created_by: user_000001
+  modified_at: '2026-12-01'
+  modified_by: user_000001
   deleted: false
   deleted_at: null
   deleted_by: null
@@ -62,60 +62,73 @@ classification:
     - "children-families"
     - "hunger-food-security"
 economics:
-  status: "known"
+  status: known
   arrangements:
-    - type: "upfront-cost"
+    - type: upfront-cost
       value:
-        kind: "amount"
+        kind: amount
         amount: 0
-        currency: "USD"
-      basis: "Application, setup, monthly, and annual access"
+        currency: USD
+      basis: Application, setup, monthly, and annual access
       conditions:
-        - "The organization passes due diligence and is admitted"
+        - The organization passes due diligence and is admitted
       caveats: []
-    - type: "platform-fee"
+    - type: platform-fee
       value:
-        kind: "percentage"
+        kind: percentage
         percent: 12
-      basis: "Initial $5,000 raised by any organization and GlobalGiving-managed donations"
+      basis: Initial $5,000 raised by any organization and GlobalGiving-managed donations
       conditions: []
       caveats: []
-    - type: "platform-fee"
+    - type: platform-fee
       value:
-        kind: "percentage"
+        kind: percentage
         percent: 5
-      basis: "Direct project donations after the initial $5,000 for U.S.- or U.K.-registered organizations"
+      basis: Direct project donations after the initial $5,000 for U.S.- or U.K.-registered organizations
       conditions:
-        - "The organization maintains active due diligence and qualifying partner status"
+        - The organization maintains active due diligence and qualifying partner status
       caveats: []
-    - type: "platform-fee"
+    - type: platform-fee
       value:
-        kind: "percentage"
+        kind: percentage
         percent: 7
-      basis: "Direct project donations after the initial $5,000 for organizations registered outside the United States and United Kingdom"
+      basis: Direct project donations after the initial $5,000 for organizations registered outside the United States and United Kingdom
       conditions:
-        - "The organization maintains active due diligence and qualifying partner status"
+        - The organization maintains active due diligence and qualifying partner status
       caveats: []
-    - type: "processing-fee"
+    - type: processing-fee
       value:
-        kind: "percentage"
+        kind: percentage
         percent: 3
-      basis: "Donations"
+      basis: Donations
       conditions: []
       caveats:
-        - "Fees are negotiable for larger commitments"
-    - type: "minimum-payout"
+        - Fees are negotiable for larger commitments
+    - type: minimum-payout
       value:
-        kind: "amount"
+        kind: amount
         amount: 250
-        currency: "USD"
-      basis: "International organization disbursement threshold under the documented FXecute process"
+        currency: USD
+      basis: International organization disbursement threshold under the documented FXecute process
       conditions:
-        - "The partner is outside the United States and receives funds through the applicable international process"
+        - The partner is outside the United States and receives funds through the applicable international process
       caveats:
-        - "Location and disbursement method affect delivery and transfer costs"
+        - Location and disbursement method affect delivery and transfer costs
+    - type: other
+      value:
+        kind: variable
+        description: '2026 Giving Tuesday: $500,000 proportional incentive pool plus $15,000 bonus prizes; no guaranteed match rate.'
+      basis: Eligible donations to participating vetted projects, December 1 at 00:00 EST–December 2 at noon EST, 2026.
+      conditions:
+        - Existing vetted organizations and eligible projects only; new-project submission deadline was November 24, 2026 at 17:00 EST.
+        - Only up to $2,500 per unique donor per organization counts toward incentive calculation; official exclusions and campaign rules apply.
+      caveats:
+        - This is a proportional pool and competitive prizes, not a dollar-for-dollar match or publisher income. New applicants cannot assume immediate event eligibility.
+      effective_window:
+        start_date: '2026-12-01T00:00:00-05:00'
+        end_date: '2026-12-02T12:00:00-05:00'
   notes:
-    - "GlobalGiving states that at least 85 cents of each donated dollar reaches nonprofit partners across the documented fee tiers. Gift Aid and managed projects have separate published treatment."
+    - GlobalGiving states that at least 85 cents of each donated dollar reaches nonprofit partners across the documented fee tiers. Gift Aid and managed projects have separate published treatment.
 programs:
   - id: "prog_000058"
     products_services:
@@ -234,106 +247,128 @@ status:
   inactive_since: null
   inactive_reason: null
 verification:
-  level: "verified"
-  review_status: "current"
-  completeness: "anchor-quality"
-  first_researched_at: "2026-09-20"
-  reviewed_by: "FRD batch 3 research"
-  verified_by: "FRD batch 3 research"
+  level: verified
+  review_status: current
+  completeness: anchor-quality
+  first_researched_at: '2026-09-20'
+  reviewed_by: FRD batch 3 research
+  verified_by: FRD batch 3 research
   sources:
-    - id: "src_000131"
-      title: "How GlobalGiving Works"
-      status: "current"
+    - id: src_000131
+      title: How GlobalGiving Works
+      status: current
       supports:
-        - path: "identity"
-          status: "current"
+        - path: identity
+          status: current
           notes: null
-        - path: "classification"
-          status: "current"
+        - path: classification
+          status: current
           notes: null
-        - path: "programs.globalgiving-nonprofit-partnership.summary"
-          status: "current"
+        - path: programs.globalgiving-nonprofit-partnership.summary
+          status: current
           notes: null
-        - path: "geography"
-          status: "current"
+        - path: geography
+          status: current
           notes: null
-        - path: "content.summary"
-          status: "current"
+        - path: content.summary
+          status: current
           notes: null
       notes: null
-      type: "official-provider"
-      url: "https://www.globalgiving.org/aboutus/how-it-works/"
-      checked_at: "2026-09-20"
-    - id: "src_000132"
-      title: "GlobalGiving Fees"
-      status: "current"
+      type: official-provider
+      url: https://www.globalgiving.org/aboutus/how-it-works/
+      checked_at: '2026-09-20'
+    - id: src_000132
+      title: GlobalGiving Fees
+      status: current
       supports:
-        - path: "economics"
-          status: "current"
+        - path: economics
+          status: current
           notes: null
       notes: null
-      type: "terms-or-fees"
-      url: "https://www.globalgiving.org/aboutus/fee/"
-      checked_at: "2026-09-20"
-    - id: "src_000133"
-      title: "GlobalGiving for Nonprofits"
-      status: "current"
+      type: terms-or-fees
+      url: https://www.globalgiving.org/aboutus/fee/
+      checked_at: '2026-09-20'
+    - id: src_000133
+      title: GlobalGiving for Nonprofits
+      status: current
       supports:
-        - path: "programs.globalgiving-nonprofit-partnership.requirements"
-          status: "current"
+        - path: programs.globalgiving-nonprofit-partnership.requirements
+          status: current
           notes: null
-        - path: "geography"
-          status: "current"
+        - path: geography
+          status: current
           notes: null
-        - path: "content.best_for"
-          status: "current"
+        - path: content.best_for
+          status: current
           notes: null
       notes: null
-      type: "official-program"
-      url: "https://www.globalgiving.org/nonprofits/"
-      checked_at: "2026-09-20"
-    - id: "src_000134"
-      title: "GlobalGiving Nonprofit Vetting"
-      status: "current"
+      type: official-program
+      url: https://www.globalgiving.org/nonprofits/
+      checked_at: '2026-09-20'
+    - id: src_000134
+      title: GlobalGiving Nonprofit Vetting
+      status: current
       supports:
-        - path: "programs.globalgiving-nonprofit-partnership.requirements"
-          status: "current"
+        - path: programs.globalgiving-nonprofit-partnership.requirements
+          status: current
           notes: null
-        - path: "programs.globalgiving-nonprofit-partnership.logistics"
-          status: "current"
+        - path: programs.globalgiving-nonprofit-partnership.logistics
+          status: current
           notes: null
       notes: null
-      type: "official-program"
-      url: "https://www.globalgiving.org/aboutus/how-it-works/vetting/"
-      checked_at: "2026-09-20"
-    - id: "src_000135"
-      title: "GlobalGiving Nonprofit Partner Handbook — Start Fundraising"
-      status: "current"
+      type: official-program
+      url: https://www.globalgiving.org/aboutus/how-it-works/vetting/
+      checked_at: '2026-09-20'
+    - id: src_000135
+      title: GlobalGiving Nonprofit Partner Handbook — Start Fundraising
+      status: current
       supports:
-        - path: "economics"
-          status: "current"
+        - path: economics
+          status: current
           notes: null
-        - path: "programs.globalgiving-nonprofit-partnership.timing"
-          status: "current"
+        - path: programs.globalgiving-nonprofit-partnership.timing
+          status: current
           notes: null
-        - path: "programs.globalgiving-nonprofit-partnership.logistics"
-          status: "current"
+        - path: programs.globalgiving-nonprofit-partnership.logistics
+          status: current
           notes: null
       notes: null
-      type: "platform-documentation"
-      url: "https://www.globalgiving.org/nonprofit-partner-handbook/start-fundraising/"
-      checked_at: "2026-09-20"
-    - id: "src_000136"
-      title: "GlobalGiving China Partner Disbursement Timing"
-      status: "current"
+      type: platform-documentation
+      url: https://www.globalgiving.org/nonprofit-partner-handbook/start-fundraising/
+      checked_at: '2026-09-20'
+    - id: src_000136
+      title: GlobalGiving China Partner Disbursement Timing
+      status: current
       supports:
-        - path: "programs.globalgiving-nonprofit-partnership.timing"
-          status: "current"
+        - path: programs.globalgiving-nonprofit-partnership.timing
+          status: current
           notes: null
       notes: null
-      type: "platform-documentation"
-      url: "https://support.globalgiving.org/hc/en-us/articles/8407592519444-When-will-my-organization-receive-the-money-we-raised-for-organizations-registered-in-China"
-      checked_at: "2026-09-20"
+      type: platform-documentation
+      url: https://support.globalgiving.org/hc/en-us/articles/8407592519444-When-will-my-organization-receive-the-money-we-raised-for-organizations-registered-in-China
+      checked_at: '2026-09-20'
+    - id: src_591250
+      type: official-provider
+      url: https://www.globalgiving.org/leaderboards/givingtuesday-2026/info/
+      title: 2026 Giving Tuesday overview
+      checked_at: '2026-12-01'
+      status: current
+      supports:
+        - path: economics
+          status: current
+          notes: Only the dated 2026 incentive arrangement; existing fees not recertified.
+      notes: December monetization research, reused for this staging release.
+    - id: src_591251
+      type: official-provider
+      url: https://www.globalgiving.org/leaderboards/givingtuesday-2026/terms/
+      title: 2026 Giving Tuesday terms
+      checked_at: '2026-12-01'
+      status: current
+      supports:
+        - path: economics
+          status: current
+          notes: Only the dated 2026 incentive arrangement; existing fees not recertified.
+      notes: December monetization research, reused for this staging release.
 provenance:
   discovered_via:
     - "editorial-research"

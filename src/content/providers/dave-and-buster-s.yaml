@@ -3,7 +3,7 @@ meta:
   schema_version: 2
   created_at: '2026-11-28'
   created_by: user_000001
-  modified_at: '2026-11-28'
+  modified_at: '2026-12-01'
   modified_by: user_000001
   deleted: false
   deleted_at: null
@@ -185,6 +185,81 @@ programs:
         - Spirit Nights coordinated with local store Special Events department (typically Mon/Tue/Thu); Power Card campaigns often via GroupRaise.
     outcomes:
       - cash
+  - id: prog_590048
+    name: Digital Power Card campaign
+    slug: digital-power-card-campaign
+    url: https://groupraise.zendesk.com/hc/en-us/articles/32739376014355-Dave-Buster-s-Fundraising-Campaigns-FAQ
+    method: product-sales
+    products_services: []
+    channels:
+      - online
+    online_ordering: null
+    fulfillment:
+      - varies
+    inventory_model: unknown
+    upfront_cost: unknown
+    ease_to_raise: null
+    summary: $20 cards; 80–100 chips depending on redemption location, activation waived, 50% organization proceeds; confirm deductions and redemption.
+    local_discovery:
+      participation_model: corporate-standardized
+      program_status: confirmed
+      reach: national-online
+      markets: []
+      booking_url: https://groupraise.zendesk.com/hc/en-us/articles/32739376014355-Dave-Buster-s-Fundraising-Campaigns-FAQ
+      scheduling:
+        booking: required
+        days: []
+        time_blocks: []
+        notes: Spirit Nights typically Mon, Tue, or Thu.
+      seasonal_notes: Year-round
+      participation_notes: Digital campaign; local storefront participation is not established by this format.
+      source_ids:
+        - src_591153
+      research_id: wc_034
+    economics_mode: program-specific
+    economics:
+      status: known
+      arrangements:
+        - type: other
+          value:
+            kind: variable
+            description: $20 cards; 80–100 chips depending on redemption location, activation waived, 50% organization proceeds; confirm deductions and redemption.
+          basis: Qualified organization benefit, not publisher commission
+          conditions: []
+          caveats:
+            - Confirm current eligibility, location and fulfillment restrictions.
+      notes: []
+    requirements:
+      status: known
+      legal_status: []
+      age_range: null
+      grade_range: null
+      participation_requirements:
+        - Schools; PTOs; Sports teams; Nonprofits
+        - Varies by campaign format.
+      minimum_group_size: null
+      minimum_order: null
+      minimum_sales: null
+      other_restrictions:
+        - Spirit Nights coordinated with local store Special Events department (typically Mon/Tue/Thu); Power Card campaigns often via GroupRaise.
+      editorial_summary: Schools; PTOs; Sports teams; Nonprofits
+    timing:
+      status: known
+      notes:
+        - Spirit Nights typically Mon, Tue, or Thu.
+        - Year-round
+      setup_lead_time: null
+      campaign_duration: null
+      fulfillment_time: null
+      funds_available_time: null
+      payout_time: null
+      payout_schedules: []
+    logistics:
+      status: known
+      notes:
+        - Spirit Nights coordinated with local store Special Events department (typically Mon/Tue/Thu); Power Card campaigns often via GroupRaise.
+    outcomes:
+      - cash
 geography:
   scope:
     - us-nationwide
@@ -227,6 +302,17 @@ verification:
           status: current
           notes: Imported from supplied research wc_034; brand program evidence does not confirm every store.
       notes: Research inventory wc_034. Local participation and uncertain terms retain their qualifications.
+    - id: src_591153
+      type: official-program-page
+      url: https://groupraise.zendesk.com/hc/en-us/articles/32739376014355-Dave-Buster-s-Fundraising-Campaigns-FAQ
+      title: December official-source review
+      checked_at: '2026-12-01'
+      status: current
+      supports:
+        - path: programs
+          status: current
+          notes: $20 cards; 80–100 chips depending on redemption location, activation waived, 50% organization proceeds; confirm deductions and redemption.
+      notes: $20 cards; 80–100 chips depending on redemption location, activation waived, 50% organization proceeds; confirm deductions and redemption.
 provenance:
   discovered_via:
     - editorial-research

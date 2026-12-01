@@ -1,0 +1,43 @@
+{
+  "provider_slug": "bojangles",
+  "locations": [
+    {
+      "id": "loc_dec26_045",
+      "provider_slug": "bojangles",
+      "program_id": "prog_510170",
+      "name": "Bojangles — Louisburg",
+      "participation": "location-dependent",
+      "sources": [
+        {
+          "url": "https://www.bojanglesrdu.com/locations/louisburg/",
+          "title": "Tri-Arc Bojangles Louisburg",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "identity",
+            "booking",
+            "terms"
+          ]
+        }
+      ],
+      "market": "franklin-county-nc",
+      "verified_at": "2026-12-01",
+      "booking_url": "https://www.bojanglesrdu.com/locations/louisburg/",
+      "notes": "Existing canonical Share Nights program reused for inquiry; Louisburg participation unverified. December research dec26_045. County is a desk-reviewed research market; exact event/location approval remains required.",
+      "local_terms_override": {
+        "economics": {
+          "status": "researched-unknown",
+          "arrangements": [],
+          "notes": []
+        },
+        "notes": [
+          "Do not inherit brand economics as verified store-specific terms."
+        ]
+      },
+      "kind": "storefront",
+      "address": "12 Golden Leaf Dr",
+      "city": "Louisburg",
+      "state": "NC",
+      "zip": "27549"
+    }
+  ]
+}

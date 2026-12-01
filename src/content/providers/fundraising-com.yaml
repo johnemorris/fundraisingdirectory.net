@@ -1,15 +1,14 @@
 meta:
-  id: "prov_000001"
+  id: prov_000001
   schema_version: 2
-  created_at: "2026-08-24"
-  created_by: "user_000001"
-  modified_at: "2026-08-24"
-  modified_by: "user_000001"
+  created_at: '2026-08-24'
+  created_by: user_000001
+  modified_at: '2026-12-01'
+  modified_by: user_000001
   deleted: false
   deleted_at: null
   deleted_by: null
   deletion_reason: null
-
 identity:
   brand_id: brand-fundraising-com
   name: "Fundraising.com"
@@ -331,15 +330,15 @@ provenance:
     url: null
 
 commercial_research:
-  affiliate_status: "unknown"
-  affiliate_program_url: null
+  affiliate_status: available
+  affiliate_program_url: https://fundraising.com/affiliate-program
   affiliate_network: null
-  commission_structure: null
+  commission_structure: 5% of eligible paid invoiced sales; attribution, returns and payout terms require agreement.
   cookie_duration_days: null
-  eligibility_requirements: null
-  checked_at: null
+  eligibility_requirements: Publishers explicitly included; application/approval required.
+  checked_at: '2026-12-01'
   approved_destination_url: null
-  internal_notes: null
+  internal_notes: December research only. No application or approval; no tracking URL issued.
 affiliation:
   type: "none"
   disclosure_required: false

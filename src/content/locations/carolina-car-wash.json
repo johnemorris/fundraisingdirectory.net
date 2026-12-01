@@ -1,0 +1,61 @@
+{
+  "provider_slug": "carolina-car-wash",
+  "locations": [
+    {
+      "id": "loc_dec26_033",
+      "provider_slug": "carolina-car-wash",
+      "program_id": "prog_590037",
+      "participation_basis": "location-program-page",
+      "name": "Carolina Car Wash and Detail — Carrboro",
+      "participation": "confirmed",
+      "sources": [
+        {
+          "url": "https://www.carolinacarwashanddetail.com/",
+          "title": "Carolina Car Wash Carrboro address",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "identity",
+            "booking",
+            "terms"
+          ]
+        },
+        {
+          "url": "https://www.carolinacarwashanddetail.com/fundraising",
+          "title": "Carolina Car Wash fundraising",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "participation",
+            "booking",
+            "terms"
+          ]
+        }
+      ],
+      "market": "orange-county-nc",
+      "verified_at": "2026-12-01",
+      "booking_url": "https://www.carolinacarwashanddetail.com/fundraising",
+      "notes": "Operator program plus sole address reviewed; no Durham branch inferred. December research dec26_033. County is a desk-reviewed research market; exact event/location approval remains required. Census address match; county 37135.",
+      "local_terms_override": {
+        "economics": {
+          "status": "researched-unknown",
+          "arrangements": [],
+          "notes": []
+        },
+        "notes": [
+          "Do not inherit brand economics as verified store-specific terms."
+        ]
+      },
+      "kind": "storefront",
+      "address": "414 East Main Street",
+      "city": "Carrboro",
+      "state": "NC",
+      "zip": "27510",
+      "coordinates": {
+        "lat": 35.910101828514,
+        "lng": -79.066088834472,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/geographies/onelineaddress?address=414+East+Main+Street%2C+Carrboro%2C+NC+27510&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+        "checked_at": "2026-12-01"
+      }
+    }
+  ]
+}

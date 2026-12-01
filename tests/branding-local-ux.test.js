@@ -11,7 +11,7 @@ import { groupLocalCards, localCardState, mapsUrl } from '../src/lib/localCards.
 const catalog=JSON.parse(await readFile('src/data/branding/catalog.json','utf8'));
 const providers=await readCatalog();const locations=await readLocations();
 test('one canonical business branding record per provider, with validated local assets',async()=>{
- const result=await validateBrands(catalog,providers);assert.equal(result.brands,84);assert.ok(result.withAssets>=1);assert.ok(result.assets>=2);
+ const result=await validateBrands(catalog,providers);assert.equal(result.brands,providers.length);assert.ok(result.withAssets>=1);assert.ok(result.assets>=2);
  assert.equal(new Set(providers.map(p=>p.identity.brand_id)).size,providers.length);
 });
 test('brand variants reuse canonical assets and owner-directed official logos render',()=>{

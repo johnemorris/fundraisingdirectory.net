@@ -1,5 +1,7 @@
 # Provider branding operations
 
+December staging growth release: **100 canonical brands, 97 authentic hosted logos, 98 registered asset variants**. Thirteen new logos use the same centralized acquisition, integrity, optimization and component workflow. Bud’s Tavern (wrong catering identity found), Quail Ridge Books (blocked official asset retrieval), and Shake Shack (blocked asset access and explicit IP permission restriction) retain accessible category fallbacks. No substitute or invented logos are used. Shake Shack adds a seventh separate usage-review item; six previously recorded conditions remain intact. The November gallery artifact remains a historical 84-business review. See [release notes](releases/december-2026/README.md).
+
 Production release — November 30, 2026: centralized provider branding is released with Local Fundraising Phase 1. Coverage is 84/84 authentic hosted business logos, 85 registered variants. The six recorded usage conditions remain open for owner review; release does not imply permission or affiliation.
 
 Brand identity is separate from programs, branches, territories and factual verification. Every provider links through `identity.brand_id` to one business record in `src/data/branding/catalog.json`. Locations still reference provider/program IDs and inherit branding; they never own copied logos. The historical nullable `identity.logo` field remains accepted for compatibility but is no longer rendered. Representative photographs in `visuals.ts` remain illustrative content, not brand marks.

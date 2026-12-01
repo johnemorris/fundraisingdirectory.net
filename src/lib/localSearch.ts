@@ -1,3 +1,4 @@
+import { LOCAL_MARKETS } from '../data/localMarkets';
 import { matchLocal, parseLocalQuery, type LocalIndex, type ZipPoint } from './localMatching';
 import { groupLocalCards, localCardState, type LocalChoice, type LocalSection } from './localCards';
 import { cloneBrandLogo } from './brandLogo';
@@ -5,7 +6,7 @@ import { localSearchParams } from '../data/localPilot';
 import { createLocationSelector } from './locationSelector';
 import { locationOption, financialLabel, benefitLabel, headlineTerms, participationLabel, termDateLabel, programLabel as displayProgramName, termHeadline } from './localPresentation';
 import { BUSINESS_CATEGORIES } from '../data/businessCategories';
-import { dateWindowState, dateWindowStatus } from './dateWindow';
+import { dateWindowState, dateWindowStatus, initializeDatedTerms } from './dateWindow';
 
 const element = <T extends keyof HTMLElementTagNameMap>(tag:T, text?:string, className?:string) => {
   const node=document.createElement(tag); if(text)node.textContent=text; if(className)node.className=className; return node;
@@ -112,16 +113,19 @@ export function initializeLocalSearch() {
           financial.append(row);
         });
         for(const term of promotions){
-          const row=element('section',undefined,'local-promotion'),today=new Date().toISOString().slice(0,10),dated=dateWindowStatus(term.effectiveWindow,today);
+          const row=element('section',undefined,'local-promotion'),today=new Date().toISOString(),dated=dateWindowStatus(term.effectiveWindow,today);
+          row.dataset.datedTerms='';row.dataset.startDate=term.effectiveWindow?.start_date??'';row.dataset.endDate=term.effectiveWindow?.end_date??'';
           row.dataset.datedStatus=dated??'';
           row.append(element('strong',`Seasonal offer · ${termHeadline(term)}`),element('span',benefitLabel(term),'promotion-basis'),element('p',termDateLabel(term)));
-          if(dated)row.append(element('p',dateWindowState(term.effectiveWindow,today)!,'local-warning'));
+          if(dated){const label=element('p',dateWindowState(term.effectiveWindow,today)!,'local-warning');label.dataset.dateStatus='';row.append(label);}
           financial.append(row);
         }
         for(const term of state.terms){
           const conditions=[term.basis,...term.conditions,...term.caveats].filter(Boolean).join(' · ');
           const window=term.effectiveWindow;
-          financialConditions.append(element('p',`${financialLabel(term)}: ${term.value}${window?` (${termDateLabel(term)}; ${dateWindowState(window,new Date().toISOString().slice(0,10))})`:''}. ${conditions}`));
+          const detail=element('p',`${financialLabel(term)}: ${term.value}${window?` (${termDateLabel(term)})`:''}. ${conditions}`);
+          if(window){detail.dataset.datedTerms='';detail.dataset.startDate=window.start_date??'';detail.dataset.endDate=window.end_date??'';const label=element('span',' '+dateWindowState(window,new Date().toISOString()));label.dataset.dateStatus='';detail.append(document.createTextNode(' '),label);}
+          financialConditions.append(detail);
         }
         body.append(financial);
         const details=element('details');details.append(element('summary','Full terms & eligibility'));
@@ -139,7 +143,7 @@ export function initializeLocalSearch() {
         const booking=element('a','Check availability →','button button-primary');booking.href=state.booking;booking.dataset.localBooking='';footer.append(checked,booking);body.append(footer);
         if(card.parentElement!==lists[choice.section])lists[choice.section].append(card);
         if(choice.section==='national'&&focus)nationalOptions.open=true;
-        applyCategory();if(focus==='location')locationControl?.trigger.focus();if(focus==='program')programSelect.focus();if(focus)document.querySelector('[data-local-action-status]')!.textContent=`${program.providerName}: ${location?locationOption(choice).label:program.name}. ${participationLabel(choice)}.`;
+        initializeDatedTerms();applyCategory();if(focus==='location')locationControl?.trigger.focus();if(focus==='program')programSelect.focus();if(focus)document.querySelector('[data-local-action-status]')!.textContent=`${program.providerName}: ${location?locationOption(choice).label:program.name}. ${participationLabel(choice)}.`;
       }
       programSelect.addEventListener('change',()=>select(choices.find(c=>c.program.key===programSelect.value)!,'program'));
       select(choices[0]);
@@ -156,7 +160,7 @@ export function initializeLocalSearch() {
       if(response.ok){const chunk=await response.json();point=chunk[zip]??null;}else if(response.status!==404)throw new Error('Geographic lookup is temporarily unavailable. Try again or browse the Wake County guide.');
       if(current!==generation)return;
       searchedZip=zip;searchedRadius=radius;const results=matchLocal(index,zip,radius,point);render(results,zip);
-      status.textContent=!point?`ZIP ${zip} is not represented in our Census reference. Some valid postal ZIPs have no ZIP area; check the code or try a neighboring ZIP. No distance is inferred. ${results.nearby.length?'Published ZIP-territory matches are shown, subject to operator approval.':'No confirmed local coverage is established in this inventory.'} National programs below still have eligibility restrictions.`:results.covered?`ZIP area ${zip} intersects Wake County, our pilot market. Showing research within ${radius} miles, with location-dependent and nationwide options separately.`:`ZIP area ${zip} is outside our populated Wake County market. ${results.nearby.length?'Some researched locations are within your chosen radius.':'We have no confirmed nearby matches in this inventory.'} National options and relevant brand booking portals are separate below; this does not mean no local opportunities exist.`;
+      status.textContent=!point?`ZIP ${zip} is not represented in our Census reference. Some valid postal ZIPs have no ZIP area; check the code or try a neighboring ZIP. No distance is inferred. ${results.nearby.length?'Published ZIP-territory matches are shown, subject to operator approval.':'No confirmed local coverage is established in this inventory.'} National programs below still have eligibility restrictions.`:results.covered?`ZIP area ${zip} intersects ${LOCAL_MARKETS.filter(m=>point[2].includes(m.fips)).map(m=>m.name).join(', ')}, within our researched markets. Showing research within ${radius} miles, with location-dependent and nationwide options separately.`:`ZIP area ${zip} is outside our populated research markets. ${results.nearby.length?'Some researched locations are within your chosen radius.':'We have no confirmed nearby matches in this inventory.'} National options and relevant brand booking portals are separate below; this does not mean no local opportunities exist.`;
       const url=new URL(location.href);url.search=new URLSearchParams(params).toString();url.searchParams.set('zip',zip);url.searchParams.set('radius',String(radius));
       if(handoff)url.hash='local-results';if(mode!=='none')history[mode==='push'?'pushState':'replaceState']({},'',url);
       if(handoff){await settleNavigation();if(current===generation)focusResults();}return true;
@@ -182,5 +186,8 @@ export function initializeLocalSearch() {
     const params=localSearchParams(new URLSearchParams(location.search));zipInput.value=params.get('zip')!;radiusInput.value=params.get('radius')!;
     void search(params,'none',location.hash==='#local-results');
   });
+  window.addEventListener('pageshow',()=>initializeDatedTerms());
+  document.addEventListener('visibilitychange',()=>{if(!document.hidden)initializeDatedTerms();});
+  window.setInterval(()=>initializeDatedTerms(),60_000);
   void search(params,'replace',location.hash==='#local-results');
 }

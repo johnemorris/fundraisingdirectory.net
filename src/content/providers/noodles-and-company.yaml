@@ -3,7 +3,7 @@ meta:
   schema_version: 2
   created_at: '2026-11-28'
   created_by: user_000001
-  modified_at: '2026-11-28'
+  modified_at: '2026-12-01'
   modified_by: user_000001
   deleted: false
   deleted_at: null
@@ -107,41 +107,32 @@ programs:
     outcomes:
       - cash
   - id: prog_510061
-    name: Previously imported voucher format — unverified
+    name: Noodles for a Cause regional vouchers
     slug: noodles-for-a-cause
-    url: https://www.noodles.com/fundraising/
+    url: https://groupraise.zendesk.com/hc/en-us/articles/18672471657235-Noodles-for-a-Cause-Fundraising-Campaigns-FAQ
     method: product-sales
     products_services: []
     channels:
-      - in-person
+      - online
     online_ordering: null
     fulfillment:
       - varies
     inventory_model: unknown
     upfront_cost: unknown
     ease_to_raise: null
-    summary: The separate voucher format and 50% claim from the supplied inventory were not established in the current official program page. Do not plan a campaign using these claims.
-    local_discovery:
-      participation_model: corporate-standardized
-      program_status: unverified
-      reach: national-network
-      markets:
-        - wake-county-nc
-      booking_url: https://noodles.versaic.com/login
-      scheduling:
-        booking: required
-        days: []
-        time_blocks: []
-        notes: Advance online request required; 1–3 business day approval window.
-      seasonal_notes: Year-round
-      participation_notes: The separate voucher format and 50% claim from the supplied inventory were not established in the current official program page. Do not plan a campaign using these claims.
-      source_ids:
-        - src_591006
-      research_id: wc_006
+    summary: $10 digital bowl vouchers with 50% organization giveback before processing/check deductions; redeemable only at participating locations in Minnesota, Montana, Nebraska, North Dakota and South Dakota.
     economics_mode: program-specific
     economics:
-      status: researched-unknown
-      arrangements: []
+      status: known
+      arrangements:
+        - type: other
+          value:
+            kind: variable
+            description: $10 digital bowl vouchers with 50% organization giveback before processing/check deductions; redeemable only at participating locations in Minnesota, Montana, Nebraska, North Dakota and South Dakota.
+          basis: Qualified organization benefit, not publisher commission
+          conditions: []
+          caveats:
+            - Confirm current eligibility, location and fulfillment restrictions.
       notes: []
     requirements:
       status: researched-unknown
@@ -162,6 +153,11 @@ programs:
       notes: []
     outcomes:
       - cash
+    geographic_restriction:
+      countries:
+        - US
+      location_participation_required: true
+      notes: Participating MN, MT, NE, ND and SD locations only. Not a Wake County or nationwide local offer.
 geography:
   scope:
     - us-nationwide
@@ -187,7 +183,7 @@ status:
   inactive_reason: null
 verification:
   level: partially-verified
-  review_status: needs-recheck
+  review_status: current
   completeness: standard
   first_researched_at: '2026-11-26'
   reviewed_by: Wake County supplied research
@@ -215,6 +211,17 @@ verification:
           status: current
           notes: Current Fundraiser Night page states 20% and links Versaic; the imported 25–30% rate and separate 50% voucher model are not supported here.
       notes: Current Fundraiser Night page states 20% and links Versaic; the imported 25–30% rate and separate 50% voucher model are not supported here.
+    - id: src_591152
+      type: official-program-page
+      url: https://groupraise.zendesk.com/hc/en-us/articles/18672471657235-Noodles-for-a-Cause-Fundraising-Campaigns-FAQ
+      title: December official-source review
+      checked_at: '2026-12-01'
+      status: current
+      supports:
+        - path: programs
+          status: current
+          notes: $10 digital bowl vouchers with 50% organization giveback before processing/check deductions; redeemable only at participating locations in Minnesota, Montana, Nebraska, North Dakota and South Dakota.
+      notes: $10 digital bowl vouchers with 50% organization giveback before processing/check deductions; redeemable only at participating locations in Minnesota, Montana, Nebraska, North Dakota and South Dakota.
 provenance:
   discovered_via:
     - editorial-research

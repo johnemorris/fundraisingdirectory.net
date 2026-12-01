@@ -1,0 +1,185 @@
+meta:
+  id: prov_500050
+  schema_version: 2
+  created_at: '2026-12-01'
+  created_by: user_000001
+  modified_at: '2026-12-01'
+  modified_by: user_000001
+  deleted: false
+  deleted_at: null
+  deleted_by: null
+  deletion_reason: null
+identity:
+  brand_id: brand-galaxy-fun-park
+  name: Galaxy Fun Park
+  slug: galaxy-fun-park
+  legal_name: null
+  aliases: []
+  website: https://galaxyfunpark.com/
+  fundraising_url: https://galaxyfunpark.com/
+  logo: null
+classification:
+  methods:
+    - events-activities
+  products_services: []
+  organizations:
+    - schools
+    - pto-pta
+    - nonprofits-charities
+programs:
+  - id: prog_590038
+    name: Fundraising events
+    slug: fundraising-events
+    url: https://galaxyfunpark.com/
+    method: events-activities
+    products_services: []
+    channels:
+      - in-person
+    online_ordering: null
+    fulfillment:
+      - varies
+    inventory_model: unknown
+    upfront_cost: unknown
+    ease_to_raise: null
+    summary: Approved fundraising events earn a share of eligible packages and cafe sales, subject to venue terms.
+    local_discovery:
+      participation_model: regional-store-network
+      program_status: confirmed
+      reach: regional-network
+      markets:
+        - wake-county-nc
+      booking_url: mailto:parties@galaxyfunpark.com
+      scheduling:
+        booking: required
+        days: []
+        time_blocks: []
+        notes: Call or email event specialist to reserve a Wednesday–Friday fundraiser.
+      seasonal_notes: Confirm available dates, seasonal slots and lead times with the operator.
+      participation_notes: Corporate program verification does not establish participation at every storefront. Two-hour unlimited package; general group conditions require confirmation for this format. Limited dates; weather deposit rescheduling within 90 days.
+      source_ids:
+        - src_591137
+        - src_591138
+      research_id: december-2026:galaxy-fun-park
+    economics_mode: program-specific
+    economics:
+      status: known
+      arrangements:
+        - type: other
+          value:
+            kind: variable
+            description: 15% of packages and cafe sales.
+          basis: Organization fundraising benefit; not publisher compensation
+          conditions:
+            - Two-hour unlimited package; general group conditions require confirmation for this format.
+            - Limited dates; weather deposit rescheduling within 90 days.
+          caveats:
+            - Obtain written terms and exact location approval.
+      notes: []
+    requirements:
+      status: known
+      legal_status: []
+      age_range: null
+      grade_range: null
+      participation_requirements:
+        - Organizations and schools; formal tax-status requirements not published.
+      minimum_group_size: null
+      minimum_order: null
+      minimum_sales: null
+      other_restrictions:
+        - Two-hour unlimited package; general group conditions require confirmation for this format.
+        - Limited dates; weather deposit rescheduling within 90 days.
+      editorial_summary: Organizations and schools; formal tax-status requirements not published.
+    timing:
+      status: known
+      notes:
+        - Call or email event specialist to reserve a Wednesday–Friday fundraiser.
+      setup_lead_time: null
+      campaign_duration: null
+      fulfillment_time: null
+      funds_available_time: null
+      payout_time: null
+      payout_schedules: []
+    logistics:
+      status: known
+      notes:
+        - Two-hour unlimited package; general group conditions require confirmation for this format.
+        - Limited dates; weather deposit rescheduling within 90 days.
+    outcomes:
+      - cash
+geography:
+  scope:
+    - us-regional
+  countries:
+    - US
+  states:
+    - NC
+  regions: []
+  notes: Researched North Carolina program coverage only; store and territory availability require confirmation.
+content:
+  summary: Approved fundraising events earn a share of eligible packages and cafe sales, subject to venue terms.
+  how_it_works: Call or email event specialist to reserve a Wednesday–Friday fundraiser.
+  best_for: []
+  considerations:
+    - Two-hour unlimited package; general group conditions require confirmation for this format.
+    - Limited dates; weather deposit rescheduling within 90 days.
+status:
+  lifecycle: active
+  first_verified_at: '2026-12-01'
+  last_verified_at: '2026-12-01'
+  next_review_at: null
+  inactive_since: null
+  inactive_reason: null
+verification:
+  level: partially-verified
+  review_status: current
+  completeness: standard
+  first_researched_at: '2026-12-01'
+  reviewed_by: December official-source research
+  verified_by: null
+  sources:
+    - id: src_591137
+      type: official-program-page
+      url: https://galaxyfunpark.com/group-outings/fundraising-events/
+      title: Galaxy Fun Park fundraising
+      checked_at: '2026-12-01'
+      status: current
+      supports:
+        - path: programs
+          status: current
+          notes: Wednesday–Friday year-round; two-hour attractions/trampoline event, socks included. Organization receives 15% of package and cafe sales. Contact 919-584-4000 or parties@galaxyfunpark.com.
+      notes: Wednesday–Friday year-round; two-hour attractions/trampoline event, socks included. Organization receives 15% of package and cafe sales. Contact 919-584-4000 or parties@galaxyfunpark.com.
+    - id: src_591138
+      type: official-program-page
+      url: https://galaxyfunpark.com/group-outings/
+      title: Galaxy general group rules
+      checked_at: '2026-12-01'
+      status: current
+      supports:
+        - path: programs
+          status: current
+          notes: 'General groups: minimum 15, recommend week advance, $200 nonrefundable deposit, one balance payment; ask whether fundraiser-specific rules differ.'
+      notes: 'General groups: minimum 15, recommend week advance, $200 nonrefundable deposit, one balance payment; ask whether fundraiser-specific rules differ.'
+provenance:
+  discovered_via:
+    - editorial-research
+  intake_origins:
+    - internal-research
+  legacy:
+    listed: false
+    name: null
+    url: null
+commercial_research:
+  affiliate_status: unknown
+  affiliate_program_url: null
+  affiliate_network: null
+  commission_structure: null
+  cookie_duration_days: null
+  eligibility_requirements: null
+  checked_at: null
+  approved_destination_url: null
+  internal_notes: No referral eligibility or commercial relationship established by this import.
+affiliation:
+  type: none
+  disclosure_required: false
+editorial:
+  featured: false

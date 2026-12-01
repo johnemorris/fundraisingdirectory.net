@@ -1,0 +1,46 @@
+{
+  "provider_slug": "nc-fun-services",
+  "locations": [
+    {
+      "id": "loc_dec26_038",
+      "provider_slug": "nc-fun-services",
+      "program_id": "prog_590040",
+      "name": "North Carolina Fun Services — Youngsville supplier headquarters",
+      "participation": "confirmed",
+      "sources": [
+        {
+          "url": "https://funservicesnc.com/",
+          "title": "North Carolina Fun Services",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "identity",
+            "participation",
+            "booking",
+            "terms"
+          ]
+        }
+      ],
+      "market": "franklin-county-nc",
+      "verified_at": "2026-12-01",
+      "booking_url": "https://funservicesnc.com/",
+      "notes": "Confirmed supplier program; headquarters is not a host venue or exclusive service area. December research dec26_038. County is a desk-reviewed research market; exact event/location approval remains required.",
+      "local_terms_override": {
+        "economics": {
+          "status": "researched-unknown",
+          "arrangements": [],
+          "notes": []
+        },
+        "notes": [
+          "Do not inherit brand economics as verified store-specific terms."
+        ]
+      },
+      "kind": "territory",
+      "area": {
+        "type": "unresolved",
+        "zips": [],
+        "counties": [],
+        "notes": "Statewide school-service language; exact coverage not independently established."
+      }
+    }
+  ]
+}

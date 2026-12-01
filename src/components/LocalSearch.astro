@@ -7,7 +7,7 @@ const index=await getLocalIndex();
 const sections=[['nearby','Confirmed nearby opportunities'],['dependent','Location-dependent opportunities'],['national','Applicable national and online programs'],['inKind','In-kind support (not cash fundraising)']];
 ---
 <section class="local-search" aria-labelledby="local-search-title">
-  <aside class="pilot-notice"><strong>Limited pilot · Wake County, NC</strong><p>Coverage is incomplete. More markets will follow as locations are researched. <a href="/for-providers/">Suggest a business or program</a>.</p></aside>
+  <aside class="pilot-notice"><strong>Researched Triangle coverage</strong><p>Wake, Durham, Orange, Johnston and Franklin counties have researched programs. Coverage is incomplete; confirmed locations and operator-dependent options are labeled separately. <a href="/for-providers/">Suggest a business or program</a>.</p></aside>
   <h2 id="local-search-title">Search by ZIP</h2>
   <p>Search nearby businesses and separate nationwide options.</p>
   <form action="/providers/local/" method="get" data-local-form aria-describedby="local-search-status">
@@ -69,7 +69,8 @@ const sections=[['nearby','Confirmed nearby opportunities'],['dependent','Locati
   .local-search > .result-group :global(details > summary) { cursor: pointer; min-height: 2.75rem; padding-block: .75rem; font-weight: 700; line-height: 1.5; }
   ul :global(details[open]) { border-top: .0625rem solid var(--border); }
   // Each card spans the same six grid tracks; subgrid aligns the content regions per row.
-  ul :global(.local-card) { display:grid; grid-template-rows:subgrid; grid-row:span 6; row-gap:.625rem; padding:1.125rem; }
+  ul :global(.local-card) { display:grid; grid-template-columns:minmax(0,1fr); grid-template-rows:subgrid; grid-row:span 6; row-gap:.625rem; padding:1.125rem; }
+  ul :global(.local-card > *) { min-width:0; }
   ul :global(.local-card[hidden]) { display:none; }
   ul :global(.local-card-header) { display:grid; grid-template-rows:3.5rem auto; justify-items:center; align-content:start; gap:.5rem; min-height:5.5rem; text-align:center; }
   ul :global(.local-card-header h4) { width:100%; margin:0; font-size:1.1875rem; line-height:1.3; min-height:1.5rem; overflow-wrap:normal; word-break:normal; hyphens:none; text-wrap:balance; }

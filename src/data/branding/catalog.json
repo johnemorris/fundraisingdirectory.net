@@ -3247,5 +3247,535 @@
       "restrictions": "Preserve the official proportions, colors and identity. Independent business identification only; no affiliation or endorsement implied. Any identified source-specific restriction is recorded in the acquisition ledger."
     },
     "category": "fundraising"
+  },
+  {
+    "id": "brand-alpaca-chicken",
+    "name": "Alpaca Chicken",
+    "category": "dining",
+    "variants": {
+      "primary": {
+        "path": "/brands/brand-alpaca-chicken/primary.svg",
+        "width": 647,
+        "height": 152,
+        "sha256": "f05bbbadabd801185a5b5eb4a6f64ba736239e6abcddc19f2483227524051887",
+        "surface": "light",
+        "source": {
+          "url": "https://www.alpacachicken.com/",
+          "checked_at": "2026-12-01",
+          "notes": "Official website logo visually reviewed December 1; original proportions and colors preserved for independent editorial identification. No affiliation or permission asserted."
+        },
+        "acquired_at": "2026-12-01",
+        "original_sha256": "c4247fa961ad1ba9d164dcd98c4c3aa5caeb9a5540fdc6829a9cdbb3914edea7",
+        "optimization": {
+          "method": "SVG sanitized; CSS inlined; structural optimization at five-decimal precision",
+          "original_bytes": 8067,
+          "output_bytes": 4817
+        }
+      }
+    },
+    "colors": [],
+    "usage": {
+      "status": "editorial-identification",
+      "basis": [
+        {
+          "url": "https://www.alpacachicken.com/",
+          "checked_at": "2026-12-01",
+          "notes": "Public official business logo acquired for independent editorial identification. No media kit or affirmative permission required; no express license asserted beyond documented source guidance."
+        }
+      ],
+      "restrictions": "Preserve the official proportions, colors and identity. Independent business identification only; no affiliation or endorsement implied. Any identified source-specific restriction is recorded in the acquisition ledger."
+    }
+  },
+  {
+    "id": "brand-city-barbeque",
+    "name": "City Barbeque",
+    "category": "dining",
+    "variants": {
+      "primary": {
+        "path": "/brands/brand-city-barbeque/primary.webp",
+        "width": 40,
+        "height": 132,
+        "sha256": "8993b48ed82a34a19e8e89795259aeb0f0e81f8b49dbd8ae2e3126973201e8ab",
+        "surface": "dark",
+        "source": {
+          "url": "https://www.citybbq.com/sites/default/files/styles/fallback_style/public/side-images/blue-center-side-bar.png?itok=FnCtgdGy",
+          "checked_at": "2026-12-01",
+          "notes": "White City Barbeque monogram linked from official homepage, visually reviewed; retain original art."
+        },
+        "acquired_at": "2026-12-01",
+        "original_sha256": "6c5d81254ae74fcd3d7ce4e8c2112f27fba82a076984e0e96d1bd7c965cbcf96",
+        "optimization": {
+          "method": "WEBP lossless encoding; metadata removed",
+          "original_bytes": 1242,
+          "output_bytes": 512
+        }
+      }
+    },
+    "colors": [],
+    "usage": {
+      "status": "editorial-identification",
+      "basis": [
+        {
+          "url": "https://www.citybbq.com/",
+          "checked_at": "2026-12-01",
+          "notes": "Public official business logo acquired for independent editorial identification. No media kit or affirmative permission required; no express license asserted beyond documented source guidance."
+        }
+      ],
+      "restrictions": "Preserve the official proportions, colors and identity. Independent business identification only; no affiliation or endorsement implied. Any identified source-specific restriction is recorded in the acquisition ledger."
+    }
+  },
+  {
+    "id": "brand-jenis",
+    "name": "Jeni’s Splendid Ice Creams",
+    "category": "dining",
+    "variants": {
+      "primary": {
+        "path": "/brands/brand-jenis/primary.webp",
+        "width": 300,
+        "height": 116,
+        "sha256": "b4f87e5d8775ede6e9b7290bfe7b2b51878398dcfb4afb6ca677ef9bd8dad541",
+        "surface": "light",
+        "source": {
+          "url": "https://jenis.com/cdn/shop/files/Jenis_Ice_Cream_Logo_300x.png?v=1694546149",
+          "checked_at": "2026-12-01",
+          "notes": "Official website logo visually reviewed December 1; original proportions and colors preserved for independent editorial identification. No affiliation or permission asserted."
+        },
+        "acquired_at": "2026-12-01",
+        "original_sha256": "d732fc101688a737e38ff56a27f37bdbb96e83b884bea2c3a24e54c79ce0a58c",
+        "optimization": {
+          "method": "WEBP lossless encoding; metadata removed",
+          "original_bytes": 25932,
+          "output_bytes": 12660
+        }
+      }
+    },
+    "colors": [],
+    "usage": {
+      "status": "editorial-identification",
+      "basis": [
+        {
+          "url": "https://jenis.com/#hang_open",
+          "checked_at": "2026-12-01",
+          "notes": "Public official business logo acquired for independent editorial identification. No media kit or affirmative permission required; no express license asserted beyond documented source guidance."
+        }
+      ],
+      "restrictions": "Preserve the official proportions, colors and identity. Independent business identification only; no affiliation or endorsement implied. Any identified source-specific restriction is recorded in the acquisition ledger."
+    }
+  },
+  {
+    "id": "brand-quickies-car-wash",
+    "name": "Quickies Car Wash",
+    "category": "services",
+    "variants": {
+      "primary": {
+        "path": "/brands/brand-quickies-car-wash/primary.webp",
+        "width": 260,
+        "height": 92,
+        "sha256": "fba2f961dd0707150fa0c4edb86bb079d7c7c238f1d6113327dd1abfb5a0fa49",
+        "surface": "light",
+        "source": {
+          "url": "https://carwashquickies.com/wp-content/uploads/2026/11/quickies-car-wash-logo-260.webp",
+          "checked_at": "2026-12-01",
+          "notes": "Official website logo visually reviewed December 1; original proportions and colors preserved for independent editorial identification. No affiliation or permission asserted."
+        },
+        "acquired_at": "2026-12-01",
+        "original_sha256": "024d5a5518ca0b2f72a33b8432ef5c3b60a631f7175108185611022985ae5080",
+        "optimization": {
+          "method": "WEBP lossless encoding; metadata removed",
+          "original_bytes": 12734,
+          "output_bytes": 27902
+        }
+      }
+    },
+    "colors": [],
+    "usage": {
+      "status": "editorial-identification",
+      "basis": [
+        {
+          "url": "https://carwashquickies.com/",
+          "checked_at": "2026-12-01",
+          "notes": "Public official business logo acquired for independent editorial identification. No media kit or affirmative permission required; no express license asserted beyond documented source guidance."
+        }
+      ],
+      "restrictions": "Preserve the official proportions, colors and identity. Independent business identification only; no affiliation or endorsement implied. Any identified source-specific restriction is recorded in the acquisition ledger."
+    }
+  },
+  {
+    "id": "brand-hangry-joes",
+    "name": "Hangry Joe’s Hot Chicken & Wings",
+    "category": "dining",
+    "variants": {
+      "primary": {
+        "path": "/brands/brand-hangry-joes/primary.webp",
+        "width": 800,
+        "height": 800,
+        "sha256": "00982372d8c1df2bddb47b2a3d64e90015518b10fd4b127d2fdce5b2387d2d63",
+        "surface": "light",
+        "source": {
+          "url": "https://vibe.filesafe.space/1791295108223231057/attachments/73b6e21e-3f52-467f-84a2-d2b35b098c71.png",
+          "checked_at": "2026-12-01",
+          "notes": "Official website logo visually reviewed December 1; original proportions and colors preserved for independent editorial identification. No affiliation or permission asserted."
+        },
+        "acquired_at": "2026-12-01",
+        "original_sha256": "19ab2ed2323d135b4f2496b2e15e0960cfd85a6d440243c8d7559f60d9f48f96",
+        "optimization": {
+          "method": "WEBP lossless encoding; proportional high-quality resize to 800 × 800; metadata removed",
+          "original_bytes": 723559,
+          "output_bytes": 220602
+        }
+      }
+    },
+    "colors": [],
+    "usage": {
+      "status": "editorial-identification",
+      "basis": [
+        {
+          "url": "https://hangryjoes.com/",
+          "checked_at": "2026-12-01",
+          "notes": "Public official business logo acquired for independent editorial identification. No media kit or affirmative permission required; no express license asserted beyond documented source guidance."
+        }
+      ],
+      "restrictions": "Preserve the official proportions, colors and identity. Independent business identification only; no affiliation or endorsement implied. Any identified source-specific restriction is recorded in the acquisition ledger."
+    }
+  },
+  {
+    "id": "brand-carolina-car-wash",
+    "name": "Carolina Car Wash and Detail",
+    "category": "services",
+    "variants": {
+      "primary": {
+        "path": "/brands/brand-carolina-car-wash/primary.webp",
+        "width": 310,
+        "height": 175,
+        "sha256": "8eb4f84683daa6bff364bccbae924dbbf72e3ddcd7bd9186bfaddb5bde007b2d",
+        "surface": "light",
+        "source": {
+          "url": "https://irp.cdn-website.com/2936a12c/dms3rep/multi/opt/CarolinaCW_Detail_Logo_Resized-removebg-preview-309w.png",
+          "checked_at": "2026-12-01",
+          "notes": "Official website logo visually reviewed December 1; original proportions and colors preserved for independent editorial identification. No affiliation or permission asserted."
+        },
+        "acquired_at": "2026-12-01",
+        "original_sha256": "8755b109385eb5d20d896ad8e539beccb3cd64d15d50889ad8a62b3314c21263",
+        "optimization": {
+          "method": "WEBP lossless encoding; metadata removed",
+          "original_bytes": 92919,
+          "output_bytes": 60564
+        }
+      }
+    },
+    "colors": [],
+    "usage": {
+      "status": "editorial-identification",
+      "basis": [
+        {
+          "url": "https://www.carolinacarwashanddetail.com/",
+          "checked_at": "2026-12-01",
+          "notes": "Public official business logo acquired for independent editorial identification. No media kit or affirmative permission required; no express license asserted beyond documented source guidance."
+        }
+      ],
+      "restrictions": "Preserve the official proportions, colors and identity. Independent business identification only; no affiliation or endorsement implied. Any identified source-specific restriction is recorded in the acquisition ledger."
+    }
+  },
+  {
+    "id": "brand-galaxy-fun-park",
+    "name": "Galaxy Fun Park",
+    "category": "recreation",
+    "variants": {
+      "primary": {
+        "path": "/brands/brand-galaxy-fun-park/primary.webp",
+        "width": 250,
+        "height": 123,
+        "sha256": "3c1ea1ce5bd9deae65110d06da799687f1a3674bbe2419c30d30baea58db8602",
+        "surface": "light",
+        "source": {
+          "url": "https://galaxyfunpark.com/wp-content/uploads/2016/05/galaxy-fun-park_transparent.png",
+          "checked_at": "2026-12-01",
+          "notes": "Official website logo visually reviewed December 1; original proportions and colors preserved for independent editorial identification. No affiliation or permission asserted."
+        },
+        "acquired_at": "2026-12-01",
+        "original_sha256": "7a985c9cc9b7e75fb1852b05277487a118a480c58938e2bf1ffd5b7ad3923033",
+        "optimization": {
+          "method": "WEBP lossless encoding; metadata removed",
+          "original_bytes": 11165,
+          "output_bytes": 10752
+        }
+      }
+    },
+    "colors": [],
+    "usage": {
+      "status": "editorial-identification",
+      "basis": [
+        {
+          "url": "https://galaxyfunpark.com/",
+          "checked_at": "2026-12-01",
+          "notes": "Public official business logo acquired for independent editorial identification. No media kit or affirmative permission required; no express license asserted beyond documented source guidance."
+        }
+      ],
+      "restrictions": "Preserve the official proportions, colors and identity. Independent business identification only; no affiliation or endorsement implied. Any identified source-specific restriction is recorded in the acquisition ledger."
+    }
+  },
+  {
+    "id": "brand-bumble-brews",
+    "name": "Bumble Brews Play Cafe",
+    "category": "recreation",
+    "variants": {
+      "primary": {
+        "path": "/brands/brand-bumble-brews/primary.webp",
+        "width": 1800,
+        "height": 1032,
+        "sha256": "d6bad2b69173b8f89e2f7fb08bb880430a9a32699848b5ac1caabb1db3706c2c",
+        "surface": "light",
+        "source": {
+          "url": "https://5553b17c47602ffb9b38.cdn6.editmysite.com/uploads/b/5553b17c47602ffb9b38818b4a939341686dc0810778f26267e7b89355fccf80/Primary%20Logo-2_1777481587.png?width=2400&optimize=medium",
+          "checked_at": "2026-12-01",
+          "notes": "Official website logo visually reviewed December 1; original proportions and colors preserved for independent editorial identification. No affiliation or permission asserted."
+        },
+        "acquired_at": "2026-12-01",
+        "original_sha256": "9b393c8631d3b00c997bc81a499235a7512ccb17f147e8bb3897c71b47c30e57",
+        "optimization": {
+          "method": "WEBP lossless encoding; proportional high-quality resize to 1800 × 1032; metadata removed",
+          "original_bytes": 321446,
+          "output_bytes": 186504
+        }
+      }
+    },
+    "colors": [],
+    "usage": {
+      "status": "editorial-identification",
+      "basis": [
+        {
+          "url": "https://www.bumblebrewsplaycafe.com/parties",
+          "checked_at": "2026-12-01",
+          "notes": "Public official business logo acquired for independent editorial identification. No media kit or affirmative permission required; no express license asserted beyond documented source guidance."
+        }
+      ],
+      "restrictions": "Preserve the official proportions, colors and identity. Independent business identification only; no affiliation or endorsement implied. Any identified source-specific restriction is recorded in the acquisition ledger."
+    }
+  },
+  {
+    "id": "brand-nc-fun-services",
+    "name": "North Carolina Fun Services",
+    "category": "services",
+    "variants": {
+      "primary": {
+        "path": "/brands/brand-nc-fun-services/primary.webp",
+        "width": 266,
+        "height": 106,
+        "sha256": "2ad475cae6916b6a688e07beea47037170d876ea8af44743d2f0a9a80ee09766",
+        "surface": "light",
+        "source": {
+          "url": "https://funservicesnc.com/wp-content/uploads/2020/03/NCFS-LOGO-email-266x106.png",
+          "checked_at": "2026-12-01",
+          "notes": "Official website logo visually reviewed December 1; original proportions and colors preserved for independent editorial identification. No affiliation or permission asserted."
+        },
+        "acquired_at": "2026-12-01",
+        "original_sha256": "b4ffdfbc6a236f9b0f051f6f6819e685f0a25ce7750fc042e2dd5b64d5d1c865",
+        "optimization": {
+          "method": "WEBP lossless encoding; metadata removed",
+          "original_bytes": 22288,
+          "output_bytes": 15054
+        }
+      }
+    },
+    "colors": [],
+    "usage": {
+      "status": "editorial-identification",
+      "basis": [
+        {
+          "url": "https://funservicesnc.com/",
+          "checked_at": "2026-12-01",
+          "notes": "Public official business logo acquired for independent editorial identification. No media kit or affirmative permission required; no express license asserted beyond documented source guidance."
+        }
+      ],
+      "restrictions": "Preserve the official proportions, colors and identity. Independent business identification only; no affiliation or endorsement implied. Any identified source-specific restriction is recorded in the acquisition ledger."
+    }
+  },
+  {
+    "id": "brand-durham-bulls",
+    "name": "Durham Bulls / Bull City Hospitality",
+    "category": "recreation",
+    "variants": {
+      "primary": {
+        "path": "/brands/brand-durham-bulls/primary.svg",
+        "width": 157.768,
+        "height": 143.998,
+        "sha256": "6dc22eaaa289ffaa7f837359e6eb43e843921c81f2ffb2447c1b4a3b82c9ef26",
+        "surface": "light",
+        "source": {
+          "url": "https://images.ctfassets.net/iiozhi00a8lc/5TkXqAlPJLNFMuWOZpZveo/85082d45bc9e9e77eb731b03815242e9/t234-durham.svg",
+          "checked_at": "2026-12-01",
+          "notes": "Official website logo visually reviewed December 1; original proportions and colors preserved for independent editorial identification. No affiliation or permission asserted."
+        },
+        "acquired_at": "2026-12-01",
+        "original_sha256": "e24b6a6af9baf15725669f7f4a2eb39db1fc98f27eea7a65e1ecf8c7906c501c",
+        "optimization": {
+          "method": "SVG sanitized; CSS inlined; structural optimization at five-decimal precision",
+          "original_bytes": 23218,
+          "output_bytes": 23331
+        }
+      }
+    },
+    "colors": [],
+    "usage": {
+      "status": "editorial-identification",
+      "basis": [
+        {
+          "url": "https://www.mlb.com/milb/durham",
+          "checked_at": "2026-12-01",
+          "notes": "Public official business logo acquired for independent editorial identification. No media kit or affirmative permission required; no express license asserted beyond documented source guidance."
+        }
+      ],
+      "restrictions": "Preserve the official proportions, colors and identity. Independent business identification only; no affiliation or endorsement implied. Any identified source-specific restriction is recorded in the acquisition ledger."
+    }
+  },
+  {
+    "id": "brand-buds-tavern",
+    "name": "Bud’s Tavern",
+    "category": "dining",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "Official artwork acquisition/review pending; use neutral category fallback."
+    }
+  },
+  {
+    "id": "brand-maple-view",
+    "name": "Maple View Farm Ice Cream",
+    "category": "dining",
+    "variants": {
+      "primary": {
+        "path": "/brands/brand-maple-view/primary.webp",
+        "width": 120,
+        "height": 80,
+        "sha256": "0242f6eab2150841fbad6659d5140b5b43d9129461d8cecabb6366684f237168",
+        "surface": "light",
+        "source": {
+          "url": "https://mapleviewfarm.com/wp-content/uploads/2014/01/logo80.png",
+          "checked_at": "2026-12-01",
+          "notes": "Official website logo visually reviewed December 1; original proportions and colors preserved for independent editorial identification. No affiliation or permission asserted."
+        },
+        "acquired_at": "2026-12-01",
+        "original_sha256": "47e06d69c4ea55808478bac0a16139a1d5f01d7c25c4b6367c01702d2a0f51c1",
+        "optimization": {
+          "method": "WEBP lossless encoding; metadata removed",
+          "original_bytes": 7015,
+          "output_bytes": 3148
+        }
+      }
+    },
+    "colors": [],
+    "usage": {
+      "status": "editorial-identification",
+      "basis": [
+        {
+          "url": "https://mapleviewfarm.com/",
+          "checked_at": "2026-12-01",
+          "notes": "Public official business logo acquired for independent editorial identification. No media kit or affirmative permission required; no express license asserted beyond documented source guidance."
+        }
+      ],
+      "restrictions": "Preserve the official proportions, colors and identity. Independent business identification only; no affiliation or endorsement implied. Any identified source-specific restriction is recorded in the acquisition ledger."
+    }
+  },
+  {
+    "id": "brand-quail-ridge",
+    "name": "Quail Ridge Books",
+    "category": "retail",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "Official artwork acquisition/review pending; use neutral category fallback."
+    }
+  },
+  {
+    "id": "brand-piada",
+    "name": "Piada Italian Street Food",
+    "category": "dining",
+    "variants": {
+      "primary": {
+        "path": "/brands/brand-piada/primary.webp",
+        "width": 723,
+        "height": 216,
+        "sha256": "7a77974cf310e9842968c328b8e0329238396f5efc7618d9a5cd65b221c6f80c",
+        "surface": "light",
+        "source": {
+          "url": "https://mypiada.com/assets/logo-black-8eca9e441a11651a9823379ac629f12fbe2c2e3a8a463f4e53270ecd487a0210.png",
+          "checked_at": "2026-12-01",
+          "notes": "Official website logo visually reviewed December 1; original proportions and colors preserved for independent editorial identification. No affiliation or permission asserted."
+        },
+        "acquired_at": "2026-12-01",
+        "original_sha256": "b007582fc7ef0091036b75d4dc4c37e824c1df7474056bfaf9d62818f205ce5e",
+        "optimization": {
+          "method": "WEBP lossless encoding; metadata removed",
+          "original_bytes": 9189,
+          "output_bytes": 8464
+        }
+      }
+    },
+    "colors": [],
+    "usage": {
+      "status": "editorial-identification",
+      "basis": [
+        {
+          "url": "https://mypiada.com/",
+          "checked_at": "2026-12-01",
+          "notes": "Public official business logo acquired for independent editorial identification. No media kit or affirmative permission required; no express license asserted beyond documented source guidance."
+        }
+      ],
+      "restrictions": "Preserve the official proportions, colors and identity. Independent business identification only; no affiliation or endorsement implied. Any identified source-specific restriction is recorded in the acquisition ledger."
+    }
+  },
+  {
+    "id": "brand-shake-shack",
+    "name": "Shake Shack",
+    "category": "dining",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [],
+      "restrictions": "Official artwork acquisition/review pending; use neutral category fallback."
+    }
+  },
+  {
+    "id": "brand-brixx",
+    "name": "Brixx Wood Fired Pizza + Craft Bar",
+    "category": "dining",
+    "variants": {
+      "primary": {
+        "path": "/brands/brand-brixx/primary.webp",
+        "width": 83,
+        "height": 40,
+        "sha256": "efbc12bfb0b498b9ce0243ea47bde9ddefcfa6ff5f4d06780a28a304627ba03a",
+        "surface": "dark",
+        "source": {
+          "url": "https://brixxpizza.com/wp-content/uploads/elementor/thumbs/brixx-logo-simple-r9fkol23x3i1yxiep5b4z958dwpzohtybulyqlgirk.png",
+          "checked_at": "2026-12-01",
+          "notes": "Official website logo visually reviewed December 1; original proportions and colors preserved for independent editorial identification. No affiliation or permission asserted."
+        },
+        "acquired_at": "2026-12-01",
+        "original_sha256": "619c414ec9a12b0a1da50141ef2b2a94552cecf061cd697310e1e234997ee1a6",
+        "optimization": {
+          "method": "WEBP lossless encoding; metadata removed",
+          "original_bytes": 943,
+          "output_bytes": 880
+        }
+      }
+    },
+    "colors": [],
+    "usage": {
+      "status": "editorial-identification",
+      "basis": [
+        {
+          "url": "https://brixxpizza.com/",
+          "checked_at": "2026-12-01",
+          "notes": "Public official business logo acquired for independent editorial identification. No media kit or affirmative permission required; no express license asserted beyond documented source guidance."
+        }
+      ],
+      "restrictions": "Preserve the official proportions, colors and identity. Independent business identification only; no affiliation or endorsement implied. Any identified source-specific restriction is recorded in the acquisition ledger."
+    }
   }
 ]

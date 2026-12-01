@@ -3,7 +3,7 @@ meta:
   schema_version: 2
   created_at: '2026-11-28'
   created_by: user_000001
-  modified_at: '2026-11-28'
+  modified_at: '2026-12-01'
   modified_by: user_000001
   deleted: false
   deleted_at: null
@@ -159,6 +159,17 @@ verification:
           status: current
           notes: Current program/booking URL; no new rate inferred.
       notes: Updated dead www/fundraising link; original research source retained.
+    - id: src_591150
+      type: official-program-page
+      url: https://jeremiahsice.com/community-fundraising/
+      title: December official-source review
+      checked_at: '2026-12-01'
+      status: current
+      supports:
+        - path: programs
+          status: current
+          notes: Replacement official Ice Nights/off-site program source; local percentage remains conditional.
+      notes: Replacement official Ice Nights/off-site program source; local percentage remains conditional.
 provenance:
   discovered_via:
     - editorial-research

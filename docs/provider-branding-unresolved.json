@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T20:18:06.070Z",
+  "generated_at": "2026-12-01T13:41:16.378Z",
   "note": "Unresolved assets are editorial tasks, not assertions that logo use is prohibited. Explicit restrictions remain separate from undelivered/unreviewed assets.",
   "usage_reviews": [
     {
@@ -97,7 +97,46 @@
           "text": "We do not permit third parties to use Jason’s Deli Intellectual Property in any manner ... for any other purpose, commercial or otherwise, without our prior express written permission."
         }
       ]
+    },
+    {
+      "brand_id": "brand-shake-shack",
+      "name": "Shake Shack",
+      "acquisition_status": "unavailable",
+      "restrictions": [
+        {
+          "url": "https://shakeshack.com/terms-conditions",
+          "notes": "Official terms restrict third-party use of intellectual property without prior permission. Logo remains unpublished; permission unresolved."
+        }
+      ]
     }
   ],
-  "unresolved": []
+  "unresolved": [
+    {
+      "brand_id": "brand-buds-tavern",
+      "name": "Bud’s Tavern",
+      "category": "dining",
+      "status": "pending",
+      "acquisition_status": "unavailable",
+      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
+      "existing_review": []
+    },
+    {
+      "brand_id": "brand-quail-ridge",
+      "name": "Quail Ridge Books",
+      "category": "retail",
+      "status": "pending",
+      "acquisition_status": "unavailable",
+      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
+      "existing_review": []
+    },
+    {
+      "brand_id": "brand-shake-shack",
+      "name": "Shake Shack",
+      "category": "dining",
+      "status": "pending",
+      "acquisition_status": "unavailable",
+      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
+      "existing_review": []
+    }
+  ]
 }

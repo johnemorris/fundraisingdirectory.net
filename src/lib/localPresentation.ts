@@ -32,7 +32,7 @@ export function benefitLabel(term:LocalTerm) {
   if(term.type==='proceeds'&&/\bsales\b/i.test(term.basis??''))return 'Of qualifying sales';
   return financialLabel(term);
 }
-export function headlineTerms(terms:LocalTerm[], today=new Date().toISOString().slice(0,10)) {
+export function headlineTerms(terms:LocalTerm[], today=new Date().toISOString()) {
   const undated=terms.filter(term=>!term.effectiveWindow);
   const rank=(term:LocalTerm)=>['restaurant-give-back','proceeds','revenue-share','product-sale-profit','product-sale-margin','fixed-payout','other'].includes(term.type??'')?0:['minimum-sales','minimum-order'].includes(term.type??'')?1:2;
   return [...undated.sort((a,b)=>rank(a)-rank(b)).slice(0,2),...terms.filter(term=>term.effectiveWindow&&dateWindowStatus(term.effectiveWindow,today)!=='expired')];

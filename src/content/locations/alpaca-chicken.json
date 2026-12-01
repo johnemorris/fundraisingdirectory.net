@@ -1,0 +1,810 @@
+{
+  "provider_slug": "alpaca-chicken",
+  "locations": [
+    {
+      "id": "loc_dec26_009",
+      "provider_slug": "alpaca-chicken",
+      "program_id": "prog_590032",
+      "name": "Alpaca Chicken — Apex",
+      "participation": "location-dependent",
+      "sources": [
+        {
+          "url": "https://www.alpacachicken.com/locations/",
+          "title": "Alpaca locations",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "identity",
+            "booking",
+            "terms"
+          ]
+        },
+        {
+          "url": "https://www.alpacachicken.com/donations/",
+          "title": "Alpaca gives back",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "booking",
+            "terms"
+          ]
+        },
+        {
+          "url": "https://alpacachicken.force4good.com/apply",
+          "title": "Alpaca application terms",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "booking",
+            "terms"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-12-01",
+      "booking_url": "https://alpacachicken.force4good.com/apply",
+      "notes": "Program exists; this exact location has not been established as a participant. Obtain store approval and written terms. December research dec26_009. County is a desk-reviewed research market; exact event/location approval remains required. Census address match; county 37183.",
+      "local_terms_override": {
+        "economics": {
+          "status": "researched-unknown",
+          "arrangements": [],
+          "notes": []
+        },
+        "notes": [
+          "Do not inherit brand economics as verified store-specific terms."
+        ]
+      },
+      "kind": "storefront",
+      "address": "1107 Pine Plaza Dr",
+      "city": "Apex",
+      "state": "NC",
+      "zip": "27523",
+      "coordinates": {
+        "lat": 35.747840440125,
+        "lng": -78.829073191656,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/geographies/onelineaddress?address=1107+Pine+Plaza+Dr%2C+Apex%2C+NC+27523&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+        "checked_at": "2026-12-01"
+      }
+    },
+    {
+      "id": "loc_dec26_010",
+      "provider_slug": "alpaca-chicken",
+      "program_id": "prog_590032",
+      "name": "Alpaca Chicken — Garner White Oak",
+      "participation": "location-dependent",
+      "sources": [
+        {
+          "url": "https://www.alpacachicken.com/locations/",
+          "title": "Alpaca locations",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "identity",
+            "booking",
+            "terms"
+          ]
+        },
+        {
+          "url": "https://www.alpacachicken.com/donations/",
+          "title": "Alpaca gives back",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "booking",
+            "terms"
+          ]
+        },
+        {
+          "url": "https://alpacachicken.force4good.com/apply",
+          "title": "Alpaca application terms",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "booking",
+            "terms"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-12-01",
+      "booking_url": "https://alpacachicken.force4good.com/apply",
+      "notes": "Program exists; this exact location has not been established as a participant. Obtain store approval and written terms. December research dec26_010. County is a desk-reviewed research market; exact event/location approval remains required. Census address match; county 37183.",
+      "local_terms_override": {
+        "economics": {
+          "status": "researched-unknown",
+          "arrangements": [],
+          "notes": []
+        },
+        "notes": [
+          "Do not inherit brand economics as verified store-specific terms."
+        ]
+      },
+      "kind": "storefront",
+      "address": "57 Cabela Drive",
+      "city": "Garner",
+      "state": "NC",
+      "zip": "27529",
+      "coordinates": {
+        "lat": 35.697566055308,
+        "lng": -78.586653018928,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/geographies/onelineaddress?address=57+Cabela+Drive%2C+Garner%2C+NC+27529&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+        "checked_at": "2026-12-01"
+      }
+    },
+    {
+      "id": "loc_dec26_011",
+      "provider_slug": "alpaca-chicken",
+      "program_id": "prog_590032",
+      "name": "Alpaca Chicken — Holly Springs",
+      "participation": "location-dependent",
+      "sources": [
+        {
+          "url": "https://www.alpacachicken.com/locations/",
+          "title": "Alpaca locations",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "identity",
+            "booking",
+            "terms"
+          ]
+        },
+        {
+          "url": "https://www.alpacachicken.com/donations/",
+          "title": "Alpaca gives back",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "booking",
+            "terms"
+          ]
+        },
+        {
+          "url": "https://alpacachicken.force4good.com/apply",
+          "title": "Alpaca application terms",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "booking",
+            "terms"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-12-01",
+      "booking_url": "https://alpacachicken.force4good.com/apply",
+      "notes": "Program exists; this exact location has not been established as a participant. Obtain store approval and written terms. December research dec26_011. County is a desk-reviewed research market; exact event/location approval remains required.",
+      "local_terms_override": {
+        "economics": {
+          "status": "researched-unknown",
+          "arrangements": [],
+          "notes": []
+        },
+        "notes": [
+          "Do not inherit brand economics as verified store-specific terms."
+        ]
+      },
+      "kind": "storefront",
+      "address": "109 Collins Crossing Rd",
+      "city": "Holly Springs",
+      "state": "NC",
+      "zip": "27540"
+    },
+    {
+      "id": "loc_dec26_012",
+      "provider_slug": "alpaca-chicken",
+      "program_id": "prog_590032",
+      "name": "Alpaca Chicken — Knightdale",
+      "participation": "location-dependent",
+      "sources": [
+        {
+          "url": "https://www.alpacachicken.com/locations/",
+          "title": "Alpaca locations",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "identity",
+            "booking",
+            "terms"
+          ]
+        },
+        {
+          "url": "https://www.alpacachicken.com/donations/",
+          "title": "Alpaca gives back",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "booking",
+            "terms"
+          ]
+        },
+        {
+          "url": "https://alpacachicken.force4good.com/apply",
+          "title": "Alpaca application terms",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "booking",
+            "terms"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-12-01",
+      "booking_url": "https://alpacachicken.force4good.com/apply",
+      "notes": "Program exists; this exact location has not been established as a participant. Obtain store approval and written terms. December research dec26_012. County is a desk-reviewed research market; exact event/location approval remains required. Census address match; county 37183.",
+      "local_terms_override": {
+        "economics": {
+          "status": "researched-unknown",
+          "arrangements": [],
+          "notes": []
+        },
+        "notes": [
+          "Do not inherit brand economics as verified store-specific terms."
+        ]
+      },
+      "kind": "storefront",
+      "address": "6000 Village Park Dr Ste 120",
+      "city": "Knightdale",
+      "state": "NC",
+      "zip": "27545",
+      "coordinates": {
+        "lat": 35.797621393785,
+        "lng": -78.498109002767,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/geographies/onelineaddress?address=6000+Village+Park+Dr+Ste+120%2C+Knightdale%2C+NC+27545&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+        "checked_at": "2026-12-01"
+      }
+    },
+    {
+      "id": "loc_dec26_013",
+      "provider_slug": "alpaca-chicken",
+      "program_id": "prog_590032",
+      "name": "Alpaca Chicken — Morrisville",
+      "participation": "location-dependent",
+      "sources": [
+        {
+          "url": "https://www.alpacachicken.com/locations/",
+          "title": "Alpaca locations",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "identity",
+            "booking",
+            "terms"
+          ]
+        },
+        {
+          "url": "https://www.alpacachicken.com/donations/",
+          "title": "Alpaca gives back",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "booking",
+            "terms"
+          ]
+        },
+        {
+          "url": "https://alpacachicken.force4good.com/apply",
+          "title": "Alpaca application terms",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "booking",
+            "terms"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-12-01",
+      "booking_url": "https://alpacachicken.force4good.com/apply",
+      "notes": "Program exists; this exact location has not been established as a participant. Obtain store approval and written terms. December research dec26_013. County is a desk-reviewed research market; exact event/location approval remains required. Census address match; county 37183.",
+      "local_terms_override": {
+        "economics": {
+          "status": "researched-unknown",
+          "arrangements": [],
+          "notes": []
+        },
+        "notes": [
+          "Do not inherit brand economics as verified store-specific terms."
+        ]
+      },
+      "kind": "storefront",
+      "address": "9575 Chapel Hill Rd",
+      "city": "Morrisville",
+      "state": "NC",
+      "zip": "27560",
+      "coordinates": {
+        "lat": 35.806356714466,
+        "lng": -78.810375203668,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/geographies/onelineaddress?address=9575+Chapel+Hill+Rd%2C+Morrisville%2C+NC+27560&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+        "checked_at": "2026-12-01"
+      }
+    },
+    {
+      "id": "loc_dec26_014",
+      "provider_slug": "alpaca-chicken",
+      "program_id": "prog_590032",
+      "name": "Alpaca Chicken — Brier Creek",
+      "participation": "location-dependent",
+      "sources": [
+        {
+          "url": "https://www.alpacachicken.com/locations/",
+          "title": "Alpaca locations",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "identity",
+            "booking",
+            "terms"
+          ]
+        },
+        {
+          "url": "https://www.alpacachicken.com/donations/",
+          "title": "Alpaca gives back",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "booking",
+            "terms"
+          ]
+        },
+        {
+          "url": "https://alpacachicken.force4good.com/apply",
+          "title": "Alpaca application terms",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "booking",
+            "terms"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-12-01",
+      "booking_url": "https://alpacachicken.force4good.com/apply",
+      "notes": "Program exists; this exact location has not been established as a participant. Obtain store approval and written terms. December research dec26_014. County is a desk-reviewed research market; exact event/location approval remains required. Census address match; county 37183.",
+      "local_terms_override": {
+        "economics": {
+          "status": "researched-unknown",
+          "arrangements": [],
+          "notes": []
+        },
+        "notes": [
+          "Do not inherit brand economics as verified store-specific terms."
+        ]
+      },
+      "kind": "storefront",
+      "address": "8211 Brier Creek Pkwy #107",
+      "city": "Raleigh",
+      "state": "NC",
+      "zip": "27617",
+      "coordinates": {
+        "lat": 35.90954373218,
+        "lng": -78.784783641495,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/geographies/onelineaddress?address=8211+Brier+Creek+Pkwy+%23107%2C+Raleigh%2C+NC+27617&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+        "checked_at": "2026-12-01"
+      }
+    },
+    {
+      "id": "loc_dec26_015",
+      "provider_slug": "alpaca-chicken",
+      "program_id": "prog_590032",
+      "name": "Alpaca Chicken — Capital Boulevard",
+      "participation": "location-dependent",
+      "sources": [
+        {
+          "url": "https://www.alpacachicken.com/locations/",
+          "title": "Alpaca locations",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "identity",
+            "booking",
+            "terms"
+          ]
+        },
+        {
+          "url": "https://www.alpacachicken.com/donations/",
+          "title": "Alpaca gives back",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "booking",
+            "terms"
+          ]
+        },
+        {
+          "url": "https://alpacachicken.force4good.com/apply",
+          "title": "Alpaca application terms",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "booking",
+            "terms"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-12-01",
+      "booking_url": "https://alpacachicken.force4good.com/apply",
+      "notes": "Program exists; this exact location has not been established as a participant. Obtain store approval and written terms. December research dec26_015. County is a desk-reviewed research market; exact event/location approval remains required. Census address match; county 37183.",
+      "local_terms_override": {
+        "economics": {
+          "status": "researched-unknown",
+          "arrangements": [],
+          "notes": []
+        },
+        "notes": [
+          "Do not inherit brand economics as verified store-specific terms."
+        ]
+      },
+      "kind": "storefront",
+      "address": "4614 Capital Blvd",
+      "city": "Raleigh",
+      "state": "NC",
+      "zip": "27604",
+      "coordinates": {
+        "lat": 35.846980515829,
+        "lng": -78.58000136624,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/geographies/onelineaddress?address=4614+Capital+Blvd%2C+Raleigh%2C+NC+27604&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+        "checked_at": "2026-12-01"
+      }
+    },
+    {
+      "id": "loc_dec26_016",
+      "provider_slug": "alpaca-chicken",
+      "program_id": "prog_590032",
+      "name": "Alpaca Chicken — Hillsborough Street",
+      "participation": "location-dependent",
+      "sources": [
+        {
+          "url": "https://www.alpacachicken.com/locations/",
+          "title": "Alpaca locations",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "identity",
+            "booking",
+            "terms"
+          ]
+        },
+        {
+          "url": "https://www.alpacachicken.com/donations/",
+          "title": "Alpaca gives back",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "booking",
+            "terms"
+          ]
+        },
+        {
+          "url": "https://alpacachicken.force4good.com/apply",
+          "title": "Alpaca application terms",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "booking",
+            "terms"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-12-01",
+      "booking_url": "https://alpacachicken.force4good.com/apply",
+      "notes": "Program exists; this exact location has not been established as a participant. Obtain store approval and written terms. December research dec26_016. County is a desk-reviewed research market; exact event/location approval remains required. Census address match; county 37183.",
+      "local_terms_override": {
+        "economics": {
+          "status": "researched-unknown",
+          "arrangements": [],
+          "notes": []
+        },
+        "notes": [
+          "Do not inherit brand economics as verified store-specific terms."
+        ]
+      },
+      "kind": "storefront",
+      "address": "1313 Hillsborough St",
+      "city": "Raleigh",
+      "state": "NC",
+      "zip": "27603",
+      "coordinates": {
+        "lat": 35.783190119141,
+        "lng": -78.656090255617,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/geographies/onelineaddress?address=1313+Hillsborough+St%2C+Raleigh%2C+NC+27603&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+        "checked_at": "2026-12-01"
+      }
+    },
+    {
+      "id": "loc_dec26_017",
+      "provider_slug": "alpaca-chicken",
+      "program_id": "prog_590032",
+      "name": "Alpaca Chicken — Wake Forest",
+      "participation": "location-dependent",
+      "sources": [
+        {
+          "url": "https://www.alpacachicken.com/locations/",
+          "title": "Alpaca locations",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "identity",
+            "booking",
+            "terms"
+          ]
+        },
+        {
+          "url": "https://www.alpacachicken.com/donations/",
+          "title": "Alpaca gives back",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "booking",
+            "terms"
+          ]
+        },
+        {
+          "url": "https://alpacachicken.force4good.com/apply",
+          "title": "Alpaca application terms",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "booking",
+            "terms"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-12-01",
+      "booking_url": "https://alpacachicken.force4good.com/apply",
+      "notes": "Program exists; this exact location has not been established as a participant. Obtain store approval and written terms. December research dec26_017. County is a desk-reviewed research market; exact event/location approval remains required. Census address match; county 37183.",
+      "local_terms_override": {
+        "economics": {
+          "status": "researched-unknown",
+          "arrangements": [],
+          "notes": []
+        },
+        "notes": [
+          "Do not inherit brand economics as verified store-specific terms."
+        ]
+      },
+      "kind": "storefront",
+      "address": "1608 Mangum Ave",
+      "city": "Wake Forest",
+      "state": "NC",
+      "zip": "27587",
+      "coordinates": {
+        "lat": 35.948579543832,
+        "lng": -78.530747524102,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/geographies/onelineaddress?address=1608+Mangum+Ave%2C+Wake+Forest%2C+NC+27587&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+        "checked_at": "2026-12-01"
+      }
+    },
+    {
+      "id": "loc_dec26_018",
+      "provider_slug": "alpaca-chicken",
+      "program_id": "prog_590032",
+      "name": "Alpaca Chicken — Durham Ninth Street",
+      "participation": "location-dependent",
+      "sources": [
+        {
+          "url": "https://www.alpacachicken.com/locations/",
+          "title": "Alpaca locations",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "identity",
+            "booking",
+            "terms"
+          ]
+        },
+        {
+          "url": "https://www.alpacachicken.com/donations/",
+          "title": "Alpaca gives back",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "booking",
+            "terms"
+          ]
+        },
+        {
+          "url": "https://alpacachicken.force4good.com/apply",
+          "title": "Alpaca application terms",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "booking",
+            "terms"
+          ]
+        }
+      ],
+      "market": "durham-county-nc",
+      "verified_at": "2026-12-01",
+      "booking_url": "https://alpacachicken.force4good.com/apply",
+      "notes": "Program exists; this exact location has not been established as a participant. Obtain store approval and written terms. December research dec26_018. County is a desk-reviewed research market; exact event/location approval remains required. Census address match; county 37063.",
+      "local_terms_override": {
+        "economics": {
+          "status": "researched-unknown",
+          "arrangements": [],
+          "notes": []
+        },
+        "notes": [
+          "Do not inherit brand economics as verified store-specific terms."
+        ]
+      },
+      "kind": "storefront",
+      "address": "703A 9th St",
+      "city": "Durham",
+      "state": "NC",
+      "zip": "27705",
+      "coordinates": {
+        "lat": 36.007730066762,
+        "lng": -78.922247208342,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/geographies/onelineaddress?address=703A+9th+St%2C+Durham%2C+NC+27705&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+        "checked_at": "2026-12-01"
+      }
+    },
+    {
+      "id": "loc_dec26_019",
+      "provider_slug": "alpaca-chicken",
+      "program_id": "prog_590032",
+      "name": "Alpaca Chicken — Durham Davidson",
+      "participation": "location-dependent",
+      "sources": [
+        {
+          "url": "https://www.alpacachicken.com/locations/",
+          "title": "Alpaca locations",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "identity",
+            "booking",
+            "terms"
+          ]
+        },
+        {
+          "url": "https://www.alpacachicken.com/donations/",
+          "title": "Alpaca gives back",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "booking",
+            "terms"
+          ]
+        },
+        {
+          "url": "https://alpacachicken.force4good.com/apply",
+          "title": "Alpaca application terms",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "booking",
+            "terms"
+          ]
+        }
+      ],
+      "market": "durham-county-nc",
+      "verified_at": "2026-12-01",
+      "booking_url": "https://alpacachicken.force4good.com/apply",
+      "notes": "Program exists; this exact location has not been established as a participant. Obtain store approval and written terms. December research dec26_019. County is a desk-reviewed research market; exact event/location approval remains required. Census address match; county 37063.",
+      "local_terms_override": {
+        "economics": {
+          "status": "researched-unknown",
+          "arrangements": [],
+          "notes": []
+        },
+        "notes": [
+          "Do not inherit brand economics as verified store-specific terms."
+        ]
+      },
+      "kind": "storefront",
+      "address": "302 Davidson Ave",
+      "city": "Durham",
+      "state": "NC",
+      "zip": "27704",
+      "coordinates": {
+        "lat": 36.018441501552,
+        "lng": -78.888866610903,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/geographies/onelineaddress?address=302+Davidson+Ave%2C+Durham%2C+NC+27704&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+        "checked_at": "2026-12-01"
+      }
+    },
+    {
+      "id": "loc_dec26_020",
+      "provider_slug": "alpaca-chicken",
+      "program_id": "prog_590032",
+      "name": "Alpaca Chicken — Durham South Square",
+      "participation": "location-dependent",
+      "sources": [
+        {
+          "url": "https://www.alpacachicken.com/locations/",
+          "title": "Alpaca locations",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "identity",
+            "booking",
+            "terms"
+          ]
+        },
+        {
+          "url": "https://www.alpacachicken.com/donations/",
+          "title": "Alpaca gives back",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "booking",
+            "terms"
+          ]
+        },
+        {
+          "url": "https://alpacachicken.force4good.com/apply",
+          "title": "Alpaca application terms",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "booking",
+            "terms"
+          ]
+        }
+      ],
+      "market": "durham-county-nc",
+      "verified_at": "2026-12-01",
+      "booking_url": "https://alpacachicken.force4good.com/apply",
+      "notes": "Program exists; this exact location has not been established as a participant. Obtain store approval and written terms. December research dec26_020. County is a desk-reviewed research market; exact event/location approval remains required. Census address match; county 37063.",
+      "local_terms_override": {
+        "economics": {
+          "status": "researched-unknown",
+          "arrangements": [],
+          "notes": []
+        },
+        "notes": [
+          "Do not inherit brand economics as verified store-specific terms."
+        ]
+      },
+      "kind": "storefront",
+      "address": "3726 Mayfair St",
+      "city": "Durham",
+      "state": "NC",
+      "zip": "27707",
+      "coordinates": {
+        "lat": 35.968670176532,
+        "lng": -78.950955448656,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/geographies/onelineaddress?address=3726+Mayfair+St%2C+Durham%2C+NC+27707&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+        "checked_at": "2026-12-01"
+      }
+    },
+    {
+      "id": "loc_dec26_021",
+      "provider_slug": "alpaca-chicken",
+      "program_id": "prog_590032",
+      "name": "Alpaca Chicken — Chapel Hill",
+      "participation": "location-dependent",
+      "sources": [
+        {
+          "url": "https://www.alpacachicken.com/locations/",
+          "title": "Alpaca locations",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "identity",
+            "booking",
+            "terms"
+          ]
+        },
+        {
+          "url": "https://www.alpacachicken.com/donations/",
+          "title": "Alpaca gives back",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "booking",
+            "terms"
+          ]
+        },
+        {
+          "url": "https://alpacachicken.force4good.com/apply",
+          "title": "Alpaca application terms",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "booking",
+            "terms"
+          ]
+        }
+      ],
+      "market": "orange-county-nc",
+      "verified_at": "2026-12-01",
+      "booking_url": "https://alpacachicken.force4good.com/apply",
+      "notes": "Program exists; this exact location has not been established as a participant. Obtain store approval and written terms. December research dec26_021. County is a desk-reviewed research market; exact event/location approval remains required.",
+      "local_terms_override": {
+        "economics": {
+          "status": "researched-unknown",
+          "arrangements": [],
+          "notes": []
+        },
+        "notes": [
+          "Do not inherit brand economics as verified store-specific terms."
+        ]
+      },
+      "kind": "storefront",
+      "address": "237 S Elliot Rd",
+      "city": "Chapel Hill",
+      "state": "NC",
+      "zip": "27514"
+    }
+  ]
+}
