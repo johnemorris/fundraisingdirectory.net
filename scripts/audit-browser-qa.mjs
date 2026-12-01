@@ -1,8 +1,9 @@
+import {assertQaOrigin} from './qa-origin.mjs';
 import assert from 'node:assert/strict';
 import { mkdir, writeFile, readFile, readdir } from 'node:fs/promises';
 const { chromium } = await import(process.env.PLAYWRIGHT_MODULE ?? 'playwright');
 const base = process.env.WORKER_PREVIEW_ORIGIN ?? 'http://127.0.0.1:8789';
-assert.ok(['127.0.0.1', 'localhost'].includes(new URL(base).hostname), 'Local preview only');
+assertQaOrigin(base);
 const output = process.env.QA_OUTPUT ?? 'reports/independent-audit-qa';
 await mkdir(output, { recursive: true });
 const {load} = await import('js-yaml');

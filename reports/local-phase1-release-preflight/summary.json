@@ -1,0 +1,27 @@
+{
+  "result": "PASS",
+  "approved_staging_sha": "b38fcc76d7034c9eeb80df72f5a0df88ea247e7b",
+  "approved_report_sha": "a928858f997fa5272fda2b672a48cf667a1f482f",
+  "main_before": "e3a7cf4f97bbad3750270d92fb3994e6891e3094",
+  "origin_main_before": "e3a7cf4f97bbad3750270d92fb3994e6891e3094",
+  "intervening_changes": false,
+  "tests": 172,
+  "production_pages": 139,
+  "review_gallery_excluded": true,
+  "brands": 84,
+  "brand_assets": 85,
+  "geographic_records": 55,
+  "sitemap_urls": 112,
+  "legacy_routes": 39,
+  "redirect_variants": 78,
+  "source_content_unchanged": true,
+  "analytics_configuration_preserved": true,
+  "full_browser_regression": {
+    "audit": 23,
+    "local_viewports": 38,
+    "zip_scenarios": 15,
+    "interaction": 14,
+    "card": 6
+  },
+  "workflow": "merge --no-ff into main; push origin/main; Cloudflare Workers Builds"
+}

@@ -1,9 +1,9 @@
+import {assertQaOrigin} from '../qa-origin.mjs';
 import assert from 'node:assert/strict';
 import {mkdir,writeFile} from 'node:fs/promises';
 const {chromium}=await import(process.env.PLAYWRIGHT_MODULE??'playwright');
 const base=process.env.WORKER_PREVIEW_ORIGIN??'http://127.0.0.1:8789';
-const hostname=new URL(base).hostname;
-assert.ok(['127.0.0.1','localhost'].includes(hostname)||(/^fundraisingdirectory-net-staging\.[a-z0-9-]+\.workers\.dev$/.test(hostname)&&new URL(base).protocol==='https:'),'Only loopback or the isolated staging Worker');
+assertQaOrigin(base);
 const output=process.env.QA_OUTPUT??'reports/local-fundraising-qa';await mkdir(output,{recursive:true});
 const browser=await chromium.launch({headless:true,...(process.env.BROWSER_EXECUTABLE?{executablePath:process.env.BROWSER_EXECUTABLE}:{})});
 const context=await browser.newContext({viewport:{width:390,height:844},reducedMotion:'reduce'});await context.addInitScript(()=>localStorage.setItem('fdn_analytics_consent','denied'));

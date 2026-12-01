@@ -1,8 +1,9 @@
+import {assertQaOrigin} from '../qa-origin.mjs';
 import assert from 'node:assert/strict';
 import { mkdir,writeFile } from 'node:fs/promises';
 const {chromium}=await import(process.env.PLAYWRIGHT_MODULE??'playwright');
 const origin=process.env.WORKER_PREVIEW_ORIGIN??'http://127.0.0.1:8789';
-assert.ok(['localhost','127.0.0.1'].includes(new URL(origin).hostname)||/^https:\/\/fundraisingdirectory-net-staging\.[a-z0-9-]+\.workers\.dev$/.test(origin));
+assertQaOrigin(origin);
 const output=process.env.QA_OUTPUT??'reports/local-visual-review-v2-interactions';await mkdir(output,{recursive:true});
 const browser=await chromium.launch({headless:true,...(process.env.BROWSER_EXECUTABLE?{executablePath:process.env.BROWSER_EXECUTABLE}:{})});
 const errors=[],checks=[];

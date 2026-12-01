@@ -1,5 +1,7 @@
 # Provider branding operations
 
+Production release — November 30, 2026: centralized provider branding is released with Local Fundraising Phase 1. Coverage is 84/84 authentic hosted business logos, 85 registered variants. The six recorded usage conditions remain open for owner review; release does not imply permission or affiliation.
+
 Brand identity is separate from programs, branches, territories and factual verification. Every provider links through `identity.brand_id` to one business record in `src/data/branding/catalog.json`. Locations still reference provider/program IDs and inherit branding; they never own copied logos. The historical nullable `identity.logo` field remains accepted for compatibility but is no longer rendered. Representative photographs in `visuals.ts` remain illustrative content, not brand marks.
 
 ## Reviewed acquisition

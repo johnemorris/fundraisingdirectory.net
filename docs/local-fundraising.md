@@ -1,5 +1,7 @@
 # Local fundraising discovery
 
+Production release — November 30, 2026: Local Fundraising Phase 1, the Wake County pilot, centralized branding (84/84 hosted logos), and the approved stacked local-card presentation are released through the main-branch Cloudflare Workers Builds workflow. Approved staging runtime: `b38fcc76`; final visual report: `a928858`. This release preserves the documented participation distinctions, source limitations, six logo-usage review items and pending referral eligibility decisions.
+
 Phase 1, November 28, 2026. See the preserved inputs in `docs/research/local-fundraising/` and the candidate-by-candidate publication ledger in `docs/local-fundraising-import.json`.
 
 ## Architecture and publication rules
@@ -27,7 +29,7 @@ Locally hosted federal Census data was chosen over a licensed ZIP vendor, paid g
 - [2020 ZCTA/county intersections](https://www2.census.gov/geo/docs/maps-data/data/rel2020/zcta520/tab20_zcta520_county20_natl.txt): handles areas that intersect multiple counties.
 - [Census ZCTA explanation](https://www.census.gov/programs-surveys/geography/guidance/geo-areas/zctas.html): ZCTAs do not cover every postal ZIP.
 
-The federal geographic data is public domain; no commercial USPS ZIP table is redistributed. The manifest records original URLs, vintage, retrieval date and archive hashes. There are **33,791 ZCTAs in 896 three-digit prefix assets**, **1,491,693 raw bytes total**, **1,629-byte median / 4,047-byte largest chunk**. The client downloads one prefix on submission, not the full table. The current program/location JSON is about **121 KB before compression**. At pilot scale, direct matching is simpler than a spatial service; a regression test runs 1,000 matching operations within a generous two-second limit.
+The federal geographic data is public domain; no commercial USPS ZIP table is redistributed. The manifest records original URLs, vintage, retrieval date and archive hashes. There are **33,791 ZCTAs in 896 three-digit prefix assets**, **1,491,693 raw bytes total**, **1,629-byte median / 4,047-byte largest chunk**. The client downloads one prefix on submission, not the full table. The current program/location JSON is **190,033 bytes before compression**. At pilot scale, direct matching is simpler than a spatial service; a regression test runs 1,000 matching operations within a generous two-second limit.
 
 The relationship table identifies **41 ZCTAs intersecting Wake County**; this is not a count of all Wake postal ZIPs. PO Box, new, unique and other valid postal codes can be absent. Leading zeros are preserved. Unknown ZIPs retain a useful national fallback; outside-market searches disclose incomplete local coverage. Puerto Rico reference points are included, but US national offers are not automatically assumed applicable there. Radius is measured from an area representative point, not a house or driving route. No device geolocation is requested.
 
@@ -97,7 +99,7 @@ No incremental paid infrastructure is required. Assets and computation use exist
 
 Owner-directed refinements use the shared `src/data/localPilot.ts` defaults (27610 / 50 miles), preserving explicit parameters and Enter submission. Local results render one card per canonical business, with program/location selectors; the selected location controls address/Maps link, approximate ZIP-area distance, terms, eligibility, participation, booking URL and last-checked date. Selecting an unconfirmed location moves the card to the location-dependent group. National formats remain distinct, and no participation is inferred from a logo or an address. Source evidence and factual verification dates are unchanged. Google Maps is an ordinary outbound address link, not an embedded service or a search-time network request.
 
-Brand identities, reviewed assets, usage classifications and acquisition/validation workflow are documented in [provider-branding.md](provider-branding.md). Provider, program and location records share canonical business branding without asset copies. Missing or restricted marks use business-category icons, never missing-logo text; unresolved assets have a separate editorial backlog.
+Brand identities, reviewed assets, usage classifications and acquisition/validation workflow are documented in [provider-branding.md](provider-branding.md). Provider, program and location records share canonical business branding without asset copies. All 84 authentic marks are integrated under the recorded editorial decisions. Actual load failures use category icons, never missing-logo text. Six explicit usage conditions remain a separate owner-review list, independent of asset availability.
 
 Location controls are site-styled select-only comboboxes with bounded, scrolling listboxes. Arrow keys/Home/End and typing move the active choice without committing; Enter/Space or a pointer choice commits, Escape cancels and Tab closes normally. Concise city/street labels and separate distances do not replace the full linked address below. Full local conditions and sources remain in disclosures; compact financial labels do not change the underlying facts.
 
@@ -106,3 +108,9 @@ Homepage and Finder links use `#local-results` to request a results handoff. Mat
 ## Staging release procedure
 
 A separate `fundraisingdirectory-net-staging` Worker is configured under `env.staging`, with no production routes or data bindings. Build with `STATUS_LOCATION=preview` so analytics is inactive, then use the project-local `wrangler deploy --env staging` after the requested validation and commit. The staging URL is public. Its environment-only `STAGING_NOINDEX` wrapper sets `X-Robots-Tag` on pages, redirects and errors, and serves a disallowing robots file; production responses retain their existing behavior. Compatibility settings remain aligned with the existing project, and staging-only logs/traces are sampled at 10%. Rebuild and approve production separately; never promote by omitting the environment flag.
+
+## Production release and verification
+
+Production releases merge the owner-approved feature into up-to-date `main`, then push `origin/main`; the existing Cloudflare Workers Builds integration performs the production build/deploy. Check the GitHub Workers Builds result and the live `/status` SHA/environment before marking the release GO. Build with production metadata and the existing public analytics measurement ID. Production must omit `/branding-review/`, retain the package-version/short-SHA footer, and serve the established robots/sitemap/canonical dispositions.
+
+Read-only live verification scripts require `ALLOW_PRODUCTION_QA=1` and the exact canonical origin. Run `scripts/release-verify.mjs` with the expected full commit SHA to verify all 84 business profiles, 85 asset checksums and the exact local program/location payload. Browser checks decline analytics except in the intercepted consent test; form submission is intercepted and sends no email. Keep the prior Cloudflare production version as the rollback target until live checks pass. No migration, paid map service or new data binding is involved.
