@@ -1,0 +1,676 @@
+{
+  "task": "FDIR-20261201-ANTI-02",
+  "date": "2026-12-01",
+  "baseline": "f8f44a92",
+  "status": "local validation passed; staging pending",
+  "automated": {
+    "command": "npm test",
+    "passed": 182,
+    "failed": 0
+  },
+  "builds": {
+    "preview": "PASS",
+    "productionMode": "PASS with test-only G-TEST12345; not deployed"
+  },
+  "inventory": {
+    "result": "PASS",
+    "baseline": "f8f44a92",
+    "unchangedPaths": [
+      "src/content/providers",
+      "src/content/locations",
+      "src/data/localCities.ts",
+      "src/data/localMarkets.ts",
+      "src/data/localPilot.ts",
+      "src/data/branding",
+      "public/brands",
+      "src/lib/localMatching.ts",
+      "src/lib/localCards.ts",
+      "package.json",
+      "package-lock.json"
+    ],
+    "providers": 100,
+    "programs": 135,
+    "geographicRecords": 111,
+    "cityMappings": 20,
+    "hostedLogos": 100,
+    "registeredAssets": 101,
+    "newDependencies": 0
+  },
+  "browser": {
+    "selection": {
+      "result": "PASS",
+      "origin": "http://127.0.0.1:8789",
+      "checks": [
+        "/: grouped city/ZIP columns, opaque navy/teal styles, filtering/no-results, deferred commit, keyboard/typeahead, focus, Tab/Shift+Tab, outside click and top-layer clipping protection",
+        "/providers/local/: grouped city/ZIP columns, opaque navy/teal styles, filtering/no-results, deferred commit, keyboard/typeahead, focus, Tab/Shift+Tab, outside click and top-layer clipping protection",
+        "320px /: menu <=18rem, internal scrolling, aligned ZIPs, viewport-safe placement and no overflow",
+        "320px /providers/local/?zip=27513&radius=25: menu <=18rem, internal scrolling, aligned ZIPs, viewport-safe placement and no overflow",
+        "390px /: menu <=18rem, internal scrolling, aligned ZIPs, viewport-safe placement and no overflow",
+        "390px /providers/local/?zip=27513&radius=25: menu <=18rem, internal scrolling, aligned ZIPs, viewport-safe placement and no overflow",
+        "820px /: menu <=18rem, internal scrolling, aligned ZIPs, viewport-safe placement and no overflow",
+        "820px /providers/local/?zip=27513&radius=25: menu <=18rem, internal scrolling, aligned ZIPs, viewport-safe placement and no overflow",
+        "1280px /: menu <=18rem, internal scrolling, aligned ZIPs, viewport-safe placement and no overflow",
+        "1280px /providers/local/?zip=27513&radius=25: menu <=18rem, internal scrolling, aligned ZIPs, viewport-safe placement and no overflow",
+        "1440px /: menu <=18rem, internal scrolling, aligned ZIPs, viewport-safe placement and no overflow",
+        "1440px /providers/local/?zip=27513&radius=25: menu <=18rem, internal scrolling, aligned ZIPs, viewport-safe placement and no overflow",
+        "Short mobile viewport placement and height adaptation",
+        "Shared business selector preserves typeahead, deferred selection, focus and location-specific participation/terms",
+        "Fixed-position platform fallback works when Popover API is unavailable"
+      ],
+      "pageErrors": []
+    },
+    "city": {
+      "result": "PASS",
+      "origin": "http://127.0.0.1:8789",
+      "observations": [
+        {
+          "path": "/",
+          "cities": 20,
+          "groups": 5,
+          "defaults": "27610 / 50",
+          "brandedKeyboard": true,
+          "manualZipSync": true,
+          "radiusPreserved": true
+        },
+        {
+          "path": "/providers/local/",
+          "cities": 20,
+          "groups": 5,
+          "defaults": "27610 / 50",
+          "brandedKeyboard": true,
+          "manualZipSync": true,
+          "radiusPreserved": true
+        },
+        {
+          "homepageEntry": "city -> ZIP -> direct results",
+          "campaignPreserved": true,
+          "categoryPreserved": true
+        },
+        {
+          "history": "Back/Forward/reload restore city from ZIP",
+          "nationwideManualZip": true,
+          "unrelatedParameters": true
+        },
+        {
+          "width": 320,
+          "path": "/",
+          "overflow": false,
+          "touchTarget": true
+        },
+        {
+          "width": 320,
+          "path": "/providers/local/?zip=27701&radius=25",
+          "overflow": false,
+          "touchTarget": true
+        },
+        {
+          "width": 390,
+          "path": "/",
+          "overflow": false,
+          "touchTarget": true
+        },
+        {
+          "width": 390,
+          "path": "/providers/local/?zip=27701&radius=25",
+          "overflow": false,
+          "touchTarget": true
+        },
+        {
+          "width": 820,
+          "path": "/",
+          "overflow": false,
+          "touchTarget": true
+        },
+        {
+          "width": 820,
+          "path": "/providers/local/?zip=27701&radius=25",
+          "overflow": false,
+          "touchTarget": true
+        },
+        {
+          "width": 1280,
+          "path": "/",
+          "overflow": false,
+          "touchTarget": true
+        },
+        {
+          "width": 1280,
+          "path": "/providers/local/?zip=27701&radius=25",
+          "overflow": false,
+          "touchTarget": true
+        },
+        {
+          "width": 1440,
+          "path": "/",
+          "overflow": false,
+          "touchTarget": true
+        },
+        {
+          "width": 1440,
+          "path": "/providers/local/?zip=27701&radius=25",
+          "overflow": false,
+          "touchTarget": true
+        },
+        {
+          "authenticNewLogos": 3,
+          "decoded": true
+        }
+      ],
+      "pageErrors": [],
+      "sourceMappings": 20
+    },
+    "business": {
+      "result": "PASS",
+      "origin": "http://127.0.0.1:8789",
+      "platform": "MacIntel",
+      "checks": [
+        "Homepage Enter handoff waits for populated results, preserves parameters and shows a card",
+        "Native Back returns to homepage",
+        "Finder handoff lands at results with ZIP/group state",
+        "Direct navigation retains the search/pilot introduction",
+        "Category filters, visible counts, URL state and Back restoration",
+        "Invalid ZIP stays at the accessible error/input; no default local results inferred",
+        "Mac Chrome DOM dropdown: bounded popup, deferred keyboard commit, typeahead, Escape, Tab and location safeguards",
+        "Pointer switching updates the full Maps address; concise labels and separate distances",
+        "390px results: no overflow or technical/missing-logo copy",
+        "820px results: no overflow or technical/missing-logo copy",
+        "1280px results: no overflow or technical/missing-logo copy",
+        "1440px results: no overflow or technical/missing-logo copy",
+        "Shared category-icon fallback across directory/profile/search/seasonal/Finder",
+        "Default-motion handoff lands immediately, without a smooth-scroll delay"
+      ],
+      "pageErrors": []
+    },
+    "local": {
+      "result": "PASS",
+      "origin": "http://127.0.0.1:8789",
+      "observations": [
+        {
+          "label": "mobile ZIP matches",
+          "viewport": 390,
+          "scroll": 390
+        },
+        {
+          "label": "location selector updates address",
+          "viewport": 390,
+          "scroll": 390
+        },
+        {
+          "label": "390 /",
+          "viewport": 390,
+          "scroll": 390
+        },
+        {
+          "label": "390 /providers/local/",
+          "viewport": 390,
+          "scroll": 390
+        },
+        {
+          "label": "390 /local/wake-county-nc/",
+          "viewport": 390,
+          "scroll": 390
+        },
+        {
+          "label": "390 /providers/panda-express/",
+          "viewport": 390,
+          "scroll": 390
+        },
+        {
+          "label": "390 /providers/sky-zone/",
+          "viewport": 390,
+          "scroll": 390
+        },
+        {
+          "label": "390 /providers/culver-s/",
+          "viewport": 390,
+          "scroll": 390
+        },
+        {
+          "label": "390 /providers/?compare=sky-zone&compare=culver-s",
+          "viewport": 390,
+          "scroll": 390
+        },
+        {
+          "label": "390 /finder/?group=schools&method=product-sales",
+          "viewport": 390,
+          "scroll": 390
+        },
+        {
+          "label": "390 /search/?q=culver",
+          "viewport": 390,
+          "scroll": 390
+        },
+        {
+          "label": "820 /",
+          "viewport": 820,
+          "scroll": 820
+        },
+        {
+          "label": "820 /providers/local/",
+          "viewport": 820,
+          "scroll": 820
+        },
+        {
+          "label": "820 /local/wake-county-nc/",
+          "viewport": 820,
+          "scroll": 820
+        },
+        {
+          "label": "820 /providers/panda-express/",
+          "viewport": 820,
+          "scroll": 820
+        },
+        {
+          "label": "820 /providers/sky-zone/",
+          "viewport": 820,
+          "scroll": 820
+        },
+        {
+          "label": "820 /providers/culver-s/",
+          "viewport": 820,
+          "scroll": 820
+        },
+        {
+          "label": "820 /providers/?compare=sky-zone&compare=culver-s",
+          "viewport": 820,
+          "scroll": 820
+        },
+        {
+          "label": "820 /finder/?group=schools&method=product-sales",
+          "viewport": 820,
+          "scroll": 820
+        },
+        {
+          "label": "820 /search/?q=culver",
+          "viewport": 820,
+          "scroll": 820
+        },
+        {
+          "label": "1280 /",
+          "viewport": 1280,
+          "scroll": 1280
+        },
+        {
+          "label": "1280 /providers/local/",
+          "viewport": 1280,
+          "scroll": 1280
+        },
+        {
+          "label": "1280 /local/wake-county-nc/",
+          "viewport": 1280,
+          "scroll": 1280
+        },
+        {
+          "label": "1280 /providers/panda-express/",
+          "viewport": 1280,
+          "scroll": 1280
+        },
+        {
+          "label": "1280 /providers/sky-zone/",
+          "viewport": 1280,
+          "scroll": 1280
+        },
+        {
+          "label": "1280 /providers/culver-s/",
+          "viewport": 1280,
+          "scroll": 1280
+        },
+        {
+          "label": "1280 /providers/?compare=sky-zone&compare=culver-s",
+          "viewport": 1280,
+          "scroll": 1280
+        },
+        {
+          "label": "1280 /finder/?group=schools&method=product-sales",
+          "viewport": 1280,
+          "scroll": 1280
+        },
+        {
+          "label": "1280 /search/?q=culver",
+          "viewport": 1280,
+          "scroll": 1280
+        },
+        {
+          "label": "1440 /",
+          "viewport": 1440,
+          "scroll": 1440
+        },
+        {
+          "label": "1440 /providers/local/",
+          "viewport": 1440,
+          "scroll": 1440
+        },
+        {
+          "label": "1440 /local/wake-county-nc/",
+          "viewport": 1440,
+          "scroll": 1440
+        },
+        {
+          "label": "1440 /providers/panda-express/",
+          "viewport": 1440,
+          "scroll": 1440
+        },
+        {
+          "label": "1440 /providers/sky-zone/",
+          "viewport": 1440,
+          "scroll": 1440
+        },
+        {
+          "label": "1440 /providers/culver-s/",
+          "viewport": 1440,
+          "scroll": 1440
+        },
+        {
+          "label": "1440 /providers/?compare=sky-zone&compare=culver-s",
+          "viewport": 1440,
+          "scroll": 1440
+        },
+        {
+          "label": "1440 /finder/?group=schools&method=product-sales",
+          "viewport": 1440,
+          "scroll": 1440
+        },
+        {
+          "label": "1440 /search/?q=culver",
+          "viewport": 1440,
+          "scroll": 1440
+        }
+      ],
+      "scenarios": [
+        {
+          "zip": "27587",
+          "label": "Wake Forest",
+          "radius": 10,
+          "visibleBusinessCards": 9,
+          "status": "ZIP area 27587 intersects Wake County, Franklin County, within our researched markets. Showing research within 10 miles, with location-dependent and nationwide options separately."
+        },
+        {
+          "zip": "27571",
+          "label": "Rolesville",
+          "radius": 10,
+          "visibleBusinessCards": 11,
+          "status": "ZIP area 27571 intersects Wake County, within our researched markets. Showing research within 10 miles, with location-dependent and nationwide options separately."
+        },
+        {
+          "zip": "27604",
+          "label": "Raleigh",
+          "radius": 10,
+          "visibleBusinessCards": 13,
+          "status": "ZIP area 27604 intersects Wake County, within our researched markets. Showing research within 10 miles, with location-dependent and nationwide options separately."
+        },
+        {
+          "zip": "27511",
+          "label": "Cary",
+          "radius": 10,
+          "visibleBusinessCards": 8,
+          "status": "ZIP area 27511 intersects Wake County, within our researched markets. Showing research within 10 miles, with location-dependent and nationwide options separately."
+        },
+        {
+          "zip": "27502",
+          "label": "Apex",
+          "radius": 10,
+          "visibleBusinessCards": 6,
+          "status": "ZIP area 27502 intersects Wake County, within our researched markets. Showing research within 10 miles, with location-dependent and nationwide options separately."
+        },
+        {
+          "zip": "27529",
+          "label": "Garner",
+          "radius": 10,
+          "visibleBusinessCards": 3,
+          "status": "ZIP area 27529 intersects Wake County, Johnston County, within our researched markets. Showing research within 10 miles, with location-dependent and nationwide options separately."
+        },
+        {
+          "zip": "27545",
+          "label": "Knightdale",
+          "radius": 10,
+          "visibleBusinessCards": 12,
+          "status": "ZIP area 27545 intersects Wake County, within our researched markets. Showing research within 10 miles, with location-dependent and nationwide options separately."
+        },
+        {
+          "zip": "27597",
+          "label": "Zebulon",
+          "radius": 10,
+          "visibleBusinessCards": 2,
+          "status": "ZIP area 27597 intersects Wake County, Johnston County, Franklin County, within our researched markets. Showing research within 10 miles, with location-dependent and nationwide options separately."
+        },
+        {
+          "zip": "27591",
+          "label": "Wendell",
+          "radius": 10,
+          "visibleBusinessCards": 3,
+          "status": "ZIP area 27591 intersects Wake County, Johnston County, within our researched markets. Showing research within 10 miles, with location-dependent and nationwide options separately."
+        },
+        {
+          "zip": "27540",
+          "label": "Holly Springs",
+          "radius": 10,
+          "visibleBusinessCards": 3,
+          "status": "ZIP area 27540 intersects Wake County, within our researched markets. Showing research within 10 miles, with location-dependent and nationwide options separately."
+        },
+        {
+          "zip": "27701",
+          "label": "adjacent Durham",
+          "radius": 10,
+          "visibleBusinessCards": 5,
+          "status": "ZIP area 27701 intersects Durham County, within our researched markets. Showing research within 10 miles, with location-dependent and nationwide options separately."
+        },
+        {
+          "zip": "27577",
+          "label": "Johnston",
+          "radius": 10,
+          "visibleBusinessCards": 1,
+          "status": "ZIP area 27577 intersects Johnston County, within our researched markets. Showing research within 10 miles, with location-dependent and nationwide options separately."
+        },
+        {
+          "zip": "10001",
+          "label": "out of market",
+          "radius": 10,
+          "visibleBusinessCards": 0,
+          "status": "ZIP area 10001 is outside our populated research markets. We have no confirmed nearby matches in this inventory. National options and relevant brand booking portals are separate below; this does not mean no local opportunities exist."
+        },
+        {
+          "zip": "27588",
+          "label": "unsupported postal ZIP",
+          "radius": 10,
+          "visibleBusinessCards": 0,
+          "status": "ZIP 27588 is not represented in our Census reference. Some valid postal ZIPs have no ZIP area; check the code or try a neighboring ZIP. No distance is inferred. No confirmed local coverage is established in this inventory. National programs below still have eligibility restrictions."
+        },
+        {
+          "zip": "00000",
+          "label": "unsupported reference code",
+          "radius": 10,
+          "visibleBusinessCards": 0,
+          "status": "ZIP 00000 is not represented in our Census reference. Some valid postal ZIPs have no ZIP area; check the code or try a neighboring ZIP. No distance is inferred. No confirmed local coverage is established in this inventory. National programs below still have eligibility restrictions."
+        }
+      ],
+      "pageErrors": [],
+      "zipRequests": [
+        "http://127.0.0.1:8789/data/zcta/276.json",
+        "http://127.0.0.1:8789/data/zcta/275.json",
+        "http://127.0.0.1:8789/data/zcta/100.json",
+        "http://127.0.0.1:8789/data/zcta/000.json",
+        "http://127.0.0.1:8789/data/zcta/277.json"
+      ],
+      "notes": [
+        "No live emails, bookings, affiliate applications or analytics events sent.",
+        "Keyboard ZIP form, menu, disclosures and scrollable table checked; native labels/headings/status regions used.",
+        "No-JS search does not imply local matches; substantive hub remains usable."
+      ]
+    },
+    "branding": {
+      "result": "PASS",
+      "origin": "http://127.0.0.1:8789",
+      "checks": [
+        "100 gallery entries; 100 decoded local logos; 0 intentional category fallbacks; accessible filters; desktop/mobile layout",
+        "1440px /providers/local/?zip=27610&radius=50#local-results: 65 decoded logos, no horizontal overflow",
+        "1440px /providers/: 99 decoded logos, no horizontal overflow",
+        "1440px /providers/panda-express/: 1 decoded logos, no horizontal overflow",
+        "1440px /finder/?group=schools&method=events-activities: 5 decoded logos, no horizontal overflow",
+        "1440px /providers/?compare=panera-bread-fundraising&compare=culver-s: 101 decoded logos, no horizontal overflow",
+        "1440px /search/?q=panera: 1 decoded logos, no horizontal overflow",
+        "1440px /: 9 decoded logos, no horizontal overflow",
+        "390px /providers/local/?zip=27610&radius=50#local-results: 65 decoded logos, no horizontal overflow",
+        "390px /providers/: 101 decoded logos, no horizontal overflow",
+        "390px /providers/panda-express/: 1 decoded logos, no horizontal overflow",
+        "390px /finder/?group=schools&method=events-activities: 5 decoded logos, no horizontal overflow",
+        "390px /providers/?compare=panera-bread-fundraising&compare=culver-s: 101 decoded logos, no horizontal overflow",
+        "390px /search/?q=panera: 1 decoded logos, no horizontal overflow",
+        "390px /: 9 decoded logos, no horizontal overflow",
+        "Gallery excluded from sitemap; no private review assets published",
+        "All 8 owner-directed integrations render authentic logos on existing provider profiles",
+        "Standalone owner artifact: all 84 acquired assets decode"
+      ],
+      "pageErrors": []
+    },
+    "audit": {
+      "observations": [
+        {
+          "page": "/",
+          "width": 390,
+          "scroll": 390
+        },
+        {
+          "page": "/finder/",
+          "width": 390,
+          "scroll": 390
+        },
+        {
+          "page": "/providers/",
+          "width": 390,
+          "scroll": 390
+        },
+        {
+          "page": "/ideas/",
+          "width": 390,
+          "scroll": 390
+        },
+        {
+          "page": "/providers/givebutter/",
+          "width": 390,
+          "scroll": 390
+        },
+        {
+          "page": "/Candy.html",
+          "width": 390,
+          "scroll": 390
+        },
+        {
+          "page": "/for-providers/",
+          "width": 390,
+          "scroll": 390
+        },
+        {
+          "page": "/contact/",
+          "width": 390,
+          "scroll": 390
+        },
+        {
+          "page": "/providers/schools/",
+          "width": 390,
+          "scroll": 390
+        },
+        {
+          "page": "/privacy/",
+          "width": 390,
+          "scroll": 390
+        },
+        {
+          "page": "/search/?q=candy",
+          "width": 390,
+          "scroll": 390
+        },
+        {
+          "page": "comparison, four providers",
+          "width": 390,
+          "scroll": 390
+        },
+        {
+          "page": "mobile method filters",
+          "width": 390,
+          "scroll": 390
+        },
+        {
+          "page": "Get Listed final step",
+          "width": 390,
+          "scroll": 390
+        },
+        {
+          "paneraDate": "2026-11-30T12:00:00Z",
+          "status": "Upcoming dated offer — verify availability"
+        },
+        {
+          "paneraDate": "2026-12-01T12:00:00Z",
+          "status": "Within stated dates — verify availability"
+        },
+        {
+          "paneraDate": "2026-12-21T12:00:00Z",
+          "status": "Within stated dates — verify availability"
+        },
+        {
+          "paneraDate": "2026-12-22T12:00:00Z",
+          "status": "Offer ended — verify current terms"
+        },
+        {
+          "timestampProvider": "givebutter",
+          "after": "2026-12-02T11:00:00Z",
+          "status": "expired on open page, seasonal list and local search"
+        },
+        {
+          "timestampProvider": "globalgiving",
+          "after": "2026-12-02T17:00:01Z",
+          "status": "expired on open page, seasonal list and local search"
+        },
+        {
+          "page": "desktop /",
+          "width": 1440,
+          "scroll": 1440
+        },
+        {
+          "page": "desktop /providers/",
+          "width": 1440,
+          "scroll": 1440
+        },
+        {
+          "page": "desktop /providers/schools/",
+          "width": 1440,
+          "scroll": 1440
+        },
+        {
+          "page": "desktop /providers/givebutter/",
+          "width": 1440,
+          "scroll": 1440
+        },
+        {
+          "page": "desktop /Fundraising-Articles.html",
+          "width": 1440,
+          "scroll": 1440
+        }
+      ],
+      "errors": [],
+      "googleRequestsBeforeConsent": 0,
+      "formSubmission": "intercepted locally; no email sent",
+      "result": "PASS"
+    }
+  },
+  "visualReview": {
+    "desktop": true,
+    "mobile": true,
+    "widths": [
+      320,
+      390,
+      820,
+      1280,
+      1440
+    ],
+    "shortViewportHeight": 420,
+    "opaqueBackgrounds": true,
+    "activeTextContrastReviewed": true,
+    "alignedCityZipColumns": true
+  },
+  "staging": null,
+  "remaining": {
+    "implementationBlockers": [],
+    "mainMerge": "Owner approval required",
+    "production": "Not authorized; not deployed"
+  }
+}

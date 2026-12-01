@@ -35,6 +35,10 @@ The initial market is Wake County (FIPS 37183). Generic regional suggestions are
 
 `src/data/localCities.ts` centrally records 20 pilot-supported municipalities, county grouping, municipal civic-center ZIP evidence and supporting location IDs. `PilotCitySelector.astro` and `pilotCitySelector.ts` are shared by homepage and discovery forms. ZIP remains authoritative: exact central-ZIP matches synchronize the native selector, other manual ZIPs clear it, and choosing a city fills ZIP without submitting or changing radius. Reload and Back/Forward derive city from ZIP rather than a second query parameter. Raleigh’s optional central shortcut is 27601; the independent 27610 / 50-mile defaults are preserved. City and county borders are not inferred from ZIP membership. See [FDIR-20261201-ANTI-01](releases/FDIR-20261201-ANTI-01/README.md) for evidence, behavior and validation.
 
+### Branded city and business selectors
+
+The city and business-location controls share `src/lib/selectionControl.ts` and the component-scoped `src/styles/_selection-control.scss` mixin. City menus offer grouped city/ZIP filtering in an opaque, viewport-bounded popover; existing business menus retain select-only combobox interaction through `locationSelector.ts`. The native city select is a hidden backing value after enhancement, while no-JavaScript visitors retain the existing manual ZIP/radius flow. ZIP/history synchronization stays in `pilotCitySelector.ts`; no city mappings or geographic matching rules changed. See [FDIR-20261201-ANTI-02](releases/FDIR-20261201-ANTI-02/README.md) for keyboard semantics, regression results and screenshots.
+
 ## Geographic reference and performance
 
 Locally hosted federal Census data was chosen over a licensed ZIP vendor, paid geocoder or runtime service:
