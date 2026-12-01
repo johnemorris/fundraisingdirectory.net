@@ -1,7 +1,7 @@
 {
   "result": "PASS",
   "phase": "after",
-  "origin": "http://127.0.0.1:8789",
+  "origin": "https://fundraisingdirectory-net-staging.red-pond-a702.workers.dev",
   "checks": [
     "1440px: equal logo boxes, aligned card regions, one distance, consistent Location label, no overflow, accessible control focus",
     "820px: equal logo boxes, aligned card regions, one distance, consistent Location label, no overflow, accessible control focus",
@@ -16,11 +16,11 @@
       "cards": [
         {
           "brand": "smithfield-s-chicken-n-bar-b-q",
-          "height": 687.4,
+          "height": 680.1,
           "rowTop": 265.3,
           "header": {
             "top": 19,
-            "height": 96,
+            "height": 88.7,
             "width": 344.7
           },
           "logo": {
@@ -29,33 +29,33 @@
             "width": 144
           },
           "program": {
-            "top": 125,
+            "top": 117.7,
             "height": 51.8,
             "width": 344.7
           },
           "location": {
-            "top": 186.8,
+            "top": 179.4,
             "height": 126,
             "width": 344.7
           },
           "financial": {
-            "top": 322.8,
+            "top": 315.4,
             "height": 105.4,
             "width": 344.7
           },
           "footer": {
-            "top": 591.4,
+            "top": 584.1,
             "height": 77,
             "width": 344.7
           }
         },
         {
           "brand": "panera-bread-fundraising",
-          "height": 687.4,
+          "height": 680.1,
           "rowTop": 265.3,
           "header": {
             "top": 19,
-            "height": 96,
+            "height": 88.7,
             "width": 344.7
           },
           "logo": {
@@ -64,33 +64,33 @@
             "width": 144
           },
           "program": {
-            "top": 125,
+            "top": 117.7,
             "height": 51.8,
             "width": 344.7
           },
           "location": {
-            "top": 186.8,
+            "top": 179.4,
             "height": 126,
             "width": 344.7
           },
           "financial": {
-            "top": 322.8,
+            "top": 315.4,
             "height": 204.7,
             "width": 344.7
           },
           "footer": {
-            "top": 591.4,
+            "top": 584.1,
             "height": 77,
             "width": 344.7
           }
         },
         {
           "brand": "sky-zone",
-          "height": 687.4,
+          "height": 680.1,
           "rowTop": 265.3,
           "header": {
             "top": 19,
-            "height": 96,
+            "height": 88.7,
             "width": 344.7
           },
           "logo": {
@@ -99,33 +99,33 @@
             "width": 144
           },
           "program": {
-            "top": 125,
+            "top": 117.7,
             "height": 51.8,
             "width": 344.7
           },
           "location": {
-            "top": 186.8,
+            "top": 179.4,
             "height": 126,
             "width": 344.7
           },
           "financial": {
-            "top": 322.8,
+            "top": 315.4,
             "height": 75.7,
             "width": 344.7
           },
           "footer": {
-            "top": 591.4,
+            "top": 584.1,
             "height": 77,
             "width": 344.7
           }
         },
         {
           "brand": "goodberry-s-frozen-custard",
-          "height": 650.5,
-          "rowTop": 968.7,
+          "height": 643.2,
+          "rowTop": 961.4,
           "header": {
             "top": 19,
-            "height": 96,
+            "height": 88.7,
             "width": 344.7
           },
           "logo": {
@@ -134,33 +134,33 @@
             "width": 144
           },
           "program": {
-            "top": 125,
+            "top": 117.7,
             "height": 98,
             "width": 344.7
           },
           "location": {
-            "top": 233,
+            "top": 225.7,
             "height": 125,
             "width": 344.7
           },
           "financial": {
-            "top": 368,
+            "top": 360.7,
             "height": 122.5,
             "width": 344.7
           },
           "footer": {
-            "top": 554.5,
+            "top": 547.2,
             "height": 77,
             "width": 344.7
           }
         },
         {
           "brand": "chuck-e-cheese",
-          "height": 650.5,
-          "rowTop": 968.7,
+          "height": 643.2,
+          "rowTop": 961.4,
           "header": {
             "top": 19,
-            "height": 96,
+            "height": 88.7,
             "width": 344.7
           },
           "logo": {
@@ -169,33 +169,33 @@
             "width": 144
           },
           "program": {
-            "top": 125,
+            "top": 117.7,
             "height": 98,
             "width": 344.7
           },
           "location": {
-            "top": 233,
+            "top": 225.7,
             "height": 125,
             "width": 344.7
           },
           "financial": {
-            "top": 368,
+            "top": 360.7,
             "height": 105.4,
             "width": 344.7
           },
           "footer": {
-            "top": 554.5,
+            "top": 547.2,
             "height": 77,
             "width": 344.7
           }
         },
         {
           "brand": "stars-and-strikes",
-          "height": 650.5,
-          "rowTop": 968.7,
+          "height": 643.2,
+          "rowTop": 961.4,
           "header": {
             "top": 19,
-            "height": 96,
+            "height": 88.7,
             "width": 344.7
           },
           "logo": {
@@ -204,33 +204,33 @@
             "width": 144
           },
           "program": {
-            "top": 125,
+            "top": 117.7,
             "height": 98,
             "width": 344.7
           },
           "location": {
-            "top": 233,
+            "top": 225.7,
             "height": 125,
             "width": 344.7
           },
           "financial": {
-            "top": 368,
+            "top": 360.7,
             "height": 122.5,
             "width": 344.7
           },
           "footer": {
-            "top": 554.5,
+            "top": 547.2,
             "height": 77,
             "width": 344.7
           }
         },
         {
           "brand": "jeremiah-s-italian-ice",
-          "height": 604.3,
-          "rowTop": 1635.2,
+          "height": 596.9,
+          "rowTop": 1620.6,
           "header": {
             "top": 19,
-            "height": 96,
+            "height": 88.7,
             "width": 344.7
           },
           "logo": {
@@ -239,33 +239,33 @@
             "width": 144
           },
           "program": {
-            "top": 125,
+            "top": 117.7,
             "height": 51.8,
             "width": 344.7
           },
           "location": {
-            "top": 186.8,
+            "top": 179.4,
             "height": 125,
             "width": 344.7
           },
           "financial": {
-            "top": 321.8,
+            "top": 314.4,
             "height": 122.5,
             "width": 344.7
           },
           "footer": {
-            "top": 508.3,
+            "top": 500.9,
             "height": 77,
             "width": 344.7
           }
         },
         {
           "brand": "autobell-car-wash",
-          "height": 604.3,
-          "rowTop": 1635.2,
+          "height": 596.9,
+          "rowTop": 1620.6,
           "header": {
             "top": 19,
-            "height": 96,
+            "height": 88.7,
             "width": 344.7
           },
           "logo": {
@@ -274,33 +274,33 @@
             "width": 144
           },
           "program": {
-            "top": 125,
+            "top": 117.7,
             "height": 51.8,
             "width": 344.7
           },
           "location": {
-            "top": 186.8,
+            "top": 179.4,
             "height": 125,
             "width": 344.7
           },
           "financial": {
-            "top": 321.8,
+            "top": 314.4,
             "height": 122.5,
             "width": 344.7
           },
           "footer": {
-            "top": 508.3,
+            "top": 500.9,
             "height": 77,
             "width": 344.7
           }
         },
         {
           "brand": "jason-s-deli",
-          "height": 604.3,
-          "rowTop": 1635.2,
+          "height": 596.9,
+          "rowTop": 1620.6,
           "header": {
             "top": 19,
-            "height": 96,
+            "height": 88.7,
             "width": 344.7
           },
           "logo": {
@@ -309,33 +309,33 @@
             "width": 144
           },
           "program": {
-            "top": 125,
+            "top": 117.7,
             "height": 51.8,
             "width": 344.7
           },
           "location": {
-            "top": 186.8,
+            "top": 179.4,
             "height": 125,
             "width": 344.7
           },
           "financial": {
-            "top": 321.8,
+            "top": 314.4,
             "height": 122.5,
             "width": 344.7
           },
           "footer": {
-            "top": 508.3,
+            "top": 500.9,
             "height": 77,
             "width": 344.7
           }
         },
         {
           "brand": "lowes-foods",
-          "height": 701.5,
-          "rowTop": 2255.4,
+          "height": 694.2,
+          "rowTop": 2233.5,
           "header": {
             "top": 19,
-            "height": 96,
+            "height": 88.7,
             "width": 344.7
           },
           "logo": {
@@ -344,33 +344,33 @@
             "width": 144
           },
           "program": {
-            "top": 125,
+            "top": 117.7,
             "height": 98,
             "width": 344.7
           },
           "location": {
-            "top": 233,
+            "top": 225.7,
             "height": 125,
             "width": 344.7
           },
           "financial": {
-            "top": 368,
+            "top": 360.7,
             "height": 173.5,
             "width": 344.7
           },
           "footer": {
-            "top": 605.5,
+            "top": 598.2,
             "height": 77,
             "width": 344.7
           }
         },
         {
           "brand": "culver-s",
-          "height": 701.5,
-          "rowTop": 2255.4,
+          "height": 694.2,
+          "rowTop": 2233.5,
           "header": {
             "top": 19,
-            "height": 96,
+            "height": 88.7,
             "width": 344.7
           },
           "logo": {
@@ -379,33 +379,33 @@
             "width": 144
           },
           "program": {
-            "top": 125,
+            "top": 117.7,
             "height": 98,
             "width": 344.7
           },
           "location": {
-            "top": 233,
+            "top": 225.7,
             "height": 125,
             "width": 344.7
           },
           "financial": {
-            "top": 368,
+            "top": 360.7,
             "height": 51,
             "width": 344.7
           },
           "footer": {
-            "top": 605.5,
+            "top": 598.2,
             "height": 77,
             "width": 344.7
           }
         },
         {
           "brand": "tidal-wave-auto-spa",
-          "height": 701.5,
-          "rowTop": 2255.4,
+          "height": 694.2,
+          "rowTop": 2233.5,
           "header": {
             "top": 19,
-            "height": 96,
+            "height": 88.7,
             "width": 344.7
           },
           "logo": {
@@ -414,22 +414,22 @@
             "width": 144
           },
           "program": {
-            "top": 125,
+            "top": 117.7,
             "height": 98,
             "width": 344.7
           },
           "location": {
-            "top": 233,
+            "top": 225.7,
             "height": 125,
             "width": 344.7
           },
           "financial": {
-            "top": 368,
+            "top": 360.7,
             "height": 122.5,
             "width": 344.7
           },
           "footer": {
-            "top": 605.5,
+            "top": 598.2,
             "height": 77,
             "width": 344.7
           }
@@ -446,11 +446,11 @@
       "cards": [
         {
           "brand": "smithfield-s-chicken-n-bar-b-q",
-          "height": 686.4,
+          "height": 679.1,
           "rowTop": 211.5,
           "header": {
             "top": 19,
-            "height": 96,
+            "height": 88.7,
             "width": 331.2
           },
           "logo": {
@@ -459,33 +459,33 @@
             "width": 144
           },
           "program": {
-            "top": 125,
+            "top": 117.7,
             "height": 51.8,
             "width": 331.2
           },
           "location": {
-            "top": 186.8,
+            "top": 179.4,
             "height": 125,
             "width": 331.2
           },
           "financial": {
-            "top": 321.8,
+            "top": 314.4,
             "height": 105.4,
             "width": 331.2
           },
           "footer": {
-            "top": 590.4,
+            "top": 583.1,
             "height": 77,
             "width": 331.2
           }
         },
         {
           "brand": "panera-bread-fundraising",
-          "height": 686.4,
+          "height": 679.1,
           "rowTop": 211.5,
           "header": {
             "top": 19,
-            "height": 96,
+            "height": 88.7,
             "width": 331.2
           },
           "logo": {
@@ -494,33 +494,33 @@
             "width": 144
           },
           "program": {
-            "top": 125,
+            "top": 117.7,
             "height": 51.8,
             "width": 331.2
           },
           "location": {
-            "top": 186.8,
+            "top": 179.4,
             "height": 125,
             "width": 331.2
           },
           "financial": {
-            "top": 321.8,
+            "top": 314.4,
             "height": 204.7,
             "width": 331.2
           },
           "footer": {
-            "top": 590.4,
+            "top": 583.1,
             "height": 77,
             "width": 331.2
           }
         },
         {
           "brand": "sky-zone",
-          "height": 605.3,
-          "rowTop": 913.9,
+          "height": 597.9,
+          "rowTop": 906.6,
           "header": {
             "top": 19,
-            "height": 96,
+            "height": 88.7,
             "width": 331.2
           },
           "logo": {
@@ -529,33 +529,33 @@
             "width": 144
           },
           "program": {
-            "top": 125,
+            "top": 117.7,
             "height": 51.8,
             "width": 331.2
           },
           "location": {
-            "top": 186.8,
+            "top": 179.4,
             "height": 126,
             "width": 331.2
           },
           "financial": {
-            "top": 322.8,
+            "top": 315.4,
             "height": 75.7,
             "width": 331.2
           },
           "footer": {
-            "top": 509.3,
+            "top": 501.9,
             "height": 77,
             "width": 331.2
           }
         },
         {
           "brand": "goodberry-s-frozen-custard",
-          "height": 605.3,
-          "rowTop": 913.9,
+          "height": 597.9,
+          "rowTop": 906.6,
           "header": {
             "top": 19,
-            "height": 96,
+            "height": 88.7,
             "width": 331.2
           },
           "logo": {
@@ -564,33 +564,33 @@
             "width": 144
           },
           "program": {
-            "top": 125,
+            "top": 117.7,
             "height": 51.8,
             "width": 331.2
           },
           "location": {
-            "top": 186.8,
+            "top": 179.4,
             "height": 126,
             "width": 331.2
           },
           "financial": {
-            "top": 322.8,
+            "top": 315.4,
             "height": 122.5,
             "width": 331.2
           },
           "footer": {
-            "top": 509.3,
+            "top": 501.9,
             "height": 77,
             "width": 331.2
           }
         },
         {
           "brand": "chuck-e-cheese",
-          "height": 623.3,
-          "rowTop": 1535.2,
+          "height": 615.9,
+          "rowTop": 1520.5,
           "header": {
             "top": 19,
-            "height": 96,
+            "height": 88.7,
             "width": 331.2
           },
           "logo": {
@@ -599,33 +599,33 @@
             "width": 144
           },
           "program": {
-            "top": 125,
+            "top": 117.7,
             "height": 98,
             "width": 331.2
           },
           "location": {
-            "top": 233,
+            "top": 225.7,
             "height": 97.8,
             "width": 331.2
           },
           "financial": {
-            "top": 340.8,
+            "top": 333.4,
             "height": 105.4,
             "width": 331.2
           },
           "footer": {
-            "top": 527.3,
+            "top": 519.9,
             "height": 77,
             "width": 331.2
           }
         },
         {
           "brand": "stars-and-strikes",
-          "height": 623.3,
-          "rowTop": 1535.2,
+          "height": 615.9,
+          "rowTop": 1520.5,
           "header": {
             "top": 19,
-            "height": 96,
+            "height": 88.7,
             "width": 331.2
           },
           "logo": {
@@ -634,33 +634,33 @@
             "width": 144
           },
           "program": {
-            "top": 125,
+            "top": 117.7,
             "height": 98,
             "width": 331.2
           },
           "location": {
-            "top": 233,
+            "top": 225.7,
             "height": 97.8,
             "width": 331.2
           },
           "financial": {
-            "top": 340.8,
+            "top": 333.4,
             "height": 122.5,
             "width": 331.2
           },
           "footer": {
-            "top": 527.3,
+            "top": 519.9,
             "height": 77,
             "width": 331.2
           }
         },
         {
           "brand": "jeremiah-s-italian-ice",
-          "height": 630.8,
-          "rowTop": 2174.4,
+          "height": 623.4,
+          "rowTop": 2152.5,
           "header": {
             "top": 19,
-            "height": 96,
+            "height": 88.7,
             "width": 331.2
           },
           "logo": {
@@ -669,33 +669,33 @@
             "width": 144
           },
           "program": {
-            "top": 125,
+            "top": 117.7,
             "height": 51.8,
             "width": 331.2
           },
           "location": {
-            "top": 186.8,
+            "top": 179.4,
             "height": 126,
             "width": 331.2
           },
           "financial": {
-            "top": 322.8,
+            "top": 315.4,
             "height": 122.5,
             "width": 331.2
           },
           "footer": {
-            "top": 534.8,
+            "top": 527.4,
             "height": 77,
             "width": 331.2
           }
         },
         {
           "brand": "autobell-car-wash",
-          "height": 630.8,
-          "rowTop": 2174.4,
+          "height": 623.4,
+          "rowTop": 2152.5,
           "header": {
             "top": 19,
-            "height": 96,
+            "height": 88.7,
             "width": 331.2
           },
           "logo": {
@@ -704,33 +704,33 @@
             "width": 144
           },
           "program": {
-            "top": 125,
+            "top": 117.7,
             "height": 51.8,
             "width": 331.2
           },
           "location": {
-            "top": 186.8,
+            "top": 179.4,
             "height": 126,
             "width": 331.2
           },
           "financial": {
-            "top": 322.8,
+            "top": 315.4,
             "height": 148,
             "width": 331.2
           },
           "footer": {
-            "top": 534.8,
+            "top": 527.4,
             "height": 77,
             "width": 331.2
           }
         },
         {
           "brand": "jason-s-deli",
-          "height": 701.5,
-          "rowTop": 2821.2,
+          "height": 694.2,
+          "rowTop": 2791.9,
           "header": {
             "top": 19,
-            "height": 96,
+            "height": 88.7,
             "width": 331.2
           },
           "logo": {
@@ -739,33 +739,33 @@
             "width": 144
           },
           "program": {
-            "top": 125,
+            "top": 117.7,
             "height": 98,
             "width": 331.2
           },
           "location": {
-            "top": 233,
+            "top": 225.7,
             "height": 125,
             "width": 331.2
           },
           "financial": {
-            "top": 368,
+            "top": 360.7,
             "height": 122.5,
             "width": 331.2
           },
           "footer": {
-            "top": 605.5,
+            "top": 598.2,
             "height": 77,
             "width": 331.2
           }
         },
         {
           "brand": "lowes-foods",
-          "height": 701.5,
-          "rowTop": 2821.2,
+          "height": 694.2,
+          "rowTop": 2791.9,
           "header": {
             "top": 19,
-            "height": 96,
+            "height": 88.7,
             "width": 331.2
           },
           "logo": {
@@ -774,33 +774,33 @@
             "width": 144
           },
           "program": {
-            "top": 125,
+            "top": 117.7,
             "height": 98,
             "width": 331.2
           },
           "location": {
-            "top": 233,
+            "top": 225.7,
             "height": 125,
             "width": 331.2
           },
           "financial": {
-            "top": 368,
+            "top": 360.7,
             "height": 173.5,
             "width": 331.2
           },
           "footer": {
-            "top": 605.5,
+            "top": 598.2,
             "height": 77,
             "width": 331.2
           }
         },
         {
           "brand": "culver-s",
-          "height": 604.3,
-          "rowTop": 3538.7,
+          "height": 596.9,
+          "rowTop": 3502.1,
           "header": {
             "top": 19,
-            "height": 96,
+            "height": 88.7,
             "width": 331.2
           },
           "logo": {
@@ -809,33 +809,33 @@
             "width": 144
           },
           "program": {
-            "top": 125,
+            "top": 117.7,
             "height": 51.8,
             "width": 331.2
           },
           "location": {
-            "top": 186.8,
+            "top": 179.4,
             "height": 125,
             "width": 331.2
           },
           "financial": {
-            "top": 321.8,
+            "top": 314.4,
             "height": 51,
             "width": 331.2
           },
           "footer": {
-            "top": 508.3,
+            "top": 500.9,
             "height": 77,
             "width": 331.2
           }
         },
         {
           "brand": "tidal-wave-auto-spa",
-          "height": 604.3,
-          "rowTop": 3538.7,
+          "height": 596.9,
+          "rowTop": 3502.1,
           "header": {
             "top": 19,
-            "height": 96,
+            "height": 88.7,
             "width": 331.2
           },
           "logo": {
@@ -844,22 +844,22 @@
             "width": 144
           },
           "program": {
-            "top": 125,
+            "top": 117.7,
             "height": 51.8,
             "width": 331.2
           },
           "location": {
-            "top": 186.8,
+            "top": 179.4,
             "height": 125,
             "width": 331.2
           },
           "financial": {
-            "top": 321.8,
+            "top": 314.4,
             "height": 122.5,
             "width": 331.2
           },
           "footer": {
-            "top": 508.3,
+            "top": 500.9,
             "height": 77,
             "width": 331.2
           }
@@ -876,11 +876,11 @@
       "cards": [
         {
           "brand": "smithfield-s-chicken-n-bar-b-q",
-          "height": 587.1,
+          "height": 579.8,
           "rowTop": 244.5,
           "header": {
             "top": 19,
-            "height": 96,
+            "height": 88.7,
             "width": 320
           },
           "logo": {
@@ -889,33 +889,33 @@
             "width": 144
           },
           "program": {
-            "top": 125,
+            "top": 117.7,
             "height": 51.8,
             "width": 320
           },
           "location": {
-            "top": 186.8,
+            "top": 179.4,
             "height": 125,
             "width": 320
           },
           "financial": {
-            "top": 321.8,
+            "top": 314.4,
             "height": 105.4,
             "width": 320
           },
           "footer": {
-            "top": 491.1,
+            "top": 483.8,
             "height": 77,
             "width": 320
           }
         },
         {
           "brand": "panera-bread-fundraising",
-          "height": 686.4,
-          "rowTop": 847.6,
+          "height": 679.1,
+          "rowTop": 840.3,
           "header": {
             "top": 19,
-            "height": 96,
+            "height": 88.7,
             "width": 320
           },
           "logo": {
@@ -924,33 +924,33 @@
             "width": 144
           },
           "program": {
-            "top": 125,
+            "top": 117.7,
             "height": 51.8,
             "width": 320
           },
           "location": {
-            "top": 186.8,
+            "top": 179.4,
             "height": 125,
             "width": 320
           },
           "financial": {
-            "top": 321.8,
+            "top": 314.4,
             "height": 204.7,
             "width": 320
           },
           "footer": {
-            "top": 590.4,
+            "top": 583.1,
             "height": 77,
             "width": 320
           }
         },
         {
           "brand": "sky-zone",
-          "height": 558.4,
-          "rowTop": 1550,
+          "height": 551.1,
+          "rowTop": 1535.4,
           "header": {
             "top": 19,
-            "height": 96,
+            "height": 88.7,
             "width": 320
           },
           "logo": {
@@ -959,33 +959,33 @@
             "width": 144
           },
           "program": {
-            "top": 125,
+            "top": 117.7,
             "height": 51.8,
             "width": 320
           },
           "location": {
-            "top": 186.8,
+            "top": 179.4,
             "height": 126,
             "width": 320
           },
           "financial": {
-            "top": 322.8,
+            "top": 315.4,
             "height": 75.7,
             "width": 320
           },
           "footer": {
-            "top": 462.4,
+            "top": 455.1,
             "height": 77,
             "width": 320
           }
         },
         {
           "brand": "goodberry-s-frozen-custard",
-          "height": 604.3,
-          "rowTop": 2124.5,
+          "height": 596.9,
+          "rowTop": 2102.5,
           "header": {
             "top": 19,
-            "height": 96,
+            "height": 88.7,
             "width": 320
           },
           "logo": {
@@ -994,33 +994,33 @@
             "width": 144
           },
           "program": {
-            "top": 125,
+            "top": 117.7,
             "height": 51.8,
             "width": 320
           },
           "location": {
-            "top": 186.8,
+            "top": 179.4,
             "height": 125,
             "width": 320
           },
           "financial": {
-            "top": 321.8,
+            "top": 314.4,
             "height": 122.5,
             "width": 320
           },
           "footer": {
-            "top": 508.3,
+            "top": 500.9,
             "height": 77,
             "width": 320
           }
         },
         {
           "brand": "chuck-e-cheese",
-          "height": 559.9,
-          "rowTop": 2744.7,
+          "height": 552.6,
+          "rowTop": 2715.5,
           "header": {
             "top": 19,
-            "height": 96,
+            "height": 88.7,
             "width": 320
           },
           "logo": {
@@ -1029,33 +1029,33 @@
             "width": 144
           },
           "program": {
-            "top": 125,
+            "top": 117.7,
             "height": 51.8,
             "width": 320
           },
           "location": {
-            "top": 186.8,
+            "top": 179.4,
             "height": 97.8,
             "width": 320
           },
           "financial": {
-            "top": 294.5,
+            "top": 287.2,
             "height": 105.4,
             "width": 320
           },
           "footer": {
-            "top": 463.9,
+            "top": 456.6,
             "height": 77,
             "width": 320
           }
         },
         {
           "brand": "stars-and-strikes",
-          "height": 623.3,
-          "rowTop": 3320.6,
+          "height": 615.9,
+          "rowTop": 3284,
           "header": {
             "top": 19,
-            "height": 96,
+            "height": 88.7,
             "width": 320
           },
           "logo": {
@@ -1064,33 +1064,33 @@
             "width": 144
           },
           "program": {
-            "top": 125,
+            "top": 117.7,
             "height": 98,
             "width": 320
           },
           "location": {
-            "top": 233,
+            "top": 225.7,
             "height": 97.8,
             "width": 320
           },
           "financial": {
-            "top": 340.8,
+            "top": 333.4,
             "height": 122.5,
             "width": 320
           },
           "footer": {
-            "top": 527.3,
+            "top": 519.9,
             "height": 77,
             "width": 320
           }
         },
         {
           "brand": "jeremiah-s-italian-ice",
-          "height": 630,
-          "rowTop": 3959.8,
+          "height": 622.7,
+          "rowTop": 3916,
           "header": {
             "top": 19,
-            "height": 96,
+            "height": 88.7,
             "width": 320
           },
           "logo": {
@@ -1099,33 +1099,33 @@
             "width": 144
           },
           "program": {
-            "top": 125,
+            "top": 117.7,
             "height": 76.5,
             "width": 320
           },
           "location": {
-            "top": 211.5,
+            "top": 204.2,
             "height": 126,
             "width": 320
           },
           "financial": {
-            "top": 347.5,
+            "top": 340.2,
             "height": 122.5,
             "width": 320
           },
           "footer": {
-            "top": 534,
+            "top": 526.7,
             "height": 77,
             "width": 320
           }
         },
         {
           "brand": "autobell-car-wash",
-          "height": 629.8,
-          "rowTop": 4605.8,
+          "height": 622.4,
+          "rowTop": 4554.7,
           "header": {
             "top": 19,
-            "height": 96,
+            "height": 88.7,
             "width": 320
           },
           "logo": {
@@ -1134,33 +1134,33 @@
             "width": 144
           },
           "program": {
-            "top": 125,
+            "top": 117.7,
             "height": 51.8,
             "width": 320
           },
           "location": {
-            "top": 186.8,
+            "top": 179.4,
             "height": 125,
             "width": 320
           },
           "financial": {
-            "top": 321.8,
+            "top": 314.4,
             "height": 148,
             "width": 320
           },
           "footer": {
-            "top": 533.8,
+            "top": 526.4,
             "height": 77,
             "width": 320
           }
         },
         {
           "brand": "jason-s-deli",
-          "height": 604.3,
-          "rowTop": 5251.6,
+          "height": 596.9,
+          "rowTop": 5193.1,
           "header": {
             "top": 19,
-            "height": 96,
+            "height": 88.7,
             "width": 320
           },
           "logo": {
@@ -1169,33 +1169,33 @@
             "width": 144
           },
           "program": {
-            "top": 125,
+            "top": 117.7,
             "height": 51.8,
             "width": 320
           },
           "location": {
-            "top": 186.8,
+            "top": 179.4,
             "height": 125,
             "width": 320
           },
           "financial": {
-            "top": 321.8,
+            "top": 314.4,
             "height": 122.5,
             "width": 320
           },
           "footer": {
-            "top": 508.3,
+            "top": 500.9,
             "height": 77,
             "width": 320
           }
         },
         {
           "brand": "lowes-foods",
-          "height": 675.3,
-          "rowTop": 5871.8,
+          "height": 667.9,
+          "rowTop": 5806,
           "header": {
             "top": 19,
-            "height": 96,
+            "height": 88.7,
             "width": 320
           },
           "logo": {
@@ -1204,33 +1204,33 @@
             "width": 144
           },
           "program": {
-            "top": 125,
+            "top": 117.7,
             "height": 98,
             "width": 320
           },
           "location": {
-            "top": 233,
+            "top": 225.7,
             "height": 98.8,
             "width": 320
           },
           "financial": {
-            "top": 341.8,
+            "top": 334.4,
             "height": 173.5,
             "width": 320
           },
           "footer": {
-            "top": 579.3,
+            "top": 571.9,
             "height": 77,
             "width": 320
           }
         },
         {
           "brand": "culver-s",
-          "height": 532.8,
-          "rowTop": 6563.1,
+          "height": 525.4,
+          "rowTop": 6490,
           "header": {
             "top": 19,
-            "height": 96,
+            "height": 88.7,
             "width": 320
           },
           "logo": {
@@ -1239,33 +1239,33 @@
             "width": 144
           },
           "program": {
-            "top": 125,
+            "top": 117.7,
             "height": 51.8,
             "width": 320
           },
           "location": {
-            "top": 186.8,
+            "top": 179.4,
             "height": 125,
             "width": 320
           },
           "financial": {
-            "top": 321.8,
+            "top": 314.4,
             "height": 51,
             "width": 320
           },
           "footer": {
-            "top": 436.8,
+            "top": 429.4,
             "height": 77,
             "width": 320
           }
         },
         {
           "brand": "tidal-wave-auto-spa",
-          "height": 577,
-          "rowTop": 7111.8,
+          "height": 569.7,
+          "rowTop": 7031.4,
           "header": {
             "top": 19,
-            "height": 96,
+            "height": 88.7,
             "width": 320
           },
           "logo": {
@@ -1274,22 +1274,22 @@
             "width": 144
           },
           "program": {
-            "top": 125,
+            "top": 117.7,
             "height": 51.8,
             "width": 320
           },
           "location": {
-            "top": 186.8,
+            "top": 179.4,
             "height": 97.8,
             "width": 320
           },
           "financial": {
-            "top": 294.5,
+            "top": 287.2,
             "height": 122.5,
             "width": 320
           },
           "footer": {
-            "top": 481,
+            "top": 473.7,
             "height": 77,
             "width": 320
           }

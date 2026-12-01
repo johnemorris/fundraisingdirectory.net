@@ -1,0 +1,89 @@
+{
+  "baseline_sha": "893bc36e",
+  "staging_sha": "b38fcc76",
+  "clock": "2026-11-30T12:00:00Z",
+  "method": "12 confirmed nearby cards for ZIP 27610 / 50 miles; CSS pixels, root rem 16px; per-row subgrid alignment within 1px.",
+  "rows": [
+    {
+      "width": 1440,
+      "first_before": 712,
+      "first_after": 680.1,
+      "median_before": 660.9,
+      "median_after": 661.7,
+      "max_before": 712,
+      "max_after": 694.2,
+      "logo_box": [
+        144,
+        56
+      ],
+      "header_heights": [
+        88.7,
+        88.7,
+        88.7,
+        88.7,
+        88.7,
+        88.7,
+        88.7,
+        88.7,
+        88.7,
+        88.7,
+        88.7,
+        88.7
+      ]
+    },
+    {
+      "width": 820,
+      "first_before": 712,
+      "first_after": 679.1,
+      "median_before": 649.9,
+      "median_after": 619.6,
+      "max_before": 712,
+      "max_after": 694.2,
+      "logo_box": [
+        144,
+        56
+      ],
+      "header_heights": [
+        88.7,
+        88.7,
+        88.7,
+        88.7,
+        88.7,
+        88.7,
+        88.7,
+        88.7,
+        88.7,
+        88.7,
+        88.7,
+        88.7
+      ]
+    },
+    {
+      "width": 390,
+      "first_before": 612.9,
+      "first_after": 579.8,
+      "median_before": 627.6,
+      "median_after": 596.9,
+      "max_before": 712,
+      "max_after": 679.1,
+      "logo_box": [
+        144,
+        56
+      ],
+      "header_heights": [
+        88.7,
+        88.7,
+        88.7,
+        88.7,
+        88.7,
+        88.7,
+        88.7,
+        88.7,
+        88.7,
+        88.7,
+        88.7,
+        88.7
+      ]
+    }
+  ]
+}
