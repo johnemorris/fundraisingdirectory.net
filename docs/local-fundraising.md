@@ -31,6 +31,10 @@ The UI distinguishes:
 
 The initial market is Wake County (FIPS 37183). Generic regional suggestions are conservative: the research import scopes them to NC rather than inventing a full multistate footprint. Adding a market requires reviewed content, state/market applicability and an editorial hub decision. Location radius matching and explicit ZIP/county territory matching are reusable across markets and do not depend on the visitor sharing the provider's home state. County territories match only when every county intersecting the ZCTA is covered; uncertain cross-county areas require manual confirmation.
 
+## Optional pilot city shortcuts
+
+`src/data/localCities.ts` centrally records 20 pilot-supported municipalities, county grouping, municipal civic-center ZIP evidence and supporting location IDs. `PilotCitySelector.astro` and `pilotCitySelector.ts` are shared by homepage and discovery forms. ZIP remains authoritative: exact central-ZIP matches synchronize the native selector, other manual ZIPs clear it, and choosing a city fills ZIP without submitting or changing radius. Reload and Back/Forward derive city from ZIP rather than a second query parameter. Raleigh’s optional central shortcut is 27601; the independent 27610 / 50-mile defaults are preserved. City and county borders are not inferred from ZIP membership. See [FDIR-20261201-ANTI-01](releases/FDIR-20261201-ANTI-01/README.md) for evidence, behavior and validation.
+
 ## Geographic reference and performance
 
 Locally hosted federal Census data was chosen over a licensed ZIP vendor, paid geocoder or runtime service:

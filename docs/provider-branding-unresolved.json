@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T13:41:16.378Z",
+  "generated_at": "2026-12-01T19:59:51.477Z",
   "note": "Unresolved assets are editorial tasks, not assertions that logo use is prohibited. Explicit restrictions remain separate from undelivered/unreviewed assets.",
   "usage_reviews": [
     {
@@ -101,42 +101,19 @@
     {
       "brand_id": "brand-shake-shack",
       "name": "Shake Shack",
-      "acquisition_status": "unavailable",
+      "acquisition_status": "integrated",
+      "publication_decision": {
+        "basis": "owner-directed-editorial-identification",
+        "decided_at": "2026-12-01",
+        "notes": "Owner task FDIR-20261201-ANTI-01 explicitly requests acquisition of the three outstanding authentic business logos and deployment of the changes to staging. Integrated solely for independent editorial identification under that direction; usage restriction remains recorded, with no license, permission, affiliation or endorsement claimed."
+      },
       "restrictions": [
         {
           "url": "https://shakeshack.com/terms-conditions",
-          "notes": "Official terms restrict third-party use of intellectual property without prior permission. Logo remains unpublished; permission unresolved."
+          "notes": "Official terms restrict third-party intellectual property use without prior permission. Restriction retained for owner review; editorial integration does not assert permission or affiliation."
         }
       ]
     }
   ],
-  "unresolved": [
-    {
-      "brand_id": "brand-buds-tavern",
-      "name": "Bud’s Tavern",
-      "category": "dining",
-      "status": "pending",
-      "acquisition_status": "unavailable",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
-    {
-      "brand_id": "brand-quail-ridge",
-      "name": "Quail Ridge Books",
-      "category": "retail",
-      "status": "pending",
-      "acquisition_status": "unavailable",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    },
-    {
-      "brand_id": "brand-shake-shack",
-      "name": "Shake Shack",
-      "category": "dining",
-      "status": "pending",
-      "acquisition_status": "unavailable",
-      "next_action": "Locate an authentic official asset and review any actual usage restrictions; missing published guidelines alone do not prohibit editorial identification.",
-      "existing_review": []
-    }
-  ]
+  "unresolved": []
 }

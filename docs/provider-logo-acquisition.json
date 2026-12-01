@@ -746,7 +746,7 @@
       "source_url": "https://cdn.culvers.com/media-center/media-assets/Culvers-Logos.zip",
       "acquired_at": "2026-11-28",
       "status": "integrated",
-      "notes": "Existing official media PNG source retained, encoded losslessly for local delivery. Current official header SVG independently acquired as an alternate. Preserve the media signature\u2019s native clearspace; alternate SVG clearspace requires separate review.",
+      "notes": "Existing official media PNG source retained, encoded losslessly for local delivery. Current official header SVG independently acquired as an alternate. Preserve the media signature’s native clearspace; alternate SVG clearspace requires separate review.",
       "restrictions": [],
       "attempts": [
         {
@@ -764,7 +764,7 @@
         "source": {
           "url": "https://cdn.culvers.com/media-center/media-assets/Culvers-Logos.zip",
           "checked_at": "2026-11-29",
-          "notes": "Existing official media PNG source retained, encoded losslessly for local delivery. Current official header SVG independently acquired as an alternate. Preserve the media signature\u2019s native clearspace; alternate SVG clearspace requires separate review."
+          "notes": "Existing official media PNG source retained, encoded losslessly for local delivery. Current official header SVG independently acquired as an alternate. Preserve the media signature’s native clearspace; alternate SVG clearspace requires separate review."
         },
         "acquired_at": "2026-11-28",
         "original_sha256": "459aa1c65262e1180067fb57be5c6e6d0405f2cfbc8b5bc947d87ba43f690a72",
@@ -824,7 +824,7 @@
       "source_url": "https://cdn.cookielaw.org/logos/1bd10f21-7e5d-4460-9826-745cc47a693d/36a6183a-e69f-4032-8534-3404e08b8bb9/c3532f01-f618-4ab0-99e1-b24e3d689cde/3240x3240_D&B_Logo_.png",
       "acquired_at": "2026-11-28",
       "status": "integrated",
-      "notes": "Official homepage navigation uses a seasonal Marvel co-brand. Selected the canonical round Dave & Buster\u2019s mark from its officially embedded cookie-banner image; original PNG611KB can be optimized/downscaled.",
+      "notes": "Official homepage navigation uses a seasonal Marvel co-brand. Selected the canonical round Dave & Buster’s mark from its officially embedded cookie-banner image; original PNG611KB can be optimized/downscaled.",
       "restrictions": [],
       "attempts": [
         {
@@ -847,12 +847,12 @@
         "source": {
           "url": "https://cdn.cookielaw.org/logos/1bd10f21-7e5d-4460-9826-745cc47a693d/36a6183a-e69f-4032-8534-3404e08b8bb9/c3532f01-f618-4ab0-99e1-b24e3d689cde/3240x3240_D&B_Logo_.png",
           "checked_at": "2026-11-29",
-          "notes": "Official homepage navigation uses a seasonal Marvel co-brand. Selected the canonical round Dave & Buster\u2019s mark from its officially embedded cookie-banner image; original PNG611KB can be optimized/downscaled."
+          "notes": "Official homepage navigation uses a seasonal Marvel co-brand. Selected the canonical round Dave & Buster’s mark from its officially embedded cookie-banner image; original PNG611KB can be optimized/downscaled."
         },
         "acquired_at": "2026-11-28",
         "original_sha256": "3fa71a7d5ff776b5d3dc9f38af5ce03b8e3ab6c8c3f62cfe9ace4ac3e55b6e1b",
         "optimization": {
-          "method": "WEBP lossless encoding; proportional high-quality resize to 1200 \u00d7 1200; metadata removed",
+          "method": "WEBP lossless encoding; proportional high-quality resize to 1200 × 1200; metadata removed",
           "original_bytes": 611406,
           "output_bytes": 98016
         }
@@ -865,7 +865,7 @@
       "source_url": "https://images.dickssportinggoods.com/assets/logo/waf_brand_header_final.png",
       "acquired_at": "2026-11-28",
       "status": "integrated",
-      "notes": "Official retail page HTTP403 still serves branded header art. Exact DICK\u2019S rectangle extracted from the official multi-brand sprite at x60,y53,w209,h86; original candidate-0.png retained. No redraw/recolor; unrelated brands excluded.",
+      "notes": "Official retail page HTTP403 still serves branded header art. Exact DICK’S rectangle extracted from the official multi-brand sprite at x60,y53,w209,h86; original candidate-0.png retained. No redraw/recolor; unrelated brands excluded.",
       "restrictions": [],
       "attempts": [
         {
@@ -883,7 +883,7 @@
         "source": {
           "url": "https://images.dickssportinggoods.com/assets/logo/waf_brand_header_final.png",
           "checked_at": "2026-11-29",
-          "notes": "Official retail page HTTP403 still serves branded header art. Exact DICK\u2019S rectangle extracted from the official multi-brand sprite at x60,y53,w209,h86; original candidate-0.png retained. No redraw/recolor; unrelated brands excluded."
+          "notes": "Official retail page HTTP403 still serves branded header art. Exact DICK’S rectangle extracted from the official multi-brand sprite at x60,y53,w209,h86; original candidate-0.png retained. No redraw/recolor; unrelated brands excluded."
         },
         "acquired_at": "2026-11-28",
         "original_sha256": "fca9a5fecdac8dc531745d0f6dde18138ebf9cf8dfd00590e32b78c376cac870",
@@ -976,7 +976,7 @@
         "acquired_at": "2026-11-29",
         "original_sha256": "dde6100a66e3b6a2c0a31bd99facb11f1e5c754163c616d15bbeaf4016922423",
         "optimization": {
-          "method": "WEBP lossless encoding; proportional high-quality resize to 1800 \u00d7 600; metadata removed",
+          "method": "WEBP lossless encoding; proportional high-quality resize to 1800 × 600; metadata removed",
           "original_bytes": 26272,
           "output_bytes": 60364
         }
@@ -1103,7 +1103,7 @@
       "source_url": "https://www.eteamsponsor.com/wp-content/uploads/2024/11/eTeamSponsorNewLogoTM.png",
       "acquired_at": "2026-11-28",
       "status": "integrated",
-      "notes": "Authentic business logo selected from its official website header/footer. Original artwork retained; no redraw or recolor. Prefer the full current 1276\u00d7258 wordmark over the compact e-symbol; visually reviewed on white.",
+      "notes": "Authentic business logo selected from its official website header/footer. Original artwork retained; no redraw or recolor. Prefer the full current 1276×258 wordmark over the compact e-symbol; visually reviewed on white.",
       "restrictions": [],
       "attempts": [
         {
@@ -1121,7 +1121,7 @@
         "source": {
           "url": "https://www.eteamsponsor.com/wp-content/uploads/2024/11/eTeamSponsorNewLogoTM.png",
           "checked_at": "2026-11-29",
-          "notes": "Authentic business logo selected from its official website header/footer. Original artwork retained; no redraw or recolor. Prefer the full current 1276\u00d7258 wordmark over the compact e-symbol; visually reviewed on white."
+          "notes": "Authentic business logo selected from its official website header/footer. Original artwork retained; no redraw or recolor. Prefer the full current 1276×258 wordmark over the compact e-symbol; visually reviewed on white."
         },
         "acquired_at": "2026-11-28",
         "original_sha256": "4768893f21ecf97efcbc43d0c94ec6131b3aebc012196e28e5195067e6a92d0a",
@@ -1143,7 +1143,7 @@
       "restrictions": [
         {
           "url": "https://www.every.org/terms",
-          "text": "You may not copy, download, use, redesign, reconfigure, or retransmit anything from the Site without Every.org\u2019s express prior written consent."
+          "text": "You may not copy, download, use, redesign, reconfigure, or retransmit anything from the Site without Every.org’s express prior written consent."
         }
       ],
       "attempts": [
@@ -1565,7 +1565,7 @@
         "acquired_at": "2026-11-29",
         "original_sha256": "146a4dca6c8434b3dbaa9528cdb09e5cc1d5bf717bf6b082a6f379eadfe621e5",
         "optimization": {
-          "method": "WEBP lossless encoding; proportional high-quality resize to 1800 \u00d7 360; metadata removed",
+          "method": "WEBP lossless encoding; proportional high-quality resize to 1800 × 360; metadata removed",
           "original_bytes": 25246,
           "output_bytes": 46254
         }
@@ -1644,7 +1644,7 @@
         "acquired_at": "2026-11-29",
         "original_sha256": "865ae62b1b42804cb49910752ac9d1723fb52ded5e5ef4f946aaf4d18dc0b5c0",
         "optimization": {
-          "method": "WEBP lossless encoding; proportional high-quality resize to 1800 \u00d7 808; metadata removed",
+          "method": "WEBP lossless encoding; proportional high-quality resize to 1800 × 808; metadata removed",
           "original_bytes": 35698,
           "output_bytes": 171028
         }
@@ -1935,7 +1935,7 @@
       "restrictions": [
         {
           "url": "https://www.jasonsdeli.com/terms-and-conditions/",
-          "text": "We do not permit third parties to use Jason\u2019s Deli Intellectual Property in any manner ... for any other purpose, commercial or otherwise, without our prior express written permission."
+          "text": "We do not permit third parties to use Jason’s Deli Intellectual Property in any manner ... for any other purpose, commercial or otherwise, without our prior express written permission."
         }
       ],
       "attempts": [
@@ -2432,7 +2432,7 @@
         "acquired_at": "2026-11-29",
         "original_sha256": "e285fac3c9c8ce83b4f3a1d355ccd6e699e10657308df47cfa07f3996c160889",
         "optimization": {
-          "method": "WEBP lossless encoding; proportional high-quality resize to 1200 \u00d7 1200; metadata removed",
+          "method": "WEBP lossless encoding; proportional high-quality resize to 1200 × 1200; metadata removed",
           "original_bytes": 197773,
           "output_bytes": 169258
         }
@@ -2857,7 +2857,7 @@
         "acquired_at": "2026-11-29",
         "original_sha256": "6986323e945a76a3a47c8e9bb8a1653ac9348566e5954bfeda4de82e5001cd7b",
         "optimization": {
-          "method": "WEBP lossless encoding; proportional high-quality resize to 1800 \u00d7 252; metadata removed",
+          "method": "WEBP lossless encoding; proportional high-quality resize to 1800 × 252; metadata removed",
           "original_bytes": 38662,
           "output_bytes": 20924
         }
@@ -3032,7 +3032,7 @@
         "acquired_at": "2026-11-29",
         "original_sha256": "d79e93dc8c3874115a820f473e868df2d53e359a7b394fd001ae1d69f4284985",
         "optimization": {
-          "method": "WEBP lossless encoding; proportional high-quality resize to 1800 \u00d7 261; metadata removed",
+          "method": "WEBP lossless encoding; proportional high-quality resize to 1800 × 261; metadata removed",
           "original_bytes": 25930,
           "output_bytes": 42898
         }
@@ -3075,7 +3075,7 @@
         "acquired_at": "2026-11-29",
         "original_sha256": "35871ac67b04636d8c208b11d8bb057fdc1554306cc8d56d4a1d5c04dee8f56e",
         "optimization": {
-          "method": "WEBP lossless encoding; proportional high-quality resize to 1200 \u00d7 640; metadata removed",
+          "method": "WEBP lossless encoding; proportional high-quality resize to 1200 × 640; metadata removed",
           "original_bytes": 198028,
           "output_bytes": 158266
         }
@@ -3352,7 +3352,7 @@
         "acquired_at": "2026-11-29",
         "original_sha256": "8de9a979e714aea8072961c8213eced005f0faf54effc774f9855d7be75c6bb3",
         "optimization": {
-          "method": "WEBP lossless encoding; proportional high-quality resize to 1480 \u00d7 1200; metadata removed",
+          "method": "WEBP lossless encoding; proportional high-quality resize to 1480 × 1200; metadata removed",
           "original_bytes": 39226,
           "output_bytes": 222886
         }
@@ -3455,7 +3455,7 @@
     },
     {
       "brand_id": "brand-jenis",
-      "name": "Jeni\u2019s Splendid Ice Creams",
+      "name": "Jeni’s Splendid Ice Creams",
       "official_page": "https://jenis.com/#hang_open",
       "source_url": "https://jenis.com/cdn/shop/files/Jenis_Ice_Cream_Logo_300x.png?v=1694546149",
       "acquired_at": "2026-12-01",
@@ -3515,7 +3515,7 @@
     },
     {
       "brand_id": "brand-hangry-joes",
-      "name": "Hangry Joe\u2019s Hot Chicken & Wings",
+      "name": "Hangry Joe’s Hot Chicken & Wings",
       "official_page": "https://hangryjoes.com/",
       "source_url": "https://vibe.filesafe.space/1791295108223231057/attachments/73b6e21e-3f52-467f-84a2-d2b35b098c71.png",
       "acquired_at": "2026-12-01",
@@ -3537,7 +3537,7 @@
         "acquired_at": "2026-12-01",
         "original_sha256": "19ab2ed2323d135b4f2496b2e15e0960cfd85a6d440243c8d7559f60d9f48f96",
         "optimization": {
-          "method": "WEBP lossless encoding; proportional high-quality resize to 800 \u00d7 800; metadata removed",
+          "method": "WEBP lossless encoding; proportional high-quality resize to 800 × 800; metadata removed",
           "original_bytes": 723559,
           "output_bytes": 220602
         }
@@ -3627,7 +3627,7 @@
         "acquired_at": "2026-12-01",
         "original_sha256": "9b393c8631d3b00c997bc81a499235a7512ccb17f147e8bb3897c71b47c30e57",
         "optimization": {
-          "method": "WEBP lossless encoding; proportional high-quality resize to 1800 \u00d7 1032; metadata removed",
+          "method": "WEBP lossless encoding; proportional high-quality resize to 1800 × 1032; metadata removed",
           "original_bytes": 321446,
           "output_bytes": 186504
         }
@@ -3695,14 +3695,55 @@
     },
     {
       "brand_id": "brand-buds-tavern",
-      "name": "Bud\u2019s Tavern",
+      "name": "Bud’s Tavern",
       "official_page": "https://www.budstavernnc.com/",
-      "source_url": null,
+      "source_url": "https://static.wixstatic.com/media/cac206_3e833a1ea6ba41f1b9709cf7fb0da724~mv2.png",
       "acquired_at": "2026-12-01",
-      "status": "unavailable",
-      "notes": "December acquisition in progress; no invented artwork.",
-      "attempts": [],
-      "restrictions": []
+      "status": "integrated",
+      "notes": "Authentic Bud’s Tavern & Grill, Youngsville mark visually reviewed from the business’s own calendar; separate Taste Buds Catering artwork rejected. Source colors, proportions and white background preserved. Independent editorial identification; no affiliation asserted.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://www.budstavernnc.com/",
+          "status": 200
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-buds-tavern/primary.webp",
+        "width": 488,
+        "height": 465,
+        "sha256": "d02bd448353eb2edc72e09ba92059b8b4c969495db3b1fb006110f7076b0ca30",
+        "surface": "light",
+        "source": {
+          "url": "https://static.wixstatic.com/media/cac206_3e833a1ea6ba41f1b9709cf7fb0da724~mv2.png",
+          "checked_at": "2026-12-01",
+          "notes": "Authentic Bud’s Tavern & Grill, Youngsville mark visually reviewed from the business’s own calendar; separate Taste Buds Catering artwork rejected. Source colors, proportions and white background preserved. Independent editorial identification; no affiliation asserted."
+        },
+        "acquired_at": "2026-12-01",
+        "original_sha256": "703ef634014e0567aeecfcfeff2da0977e396c0e9aee763756633507206e5d44",
+        "optimization": {
+          "method": "WEBP lossless encoding; metadata removed",
+          "original_bytes": 127563,
+          "output_bytes": 85968
+        }
+      },
+      "source_selector": "Official homepage November 2026 Music & Events Calendar; top-left logo panel. Same mark appears on current December calendar and premises sign.",
+      "extraction": {
+        "raw_sha256": "50a46697a034d7ed5bb02fd70257af3e8d14c416ca4f1848654f8b65ede51205",
+        "raw_bytes": 827715,
+        "crop": {
+          "source_dimensions": [
+            3456,
+            4608
+          ],
+          "left": 0,
+          "top": 0,
+          "width": 488,
+          "height": 465,
+          "method": "Exact rectangle extraction of the complete official mark on its original white panel; no redraw, recolor, retouch or calendar text included."
+        },
+        "presentation_styles_materialized": false
+      }
     },
     {
       "brand_id": "brand-maple-view",
@@ -3737,13 +3778,42 @@
     {
       "brand_id": "brand-quail-ridge",
       "name": "Quail Ridge Books",
-      "official_page": "https://quailridgebooks.com/",
-      "source_url": null,
+      "official_page": "https://quailridgebooks.wordpress.com/",
+      "source_url": "https://quailridgebooks.wordpress.com/wp-content/uploads/2019/02/cropped-new-store-logo-7-16-2-copy-2_0-7.png",
       "acquired_at": "2026-12-01",
-      "status": "unavailable",
-      "notes": "December acquisition in progress; no invented artwork.",
-      "attempts": [],
-      "restrictions": []
+      "status": "integrated",
+      "notes": "Authentic red quail/book and black Quail Ridge Books wordmark visually reviewed on the bookstore’s own public blog, which links to its canonical store. Main site returned 403; original header PNG retained without redrawing or recoloring. Asset URL dates from 2019; acquisition date is not a rebrand or program-verification date.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://quailridgebooks.com/",
+          "status": 403
+        },
+        {
+          "url": "https://quailridgebooks.wordpress.com/",
+          "status": 200
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-quail-ridge/primary.webp",
+        "width": 688,
+        "height": 204,
+        "sha256": "c5080b75c74769394c222e3a50dbf8122a7e4fab86a108a334ee9a0283d2291c",
+        "surface": "light",
+        "source": {
+          "url": "https://quailridgebooks.wordpress.com/wp-content/uploads/2019/02/cropped-new-store-logo-7-16-2-copy-2_0-7.png",
+          "checked_at": "2026-12-01",
+          "notes": "Authentic red quail/book and black Quail Ridge Books wordmark visually reviewed on the bookstore’s own public blog, which links to its canonical store. Main site returned 403; original header PNG retained without redrawing or recoloring. Asset URL dates from 2019; acquisition date is not a rebrand or program-verification date."
+        },
+        "acquired_at": "2026-12-01",
+        "original_sha256": "2ab1194f85bf1209ff946a2a6601ae5ad3f8b29221294b9bd9e7d71d0840c6f5",
+        "optimization": {
+          "method": "WEBP lossless encoding; metadata removed",
+          "original_bytes": 43830,
+          "output_bytes": 21184
+        }
+      },
+      "source_selector": "img.custom-logo inside a.custom-logo-link in the bookstore’s own blog header"
     },
     {
       "brand_id": "brand-piada",
@@ -3778,18 +3848,52 @@
     {
       "brand_id": "brand-shake-shack",
       "name": "Shake Shack",
-      "official_page": "https://shakeshack.com/",
-      "source_url": null,
+      "official_page": "https://shackstore.shakeshack.com/",
+      "source_url": "https://shackstore.shakeshack.com/cdn/shop/files/logo-burger-2_copy.svg?v=1699369068&width=50",
       "acquired_at": "2026-12-01",
-      "status": "unavailable",
-      "notes": "Official site and asset access returned 403. Official terms restrict third-party intellectual property use without permission; no logo published, category fallback retained.",
-      "attempts": [],
+      "status": "integrated",
+      "notes": "Authentic official green burger mark from Shake Shack’s own merchandise storefront header, visually reviewed. Original SVG geometry and supplied color preserved. Main and investor sites returned 403; no third-party logo service used.",
       "restrictions": [
         {
           "url": "https://shakeshack.com/terms-conditions",
-          "notes": "Official terms restrict third-party use of intellectual property without prior permission. Logo remains unpublished; permission unresolved."
+          "notes": "Official terms restrict third-party intellectual property use without prior permission. Restriction retained for owner review; editorial integration does not assert permission or affiliation."
         }
-      ]
+      ],
+      "attempts": [
+        {
+          "url": "https://shakeshack.com/",
+          "status": 403
+        },
+        {
+          "url": "https://shackstore.shakeshack.com/",
+          "status": 200
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-shake-shack/primary.svg",
+        "width": 36,
+        "height": 38,
+        "sha256": "35ccd1bec811d97b4920232a688dd71fa301b2cfe93ba1561a62d98d7f48a269",
+        "surface": "light",
+        "source": {
+          "url": "https://shackstore.shakeshack.com/cdn/shop/files/logo-burger-2_copy.svg?v=1699369068&width=50",
+          "checked_at": "2026-12-01",
+          "notes": "Authentic official green burger mark from Shake Shack’s own merchandise storefront header, visually reviewed. Original SVG geometry and supplied color preserved. Main and investor sites returned 403; no third-party logo service used."
+        },
+        "acquired_at": "2026-12-01",
+        "original_sha256": "84fb2f069b27543fd1c04464d8488c99edcaa3c87993a2c32a0755289a119d08",
+        "optimization": {
+          "method": "SVG sanitized; CSS inlined; structural optimization at five-decimal precision",
+          "original_bytes": 2193,
+          "output_bytes": 1475
+        }
+      },
+      "publication_decision": {
+        "basis": "owner-directed-editorial-identification",
+        "decided_at": "2026-12-01",
+        "notes": "Owner task FDIR-20261201-ANTI-01 explicitly requests acquisition of the three outstanding authentic business logos and deployment of the changes to staging. Integrated solely for independent editorial identification under that direction; usage restriction remains recorded, with no license, permission, affiliation or endorsement claimed."
+      },
+      "source_selector": "img.header__heading-logo[alt=\"Shake Shack Burger Logo\"]"
     },
     {
       "brand_id": "brand-brixx",

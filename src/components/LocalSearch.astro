@@ -1,4 +1,5 @@
 ---
+import PilotCitySelector from './PilotCitySelector.astro';
 import { getLocalIndex } from '../data/localCatalog';
 import { BUSINESS_CATEGORIES } from '../data/businessCategories';
 import { LOCAL_PILOT } from '../data/localPilot';
@@ -8,9 +9,10 @@ const sections=[['nearby','Confirmed nearby opportunities'],['dependent','Locati
 ---
 <section class="local-search" aria-labelledby="local-search-title">
   <aside class="pilot-notice"><strong>Researched Triangle coverage</strong><p>Wake, Durham, Orange, Johnston and Franklin counties have researched programs. Coverage is incomplete; confirmed locations and operator-dependent options are labeled separately. <a href="/for-providers/">Suggest a business or program</a>.</p></aside>
-  <h2 id="local-search-title">Search by ZIP</h2>
+  <h2 id="local-search-title">Search by city or ZIP</h2>
   <p>Search nearby businesses and separate nationwide options.</p>
   <form action="/providers/local/" method="get" data-local-form aria-describedby="local-search-status">
+    <PilotCitySelector id="local-city" />
     <label for="local-zip">US ZIP code<input id="local-zip" name="zip" inputmode="numeric" autocomplete="postal-code" pattern="[0-9]{5}" maxlength="5" value={LOCAL_PILOT.zip} required /></label>
     <label for="local-radius">Radius<select id="local-radius" name="radius">{RADIUS_OPTIONS.map(radius=><option value={radius} selected={radius===LOCAL_PILOT.radius}>{radius} miles</option>)}</select></label>
     <button class="button button-primary">Find opportunities</button>

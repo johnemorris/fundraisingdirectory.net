@@ -3632,12 +3632,38 @@
     "id": "brand-buds-tavern",
     "name": "Bud’s Tavern",
     "category": "dining",
-    "variants": {},
+    "variants": {
+      "primary": {
+        "path": "/brands/brand-buds-tavern/primary.webp",
+        "width": 488,
+        "height": 465,
+        "sha256": "d02bd448353eb2edc72e09ba92059b8b4c969495db3b1fb006110f7076b0ca30",
+        "surface": "light",
+        "source": {
+          "url": "https://static.wixstatic.com/media/cac206_3e833a1ea6ba41f1b9709cf7fb0da724~mv2.png",
+          "checked_at": "2026-12-01",
+          "notes": "Authentic Bud’s Tavern & Grill, Youngsville mark visually reviewed from the business’s own calendar; separate Taste Buds Catering artwork rejected. Source colors, proportions and white background preserved. Independent editorial identification; no affiliation asserted."
+        },
+        "acquired_at": "2026-12-01",
+        "original_sha256": "703ef634014e0567aeecfcfeff2da0977e396c0e9aee763756633507206e5d44",
+        "optimization": {
+          "method": "WEBP lossless encoding; metadata removed",
+          "original_bytes": 127563,
+          "output_bytes": 85968
+        }
+      }
+    },
     "colors": [],
     "usage": {
-      "status": "pending",
-      "basis": [],
-      "restrictions": "Official artwork acquisition/review pending; use neutral category fallback."
+      "status": "editorial-identification",
+      "basis": [
+        {
+          "url": "https://www.budstavernnc.com/",
+          "checked_at": "2026-12-01",
+          "notes": "Public official business logo acquired for independent editorial identification. No media kit or affirmative permission required; no express license asserted beyond documented source guidance."
+        }
+      ],
+      "restrictions": "Preserve the official proportions, colors and identity. Independent business identification only; no affiliation or endorsement implied. Any identified source-specific restriction is recorded in the acquisition ledger."
     }
   },
   {
@@ -3682,12 +3708,38 @@
     "id": "brand-quail-ridge",
     "name": "Quail Ridge Books",
     "category": "retail",
-    "variants": {},
+    "variants": {
+      "primary": {
+        "path": "/brands/brand-quail-ridge/primary.webp",
+        "width": 688,
+        "height": 204,
+        "sha256": "c5080b75c74769394c222e3a50dbf8122a7e4fab86a108a334ee9a0283d2291c",
+        "surface": "light",
+        "source": {
+          "url": "https://quailridgebooks.wordpress.com/wp-content/uploads/2019/02/cropped-new-store-logo-7-16-2-copy-2_0-7.png",
+          "checked_at": "2026-12-01",
+          "notes": "Authentic red quail/book and black Quail Ridge Books wordmark visually reviewed on the bookstore’s own public blog, which links to its canonical store. Main site returned 403; original header PNG retained without redrawing or recoloring. Asset URL dates from 2019; acquisition date is not a rebrand or program-verification date."
+        },
+        "acquired_at": "2026-12-01",
+        "original_sha256": "2ab1194f85bf1209ff946a2a6601ae5ad3f8b29221294b9bd9e7d71d0840c6f5",
+        "optimization": {
+          "method": "WEBP lossless encoding; metadata removed",
+          "original_bytes": 43830,
+          "output_bytes": 21184
+        }
+      }
+    },
     "colors": [],
     "usage": {
-      "status": "pending",
-      "basis": [],
-      "restrictions": "Official artwork acquisition/review pending; use neutral category fallback."
+      "status": "editorial-identification",
+      "basis": [
+        {
+          "url": "https://quailridgebooks.wordpress.com/",
+          "checked_at": "2026-12-01",
+          "notes": "Public official business logo acquired for independent editorial identification. No media kit or affirmative permission required; no express license asserted beyond documented source guidance."
+        }
+      ],
+      "restrictions": "Preserve the official proportions, colors and identity. Independent business identification only; no affiliation or endorsement implied. Any identified source-specific restriction is recorded in the acquisition ledger."
     }
   },
   {
@@ -3732,12 +3784,43 @@
     "id": "brand-shake-shack",
     "name": "Shake Shack",
     "category": "dining",
-    "variants": {},
+    "variants": {
+      "primary": {
+        "path": "/brands/brand-shake-shack/primary.svg",
+        "width": 36,
+        "height": 38,
+        "sha256": "35ccd1bec811d97b4920232a688dd71fa301b2cfe93ba1561a62d98d7f48a269",
+        "surface": "light",
+        "source": {
+          "url": "https://shackstore.shakeshack.com/cdn/shop/files/logo-burger-2_copy.svg?v=1699369068&width=50",
+          "checked_at": "2026-12-01",
+          "notes": "Authentic official green burger mark from Shake Shack’s own merchandise storefront header, visually reviewed. Original SVG geometry and supplied color preserved. Main and investor sites returned 403; no third-party logo service used."
+        },
+        "acquired_at": "2026-12-01",
+        "original_sha256": "84fb2f069b27543fd1c04464d8488c99edcaa3c87993a2c32a0755289a119d08",
+        "optimization": {
+          "method": "SVG sanitized; CSS inlined; structural optimization at five-decimal precision",
+          "original_bytes": 2193,
+          "output_bytes": 1475
+        }
+      }
+    },
     "colors": [],
     "usage": {
-      "status": "pending",
-      "basis": [],
-      "restrictions": "Official artwork acquisition/review pending; use neutral category fallback."
+      "status": "editorial-identification",
+      "basis": [
+        {
+          "url": "https://shackstore.shakeshack.com/",
+          "checked_at": "2026-12-01",
+          "notes": "Public official business logo acquired for independent editorial identification. No media kit or affirmative permission required; no express license asserted beyond documented source guidance."
+        },
+        {
+          "url": "https://shackstore.shakeshack.com/",
+          "checked_at": "2026-12-01",
+          "notes": "Owner task FDIR-20261201-ANTI-01 explicitly requests acquisition of the three outstanding authentic business logos and deployment of the changes to staging. Integrated solely for independent editorial identification under that direction; usage restriction remains recorded, with no license, permission, affiliation or endorsement claimed."
+        }
+      ],
+      "restrictions": "https://shakeshack.com/terms-conditions: Official terms restrict third-party intellectual property use without prior permission. Restriction retained for owner review; editorial integration does not assert permission or affiliation."
     }
   },
   {

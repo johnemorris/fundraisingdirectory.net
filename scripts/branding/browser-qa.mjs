@@ -24,9 +24,9 @@ try{
  assert.match(await page.locator('meta[name=robots]').getAttribute('content'),/noindex/);
  assert.equal(await page.locator('img[data-brand-image]').evaluateAll(images=>images.every(image=>image.alt.endsWith(' logo'))),true);
  await page.screenshot({path:`${output}/desktop-gallery.png`});
- const changed=ledger.brands.filter(record=>record.publication_decision?.basis==='owner-directed-editorial-identification');assert.equal(changed.length,7);
+ const changed=ledger.brands.filter(record=>record.publication_decision?.basis==='owner-directed-editorial-identification');assert.equal(changed.length,8);
  await page.locator('[data-gallery-brand]').evaluateAll((cards,ids)=>cards.forEach(card=>card.hidden=!ids.includes(card.dataset.galleryBrand)),changed.map(record=>record.brand_id));
- await page.locator('.brand-gallery-grid').screenshot({path:`${output}/remaining-seven-logos.png`});
+ await page.locator('.brand-gallery-grid').screenshot({path:`${output}/owner-directed-logos.png`});
  assert.equal(await page.locator('[data-gallery-brand=brand-harris-teeter] [data-brand-logo]').getAttribute('data-surface'),'dark');
  assert.equal(await page.locator('[data-gallery-brand=brand-chuck-e-cheese] [data-brand-logo]').getAttribute('data-surface'),'dark');
  // Four compact contact sheets retain every rendered identity at a reviewable size.
@@ -49,7 +49,7 @@ try{
  for(const record of changed){const extension=record.brand_id==='brand-chuck-e-cheese'?'svg':'webp';assert.equal((await context.request.get(`${origin}/brand-review-assets/${record.brand_id}/primary.${extension}`)).status(),404,record.name);}
  checks.push('Gallery excluded from sitemap; no private review assets published');
  for(const record of changed){await page.goto(origin+'/providers/'+record.brand_id.replace(/^brand-/,'')+'/');await rendered();assert.equal(await page.locator(`[data-brand-logo="${record.brand_id}"]`).getAttribute('data-logo-state'),'ready');}
- checks.push('All seven completed brands render their authentic logos on existing provider profiles');
+ checks.push(`All ${changed.length} owner-directed integrations render authentic logos on existing provider profiles`);
  // The owner artifact, unlike the staging route, includes all 84 acquired logos.
  await page.goto(pathToFileURL(resolve('reports/provider-brand-gallery-2026-11.html')).href);
  await page.waitForFunction(()=>[...document.images].every(image=>image.complete&&image.naturalWidth>0));assert.equal(await page.locator('img').count(),84);

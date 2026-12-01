@@ -1,0 +1,15 @@
+{
+  "result": "PASS",
+  "baseline": "2e6824d4",
+  "municipalities": 20,
+  "countyGroups": 5,
+  "verifiedCivicZipMappings": 20,
+  "hostedZctaMatches": 20,
+  "preservedProviderAndLocationFiles": true,
+  "preservedExistingHostedBrandRecords": 97,
+  "authenticHostedLogos": 100,
+  "registeredAssets": 101,
+  "missingLogos": 0,
+  "usageReviewItems": 7,
+  "dependenciesUnchanged": true
+}

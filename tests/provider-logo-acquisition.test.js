@@ -18,7 +18,7 @@ test('canonical businesses record acquired assets or explicit acquisition backlo
  }
 });
 test('all acquired assets integrate while explicit usage restrictions remain separately recorded',async()=>{
- assert.equal(ledger.brands.filter(r=>r.status==='integrated').length,97);
+ assert.equal(ledger.brands.filter(r=>r.status==='integrated').length,100);
  assert.equal(ledger.brands.filter(r=>r.status==='review-needed').length,0);
  const restrictions=ledger.brands.filter(r=>r.restrictions.length);
  assert.deepEqual(restrictions.map(r=>r.brand_id).sort(),['brand-bojangles','brand-charleston-wrap','brand-chuck-e-cheese','brand-every-org','brand-give-inkind','brand-jason-s-deli','brand-shake-shack'].sort());

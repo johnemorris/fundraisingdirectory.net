@@ -1,0 +1,87 @@
+{
+  "acquired_at": "2026-12-01",
+  "brands": [
+    {
+      "id": "brand-buds-tavern",
+      "reviewed": true,
+      "official_page": "https://www.budstavernnc.com/",
+      "source_url": "https://static.wixstatic.com/media/cac206_3e833a1ea6ba41f1b9709cf7fb0da724~mv2.png",
+      "original_path": "/private/tmp/anti01-logos/buds-logo.png",
+      "raw_original_path": "/private/tmp/anti01-logos/buds-november.png",
+      "crop": {
+        "source_dimensions": [
+          3456,
+          4608
+        ],
+        "left": 0,
+        "top": 0,
+        "width": 488,
+        "height": 465,
+        "method": "Exact rectangle extraction of the complete official mark on its original white panel; no redraw, recolor, retouch or calendar text included."
+      },
+      "source_selector": "Official homepage November 2026 Music & Events Calendar; top-left logo panel. Same mark appears on current December calendar and premises sign.",
+      "status": "acquired",
+      "suggested_surface": "light",
+      "notes": "Authentic Bud’s Tavern & Grill, Youngsville mark visually reviewed from the business’s own calendar; separate Taste Buds Catering artwork rejected. Source colors, proportions and white background preserved. Independent editorial identification; no affiliation asserted.",
+      "attempts": [
+        {
+          "url": "https://www.budstavernnc.com/",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "id": "brand-quail-ridge",
+      "reviewed": true,
+      "official_page": "https://quailridgebooks.wordpress.com/",
+      "source_url": "https://quailridgebooks.wordpress.com/wp-content/uploads/2019/02/cropped-new-store-logo-7-16-2-copy-2_0-7.png",
+      "original_path": "/private/tmp/anti01-alternate-logos/brand-quail-ridge/candidate-0.png",
+      "source_selector": "img.custom-logo inside a.custom-logo-link in the bookstore’s own blog header",
+      "status": "acquired",
+      "suggested_surface": "light",
+      "notes": "Authentic red quail/book and black Quail Ridge Books wordmark visually reviewed on the bookstore’s own public blog, which links to its canonical store. Main site returned 403; original header PNG retained without redrawing or recoloring. Asset URL dates from 2019; acquisition date is not a rebrand or program-verification date.",
+      "attempts": [
+        {
+          "url": "https://quailridgebooks.com/",
+          "status": 403
+        },
+        {
+          "url": "https://quailridgebooks.wordpress.com/",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "id": "brand-shake-shack",
+      "reviewed": true,
+      "official_page": "https://shackstore.shakeshack.com/",
+      "source_url": "https://shackstore.shakeshack.com/cdn/shop/files/logo-burger-2_copy.svg?v=1699369068&width=50",
+      "original_path": "/private/tmp/anti01-alternate-logos/brand-shake-shack/candidate-0.svg",
+      "source_selector": "img.header__heading-logo[alt=\"Shake Shack Burger Logo\"]",
+      "status": "acquired",
+      "suggested_surface": "light",
+      "notes": "Authentic official green burger mark from Shake Shack’s own merchandise storefront header, visually reviewed. Original SVG geometry and supplied color preserved. Main and investor sites returned 403; no third-party logo service used.",
+      "explicit_restrictions": [
+        {
+          "url": "https://shakeshack.com/terms-conditions",
+          "notes": "Official terms restrict third-party intellectual property use without prior permission. Restriction retained for owner review; editorial integration does not assert permission or affiliation."
+        }
+      ],
+      "publication_decision": {
+        "basis": "owner-directed-editorial-identification",
+        "decided_at": "2026-12-01",
+        "notes": "Owner task FDIR-20261201-ANTI-01 explicitly requests acquisition of the three outstanding authentic business logos and deployment of the changes to staging. Integrated solely for independent editorial identification under that direction; usage restriction remains recorded, with no license, permission, affiliation or endorsement claimed."
+      },
+      "attempts": [
+        {
+          "url": "https://shakeshack.com/",
+          "status": 403
+        },
+        {
+          "url": "https://shackstore.shakeshack.com/",
+          "status": 200
+        }
+      ]
+    }
+  ]
+}

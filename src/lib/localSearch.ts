@@ -1,3 +1,4 @@
+import { initializePilotCitySelector } from './pilotCitySelector';
 import { LOCAL_MARKETS } from '../data/localMarkets';
 import { matchLocal, parseLocalQuery, type LocalIndex, type ZipPoint } from './localMatching';
 import { groupLocalCards, localCardState, type LocalChoice, type LocalSection } from './localCards';
@@ -178,13 +179,14 @@ export function initializeLocalSearch() {
   }
   document.querySelector<HTMLFieldSetElement>('.category-filters')!.hidden=false;
   const params=localSearchParams(new URLSearchParams(location.search));zipInput.value=params.get('zip')!;radiusInput.value=params.get('radius')!;
+  const syncCity=initializePilotCitySelector(form);
   form.addEventListener('submit',async event=>{
-    event.preventDefault();const params=new URLSearchParams(location.search);params.set('zip',zipInput.value);params.set('radius',radiusInput.value);
+    event.preventDefault();const params=new URLSearchParams(location.search);params.set('zip',zipInput.value);params.set('radius',radiusInput.value);syncCity();
     await search(params,'push',true);
   });
   window.addEventListener('popstate',()=>{
     const params=localSearchParams(new URLSearchParams(location.search));zipInput.value=params.get('zip')!;radiusInput.value=params.get('radius')!;
-    void search(params,'none',location.hash==='#local-results');
+    syncCity();void search(params,'none',location.hash==='#local-results');
   });
   window.addEventListener('pageshow',()=>initializeDatedTerms());
   document.addEventListener('visibilitychange',()=>{if(!document.hidden)initializeDatedTerms();});
