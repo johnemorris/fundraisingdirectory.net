@@ -11,6 +11,7 @@ meta:
   deletion_reason: null
 
 identity:
+  brand_id: brand-fundraising-com
   name: "Fundraising.com"
   slug: "fundraising-com"
   legal_name: null

@@ -10,6 +10,7 @@ meta:
   deleted_by: null
   deletion_reason: null
 identity:
+  brand_id: brand-help-hope-live
   name: "Help Hope Live"
   slug: "help-hope-live"
   legal_name: null

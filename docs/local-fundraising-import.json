@@ -1,0 +1,467 @@
+{
+  "date": "2026-11-28",
+  "research_candidates": 44,
+  "metadata_count": 40,
+  "new_providers": 35,
+  "reused_providers": 2,
+  "locations": 9,
+  "candidates": [
+    {
+      "research_id": "wc_001",
+      "business": "Chipotle Mexican Grill",
+      "provider_slug": "chipotle-community-fundraising",
+      "program_ids": [
+        "prog_000027"
+      ],
+      "disposition": "reuse-existing",
+      "reason": "Add local discovery metadata and source; preserve existing sourced program facts and dates."
+    },
+    {
+      "research_id": "wc_002",
+      "business": "Panera Bread",
+      "provider_slug": "panera-bread-fundraising",
+      "program_ids": [
+        "prog_000071"
+      ],
+      "disposition": "reuse-existing",
+      "reason": "Add local discovery metadata and source; preserve existing sourced program facts and dates."
+    },
+    {
+      "research_id": "wc_003",
+      "business": "Panda Express",
+      "provider_slug": "panda-express",
+      "program_ids": [
+        "prog_500006",
+        "prog_500007"
+      ],
+      "disposition": "publish",
+      "classification": "confirmed",
+      "reason": "Supplied official program research; incomplete and location-dependent fields remain qualified. No stores inferred."
+    },
+    {
+      "research_id": "wc_004",
+      "business": "Blaze Pizza",
+      "provider_slug": "blaze-pizza",
+      "program_ids": [
+        "prog_500008"
+      ],
+      "disposition": "publish",
+      "classification": "confirmed",
+      "reason": "Supplied official program research; incomplete and location-dependent fields remain qualified. No stores inferred."
+    },
+    {
+      "research_id": "wc_005",
+      "business": "Red Robin",
+      "provider_slug": "red-robin",
+      "program_ids": [
+        "prog_510050",
+        "prog_510051"
+      ],
+      "disposition": "publish",
+      "classification": "confirmed",
+      "reason": "Supplied official program research; incomplete and location-dependent fields remain qualified. No stores inferred."
+    },
+    {
+      "research_id": "wc_006",
+      "business": "Noodles & Company",
+      "provider_slug": "noodles-and-company",
+      "program_ids": [
+        "prog_510060",
+        "prog_510061"
+      ],
+      "disposition": "publish",
+      "classification": "confirmed",
+      "reason": "Supplied official program research; incomplete and location-dependent fields remain qualified. No stores inferred."
+    },
+    {
+      "research_id": "wc_007",
+      "business": "Raising Cane's",
+      "provider_slug": "raising-cane-s",
+      "program_ids": [
+        "prog_500014"
+      ],
+      "disposition": "publish",
+      "classification": "confirmed",
+      "reason": "Supplied official program research; incomplete and location-dependent fields remain qualified. No stores inferred."
+    },
+    {
+      "research_id": "wc_008",
+      "business": "Freddy's Frozen Custard & Steakburgers",
+      "provider_slug": "freddy-s-frozen-custard-and-steakburgers",
+      "program_ids": [
+        "prog_500016"
+      ],
+      "disposition": "publish",
+      "classification": "confirmed",
+      "reason": "Supplied official program research; incomplete and location-dependent fields remain qualified. No stores inferred."
+    },
+    {
+      "research_id": "wc_009",
+      "business": "California Pizza Kitchen",
+      "provider_slug": "california-pizza-kitchen",
+      "program_ids": [
+        "prog_500018"
+      ],
+      "disposition": "publish",
+      "classification": "confirmed",
+      "reason": "Supplied official program research; incomplete and location-dependent fields remain qualified. No stores inferred."
+    },
+    {
+      "research_id": "wc_010",
+      "business": "MOD Pizza",
+      "provider_slug": "mod-pizza",
+      "program_ids": [
+        "prog_500020"
+      ],
+      "disposition": "publish",
+      "classification": "confirmed",
+      "reason": "Supplied official program research; incomplete and location-dependent fields remain qualified. No stores inferred."
+    },
+    {
+      "research_id": "wc_011",
+      "business": "Jason's Deli",
+      "provider_slug": "jason-s-deli",
+      "program_ids": [
+        "prog_500022"
+      ],
+      "disposition": "publish",
+      "classification": "confirmed",
+      "reason": "Supplied official program research; incomplete and location-dependent fields remain qualified. No stores inferred."
+    },
+    {
+      "research_id": "wc_012",
+      "business": "Buffalo Wild Wings",
+      "provider_slug": "buffalo-wild-wings",
+      "program_ids": [
+        "prog_500024"
+      ],
+      "disposition": "publish",
+      "classification": "confirmed",
+      "reason": "Supplied official program research; incomplete and location-dependent fields remain qualified. No stores inferred."
+    },
+    {
+      "research_id": "wc_013",
+      "business": "Texas Roadhouse",
+      "provider_slug": "texas-roadhouse",
+      "program_ids": [
+        "prog_510130",
+        "prog_510131"
+      ],
+      "disposition": "publish",
+      "classification": "location-dependent",
+      "reason": "Supplied official program research; incomplete and location-dependent fields remain qualified. No stores inferred."
+    },
+    {
+      "research_id": "wc_014",
+      "business": "Chick-fil-A",
+      "provider_slug": "chick-fil-a",
+      "program_ids": [
+        "prog_500028"
+      ],
+      "disposition": "publish",
+      "classification": "location-dependent",
+      "reason": "Supplied official program research; incomplete and location-dependent fields remain qualified. No stores inferred."
+    },
+    {
+      "research_id": "wc_015",
+      "business": "Smithfield's Chicken 'N Bar-B-Q",
+      "provider_slug": "smithfield-s-chicken-n-bar-b-q",
+      "program_ids": [
+        "prog_500030"
+      ],
+      "disposition": "publish",
+      "classification": "confirmed",
+      "reason": "Supplied official program research; incomplete and location-dependent fields remain qualified. No stores inferred."
+    },
+    {
+      "research_id": "wc_016",
+      "business": "Goodberry's Frozen Custard",
+      "provider_slug": "goodberry-s-frozen-custard",
+      "program_ids": [
+        "prog_500032"
+      ],
+      "disposition": "publish",
+      "classification": "confirmed",
+      "reason": "Supplied official program research; incomplete and location-dependent fields remain qualified. No stores inferred."
+    },
+    {
+      "research_id": "wc_017",
+      "business": "Bojangles",
+      "provider_slug": "bojangles",
+      "program_ids": [
+        "prog_510170",
+        "prog_510171"
+      ],
+      "disposition": "publish",
+      "classification": "location-dependent",
+      "reason": "Supplied official program research; incomplete and location-dependent fields remain qualified. No stores inferred."
+    },
+    {
+      "research_id": "wc_018",
+      "business": "Biscuitville",
+      "provider_slug": "biscuitville",
+      "program_ids": [
+        "prog_500036"
+      ],
+      "disposition": "publish",
+      "classification": "in-kind-only",
+      "reason": "Supplied official program research; incomplete and location-dependent fields remain qualified. No stores inferred."
+    },
+    {
+      "research_id": "wc_019",
+      "business": "Zaxby's",
+      "provider_slug": "zaxby-s",
+      "program_ids": [
+        "prog_500038"
+      ],
+      "disposition": "publish",
+      "classification": "location-dependent",
+      "reason": "Supplied official program research; incomplete and location-dependent fields remain qualified. No stores inferred."
+    },
+    {
+      "research_id": "wc_020",
+      "business": "Culver's",
+      "provider_slug": "culver-s",
+      "program_ids": [
+        "prog_500040"
+      ],
+      "disposition": "publish",
+      "classification": "location-dependent",
+      "reason": "Supplied official program research; incomplete and location-dependent fields remain qualified. No stores inferred."
+    },
+    {
+      "research_id": "wc_021",
+      "business": "Hwy 55 Burgers Shakes & Fries",
+      "disposition": "deferred",
+      "reason": "Unverified program; do not publish as an opportunity."
+    },
+    {
+      "research_id": "wc_022",
+      "business": "Bad Daddy's Burger Bar",
+      "disposition": "deferred",
+      "reason": "No open fundraising program established; corporate/ad-hoc only."
+    },
+    {
+      "research_id": "wc_023",
+      "business": "Two Roosters Ice Cream",
+      "disposition": "deferred",
+      "reason": "Unverified program; do not publish as an opportunity."
+    },
+    {
+      "research_id": "wc_024",
+      "business": "Milton's Pizza & Pasta",
+      "disposition": "deferred",
+      "reason": "Unverified program; do not publish as an opportunity."
+    },
+    {
+      "research_id": "wc_025",
+      "business": "Gonza Tacos y Tequila",
+      "disposition": "deferred",
+      "reason": "Unverified program; do not publish as an opportunity."
+    },
+    {
+      "research_id": "wc_026",
+      "business": "Randy's Pizza",
+      "disposition": "deferred",
+      "reason": "Unverified program; do not publish as an opportunity."
+    },
+    {
+      "research_id": "wc_027",
+      "business": "Kendra Scott",
+      "provider_slug": "kendra-scott",
+      "program_ids": [
+        "prog_500054"
+      ],
+      "disposition": "publish",
+      "classification": "confirmed",
+      "reason": "Supplied official program research; incomplete and location-dependent fields remain qualified. No stores inferred."
+    },
+    {
+      "research_id": "wc_028",
+      "business": "Barnes & Noble",
+      "provider_slug": "barnes-and-noble",
+      "program_ids": [
+        "prog_500056"
+      ],
+      "disposition": "publish",
+      "classification": "confirmed",
+      "reason": "Supplied official program research; incomplete and location-dependent fields remain qualified. No stores inferred."
+    },
+    {
+      "research_id": "wc_029",
+      "business": "Harris Teeter",
+      "provider_slug": "harris-teeter",
+      "program_ids": [
+        "prog_500058"
+      ],
+      "disposition": "publish",
+      "classification": "confirmed",
+      "reason": "Supplied official program research; incomplete and location-dependent fields remain qualified. No stores inferred."
+    },
+    {
+      "research_id": "wc_030",
+      "business": "Publix",
+      "provider_slug": "publix",
+      "program_ids": [
+        "prog_500060"
+      ],
+      "disposition": "publish",
+      "classification": "confirmed",
+      "reason": "Supplied official program research; incomplete and location-dependent fields remain qualified. No stores inferred."
+    },
+    {
+      "research_id": "wc_031",
+      "business": "Lowes Foods",
+      "provider_slug": "lowes-foods",
+      "program_ids": [
+        "prog_500062"
+      ],
+      "disposition": "publish",
+      "classification": "confirmed",
+      "reason": "Supplied official program research; incomplete and location-dependent fields remain qualified. No stores inferred."
+    },
+    {
+      "research_id": "wc_032",
+      "business": "Dick's Sporting Goods",
+      "provider_slug": "dick-s-sporting-goods",
+      "program_ids": [
+        "prog_500064"
+      ],
+      "disposition": "publish",
+      "classification": "in-kind-only",
+      "reason": "Supplied official program research; incomplete and location-dependent fields remain qualified. No stores inferred."
+    },
+    {
+      "research_id": "wc_033",
+      "business": "Chuck E. Cheese",
+      "provider_slug": "chuck-e-cheese",
+      "program_ids": [
+        "prog_500066"
+      ],
+      "disposition": "publish",
+      "classification": "confirmed",
+      "reason": "Supplied official program research; incomplete and location-dependent fields remain qualified. No stores inferred."
+    },
+    {
+      "research_id": "wc_034",
+      "business": "Dave & Buster's",
+      "provider_slug": "dave-and-buster-s",
+      "program_ids": [
+        "prog_510340",
+        "prog_510341"
+      ],
+      "disposition": "publish",
+      "classification": "confirmed",
+      "reason": "Supplied official program research; incomplete and location-dependent fields remain qualified. No stores inferred."
+    },
+    {
+      "research_id": "wc_035",
+      "business": "Sky Zone",
+      "provider_slug": "sky-zone",
+      "program_ids": [
+        "prog_500070"
+      ],
+      "disposition": "publish",
+      "classification": "location-dependent",
+      "reason": "Supplied official program research; incomplete and location-dependent fields remain qualified. No stores inferred."
+    },
+    {
+      "research_id": "wc_036",
+      "business": "Urban Air Adventure Park",
+      "provider_slug": "urban-air-adventure-park",
+      "program_ids": [
+        "prog_510360",
+        "prog_510361"
+      ],
+      "disposition": "publish",
+      "classification": "confirmed",
+      "reason": "Supplied official program research; incomplete and location-dependent fields remain qualified. No stores inferred."
+    },
+    {
+      "research_id": "wc_037",
+      "business": "Stars and Strikes",
+      "provider_slug": "stars-and-strikes",
+      "program_ids": [
+        "prog_510370",
+        "prog_510371",
+        "prog_510372"
+      ],
+      "disposition": "publish",
+      "classification": "confirmed",
+      "reason": "Supplied official program research; incomplete and location-dependent fields remain qualified. No stores inferred."
+    },
+    {
+      "research_id": "wc_038",
+      "business": "Autobell Car Wash",
+      "provider_slug": "autobell-car-wash",
+      "program_ids": [
+        "prog_500076"
+      ],
+      "disposition": "publish",
+      "classification": "confirmed",
+      "reason": "Supplied official program research; incomplete and location-dependent fields remain qualified. No stores inferred."
+    },
+    {
+      "research_id": "wc_039",
+      "business": "Tidal Wave Auto Spa",
+      "provider_slug": "tidal-wave-auto-spa",
+      "program_ids": [
+        "prog_500078"
+      ],
+      "disposition": "publish",
+      "classification": "confirmed",
+      "reason": "Supplied official program research; incomplete and location-dependent fields remain qualified. No stores inferred."
+    },
+    {
+      "research_id": "wc_040",
+      "business": "American Pride Xpress Carwash",
+      "provider_slug": "american-pride-xpress-carwash",
+      "program_ids": [
+        "prog_500080"
+      ],
+      "disposition": "publish",
+      "classification": "confirmed",
+      "reason": "Supplied official program research; incomplete and location-dependent fields remain qualified. No stores inferred."
+    },
+    {
+      "research_id": "wc_041",
+      "business": "Nothing Bundt Cakes",
+      "provider_slug": "nothing-bundt-cakes",
+      "program_ids": [
+        "prog_500082"
+      ],
+      "disposition": "publish",
+      "classification": "confirmed",
+      "reason": "Supplied official program research; incomplete and location-dependent fields remain qualified. No stores inferred."
+    },
+    {
+      "research_id": "wc_042",
+      "business": "Kona Ice",
+      "provider_slug": "kona-ice",
+      "program_ids": [
+        "prog_510420",
+        "prog_510421"
+      ],
+      "disposition": "publish",
+      "classification": "confirmed",
+      "reason": "Supplied official program research; incomplete and location-dependent fields remain qualified. No stores inferred."
+    },
+    {
+      "research_id": "wc_043",
+      "business": "Jeremiah's Italian Ice",
+      "provider_slug": "jeremiah-s-italian-ice",
+      "program_ids": [
+        "prog_500086"
+      ],
+      "disposition": "publish",
+      "classification": "confirmed",
+      "reason": "Supplied official program research; incomplete and location-dependent fields remain qualified. No stores inferred."
+    },
+    {
+      "research_id": "wc_044",
+      "business": "Pelican's SnoBalls",
+      "disposition": "deferred",
+      "reason": "Unverified program; do not publish as an opportunity."
+    }
+  ]
+}

@@ -10,6 +10,7 @@ meta:
   deleted_by: null
   deletion_reason: null
 identity:
+  brand_id: brand-chipotle-community-fundraising
   name: "Chipotle Community Fundraising"
   slug: "chipotle-community-fundraising"
   legal_name: "Chipotle Mexican Grill, Inc."
@@ -60,6 +61,23 @@ programs:
     upfront_cost: "none"
     ease_to_raise: null
     summary: "An approved organization promotes a four-hour event at one Chipotle restaurant, and qualifying in-person or coded online pickup sales generate a donation to the organization."
+    local_discovery:
+      participation_model: corporate-standardized
+      program_status: confirmed
+      reach: national-network
+      markets:
+        - wake-county-nc
+      booking_url: https://marketing.chipotle.com/partner/fundraiser-request/
+      scheduling:
+        booking: required
+        days: []
+        time_blocks: []
+        notes: Apply at least 3 weeks in advance; 4-hour evening window (4–8 p.m. or 5–9 p.m.); limit 1 event every 6 months per organization; no on-premises flyering/solicitation.
+      seasonal_notes: Year-round
+      participation_notes: One participating restaurant per event; requires location approval; delivery orders, gift cards, and orders outside the 4-hour window excluded.
+      source_ids:
+        - src_500001
+      research_id: wc_001
     economics_mode: "program-specific"
     economics:
       status: "known"
@@ -234,6 +252,18 @@ verification:
           status: "current"
           notes: null
       notes: null
+    - id: src_500001
+      type: official-program
+      url: https://community.chipotle.com/
+      title: 'Chipotle Mexican Grill: program source supplied by Wake County research'
+      checked_at: '2026-11-26'
+      status: current
+      supports:
+        - path: programs
+          status: current
+          notes: Imported from supplied research wc_001; brand program evidence does not confirm every store.
+      notes: Research inventory wc_001. Local participation and uncertain terms retain their qualifications.
+
 provenance:
   discovered_via:
     - "editorial-research"

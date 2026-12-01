@@ -1,0 +1,95 @@
+{
+  "provider_slug": "kona-ice",
+  "locations": [
+    {
+      "id": "loc_kona_raleigh",
+      "provider_slug": "kona-ice",
+      "program_id": "prog_510420",
+      "name": "Kona Ice of Raleigh",
+      "market": "wake-county-nc",
+      "participation": "confirmed",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://www.kona-ice.com/local-site/kona-ice-of-raleigh/",
+      "notes": "Operator advertises fundraising; use its event-ZIP booking process. Exact territory ZIP boundaries are not published in the supplied evidence.",
+      "sources": [
+        {
+          "url": "https://www.kona-ice.com/local-site/kona-ice-of-raleigh/",
+          "title": "Official operator fundraising page",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity",
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "kind": "territory",
+      "area": {
+        "type": "unresolved",
+        "zips": [],
+        "counties": [],
+        "notes": "No exclusive territory boundaries inferred from the name."
+      }
+    },
+    {
+      "id": "loc_kona_western_wake",
+      "provider_slug": "kona-ice",
+      "program_id": "prog_510420",
+      "name": "Kona Ice of Western Wake",
+      "market": "wake-county-nc",
+      "participation": "confirmed",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://www.kona-ice.com/local-site/kona-ice-of-western-wake/",
+      "notes": "Operator advertises fundraising; use its event-ZIP booking process. Exact territory ZIP boundaries are not published in the supplied evidence.",
+      "sources": [
+        {
+          "url": "https://www.kona-ice.com/local-site/kona-ice-of-western-wake/",
+          "title": "Official operator fundraising page",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity",
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "kind": "territory",
+      "area": {
+        "type": "unresolved",
+        "zips": [],
+        "counties": [],
+        "notes": "No exclusive territory boundaries inferred from the name."
+      }
+    },
+    {
+      "id": "loc_kona_wendell",
+      "provider_slug": "kona-ice",
+      "program_id": "prog_510420",
+      "name": "Kona Ice of Wendell",
+      "participation": "confirmed",
+      "sources": [
+        {
+          "url": "https://www.kona-ice.com/local-site/kona-ice-of-wendell/",
+          "title": "Official operator fundraising and request page",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity",
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://www.kona-ice.com/local-site/kona-ice-of-wendell/",
+      "notes": "Official operator page explicitly offers fundraising. Event ZIP acceptance and exclusive territory boundaries require operator confirmation.",
+      "kind": "territory",
+      "area": {
+        "type": "unresolved",
+        "zips": [],
+        "counties": [],
+        "notes": "No service boundary inferred from the operator name."
+      }
+    }
+  ]
+}

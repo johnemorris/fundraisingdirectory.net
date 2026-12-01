@@ -1,0 +1,103 @@
+{
+  "generated_at": "2026-11-29T20:18:06.070Z",
+  "note": "Unresolved assets are editorial tasks, not assertions that logo use is prohibited. Explicit restrictions remain separate from undelivered/unreviewed assets.",
+  "usage_reviews": [
+    {
+      "brand_id": "brand-bojangles",
+      "name": "Bojangles",
+      "acquisition_status": "integrated",
+      "publication_decision": {
+        "basis": "owner-directed-editorial-identification",
+        "decided_at": "2026-11-29",
+        "notes": "Owner explicitly directed integration of the seven authentic official logos, with actual usage restrictions documented separately for owner review. Editorial business identification only; no permission, affiliation or endorsement claimed."
+      },
+      "restrictions": [
+        {
+          "url": "https://bojangles.com/terms-of-use/",
+          "notes": "Terms state Bojangles marks may not be used without prior written permission. Logo acquired from official franchise website; flag for owner review before publication."
+        }
+      ]
+    },
+    {
+      "brand_id": "brand-charleston-wrap",
+      "name": "Charleston Wrap",
+      "acquisition_status": "integrated",
+      "publication_decision": {
+        "basis": "owner-directed-editorial-identification",
+        "decided_at": "2026-11-29",
+        "notes": "Owner explicitly directed integration of the seven authentic official logos, with actual usage restrictions documented separately for owner review. Editorial business identification only; no permission, affiliation or endorsement claimed."
+      },
+      "restrictions": [
+        {
+          "url": "https://charlestonwrap.com/terms-conditions/",
+          "notes": "Terms restrict reproduction/display beyond permitted non-commercial/purchasing uses without authorization. Logo acquired from the official participant-registration portal; flag owner review."
+        }
+      ]
+    },
+    {
+      "brand_id": "brand-chuck-e-cheese",
+      "name": "Chuck E. Cheese",
+      "acquisition_status": "integrated",
+      "publication_decision": {
+        "basis": "owner-directed-editorial-identification",
+        "decided_at": "2026-11-29",
+        "notes": "Owner explicitly directed integration of the seven authentic official logos, with actual usage restrictions documented separately for owner review. Editorial business identification only; no permission, affiliation or endorsement claimed."
+      },
+      "restrictions": [
+        {
+          "url": "https://www.chuckecheese.com/copyright-and-trademarks/",
+          "notes": "Previously verified explicit policy restricts reproduction/display without written authorization. Acquired privately; requires owner review before publication."
+        }
+      ]
+    },
+    {
+      "brand_id": "brand-every-org",
+      "name": "Every.org",
+      "acquisition_status": "integrated",
+      "publication_decision": {
+        "basis": "owner-directed-editorial-identification",
+        "decided_at": "2026-11-29",
+        "notes": "Owner explicitly directed integration of the seven authentic official logos, with actual usage restrictions documented separately for owner review. Editorial business identification only; no permission, affiliation or endorsement claimed."
+      },
+      "restrictions": [
+        {
+          "url": "https://www.every.org/terms",
+          "text": "You may not copy, download, use, redesign, reconfigure, or retransmit anything from the Site without Every.org’s express prior written consent."
+        }
+      ]
+    },
+    {
+      "brand_id": "brand-give-inkind",
+      "name": "Give InKind",
+      "acquisition_status": "integrated",
+      "publication_decision": {
+        "basis": "owner-directed-editorial-identification",
+        "decided_at": "2026-11-29",
+        "notes": "Owner explicitly directed integration of the seven authentic official logos, with actual usage restrictions documented separately for owner review. Editorial business identification only; no permission, affiliation or endorsement claimed."
+      },
+      "restrictions": [
+        {
+          "url": "https://www.giveinkind.com/terms-service",
+          "text": "Sections 6.1 and 6.3 explicitly state accessing the site does not authorize logo use and restrict content copying/display without prior written permission."
+        }
+      ]
+    },
+    {
+      "brand_id": "brand-jason-s-deli",
+      "name": "Jason's Deli",
+      "acquisition_status": "integrated",
+      "publication_decision": {
+        "basis": "owner-directed-editorial-identification",
+        "decided_at": "2026-11-29",
+        "notes": "Owner explicitly directed integration of the seven authentic official logos, with actual usage restrictions documented separately for owner review. Editorial business identification only; no permission, affiliation or endorsement claimed."
+      },
+      "restrictions": [
+        {
+          "url": "https://www.jasonsdeli.com/terms-and-conditions/",
+          "text": "We do not permit third parties to use Jason’s Deli Intellectual Property in any manner ... for any other purpose, commercial or otherwise, without our prior express written permission."
+        }
+      ]
+    }
+  ],
+  "unresolved": []
+}

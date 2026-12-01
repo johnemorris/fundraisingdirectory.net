@@ -10,6 +10,7 @@ meta:
   deleted_by: null
   deletion_reason: null
 identity:
+  brand_id: brand-krispy-kreme-fundraising
   name: "Krispy Kreme Fundraising"
   slug: "krispy-kreme-fundraising"
   legal_name: "Krispy Kreme Doughnut Corporation"

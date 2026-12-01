@@ -1,10 +1,13 @@
+import {assertQaOrigin} from './qa-origin.mjs';
 import assert from 'node:assert/strict';
-import { mkdir, writeFile } from 'node:fs/promises';
+import { mkdir, writeFile, readFile, readdir } from 'node:fs/promises';
 const { chromium } = await import(process.env.PLAYWRIGHT_MODULE ?? 'playwright');
 const base = process.env.WORKER_PREVIEW_ORIGIN ?? 'http://127.0.0.1:8789';
-assert.ok(['127.0.0.1', 'localhost'].includes(new URL(base).hostname), 'Local preview only');
+assertQaOrigin(base);
 const output = process.env.QA_OUTPUT ?? 'reports/independent-audit-qa';
 await mkdir(output, { recursive: true });
+const {load} = await import('js-yaml');
+const schoolCount=(await Promise.all((await readdir('src/content/providers')).filter(f=>f.endsWith('.yaml')).map(async f=>load(await readFile('src/content/providers/'+f,'utf8'))))).filter(p=>!p.meta.deleted&&p.status.lifecycle==='active'&&p.classification.organizations.includes('schools')).length;
 const browser = await chromium.launch({ headless: true, ...(process.env.BROWSER_EXECUTABLE ? { executablePath: process.env.BROWSER_EXECUTABLE } : {}) });
 const errors = [], observations = [];
 const context = await browser.newContext({ viewport: { width: 390, height: 844 } });
@@ -134,7 +137,7 @@ try {
   const fallback = await nojs.newPage(); await fallback.goto(base + '/providers/panera-bread-fundraising/');
   assert.match(await fallback.locator('[data-dated-terms]').innerText(), /Dated offer.*stated dates/s);
   await fallback.goto(base + '/providers/schools/');
-  assert.equal(await fallback.locator('.provider-card').count(), 44);
+  assert.equal(await fallback.locator('.provider-card').count(), schoolCount);
   await fallback.goto(base + '/for-providers/');
   assert.ok(await fallback.locator('[data-provider-wizard]').isHidden());
   assert.ok(await fallback.locator('noscript a[href^="mailto:"]').isVisible());

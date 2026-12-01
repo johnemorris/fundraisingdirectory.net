@@ -1,9 +1,10 @@
+import {assertQaOrigin} from './qa-origin.mjs';
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { legacyRoutes } from "../src/data/legacyRoutes.js";
 import { topicPublication } from "../src/data/topicPublication.js";
 const base = process.env.WORKER_PREVIEW_ORIGIN ?? "http://127.0.0.1:8789";
-assert.ok(["127.0.0.1", "localhost", "[::1]"].includes(new URL(base).hostname), "Worker checks must target a local preview");
+assertQaOrigin(base);
 const canonicalOrigin = "https://fundraisingdirectory.net";
 const paths = [...readFileSync("dist/sitemap.xml", "utf8").matchAll(/<loc>https:\/\/fundraisingdirectory.net([^<]+)<\/loc>/g)].map((match) => match[1]);
 for (const path of new Set([...paths, ...legacyRoutes.map((route) => `/${route.path}.html`)])) {

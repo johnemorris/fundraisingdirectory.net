@@ -1,0 +1,22 @@
+{
+  "checked_at": "2026-12-01T01:53:13.887Z",
+  "code_sha": "b38fcc76d7034c9eeb80df72f5a0df88ea247e7b",
+  "staging_origin": "https://fundraisingdirectory-net-staging.red-pond-a702.workers.dev",
+  "staging_version_id": "6426dfa1-fdf6-42a2-9db7-51bf19dbe770",
+  "staging_deployment_id": "954007f3-1de5-43e1-b358-1f9a28a49be0",
+  "status": {
+    "service": "FundraisingDirectory.net",
+    "version": "b38fcc76",
+    "buildTime": "2026-12-01T01:51:30.874Z",
+    "statusCode": 200,
+    "status": "OK",
+    "location": "preview"
+  },
+  "noindex": true,
+  "robots_disallowed": true,
+  "footer_matches": true,
+  "preview_analytics_inactive": true,
+  "production_unchanged": true,
+  "production_deployment_id": "ea5c1112-2764-416b-a914-52f94eafcce1",
+  "production_version_id": "cedafadb-60a1-4bc9-9925-417397d8197d"
+}

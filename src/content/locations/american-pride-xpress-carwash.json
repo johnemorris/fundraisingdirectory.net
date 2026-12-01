@@ -1,0 +1,169 @@
+{
+  "provider_slug": "american-pride-xpress-carwash",
+  "locations": [
+    {
+      "id": "loc_american_glenwood",
+      "provider_slug": "american-pride-xpress-carwash",
+      "program_id": "prog_500080",
+      "name": "American Pride Raleigh – 6450 Glenwood Ave",
+      "participation": "location-dependent",
+      "sources": [
+        {
+          "url": "https://americanpridexpress.com/locations/glenwood-ave/",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://americanpridexpress.com/about-us/fundraising/",
+          "title": "Program inquiry only",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "booking"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://americanpridexpress.com/about-us/fundraising/",
+      "notes": "The operator offers custom nonprofit fundraising and identifies its tunnel locations. Confirm participating wash/package, redemption and written terms before selling.",
+      "kind": "storefront",
+      "address": "6450 Glenwood Ave",
+      "city": "Raleigh",
+      "state": "NC",
+      "zip": "27612",
+      "coordinates": {
+        "lat": 35.858534750348,
+        "lng": -78.705740997219,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=6450+Glenwood+Ave%2C+Raleigh%2C+NC+&benchmark=Public_AR_Current&format=json",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_american_new_bern",
+      "provider_slug": "american-pride-xpress-carwash",
+      "program_id": "prog_500080",
+      "name": "American Pride Raleigh – 3810 New Bern Ave",
+      "participation": "location-dependent",
+      "sources": [
+        {
+          "url": "https://americanpridexpress.com/locations/car-wash-raleigh-nc-new-bern-ave/",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://americanpridexpress.com/about-us/fundraising/",
+          "title": "Program inquiry only",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "booking"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://americanpridexpress.com/about-us/fundraising/",
+      "notes": "The operator offers custom nonprofit fundraising and identifies its tunnel locations. Confirm participating wash/package, redemption and written terms before selling.",
+      "kind": "storefront",
+      "address": "3810 New Bern Ave",
+      "city": "Raleigh",
+      "state": "NC",
+      "zip": "27610",
+      "coordinates": {
+        "lat": 35.797812496064,
+        "lng": -78.575922569655,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=3810+New+Bern+Ave%2C+Raleigh%2C+NC+&benchmark=Public_AR_Current&format=json",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_american_six_forks",
+      "provider_slug": "american-pride-xpress-carwash",
+      "program_id": "prog_500080",
+      "name": "American Pride Raleigh – 8909 Six Forks Rd",
+      "participation": "location-dependent",
+      "sources": [
+        {
+          "url": "https://americanpridexpress.com/locations/car-wash-raleigh-six-forks-rd/",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://americanpridexpress.com/about-us/fundraising/",
+          "title": "Program inquiry only",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "booking"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://americanpridexpress.com/about-us/fundraising/",
+      "notes": "The operator offers custom nonprofit fundraising and identifies its tunnel locations. Confirm participating wash/package, redemption and written terms before selling.",
+      "kind": "storefront",
+      "address": "8909 Six Forks Rd",
+      "city": "Raleigh",
+      "state": "NC",
+      "zip": "27615",
+      "coordinates": {
+        "lat": 35.901052665914,
+        "lng": -78.652350376624,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=8909+Six+Forks+Rd%2C+Raleigh%2C+NC+&benchmark=Public_AR_Current&format=json",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_american_garner",
+      "provider_slug": "american-pride-xpress-carwash",
+      "program_id": "prog_500080",
+      "name": "American Pride Garner – 1421 US-70",
+      "participation": "location-dependent",
+      "sources": [
+        {
+          "url": "https://americanpridexpress.com/locations/car-wash-garner-nc/",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://americanpridexpress.com/about-us/fundraising/",
+          "title": "Program inquiry only",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "booking"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://americanpridexpress.com/about-us/fundraising/",
+      "notes": "The operator offers custom nonprofit fundraising and identifies its tunnel locations. Confirm participating wash/package, redemption and written terms before selling.",
+      "kind": "storefront",
+      "address": "1421 US-70",
+      "city": "Garner",
+      "state": "NC",
+      "zip": "27529",
+      "coordinates": {
+        "lat": 35.722462565423,
+        "lng": -78.645162186119,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1421+US-70%2C+Garner%2C+NC+27529&benchmark=Public_AR_Current&format=json",
+        "checked_at": "2026-11-28"
+      }
+    }
+  ]
+}

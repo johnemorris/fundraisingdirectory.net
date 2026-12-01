@@ -1,0 +1,2175 @@
+{
+  "reviewed_at": "2026-11-28",
+  "baseline_commit": "a872c46388b060ec00196f95e37bd9c7bc86b017",
+  "review_basis": "Official location pages, fundraiser request selectors and program sources reviewed individually; no storefront-only upgrade.",
+  "locations": [
+    {
+      "id": "loc_panera_apex_beaver_creek_commons",
+      "kind": "storefront",
+      "provider_slug": "panera-bread-fundraising",
+      "program_id": "prog_000071",
+      "name": "Panera Apex - Beaver Creek Commons",
+      "address": "1001 Beaver Creek Commons Dr",
+      "city": "Apex",
+      "state": "NC",
+      "market": "wake-county-nc",
+      "participation": "confirmed",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://fundraising.panerabread.com/locations/apex-beaver-creek-commons",
+      "notes": "Listed as a participating cafe in the official fundraising directory. Select a format and obtain approval; the profile’s general terms do not establish this cafe’s rate.",
+      "sources": [
+        {
+          "url": "https://fundraising.panerabread.com/locations/apex-beaver-creek-commons",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://fundraising.panerabread.com/locations/apex-beaver-creek-commons",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "zip": "27502",
+      "participation_basis": "booking-directory",
+      "coordinates": {
+        "lat": 35.744504,
+        "lng": -78.8725437,
+        "precision": "official-point",
+        "source_url": "https://fundraising.panerabread.com/locations/apex-beaver-creek-commons",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_panera_cary_kildare_farms_road_off_tryon_road",
+      "kind": "storefront",
+      "provider_slug": "panera-bread-fundraising",
+      "program_id": "prog_000071",
+      "name": "Panera Cary - Kildare Farms Road off Tryon Road",
+      "address": "2002 Kildaire Farm Rd",
+      "city": "Cary",
+      "state": "NC",
+      "market": "wake-county-nc",
+      "participation": "confirmed",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://fundraising.panerabread.com/locations/cary-kildare-farms-road-off-tryon-road",
+      "notes": "Listed as a participating cafe in the official fundraising directory. Select a format and obtain approval; the profile’s general terms do not establish this cafe’s rate.",
+      "sources": [
+        {
+          "url": "https://fundraising.panerabread.com/locations/cary-kildare-farms-road-off-tryon-road",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://fundraising.panerabread.com/locations/cary-kildare-farms-road-off-tryon-road",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "zip": "27518",
+      "participation_basis": "booking-directory",
+      "coordinates": {
+        "lat": 35.7385432,
+        "lng": -78.78085829999999,
+        "precision": "official-point",
+        "source_url": "https://fundraising.panerabread.com/locations/cary-kildare-farms-road-off-tryon-road",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_panera_cary_parkside_town_commons",
+      "kind": "storefront",
+      "provider_slug": "panera-bread-fundraising",
+      "program_id": "prog_000071",
+      "name": "Panera Cary - Parkside Town Commons",
+      "address": "1004 Parkside Main Street",
+      "city": "Cary",
+      "state": "NC",
+      "market": "wake-county-nc",
+      "participation": "confirmed",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://fundraising.panerabread.com/locations/cary-parkside-town-commons",
+      "notes": "Listed as a participating cafe in the official fundraising directory. Select a format and obtain approval; the profile’s general terms do not establish this cafe’s rate.",
+      "sources": [
+        {
+          "url": "https://fundraising.panerabread.com/locations/cary-parkside-town-commons",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://fundraising.panerabread.com/locations/cary-parkside-town-commons",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "zip": "27519",
+      "participation_basis": "booking-directory",
+      "coordinates": {
+        "lat": 35.8461628,
+        "lng": -78.8864349,
+        "precision": "official-point",
+        "source_url": "https://fundraising.panerabread.com/locations/cary-parkside-town-commons",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_panera_cary_walnut_st_dillard_dr",
+      "kind": "storefront",
+      "provider_slug": "panera-bread-fundraising",
+      "program_id": "prog_000071",
+      "name": "Panera Cary - Walnut St @ Dillard Dr",
+      "address": "2234 Walnut St",
+      "city": "Cary",
+      "state": "NC",
+      "market": "wake-county-nc",
+      "participation": "confirmed",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://fundraising.panerabread.com/locations/cary-walnut-st-dillard-dr",
+      "notes": "Listed as a participating cafe in the official fundraising directory. Select a format and obtain approval; the profile’s general terms do not establish this cafe’s rate.",
+      "sources": [
+        {
+          "url": "https://fundraising.panerabread.com/locations/cary-walnut-st-dillard-dr",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://fundraising.panerabread.com/locations/cary-walnut-st-dillard-dr",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "zip": "27511",
+      "participation_basis": "booking-directory",
+      "coordinates": {
+        "lat": 35.7554686,
+        "lng": -78.74252849999999,
+        "precision": "official-point",
+        "source_url": "https://fundraising.panerabread.com/locations/cary-walnut-st-dillard-dr",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_panera_fuquay_varina_n_main_st_judd_pkwy",
+      "kind": "storefront",
+      "provider_slug": "panera-bread-fundraising",
+      "program_id": "prog_000071",
+      "name": "Panera Fuquay Varina - N Main St @ Judd Pkwy",
+      "address": "1330 N Main St",
+      "city": "Fuquay Varina",
+      "state": "NC",
+      "market": "wake-county-nc",
+      "participation": "confirmed",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://fundraising.panerabread.com/locations/fuquay-varina-n-main-st-judd-pkwy",
+      "notes": "Listed as a participating cafe in the official fundraising directory. Select a format and obtain approval; the profile’s general terms do not establish this cafe’s rate.",
+      "sources": [
+        {
+          "url": "https://fundraising.panerabread.com/locations/fuquay-varina-n-main-st-judd-pkwy",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://fundraising.panerabread.com/locations/fuquay-varina-n-main-st-judd-pkwy",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "zip": "27526",
+      "participation_basis": "booking-directory",
+      "coordinates": {
+        "lat": 35.591447,
+        "lng": -78.778081,
+        "precision": "official-point",
+        "source_url": "https://fundraising.panerabread.com/locations/fuquay-varina-n-main-st-judd-pkwy",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_panera_garner_nc_hwy_42_east_of_i_40",
+      "kind": "storefront",
+      "provider_slug": "panera-bread-fundraising",
+      "program_id": "prog_000071",
+      "name": "Panera Garner - NC Hwy 42 (East of I-40)",
+      "address": "5158 Nc Hwy 42",
+      "city": "Garner",
+      "state": "NC",
+      "market": "wake-county-nc",
+      "participation": "confirmed",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://fundraising.panerabread.com/locations/garner-nc-hwy-42-east-of-i-40",
+      "notes": "Listed as a participating cafe in the official fundraising directory. Select a format and obtain approval; the profile’s general terms do not establish this cafe’s rate.",
+      "sources": [
+        {
+          "url": "https://fundraising.panerabread.com/locations/garner-nc-hwy-42-east-of-i-40",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://fundraising.panerabread.com/locations/garner-nc-hwy-42-east-of-i-40",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "zip": "27529",
+      "participation_basis": "booking-directory",
+      "coordinates": {
+        "lat": 35.6098637,
+        "lng": -78.5600963,
+        "precision": "official-point",
+        "source_url": "https://fundraising.panerabread.com/locations/garner-nc-hwy-42-east-of-i-40",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_panera_garner_white_oak",
+      "kind": "storefront",
+      "provider_slug": "panera-bread-fundraising",
+      "program_id": "prog_000071",
+      "name": "Panera Garner - White Oak",
+      "address": "15 Cabela Drive",
+      "city": "Garner",
+      "state": "NC",
+      "market": "wake-county-nc",
+      "participation": "confirmed",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://fundraising.panerabread.com/locations/garner-white-oak",
+      "notes": "Listed as a participating cafe in the official fundraising directory. Select a format and obtain approval; the profile’s general terms do not establish this cafe’s rate.",
+      "sources": [
+        {
+          "url": "https://fundraising.panerabread.com/locations/garner-white-oak",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://fundraising.panerabread.com/locations/garner-white-oak",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "zip": "27529",
+      "participation_basis": "booking-directory",
+      "coordinates": {
+        "lat": 35.69765659999999,
+        "lng": -78.5870654,
+        "precision": "official-point",
+        "source_url": "https://fundraising.panerabread.com/locations/garner-white-oak",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_panera_holly_springs_holly_springs_towne_center",
+      "kind": "storefront",
+      "provider_slug": "panera-bread-fundraising",
+      "program_id": "prog_000071",
+      "name": "Panera Holly Springs - Holly Springs Towne Center",
+      "address": "231 Grand Hill Place",
+      "city": "Holly Springs",
+      "state": "NC",
+      "market": "wake-county-nc",
+      "participation": "confirmed",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://fundraising.panerabread.com/locations/holly-springs-holly-springs-towne-center",
+      "notes": "Listed as a participating cafe in the official fundraising directory. Select a format and obtain approval; the profile’s general terms do not establish this cafe’s rate.",
+      "sources": [
+        {
+          "url": "https://fundraising.panerabread.com/locations/holly-springs-holly-springs-towne-center",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://fundraising.panerabread.com/locations/holly-springs-holly-springs-towne-center",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "zip": "27540",
+      "participation_basis": "booking-directory",
+      "coordinates": {
+        "lat": 35.6652117,
+        "lng": -78.8447673,
+        "precision": "official-point",
+        "source_url": "https://fundraising.panerabread.com/locations/holly-springs-holly-springs-towne-center",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_panera_knightdale_knightdale_blvd_parkstone_towne_blvd",
+      "kind": "storefront",
+      "provider_slug": "panera-bread-fundraising",
+      "program_id": "prog_000071",
+      "name": "Panera Knightdale - Knightdale Blvd @ Parkstone Towne Blvd",
+      "address": "6800 Knightdale Blvd",
+      "city": "Knightdale",
+      "state": "NC",
+      "market": "wake-county-nc",
+      "participation": "confirmed",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://fundraising.panerabread.com/locations/knightdale-knightdale-blvd-parkstone-towne-blvd",
+      "notes": "Listed as a participating cafe in the official fundraising directory. Select a format and obtain approval; the profile’s general terms do not establish this cafe’s rate.",
+      "sources": [
+        {
+          "url": "https://fundraising.panerabread.com/locations/knightdale-knightdale-blvd-parkstone-towne-blvd",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://fundraising.panerabread.com/locations/knightdale-knightdale-blvd-parkstone-towne-blvd",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "zip": "27545",
+      "participation_basis": "booking-directory",
+      "coordinates": {
+        "lat": 35.7970987,
+        "lng": -78.5019927,
+        "precision": "official-point",
+        "source_url": "https://fundraising.panerabread.com/locations/knightdale-knightdale-blvd-parkstone-towne-blvd",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_panera_morrisville_park_west_village",
+      "kind": "storefront",
+      "provider_slug": "panera-bread-fundraising",
+      "program_id": "prog_000071",
+      "name": "Panera Morrisville - Park West Village",
+      "address": "1100 Village Market Place",
+      "city": "Morrisville",
+      "state": "NC",
+      "market": "wake-county-nc",
+      "participation": "confirmed",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://fundraising.panerabread.com/locations/morrisville-park-west-village",
+      "notes": "Listed as a participating cafe in the official fundraising directory. Select a format and obtain approval; the profile’s general terms do not establish this cafe’s rate.",
+      "sources": [
+        {
+          "url": "https://fundraising.panerabread.com/locations/morrisville-park-west-village",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://fundraising.panerabread.com/locations/morrisville-park-west-village",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "zip": "27560",
+      "participation_basis": "booking-directory",
+      "coordinates": {
+        "lat": 35.8061573,
+        "lng": -78.813266,
+        "precision": "official-point",
+        "source_url": "https://fundraising.panerabread.com/locations/morrisville-park-west-village",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_panera_raleigh_alexander_promenade_pl_near_brier_creek_pkwy",
+      "kind": "storefront",
+      "provider_slug": "panera-bread-fundraising",
+      "program_id": "prog_000071",
+      "name": "Panera Raleigh - Alexander Promenade Pl near Brier Creek Pkwy",
+      "address": "7840 Alexander Promenade Place",
+      "city": "Raleigh",
+      "state": "NC",
+      "market": "wake-county-nc",
+      "participation": "confirmed",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://fundraising.panerabread.com/locations/raleigh-alexander-promenade-pl-near-brier-creek-pkwy",
+      "notes": "Listed as a participating cafe in the official fundraising directory. Select a format and obtain approval; the profile’s general terms do not establish this cafe’s rate.",
+      "sources": [
+        {
+          "url": "https://fundraising.panerabread.com/locations/raleigh-alexander-promenade-pl-near-brier-creek-pkwy",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://fundraising.panerabread.com/locations/raleigh-alexander-promenade-pl-near-brier-creek-pkwy",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "zip": "27617",
+      "participation_basis": "booking-directory",
+      "coordinates": {
+        "lat": 35.9136769,
+        "lng": -78.7798761,
+        "precision": "official-point",
+        "source_url": "https://fundraising.panerabread.com/locations/raleigh-alexander-promenade-pl-near-brier-creek-pkwy",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_panera_raleigh_capital_blvd_near_old_wake_forest_rd",
+      "kind": "storefront",
+      "provider_slug": "panera-bread-fundraising",
+      "program_id": "prog_000071",
+      "name": "Panera Raleigh - Capital Blvd near Old Wake Forest Rd",
+      "address": "6123 Capital Blvd",
+      "city": "Raleigh",
+      "state": "NC",
+      "market": "wake-county-nc",
+      "participation": "confirmed",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://fundraising.panerabread.com/locations/raleigh-capital-blvd-near-old-wake-forest-rd",
+      "notes": "Listed as a participating cafe in the official fundraising directory. Select a format and obtain approval; the profile’s general terms do not establish this cafe’s rate.",
+      "sources": [
+        {
+          "url": "https://fundraising.panerabread.com/locations/raleigh-capital-blvd-near-old-wake-forest-rd",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://fundraising.panerabread.com/locations/raleigh-capital-blvd-near-old-wake-forest-rd",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "zip": "27616",
+      "participation_basis": "booking-directory",
+      "coordinates": {
+        "lat": 35.8696356,
+        "lng": -78.5827522,
+        "precision": "official-point",
+        "source_url": "https://fundraising.panerabread.com/locations/raleigh-capital-blvd-near-old-wake-forest-rd",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_panera_raleigh_landmark_at_lake_boone_trail",
+      "kind": "storefront",
+      "provider_slug": "panera-bread-fundraising",
+      "program_id": "prog_000071",
+      "name": "Panera Raleigh - Landmark at Lake Boone Trail",
+      "address": "2410 Landmark Drive",
+      "city": "Raleigh",
+      "state": "NC",
+      "market": "wake-county-nc",
+      "participation": "confirmed",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://fundraising.panerabread.com/locations/raleigh-landmark-at-lake-boone-trail",
+      "notes": "Listed as a participating cafe in the official fundraising directory. Select a format and obtain approval; the profile’s general terms do not establish this cafe’s rate.",
+      "sources": [
+        {
+          "url": "https://fundraising.panerabread.com/locations/raleigh-landmark-at-lake-boone-trail",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://fundraising.panerabread.com/locations/raleigh-landmark-at-lake-boone-trail",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "zip": "27607",
+      "participation_basis": "booking-directory",
+      "coordinates": {
+        "lat": 35.8159177,
+        "lng": -78.6975054,
+        "precision": "official-point",
+        "source_url": "https://fundraising.panerabread.com/locations/raleigh-landmark-at-lake-boone-trail",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_panera_raleigh_market_at_colonnade",
+      "kind": "storefront",
+      "provider_slug": "panera-bread-fundraising",
+      "program_id": "prog_000071",
+      "name": "Panera Raleigh - Market At Colonnade",
+      "address": "8511 Colonnade Center Dr",
+      "city": "Raleigh",
+      "state": "NC",
+      "market": "wake-county-nc",
+      "participation": "confirmed",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://fundraising.panerabread.com/locations/raleigh-market-at-colonnade",
+      "notes": "Listed as a participating cafe in the official fundraising directory. Select a format and obtain approval; the profile’s general terms do not establish this cafe’s rate.",
+      "sources": [
+        {
+          "url": "https://fundraising.panerabread.com/locations/raleigh-market-at-colonnade",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://fundraising.panerabread.com/locations/raleigh-market-at-colonnade",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "zip": "27615",
+      "participation_basis": "booking-directory",
+      "coordinates": {
+        "lat": 35.8981375,
+        "lng": -78.6502012,
+        "precision": "official-point",
+        "source_url": "https://fundraising.panerabread.com/locations/raleigh-market-at-colonnade",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_panera_wake_forest_northpark_dr_dr_calvin_jones_hwy_route_98",
+      "kind": "storefront",
+      "provider_slug": "panera-bread-fundraising",
+      "program_id": "prog_000071",
+      "name": "Panera Wake Forest - Northpark Dr @ Dr Calvin Jones Hwy/Route 98",
+      "address": "11665 Northpark Drive",
+      "city": "Wake Forest",
+      "state": "NC",
+      "market": "wake-county-nc",
+      "participation": "confirmed",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://fundraising.panerabread.com/locations/wake-forest-northpark-dr-dr-calvin-jones-hwy-route-98",
+      "notes": "Listed as a participating cafe in the official fundraising directory. Select a format and obtain approval; the profile’s general terms do not establish this cafe’s rate.",
+      "sources": [
+        {
+          "url": "https://fundraising.panerabread.com/locations/wake-forest-northpark-dr-dr-calvin-jones-hwy-route-98",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://fundraising.panerabread.com/locations/wake-forest-northpark-dr-dr-calvin-jones-hwy-route-98",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "zip": "27587",
+      "participation_basis": "booking-directory",
+      "coordinates": {
+        "lat": 35.9645167,
+        "lng": -78.5435032,
+        "precision": "official-point",
+        "source_url": "https://fundraising.panerabread.com/locations/wake-forest-northpark-dr-dr-calvin-jones-hwy-route-98",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_goodberrys_1146_kildaire_farm_rd",
+      "kind": "storefront",
+      "provider_slug": "goodberry-s-frozen-custard",
+      "program_id": "prog_500032",
+      "name": "Goodberry’s Cary – 1146 Kildaire Farm Rd",
+      "address": "1146 Kildaire Farm Rd",
+      "city": "Cary",
+      "state": "NC",
+      "market": "wake-county-nc",
+      "participation": "confirmed",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://www.goodberrys.com/community-involvement/",
+      "notes": "Selectable in the Spirit Night request form. Monday–Wednesday requests; allow at least two weeks and obtain approval.",
+      "sources": [
+        {
+          "url": "https://www.goodberrys.com/community-involvement/",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://www.goodberrys.com/community-involvement/",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "zip": "27511",
+      "participation_basis": "booking-directory",
+      "coordinates": {
+        "lat": 35.766419709209,
+        "lng": -78.782954099193,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1146+Kildaire+Farm+Rd%2C+Cary%2C+NC+27511&benchmark=Public_AR_Current&format=json",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_goodberrys_2325_davis_dr",
+      "kind": "storefront",
+      "provider_slug": "goodberry-s-frozen-custard",
+      "program_id": "prog_500032",
+      "name": "Goodberry’s Cary – 2325 Davis Dr",
+      "address": "2325 Davis Dr",
+      "city": "Cary",
+      "state": "NC",
+      "market": "wake-county-nc",
+      "participation": "confirmed",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://www.goodberrys.com/community-involvement/",
+      "notes": "Selectable in the Spirit Night request form. Monday–Wednesday requests; allow at least two weeks and obtain approval.",
+      "sources": [
+        {
+          "url": "https://www.goodberrys.com/community-involvement/",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://www.goodberrys.com/community-involvement/",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "zip": "27519",
+      "participation_basis": "booking-directory",
+      "coordinates": {
+        "lat": 35.789332570119,
+        "lng": -78.847088956945,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2325+Davis+Dr%2C+Cary%2C+NC+27519&benchmark=Public_AR_Current&format=json",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_goodberrys_1407_garner_station_blvd",
+      "kind": "storefront",
+      "provider_slug": "goodberry-s-frozen-custard",
+      "program_id": "prog_500032",
+      "name": "Goodberry’s Garner – 1407 Garner Station Blvd",
+      "address": "1407 Garner Station Blvd",
+      "city": "Garner",
+      "state": "NC",
+      "market": "wake-county-nc",
+      "participation": "confirmed",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://www.goodberrys.com/community-involvement/",
+      "notes": "Selectable in the Spirit Night request form. Monday–Wednesday requests; allow at least two weeks and obtain approval. The provider calls this Garner; Census uses a Raleigh mailing locality.",
+      "sources": [
+        {
+          "url": "https://www.goodberrys.com/community-involvement/",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://www.goodberrys.com/community-involvement/",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "zip": "27603",
+      "participation_basis": "booking-directory",
+      "coordinates": {
+        "lat": 35.724772346739,
+        "lng": -78.652796988774,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1407+Garner+Station+Blvd%2C+Garner%2C+NC+27603&benchmark=Public_AR_Current&format=json",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_goodberrys_13260_strickland_rd",
+      "kind": "storefront",
+      "provider_slug": "goodberry-s-frozen-custard",
+      "program_id": "prog_500032",
+      "name": "Goodberry’s Raleigh – 13260 Strickland Rd",
+      "address": "13260 Strickland Rd",
+      "city": "Raleigh",
+      "state": "NC",
+      "market": "wake-county-nc",
+      "participation": "confirmed",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://www.goodberrys.com/community-involvement/",
+      "notes": "Selectable in the Spirit Night request form. Monday–Wednesday requests; allow at least two weeks and obtain approval.",
+      "sources": [
+        {
+          "url": "https://www.goodberrys.com/community-involvement/",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://www.goodberrys.com/community-involvement/",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "zip": "27613",
+      "participation_basis": "booking-directory",
+      "coordinates": {
+        "lat": 35.907335439706,
+        "lng": -78.726692658072,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=13260+Strickland+Rd%2C+Raleigh%2C+NC+27613&benchmark=Public_AR_Current&format=json",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_goodberrys_2042_clark_ave",
+      "kind": "storefront",
+      "provider_slug": "goodberry-s-frozen-custard",
+      "program_id": "prog_500032",
+      "name": "Goodberry’s Raleigh – 2042 Clark Ave",
+      "address": "2042 Clark Ave",
+      "city": "Raleigh",
+      "state": "NC",
+      "market": "wake-county-nc",
+      "participation": "confirmed",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://www.goodberrys.com/community-involvement/",
+      "notes": "Selectable in the Spirit Night request form. Monday–Wednesday requests; allow at least two weeks and obtain approval.",
+      "sources": [
+        {
+          "url": "https://www.goodberrys.com/community-involvement/",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://www.goodberrys.com/community-involvement/",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "zip": "27605",
+      "participation_basis": "booking-directory",
+      "coordinates": {
+        "lat": 35.789030445758,
+        "lng": -78.660057252881,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2042+Clark+Ave%2C+Raleigh%2C+NC+27605&benchmark=Public_AR_Current&format=json",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_goodberrys_2421_spring_forest_rd",
+      "kind": "storefront",
+      "provider_slug": "goodberry-s-frozen-custard",
+      "program_id": "prog_500032",
+      "name": "Goodberry’s Raleigh – 2421 Spring Forest Rd",
+      "address": "2421 Spring Forest Rd",
+      "city": "Raleigh",
+      "state": "NC",
+      "market": "wake-county-nc",
+      "participation": "confirmed",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://www.goodberrys.com/community-involvement/",
+      "notes": "Selectable in the Spirit Night request form. Monday–Wednesday requests; allow at least two weeks and obtain approval.",
+      "sources": [
+        {
+          "url": "https://www.goodberrys.com/community-involvement/",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://www.goodberrys.com/community-involvement/",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "zip": "27615",
+      "participation_basis": "booking-directory",
+      "coordinates": {
+        "lat": 35.860817616254,
+        "lng": -78.599283763382,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2421+Spring+Forest+Rd%2C+Raleigh%2C+NC+27615&benchmark=Public_AR_Current&format=json",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_goodberrys_9700_strickland_rd",
+      "kind": "storefront",
+      "provider_slug": "goodberry-s-frozen-custard",
+      "program_id": "prog_500032",
+      "name": "Goodberry’s Raleigh – 9700 Strickland Rd",
+      "address": "9700 Strickland Rd",
+      "city": "Raleigh",
+      "state": "NC",
+      "market": "wake-county-nc",
+      "participation": "confirmed",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://www.goodberrys.com/community-involvement/",
+      "notes": "Selectable in the Spirit Night request form. Monday–Wednesday requests; allow at least two weeks and obtain approval.",
+      "sources": [
+        {
+          "url": "https://www.goodberrys.com/community-involvement/",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://www.goodberrys.com/community-involvement/",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "zip": "27615",
+      "participation_basis": "booking-directory",
+      "coordinates": {
+        "lat": 35.901866191779,
+        "lng": -78.656972339418,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=9700+Strickland+Rd%2C+Raleigh%2C+NC+27615&benchmark=Public_AR_Current&format=json",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_goodberrys_11736_retail_dr",
+      "kind": "storefront",
+      "provider_slug": "goodberry-s-frozen-custard",
+      "program_id": "prog_500032",
+      "name": "Goodberry’s Wake Forest – 11736 Retail Dr",
+      "address": "11736 Retail Dr",
+      "city": "Wake Forest",
+      "state": "NC",
+      "market": "wake-county-nc",
+      "participation": "confirmed",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://www.goodberrys.com/community-involvement/",
+      "notes": "Selectable in the Spirit Night request form. Monday–Wednesday requests; allow at least two weeks and obtain approval.",
+      "sources": [
+        {
+          "url": "https://www.goodberrys.com/community-involvement/",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://www.goodberrys.com/community-involvement/",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "zip": "27587",
+      "participation_basis": "booking-directory",
+      "coordinates": {
+        "lat": 35.968418906118,
+        "lng": -78.541990197882,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=11736+Retail+Dr%2C+Wake+Forest%2C+NC+27587&benchmark=Public_AR_Current&format=json",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_smithfields_wake_forest",
+      "kind": "storefront",
+      "provider_slug": "smithfield-s-chicken-n-bar-b-q",
+      "program_id": "prog_500030",
+      "name": "Smithfield’s Wake Forest – 12504 Capital Blvd",
+      "address": "12504 Capital Blvd",
+      "city": "Wake Forest",
+      "state": "NC",
+      "market": "wake-county-nc",
+      "participation": "confirmed",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://www.scnbnc.com/fundraising/",
+      "notes": "Selectable in the official fundraiser form (Zebulon is labeled Wakelon). Three proposed Monday–Wednesday dates, management approval and a W-9 are required.",
+      "sources": [
+        {
+          "url": "https://www.scnbnc.com/employment/edit-stores/",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://www.scnbnc.com/fundraising/",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "zip": "27587",
+      "participation_basis": "booking-directory",
+      "coordinates": {
+        "lat": 35.986393002476,
+        "lng": -78.535060534738,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=12504+Capital+Blvd%2C+Wake+Forest%2C+NC+27587&benchmark=Public_AR_Current&format=json",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_smithfields_knightdale",
+      "kind": "storefront",
+      "provider_slug": "smithfield-s-chicken-n-bar-b-q",
+      "program_id": "prog_500030",
+      "name": "Smithfield’s Knightdale – 7304 Knightdale Blvd",
+      "address": "7304 Knightdale Blvd",
+      "city": "Knightdale",
+      "state": "NC",
+      "market": "wake-county-nc",
+      "participation": "confirmed",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://www.scnbnc.com/fundraising/",
+      "notes": "Selectable in the official fundraiser form (Zebulon is labeled Wakelon). Three proposed Monday–Wednesday dates, management approval and a W-9 are required.",
+      "sources": [
+        {
+          "url": "https://www.scnbnc.com/employment/edit-stores/",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://www.scnbnc.com/fundraising/",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "zip": "27545",
+      "participation_basis": "booking-directory",
+      "coordinates": {
+        "lat": 35.798327815705,
+        "lng": -78.484667977541,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=7304+Knightdale+Blvd%2C+Knightdale%2C+NC+27545&benchmark=Public_AR_Current&format=json",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_smithfields_morrisville",
+      "kind": "storefront",
+      "provider_slug": "smithfield-s-chicken-n-bar-b-q",
+      "program_id": "prog_500030",
+      "name": "Smithfield’s Morrisville – 3578 Davis Dr",
+      "address": "3578 Davis Dr",
+      "city": "Morrisville",
+      "state": "NC",
+      "market": "wake-county-nc",
+      "participation": "confirmed",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://www.scnbnc.com/fundraising/",
+      "notes": "Selectable in the official fundraiser form (Zebulon is labeled Wakelon). Three proposed Monday–Wednesday dates, management approval and a W-9 are required.",
+      "sources": [
+        {
+          "url": "https://www.scnbnc.com/employment/edit-stores/",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://www.scnbnc.com/fundraising/",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "zip": "27560",
+      "participation_basis": "booking-directory",
+      "coordinates": {
+        "lat": 35.818818960329,
+        "lng": -78.847632168054,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=3578+Davis+Dr%2C+Morrisville%2C+NC+27560&benchmark=Public_AR_Current&format=json",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_smithfields_zebulon",
+      "kind": "storefront",
+      "provider_slug": "smithfield-s-chicken-n-bar-b-q",
+      "program_id": "prog_500030",
+      "name": "Smithfield’s Zebulon – 121 Wakelon St",
+      "address": "121 Wakelon St",
+      "city": "Zebulon",
+      "state": "NC",
+      "market": "wake-county-nc",
+      "participation": "confirmed",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://www.scnbnc.com/fundraising/",
+      "notes": "Selectable in the official fundraiser form (Zebulon is labeled Wakelon). Three proposed Monday–Wednesday dates, management approval and a W-9 are required.",
+      "sources": [
+        {
+          "url": "https://www.scnbnc.com/employment/edit-stores/",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://www.scnbnc.com/fundraising/",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "zip": "27597",
+      "participation_basis": "booking-directory",
+      "coordinates": {
+        "lat": 35.833246009265,
+        "lng": -78.315488806069,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=121+Wakelon+St%2C+Zebulon%2C+NC+27597&benchmark=Public_AR_Current&format=json",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_smithfields_garner_jones_sausage",
+      "kind": "storefront",
+      "provider_slug": "smithfield-s-chicken-n-bar-b-q",
+      "program_id": "prog_500030",
+      "name": "Smithfield’s Garner – 4000 Jones Sausage Rd",
+      "address": "4000 Jones Sausage Rd",
+      "city": "Garner",
+      "state": "NC",
+      "market": "wake-county-nc",
+      "participation": "confirmed",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://www.scnbnc.com/fundraising/",
+      "notes": "Selectable in the official fundraiser form (Zebulon is labeled Wakelon). Three proposed Monday–Wednesday dates, management approval and a W-9 are required.",
+      "sources": [
+        {
+          "url": "https://www.scnbnc.com/employment/edit-stores/",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://www.scnbnc.com/fundraising/",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "zip": "27529",
+      "participation_basis": "booking-directory",
+      "coordinates": {
+        "lat": 35.726397584467,
+        "lng": -78.58001876048,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=4000+Jones+Sausage+Rd%2C+Garner%2C+NC+27529&benchmark=Public_AR_Current&format=json",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_smithfields_garner_veterans",
+      "kind": "storefront",
+      "provider_slug": "smithfield-s-chicken-n-bar-b-q",
+      "program_id": "prog_500030",
+      "name": "Smithfield’s Garner – 5180 Veterans Pkwy",
+      "address": "5180 Veterans Pkwy",
+      "city": "Garner",
+      "state": "NC",
+      "market": "wake-county-nc",
+      "participation": "confirmed",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://www.scnbnc.com/fundraising/",
+      "notes": "Selectable in the official fundraiser form (Zebulon is labeled Wakelon). Three proposed Monday–Wednesday dates, management approval and a W-9 are required.",
+      "sources": [
+        {
+          "url": "https://www.scnbnc.com/employment/edit-stores/",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://www.scnbnc.com/fundraising/",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "zip": "27529",
+      "participation_basis": "booking-directory"
+    },
+    {
+      "id": "loc_smithfields_fuquay_varina",
+      "kind": "storefront",
+      "provider_slug": "smithfield-s-chicken-n-bar-b-q",
+      "program_id": "prog_500030",
+      "name": "Smithfield’s Fuquay Varina – 1440 E Broad St",
+      "address": "1440 E Broad St",
+      "city": "Fuquay Varina",
+      "state": "NC",
+      "market": "wake-county-nc",
+      "participation": "confirmed",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://www.scnbnc.com/fundraising/",
+      "notes": "Selectable in the official fundraiser form (Zebulon is labeled Wakelon). Three proposed Monday–Wednesday dates, management approval and a W-9 are required.",
+      "sources": [
+        {
+          "url": "https://www.scnbnc.com/employment/edit-stores/",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://www.scnbnc.com/fundraising/",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "zip": "27526",
+      "participation_basis": "booking-directory",
+      "coordinates": {
+        "lat": 35.594690945729,
+        "lng": -78.775269058094,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1440+E+Broad+St%2C+Fuquay+Varina%2C+NC+27526&benchmark=Public_AR_Current&format=json",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_autobell_wake_forest",
+      "kind": "storefront",
+      "provider_slug": "autobell-car-wash",
+      "program_id": "prog_500076",
+      "name": "Autobell Wake Forest – 939 Gateway Commons Circle",
+      "address": "939 Gateway Commons Circle",
+      "city": "Wake Forest",
+      "state": "NC",
+      "market": "wake-county-nc",
+      "participation": "confirmed",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://www.autobell.com/fundraising/",
+      "notes": "Official local page advertises fundraising. This is a card sale/redemption program; group approval is required, not a reserved restaurant-style event.",
+      "sources": [
+        {
+          "url": "https://www.autobell.com/location/north-carolina/wake-forest/939-gateway-commons-circle/",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://www.autobell.com/fundraising/",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "zip": "27587",
+      "participation_basis": "card-redemption",
+      "coordinates": {
+        "lat": 35.9687621,
+        "lng": -78.49332,
+        "precision": "official-point",
+        "source_url": "https://www.autobell.com/location/north-carolina/wake-forest/939-gateway-commons-circle/",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_autobell_capital",
+      "kind": "storefront",
+      "provider_slug": "autobell-car-wash",
+      "program_id": "prog_500076",
+      "name": "Autobell Raleigh – 8500 Capital Blvd",
+      "address": "8500 Capital Blvd",
+      "city": "Raleigh",
+      "state": "NC",
+      "market": "wake-county-nc",
+      "participation": "confirmed",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://www.autobell.com/fundraising/",
+      "notes": "Official local page advertises fundraising. This is a card sale/redemption program; group approval is required, not a reserved restaurant-style event.",
+      "sources": [
+        {
+          "url": "https://www.autobell.com/location/north-carolina/raleigh/8500-capital-blvd/",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://www.autobell.com/fundraising/",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "zip": "27616",
+      "participation_basis": "card-redemption",
+      "coordinates": {
+        "lat": 35.894766561511965,
+        "lng": -78.55867728720665,
+        "precision": "official-point",
+        "source_url": "https://www.autobell.com/location/north-carolina/raleigh/8500-capital-blvd/",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_autobell_millbrook",
+      "kind": "storefront",
+      "provider_slug": "autobell-car-wash",
+      "program_id": "prog_500076",
+      "name": "Autobell Raleigh – 2108 E Millbrook Rd",
+      "address": "2108 E Millbrook Rd",
+      "city": "Raleigh",
+      "state": "NC",
+      "market": "wake-county-nc",
+      "participation": "confirmed",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://www.autobell.com/fundraising/",
+      "notes": "Official local page advertises fundraising. This is a card sale/redemption program; group approval is required, not a reserved restaurant-style event.",
+      "sources": [
+        {
+          "url": "https://www.autobell.com/location/north-carolina/raleigh/2108-e-millbrook-rd/",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://www.autobell.com/fundraising/",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "zip": "27604",
+      "participation_basis": "card-redemption",
+      "coordinates": {
+        "lat": 35.848770347216046,
+        "lng": -78.6008274064734,
+        "precision": "official-point",
+        "source_url": "https://www.autobell.com/location/north-carolina/raleigh/2108-e-millbrook-rd/",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_autobell_falls",
+      "kind": "storefront",
+      "provider_slug": "autobell-car-wash",
+      "program_id": "prog_500076",
+      "name": "Autobell Raleigh – 8309 Falls Of Neuse Rd",
+      "address": "8309 Falls Of Neuse Rd",
+      "city": "Raleigh",
+      "state": "NC",
+      "market": "wake-county-nc",
+      "participation": "confirmed",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://www.autobell.com/fundraising/",
+      "notes": "Official local page advertises fundraising. This is a card sale/redemption program; group approval is required, not a reserved restaurant-style event.",
+      "sources": [
+        {
+          "url": "https://www.autobell.com/location/north-carolina/raleigh/8309-falls-of-neuse-rd/",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://www.autobell.com/fundraising/",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "zip": "27615",
+      "participation_basis": "card-redemption",
+      "coordinates": {
+        "lat": 35.89537223982792,
+        "lng": -78.61938848269517,
+        "precision": "official-point",
+        "source_url": "https://www.autobell.com/location/north-carolina/raleigh/8309-falls-of-neuse-rd/",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_american_glenwood",
+      "kind": "storefront",
+      "provider_slug": "american-pride-xpress-carwash",
+      "program_id": "prog_500080",
+      "name": "American Pride Raleigh – 6450 Glenwood Ave",
+      "address": "6450 Glenwood Ave",
+      "city": "Raleigh",
+      "state": "NC",
+      "market": "wake-county-nc",
+      "participation": "location-dependent",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://americanpridexpress.com/about-us/fundraising/",
+      "notes": "The operator offers custom nonprofit fundraising and identifies its tunnel locations. Confirm participating wash/package, redemption and written terms before selling.",
+      "sources": [
+        {
+          "url": "https://americanpridexpress.com/locations/glenwood-ave/",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://americanpridexpress.com/about-us/fundraising/",
+          "title": "Program inquiry only",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "booking"
+          ]
+        }
+      ],
+      "zip": "27612",
+      "coordinates": {
+        "lat": 35.858534750348,
+        "lng": -78.705740997219,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=6450+Glenwood+Ave%2C+Raleigh%2C+NC+&benchmark=Public_AR_Current&format=json",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_american_new_bern",
+      "kind": "storefront",
+      "provider_slug": "american-pride-xpress-carwash",
+      "program_id": "prog_500080",
+      "name": "American Pride Raleigh – 3810 New Bern Ave",
+      "address": "3810 New Bern Ave",
+      "city": "Raleigh",
+      "state": "NC",
+      "market": "wake-county-nc",
+      "participation": "location-dependent",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://americanpridexpress.com/about-us/fundraising/",
+      "notes": "The operator offers custom nonprofit fundraising and identifies its tunnel locations. Confirm participating wash/package, redemption and written terms before selling.",
+      "sources": [
+        {
+          "url": "https://americanpridexpress.com/locations/car-wash-raleigh-nc-new-bern-ave/",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://americanpridexpress.com/about-us/fundraising/",
+          "title": "Program inquiry only",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "booking"
+          ]
+        }
+      ],
+      "zip": "27610",
+      "coordinates": {
+        "lat": 35.797812496064,
+        "lng": -78.575922569655,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=3810+New+Bern+Ave%2C+Raleigh%2C+NC+&benchmark=Public_AR_Current&format=json",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_american_six_forks",
+      "kind": "storefront",
+      "provider_slug": "american-pride-xpress-carwash",
+      "program_id": "prog_500080",
+      "name": "American Pride Raleigh – 8909 Six Forks Rd",
+      "address": "8909 Six Forks Rd",
+      "city": "Raleigh",
+      "state": "NC",
+      "market": "wake-county-nc",
+      "participation": "location-dependent",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://americanpridexpress.com/about-us/fundraising/",
+      "notes": "The operator offers custom nonprofit fundraising and identifies its tunnel locations. Confirm participating wash/package, redemption and written terms before selling.",
+      "sources": [
+        {
+          "url": "https://americanpridexpress.com/locations/car-wash-raleigh-six-forks-rd/",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://americanpridexpress.com/about-us/fundraising/",
+          "title": "Program inquiry only",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "booking"
+          ]
+        }
+      ],
+      "zip": "27615",
+      "coordinates": {
+        "lat": 35.901052665914,
+        "lng": -78.652350376624,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=8909+Six+Forks+Rd%2C+Raleigh%2C+NC+&benchmark=Public_AR_Current&format=json",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_american_garner",
+      "kind": "storefront",
+      "provider_slug": "american-pride-xpress-carwash",
+      "program_id": "prog_500080",
+      "name": "American Pride Garner – 1421 US-70",
+      "address": "1421 US-70",
+      "city": "Garner",
+      "state": "NC",
+      "market": "wake-county-nc",
+      "participation": "location-dependent",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://americanpridexpress.com/about-us/fundraising/",
+      "notes": "The operator offers custom nonprofit fundraising and identifies its tunnel locations. Confirm participating wash/package, redemption and written terms before selling.",
+      "sources": [
+        {
+          "url": "https://americanpridexpress.com/locations/car-wash-garner-nc/",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://americanpridexpress.com/about-us/fundraising/",
+          "title": "Program inquiry only",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "booking"
+          ]
+        }
+      ],
+      "zip": "27529",
+      "coordinates": {
+        "lat": 35.722462565423,
+        "lng": -78.645162186119,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1421+US-70%2C+Garner%2C+NC+27529&benchmark=Public_AR_Current&format=json",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_tidal_apex",
+      "kind": "storefront",
+      "provider_slug": "tidal-wave-auto-spa",
+      "program_id": "prog_500078",
+      "name": "Tidal Wave Apex",
+      "address": "1950 Lake Pine Dr",
+      "city": "Apex",
+      "state": "NC",
+      "market": "wake-county-nc",
+      "participation": "confirmed",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://www.tidalwaveautospa.com/fundraising/",
+      "notes": "This individual location advertises wash-voucher fundraising. Obtain approval for the campaign and confirm voucher terms.",
+      "sources": [
+        {
+          "url": "https://www.tidalwaveautospa.com/location/apex-nc/",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://www.tidalwaveautospa.com/location/apex-nc/",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "participation_basis": "location-program-page",
+      "zip": "27502",
+      "coordinates": {
+        "lat": 35.742772595217,
+        "lng": -78.822438596555,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1950+Lake+Pine+Dr%2C+Apex%2C+NC+&benchmark=Public_AR_Current&format=json",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_chuck_raleigh",
+      "kind": "storefront",
+      "provider_slug": "chuck-e-cheese",
+      "program_id": "prog_500066",
+      "name": "Chuck E. Cheese Raleigh",
+      "address": "3501-131 Capitol Blvd.",
+      "city": "Raleigh",
+      "state": "NC",
+      "market": "wake-county-nc",
+      "participation": "confirmed",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://www.chuckecheese.com/raleigh-nc/events/fundraisers/request-your-fundraiser/",
+      "notes": "The Raleigh page explicitly offers school and community FUNdraisers. Eligible group, date and qualifying sales still require approval.",
+      "sources": [
+        {
+          "url": "https://www.chuckecheese.com/raleigh-nc/",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://www.chuckecheese.com/raleigh-nc/events/community-group-fundraiser-events/",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "zip": "27604",
+      "participation_basis": "location-program-page",
+      "coordinates": {
+        "lat": 35.828809,
+        "lng": -78.586755,
+        "precision": "official-point",
+        "source_url": "https://www.chuckecheese.com/raleigh-nc/",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_jasons_raleigh_brier_creek",
+      "kind": "storefront",
+      "provider_slug": "jason-s-deli",
+      "program_id": "prog_500022",
+      "name": "Jason’s Deli Raleigh Brier Creek",
+      "address": "8421 Brier Creek Pkwy",
+      "city": "Raleigh",
+      "state": "NC",
+      "market": "wake-county-nc",
+      "participation": "confirmed",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://fundraising.jasonsdeli.com/locations/raleigh-brier-creek",
+      "notes": "Listed in the official participating-location directory. Confirm date and format; approval is required and catering/delivery are excluded unless separately agreed.",
+      "sources": [
+        {
+          "url": "https://fundraising.jasonsdeli.com/locations/raleigh-brier-creek",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://fundraising.jasonsdeli.com/locations/raleigh-brier-creek",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "zip": "27617",
+      "participation_basis": "booking-directory",
+      "coordinates": {
+        "lat": 35.907336662182,
+        "lng": -78.785654109758,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=8421+Brier+Creek+Pkwy%2C+Raleigh%2C+NC+27617&benchmark=Public_AR_Current&format=json",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_jasons_raleigh_spring_forest",
+      "kind": "storefront",
+      "provider_slug": "jason-s-deli",
+      "program_id": "prog_500022",
+      "name": "Jason’s Deli Raleigh Spring Forest",
+      "address": "909 Spring Forest Rd",
+      "city": "Raleigh",
+      "state": "NC",
+      "market": "wake-county-nc",
+      "participation": "confirmed",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://fundraising.jasonsdeli.com/locations/raleigh-spring-forest",
+      "notes": "Listed in the official participating-location directory. Confirm date and format; approval is required and catering/delivery are excluded unless separately agreed.",
+      "sources": [
+        {
+          "url": "https://fundraising.jasonsdeli.com/locations/raleigh-spring-forest",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://fundraising.jasonsdeli.com/locations/raleigh-spring-forest",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "zip": "27609",
+      "participation_basis": "booking-directory",
+      "coordinates": {
+        "lat": 35.867054180424,
+        "lng": -78.622557663563,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=909+Spring+Forest+Rd%2C+Raleigh%2C+NC+27609&benchmark=Public_AR_Current&format=json",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_lowes_rolesville",
+      "kind": "storefront",
+      "provider_slug": "lowes-foods",
+      "program_id": "prog_500062",
+      "name": "Lowes Foods of Rolesville",
+      "address": "8440 Louisburg Rd Suite 110",
+      "city": "Raleigh",
+      "state": "NC",
+      "market": "wake-county-nc",
+      "participation": "confirmed",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://www.lowesfoods.com/cart2class",
+      "notes": "Rolesville store uses a Raleigh postal address. Cart 2 Class requires a linked, participating school; Club Cash requires an approved gift-card account. These are shopping/card programs, not local Spirit Nights.",
+      "sources": [
+        {
+          "url": "https://www.lowesfoods.com/store-locator/store-226",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://www.lowesfoods.com/cart2class",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        },
+        {
+          "url": "https://support.lowesfoods.com/hc/en-us/articles/21967916722189-What-is-Club-Cash",
+          "title": "Official Club Cash purchase/resale program",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "zip": "27616",
+      "participation_basis": "card-redemption",
+      "coordinates": {
+        "lat": 35.893531,
+        "lng": -78.50957,
+        "precision": "official-point",
+        "source_url": "https://www.lowesfoods.com/store-locator/store-226",
+        "checked_at": "2026-11-28"
+      },
+      "additional_program_ids": [
+        "prog_590031"
+      ]
+    },
+    {
+      "id": "loc_kendra_north_hills",
+      "kind": "storefront",
+      "provider_slug": "kendra-scott",
+      "program_id": "prog_500054",
+      "name": "Kendra Scott Raleigh North Hills",
+      "address": "4321 Lassiter at North Hills Ave Suite F100",
+      "city": "Raleigh",
+      "state": "NC",
+      "market": "wake-county-nc",
+      "participation": "location-dependent",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://www.kendrascott.com/stores/directory/store?StoreID=265056",
+      "notes": "The official boutique page confirms this address. Confirm current Kendra Gives Back participation directly; the supplied Submittable portal is labeled DEMO.",
+      "sources": [
+        {
+          "url": "https://www.kendrascott.com/stores/directory/store?StoreID=265056",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://www.kendrascott.com/stores/directory/store?StoreID=265056",
+          "title": "Program inquiry only",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "booking"
+          ]
+        }
+      ],
+      "zip": "27609",
+      "coordinates": {
+        "lat": 35.837496887499,
+        "lng": -78.643128328972,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=4321+Lassiter+at+North+Hills+Ave%2C+Raleigh%2C+NC+27609&benchmark=Public_AR_Current&format=json",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_urban_morrisville",
+      "kind": "storefront",
+      "provider_slug": "urban-air-adventure-park",
+      "program_id": "prog_510360",
+      "name": "Urban Air Morrisville",
+      "address": "1020 WCC Lane",
+      "city": "Morrisville",
+      "state": "NC",
+      "market": "wake-county-nc",
+      "participation": "location-dependent",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://www.urbanair.com/north-carolina-morrisville/",
+      "notes": "The official park page confirms the location. Local Spirit Night acceptance remains unverified; do not infer it from park existence.",
+      "sources": [
+        {
+          "url": "https://www.urbanair.com/north-carolina-morrisville/",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://www.urbanair.com/north-carolina-morrisville/",
+          "title": "Program inquiry only",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "booking"
+          ]
+        }
+      ],
+      "zip": "27560",
+      "coordinates": {
+        "lat": 35.823483,
+        "lng": -78.8255621,
+        "precision": "official-point",
+        "source_url": "https://www.urbanair.com/north-carolina-morrisville/",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_jeremiahs_wake_forest",
+      "kind": "storefront",
+      "provider_slug": "jeremiah-s-italian-ice",
+      "program_id": "prog_500086",
+      "name": "Jeremiah’s Wake Forest",
+      "address": "3600 Rogers Branch Rd",
+      "city": "Wake Forest",
+      "state": "NC",
+      "market": "wake-county-nc",
+      "participation": "confirmed",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://jeremiahsice.com/community-fundraising/",
+      "notes": "Selectable by address in the official fundraising form. Request local approval; no fixed give-back rate or event availability is inferred. A nearby storefront match does not establish an off-site catering territory.",
+      "sources": [
+        {
+          "url": "https://jeremiahsice.com/locations/wake-forest/",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://jeremiahsice.com/community-fundraising/",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        },
+        {
+          "url": "https://jeremiahsice.com/locations/",
+          "title": "Official locator embeds the published coordinate source",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "geography"
+          ]
+        }
+      ],
+      "zip": "27587",
+      "participation_basis": "booking-directory",
+      "coordinates": {
+        "lat": 35.9428513,
+        "lng": -78.5066204,
+        "precision": "official-point",
+        "source_url": "https://storerocket.io/api/user/OdJE62D8WE/locations",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_jeremiahs_wendell_falls",
+      "kind": "storefront",
+      "provider_slug": "jeremiah-s-italian-ice",
+      "program_id": "prog_500086",
+      "name": "Jeremiah’s Wendell Falls",
+      "address": "2251 Treelight Way Suite 104",
+      "city": "Wendell",
+      "state": "NC",
+      "market": "wake-county-nc",
+      "participation": "confirmed",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://jeremiahsice.com/community-fundraising/",
+      "notes": "Selectable by address in the official fundraising form. Request local approval; no fixed give-back rate or event availability is inferred. A nearby storefront match does not establish an off-site catering territory.",
+      "sources": [
+        {
+          "url": "https://jeremiahsice.com/locations/wendell-falls-nc/",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://jeremiahsice.com/community-fundraising/",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        },
+        {
+          "url": "https://jeremiahsice.com/locations/",
+          "title": "Official locator embeds the published coordinate source",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "geography"
+          ]
+        }
+      ],
+      "zip": "27591",
+      "participation_basis": "booking-directory",
+      "coordinates": {
+        "lat": 35.7754674,
+        "lng": -78.4344399,
+        "precision": "official-point",
+        "source_url": "https://storerocket.io/api/user/OdJE62D8WE/locations",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_kona_wendell",
+      "kind": "territory",
+      "provider_slug": "kona-ice",
+      "program_id": "prog_510420",
+      "name": "Kona Ice of Wendell",
+      "participation": "confirmed",
+      "market": "wake-county-nc",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://www.kona-ice.com/local-site/kona-ice-of-wendell/",
+      "notes": "Official operator page explicitly offers fundraising. Event ZIP acceptance and exclusive territory boundaries require operator confirmation.",
+      "area": {
+        "type": "unresolved",
+        "zips": [],
+        "counties": [],
+        "notes": "No service boundary inferred from the operator name."
+      },
+      "sources": [
+        {
+          "url": "https://www.kona-ice.com/local-site/kona-ice-of-wendell/",
+          "title": "Official operator fundraising and request page",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity",
+            "participation",
+            "booking"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "loc_culvers_wake_forest",
+      "provider_slug": "culver-s",
+      "program_id": "prog_500040",
+      "name": "Culver's Wake Forest",
+      "market": "wake-county-nc",
+      "participation": "confirmed",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://www.culvers.com/restaurants/wake-forest-nc-rogers-rd",
+      "notes": "The official local calendar advertises Heritage Elementary School Share Night on December 2, 2026. This confirms the format is hosted here, not availability for another group. Ask this restaurant about eligibility, dates and written terms.",
+      "sources": [
+        {
+          "url": "https://www.culvers.com/locator",
+          "title": "Business location source (see research ID)",
+          "checked_at": "2026-11-26",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://www.culvers.com/locator",
+          "title": "Program participation research",
+          "checked_at": "2026-11-26",
+          "supports": [
+            "booking"
+          ]
+        },
+        {
+          "url": "https://www.culvers.com/restaurants/wake-forest-nc-rogers-rd",
+          "title": "Official Wake Forest calendar and address",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity",
+            "participation",
+            "geography",
+            "booking"
+          ]
+        }
+      ],
+      "kind": "storefront",
+      "address": "2819 Rogers Rd",
+      "city": "Wake Forest",
+      "state": "NC",
+      "zip": "27587",
+      "coordinates": {
+        "lat": 35.95310592651367,
+        "lng": -78.52442932128906,
+        "precision": "official-point",
+        "source_url": "https://www.culvers.com/restaurants/wake-forest-nc-rogers-rd",
+        "checked_at": "2026-11-28"
+      },
+      "participation_basis": "location-program-page"
+    },
+    {
+      "id": "loc_stars_raleigh",
+      "provider_slug": "stars-and-strikes",
+      "program_id": "prog_510370",
+      "additional_program_ids": [
+        "prog_510371",
+        "prog_510372"
+      ],
+      "participation_basis": "booking-directory",
+      "name": "Stars and Strikes Raleigh",
+      "participation": "confirmed",
+      "sources": [
+        {
+          "url": "https://starsandstrikes.com/our-locations/",
+          "title": "Business location source (see research ID)",
+          "checked_at": "2026-11-26",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://starsandstrikes.com/locations/raleigh-nc/",
+          "title": "Program participation research",
+          "checked_at": "2026-11-26",
+          "supports": [
+            "booking"
+          ]
+        },
+        {
+          "url": "https://starsandstrikes.com/events/fundraisers/",
+          "title": "Official fundraiser options and Raleigh request selector",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://starsandstrikes.com/events/fundraisers/",
+      "notes": "Raleigh is selectable in the official fundraiser request form for Spirit Nights, arcade-card sales and bowling packages. Ask for format-specific terms and approval; no date is reserved.",
+      "kind": "storefront",
+      "address": "4020 Capital Blvd",
+      "city": "Raleigh",
+      "state": "NC",
+      "zip": "27604",
+      "coordinates": {
+        "lat": 35.835380082353,
+        "lng": -78.582060455308,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=4020+Capital+Blvd+Raleigh+NC+27604&benchmark=Public_AR_Current&format=json",
+        "checked_at": "2026-11-28"
+      }
+    }
+  ]
+}

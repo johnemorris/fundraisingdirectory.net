@@ -1,0 +1,176 @@
+meta:
+  id: prov_500039
+  schema_version: 2
+  created_at: '2026-11-28'
+  created_by: user_000001
+  modified_at: '2026-11-28'
+  modified_by: user_000001
+  deleted: false
+  deleted_at: null
+  deleted_by: null
+  deletion_reason: null
+identity:
+  brand_id: brand-tidal-wave-auto-spa
+  name: Tidal Wave Auto Spa
+  slug: tidal-wave-auto-spa
+  legal_name: null
+  aliases: []
+  website: https://www.tidalwaveautospa.com/
+  fundraising_url: https://www.tidalwaveautospa.com/
+  logo: null
+classification:
+  methods:
+    - product-sales
+  products_services: []
+  organizations:
+    - schools
+    - sports-athletics
+    - nonprofits-charities
+    - churches-faith
+    - clubs-community
+  outcomes:
+    - cash
+programs:
+  - id: prog_500078
+    name: Tidal Wave Car Wash Fundraising Program
+    slug: tidal-wave-car-wash-fundraising-program
+    url: https://www.tidalwaveautospa.com/
+    method: product-sales
+    products_services: []
+    channels:
+      - in-person
+    online_ordering: null
+    fulfillment:
+      - varies
+    inventory_model: unknown
+    upfront_cost: unknown
+    ease_to_raise: null
+    summary: Tidal Wave Car Wash Fundraising Program. Reviewed by local site manager; also hosts an annual chain-wide Charity Day.
+    local_discovery:
+      participation_model: regional-store-network
+      program_status: confirmed
+      reach: national-network
+      markets:
+        - wake-county-nc
+      booking_url: https://www.tidalwaveautospa.com/
+      scheduling:
+        booking: required
+        days: []
+        time_blocks: []
+        notes: Apply at least 10 days prior to intended start date.
+      seasonal_notes: Year-round + annual Charity Day
+      participation_notes: Reviewed by local site manager; also hosts an annual chain-wide Charity Day.
+      source_ids:
+        - src_500039
+      research_id: wc_039
+    economics_mode: program-specific
+    economics:
+      status: known
+      arrangements:
+        - type: other
+          value:
+            kind: variable
+            description: Typically 50% back on car wash coupons sold (e.g., Graph-X4 + Super Shammy wash).
+          basis: Program-specific qualifying activity described by the provider
+          conditions:
+            - Application asks for estimated coupon quantity (100 to 350+).
+          caveats:
+            - Terms are from the November 26 research snapshot; confirm your format and location before booking.
+      notes: []
+    requirements:
+      status: known
+      legal_status: []
+      age_range: null
+      grade_range: null
+      participation_requirements:
+        - Schools; Sports teams/booster clubs; Youth leagues; Churches; Fraternities/sororities; 501(c)(3)/nonprofits
+        - Application asks for estimated coupon quantity (100 to 350+).
+      minimum_group_size: null
+      minimum_order: null
+      minimum_sales: null
+      other_restrictions:
+        - Reviewed by local site manager; also hosts an annual chain-wide Charity Day.
+      editorial_summary: Schools; Sports teams/booster clubs; Youth leagues; Churches; Fraternities/sororities; 501(c)(3)/nonprofits
+    timing:
+      status: known
+      notes:
+        - Apply at least 10 days prior to intended start date.
+        - Year-round + annual Charity Day
+      setup_lead_time: null
+      campaign_duration: null
+      fulfillment_time: null
+      funds_available_time: null
+      payout_time: null
+      payout_schedules: []
+    logistics:
+      status: known
+      notes:
+        - Reviewed by local site manager; also hosts an annual chain-wide Charity Day.
+    outcomes:
+      - cash
+geography:
+  scope:
+    - us-nationwide
+  countries:
+    - US
+  states: []
+  regions: []
+  notes: US participating Tidal Wave Auto Spa locations. Research reports Wake County presence; this does not certify all stores participate.
+content:
+  summary: Tidal Wave Car Wash Fundraising Program. Reviewed by local site manager; also hosts an annual chain-wide Charity Day.
+  how_it_works: Request the provider's approval using its application or local contact process. Apply at least 10 days prior to intended start date.
+  best_for: []
+  considerations:
+    - Reviewed by local site manager; also hosts an annual chain-wide Charity Day.
+    - Application asks for estimated coupon quantity (100 to 350+).
+    - 'Seasonal availability: Year-round + annual Charity Day'
+status:
+  lifecycle: active
+  first_verified_at: '2026-11-26'
+  last_verified_at: '2026-11-26'
+  next_review_at: null
+  inactive_since: null
+  inactive_reason: null
+verification:
+  level: partially-verified
+  review_status: current
+  completeness: standard
+  first_researched_at: '2026-11-26'
+  reviewed_by: Wake County supplied research
+  verified_by: null
+  sources:
+    - id: src_500039
+      type: official-program
+      url: https://www.tidalwaveautospa.com/
+      title: 'Tidal Wave Auto Spa: program source supplied by Wake County research'
+      checked_at: '2026-11-26'
+      status: current
+      supports:
+        - path: programs
+          status: current
+          notes: Imported from supplied research wc_039; brand program evidence does not confirm every store.
+      notes: Research inventory wc_039. Local participation and uncertain terms retain their qualifications.
+provenance:
+  discovered_via:
+    - editorial-research
+  intake_origins:
+    - internal-research
+  legacy:
+    listed: false
+    name: null
+    url: null
+commercial_research:
+  affiliate_status: unknown
+  affiliate_program_url: null
+  affiliate_network: null
+  commission_structure: null
+  cookie_duration_days: null
+  eligibility_requirements: null
+  checked_at: null
+  approved_destination_url: null
+  internal_notes: No referral eligibility or commercial relationship established by this import.
+affiliation:
+  type: none
+  disclosure_required: false
+editorial:
+  featured: false

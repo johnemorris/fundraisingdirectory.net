@@ -1,0 +1,22 @@
+{
+  "result": "PASS",
+  "origin": "http://127.0.0.1:8789",
+  "platform": "MacIntel",
+  "checks": [
+    "Homepage Enter handoff waits for populated results, preserves parameters and shows a card",
+    "Native Back returns to homepage",
+    "Finder handoff lands at results with ZIP/group state",
+    "Direct navigation retains the search/pilot introduction",
+    "Category filters, visible counts, URL state and Back restoration",
+    "Invalid ZIP stays at the accessible error/input; no default local results inferred",
+    "Mac Chrome DOM dropdown: bounded popup, deferred keyboard commit, typeahead, Escape, Tab and location safeguards",
+    "Pointer switching updates the full Maps address; concise labels and separate distances",
+    "390px results: no overflow or technical/missing-logo copy",
+    "820px results: no overflow or technical/missing-logo copy",
+    "1280px results: no overflow or technical/missing-logo copy",
+    "1440px results: no overflow or technical/missing-logo copy",
+    "Shared category-icon fallback across directory/profile/search/seasonal/Finder",
+    "Default-motion handoff lands immediately, without a smooth-scroll delay"
+  ],
+  "pageErrors": []
+}

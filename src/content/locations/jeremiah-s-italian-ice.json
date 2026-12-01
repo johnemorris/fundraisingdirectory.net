@@ -1,0 +1,107 @@
+{
+  "provider_slug": "jeremiah-s-italian-ice",
+  "locations": [
+    {
+      "id": "loc_jeremiahs_wake_forest",
+      "provider_slug": "jeremiah-s-italian-ice",
+      "program_id": "prog_500086",
+      "participation_basis": "booking-directory",
+      "name": "Jeremiah’s Wake Forest",
+      "participation": "confirmed",
+      "sources": [
+        {
+          "url": "https://jeremiahsice.com/locations/wake-forest/",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://jeremiahsice.com/community-fundraising/",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        },
+        {
+          "url": "https://jeremiahsice.com/locations/",
+          "title": "Official locator embeds the published coordinate source",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "geography"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://jeremiahsice.com/community-fundraising/",
+      "notes": "Selectable by address in the official fundraising form. Request local approval; no fixed give-back rate or event availability is inferred. A nearby storefront match does not establish an off-site catering territory.",
+      "kind": "storefront",
+      "address": "3600 Rogers Branch Rd",
+      "city": "Wake Forest",
+      "state": "NC",
+      "zip": "27587",
+      "coordinates": {
+        "lat": 35.9428513,
+        "lng": -78.5066204,
+        "precision": "official-point",
+        "source_url": "https://storerocket.io/api/user/OdJE62D8WE/locations",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_jeremiahs_wendell_falls",
+      "provider_slug": "jeremiah-s-italian-ice",
+      "program_id": "prog_500086",
+      "participation_basis": "booking-directory",
+      "name": "Jeremiah’s Wendell Falls",
+      "participation": "confirmed",
+      "sources": [
+        {
+          "url": "https://jeremiahsice.com/locations/wendell-falls-nc/",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://jeremiahsice.com/community-fundraising/",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        },
+        {
+          "url": "https://jeremiahsice.com/locations/",
+          "title": "Official locator embeds the published coordinate source",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "geography"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://jeremiahsice.com/community-fundraising/",
+      "notes": "Selectable by address in the official fundraising form. Request local approval; no fixed give-back rate or event availability is inferred. A nearby storefront match does not establish an off-site catering territory.",
+      "kind": "storefront",
+      "address": "2251 Treelight Way Suite 104",
+      "city": "Wendell",
+      "state": "NC",
+      "zip": "27591",
+      "coordinates": {
+        "lat": 35.7754674,
+        "lng": -78.4344399,
+        "precision": "official-point",
+        "source_url": "https://storerocket.io/api/user/OdJE62D8WE/locations",
+        "checked_at": "2026-11-28"
+      }
+    }
+  ]
+}

@@ -8,4 +8,17 @@
     "run_worker_first": true,
     "not_found_handling": "404-page",
   },
+  "env": {
+    "staging": {
+      "name": "fundraisingdirectory-net-staging",
+      "workers_dev": true,
+      "routes": [],
+      "vars": { "STAGING_NOINDEX": "true" },
+      "observability": {
+        "enabled": true,
+        "logs": { "enabled": true, "head_sampling_rate": 0.1 },
+        "traces": { "enabled": true, "head_sampling_rate": 0.1 },
+      },
+    },
+  },
 }

@@ -16,9 +16,11 @@ const currentOrganization = PROVIDER_ORGANIZATION_NAVIGATION.find((item) => item
 const currentMethod = PROVIDER_METHOD_NAVIGATION.find((item) => currentMethods.includes(item.method));
 const legacyRoute = legacyRoutes.find((route) => `/${route.path}.html` === currentPath);
 const currentProviderChildKey = currentOrganization?.key ?? (!currentGroup ? currentMethod?.key : undefined);
-const isProviderSection = currentPath.startsWith(SITE_ROUTES.directory);
+const isLocalHub = currentPath.startsWith('/local/');
+const isLocalSection = currentPath === SITE_ROUTES.local || isLocalHub;
+const isProviderSection = currentPath.startsWith(SITE_ROUTES.directory) && !isLocalSection;
 const exactPrimary = PRIMARY_NAVIGATION.find((item) => item.href === currentPath);
-const currentTopKey = isProviderSection
+const currentTopKey = isLocalSection ? 'local' : isProviderSection
   ? "providers"
   : exactPrimary?.key
     ? exactPrimary.key

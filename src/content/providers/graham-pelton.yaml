@@ -10,6 +10,7 @@ meta:
   deleted_by: null
   deletion_reason: null
 identity:
+  brand_id: brand-graham-pelton
   name: "Graham-Pelton"
   slug: "graham-pelton"
   legal_name: null

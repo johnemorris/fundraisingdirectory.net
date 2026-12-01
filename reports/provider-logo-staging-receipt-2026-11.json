@@ -1,0 +1,43 @@
+{
+  "checked_at": "2026-11-29T17:54:23.134Z",
+  "staging_origin": "https://fundraisingdirectory-net-staging.red-pond-a702.workers.dev",
+  "code_sha": "eaa4d0a4090bfd556b378c8f52fcbdff24c3f2e9",
+  "staging_deployment_id": "5431ed64-84df-4b17-8af9-d3fa5dd3c253",
+  "staging_version_id": "9c62a90d-6f79-4431-aaf3-140ae3bc7ad1",
+  "status": {
+    "service": "FundraisingDirectory.net",
+    "version": "eaa4d0a4",
+    "buildTime": "2026-11-29T17:52:53.479Z",
+    "statusCode": 200,
+    "status": "OK",
+    "location": "preview"
+  },
+  "production_unchanged": true,
+  "production_deployment_id": "ea5c1112-2764-416b-a914-52f94eafcce1",
+  "production_version_id": "cedafadb-60a1-4bc9-9925-417397d8197d",
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "robots": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/branding-review/",
+      "status": 200,
+      "robots": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/providers/local/?zip=27610&radius=50",
+      "status": 200,
+      "robots": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/missing-logo-review-check",
+      "status": 404,
+      "robots": "noindex, nofollow, noarchive"
+    }
+  ],
+  "robots_disallowed": true,
+  "footer_matches": true,
+  "synthetic_analytics_absent": true
+}

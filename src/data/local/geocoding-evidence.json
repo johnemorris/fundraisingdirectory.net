@@ -1,0 +1,226 @@
+[
+  {
+    "id": "loc_skyzone_raleigh",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2101+Westinghouse+Blvd+Raleigh+NC+27604&benchmark=Public_AR_Current&format=json",
+    "checked_at": "2026-11-28",
+    "matches": [
+      {
+        "tigerLine": {
+          "side": "L",
+          "tigerLineId": "72617270"
+        },
+        "coordinates": {
+          "x": -78.594505562315,
+          "y": 35.80837407287
+        },
+        "addressComponents": {
+          "zip": "27604",
+          "streetName": "WESTINGHOUSE",
+          "preType": "",
+          "city": "RALEIGH",
+          "preDirection": "",
+          "suffixDirection": "",
+          "fromAddress": "2101",
+          "state": "NC",
+          "suffixType": "BLVD",
+          "toAddress": "2299",
+          "suffixQualifier": "",
+          "preQualifier": ""
+        },
+        "matchedAddress": "2101 WESTINGHOUSE BLVD, RALEIGH, NC, 27604"
+      }
+    ]
+  },
+  {
+    "id": "loc_skyzone_apex",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1275+Haddon+Hall+Dr+Apex+NC+27502&benchmark=Public_AR_Current&format=json",
+    "checked_at": "2026-11-28",
+    "matches": [
+      {
+        "tigerLine": {
+          "side": "L",
+          "tigerLineId": "641577801"
+        },
+        "coordinates": {
+          "x": -78.87163276024,
+          "y": 35.742433184029
+        },
+        "addressComponents": {
+          "zip": "27502",
+          "streetName": "HADDON HALL",
+          "preType": "",
+          "city": "APEX",
+          "preDirection": "",
+          "suffixDirection": "",
+          "fromAddress": "1201",
+          "state": "NC",
+          "suffixType": "DR",
+          "toAddress": "1299",
+          "suffixQualifier": "",
+          "preQualifier": ""
+        },
+        "matchedAddress": "1275 HADDON HALL DR, APEX, NC, 27502"
+      }
+    ]
+  },
+  {
+    "id": "loc_stars_raleigh",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=4020+Capital+Blvd+Raleigh+NC+27604&benchmark=Public_AR_Current&format=json",
+    "checked_at": "2026-11-28",
+    "matches": [
+      {
+        "tigerLine": {
+          "side": "R",
+          "tigerLineId": "638239226"
+        },
+        "coordinates": {
+          "x": -78.582060455308,
+          "y": 35.835380082353
+        },
+        "addressComponents": {
+          "zip": "27604",
+          "streetName": "CAPITAL",
+          "preType": "",
+          "city": "RALEIGH",
+          "preDirection": "",
+          "suffixDirection": "",
+          "fromAddress": "4000",
+          "state": "NC",
+          "suffixType": "BLVD",
+          "toAddress": "4098",
+          "suffixQualifier": "",
+          "preQualifier": ""
+        },
+        "matchedAddress": "4020 CAPITAL BLVD, RALEIGH, NC, 27604"
+      }
+    ]
+  },
+  {
+    "id": "loc_culvers_apex",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1401+Kelly+Rd+Apex+NC+27502&benchmark=Public_AR_Current&format=json",
+    "checked_at": "2026-11-28",
+    "matches": [
+      {
+        "tigerLine": {
+          "side": "R",
+          "tigerLineId": "646933024"
+        },
+        "coordinates": {
+          "x": -78.895731288754,
+          "y": 35.738130895312
+        },
+        "addressComponents": {
+          "zip": "27502",
+          "streetName": "KELLY",
+          "preType": "",
+          "city": "APEX",
+          "preDirection": "",
+          "suffixDirection": "",
+          "fromAddress": "1463",
+          "state": "NC",
+          "suffixType": "RD",
+          "toAddress": "1401",
+          "suffixQualifier": "",
+          "preQualifier": ""
+        },
+        "matchedAddress": "1401 KELLY RD, APEX, NC, 27502"
+      }
+    ]
+  },
+  {
+    "id": "loc_culvers_wake_forest",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2819+Rogers+Rd+Wake+Forest+NC+27587&benchmark=Public_AR_Current&format=json",
+    "checked_at": "2026-11-28",
+    "matches": [
+      {
+        "tigerLine": {
+          "side": "L",
+          "tigerLineId": "641562019"
+        },
+        "coordinates": {
+          "x": -78.526427135915,
+          "y": 35.953405726701
+        },
+        "addressComponents": {
+          "zip": "27587",
+          "streetName": "ROGERS",
+          "preType": "",
+          "city": "WAKE FOREST",
+          "preDirection": "",
+          "suffixDirection": "",
+          "fromAddress": "2801",
+          "state": "NC",
+          "suffixType": "RD",
+          "toAddress": "2899",
+          "suffixQualifier": "",
+          "preQualifier": ""
+        },
+        "matchedAddress": "2819 ROGERS RD, WAKE FOREST, NC, 27587"
+      }
+    ]
+  },
+  {
+    "id": "loc_jeremiahs_wake_forest",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=3600+Rogers+Branch+Rd+Wake+Forest+NC+27587&benchmark=Public_AR_Current&format=json",
+    "checked_at": "2026-11-28",
+    "matches": [
+      {
+        "tigerLine": {
+          "side": "L",
+          "tigerLineId": "634971281"
+        },
+        "coordinates": {
+          "x": -78.502392405375,
+          "y": 35.944473197954
+        },
+        "addressComponents": {
+          "zip": "27587",
+          "streetName": "ROGERS",
+          "preType": "",
+          "city": "WAKE FOREST",
+          "preDirection": "",
+          "suffixDirection": "",
+          "fromAddress": "3694",
+          "state": "NC",
+          "suffixType": "RD",
+          "toAddress": "3600",
+          "suffixQualifier": "",
+          "preQualifier": ""
+        },
+        "matchedAddress": "3600 ROGERS RD, WAKE FOREST, NC, 27587"
+      }
+    ]
+  },
+  {
+    "id": "loc_smithfields_wake_forest",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=12504+Capital+Blvd+Wake+Forest+NC+27587&benchmark=Public_AR_Current&format=json",
+    "checked_at": "2026-11-28",
+    "matches": [
+      {
+        "tigerLine": {
+          "side": "R",
+          "tigerLineId": "656685650"
+        },
+        "coordinates": {
+          "x": -78.535060534738,
+          "y": 35.986393002476
+        },
+        "addressComponents": {
+          "zip": "27587",
+          "streetName": "CAPITAL",
+          "preType": "",
+          "city": "WAKE FOREST",
+          "preDirection": "",
+          "suffixDirection": "",
+          "fromAddress": "12500",
+          "state": "NC",
+          "suffixType": "BLVD",
+          "toAddress": "12698",
+          "suffixQualifier": "",
+          "preQualifier": ""
+        },
+        "matchedAddress": "12504 CAPITAL BLVD, WAKE FOREST, NC, 27587"
+      }
+    ]
+  }
+]

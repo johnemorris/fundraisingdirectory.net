@@ -1,0 +1,125 @@
+{
+  "provider_slug": "sky-zone",
+  "locations": [
+    {
+      "id": "loc_skyzone_raleigh",
+      "provider_slug": "sky-zone",
+      "program_id": "prog_500070",
+      "name": "Sky Zone Raleigh",
+      "market": "wake-county-nc",
+      "participation": "confirmed",
+      "verified_at": "2026-11-28",
+      "booking_url": "mailto:mail@szraleigh.com",
+      "notes": "Raleigh advertises Spirit Nights Monday–Thursday during Open Jump hours. Booking approval is still required. Research wc_035.",
+      "sources": [
+        {
+          "url": "https://www.skyzone.com/raleigh/",
+          "title": "Business location source (see research ID)",
+          "checked_at": "2026-11-26",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://www.skyzone.com/raleigh/fundraising/",
+          "title": "Program participation research",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "terms",
+            "booking"
+          ]
+        }
+      ],
+      "local_terms_override": {
+        "economics": {
+          "status": "known",
+          "arrangements": [
+            {
+              "type": "proceeds",
+              "value": {
+                "kind": "percentage",
+                "percent": 20
+              },
+              "basis": "Raleigh qualifying ticket sales",
+              "conditions": [
+                "Approved Spirit Night"
+              ],
+              "caveats": [
+                "This Raleigh rate does not apply to Apex."
+              ]
+            }
+          ],
+          "notes": []
+        },
+        "scheduling": {
+          "booking": "required",
+          "days": [
+            "mon",
+            "tue",
+            "wed",
+            "thu"
+          ],
+          "time_blocks": [],
+          "notes": "During Raleigh Open Jump hours."
+        },
+        "notes": [
+          "Raleigh-specific terms only."
+        ]
+      },
+      "kind": "storefront",
+      "address": "2101 Westinghouse Blvd Suite 111",
+      "city": "Raleigh",
+      "state": "NC",
+      "zip": "27604",
+      "coordinates": {
+        "lat": 35.80837407287,
+        "lng": -78.594505562315,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2101+Westinghouse+Blvd+Raleigh+NC+27604&benchmark=Public_AR_Current&format=json",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_skyzone_apex",
+      "provider_slug": "sky-zone",
+      "program_id": "prog_500070",
+      "name": "Sky Zone Apex",
+      "market": "wake-county-nc",
+      "participation": "location-dependent",
+      "verified_at": "2026-11-26",
+      "booking_url": "mailto:apex_Events@skyzone.com",
+      "notes": "Research identifies custom group events at Apex; Raleigh's 20% Spirit Night terms are NOT confirmed here. Research wc_035.",
+      "sources": [
+        {
+          "url": "https://www.skyzone.com/",
+          "title": "Business location source (see research ID)",
+          "checked_at": "2026-11-26",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://www.skyzone.com/",
+          "title": "Program participation research",
+          "checked_at": "2026-11-26",
+          "supports": [
+            "booking"
+          ]
+        }
+      ],
+      "kind": "storefront",
+      "address": "1275 Haddon Hall Dr",
+      "city": "Apex",
+      "state": "NC",
+      "zip": "27502",
+      "coordinates": {
+        "lat": 35.742433184029,
+        "lng": -78.87163276024,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1275+Haddon+Hall+Dr+Apex+NC+27502&benchmark=Public_AR_Current&format=json",
+        "checked_at": "2026-11-28"
+      }
+    }
+  ]
+}

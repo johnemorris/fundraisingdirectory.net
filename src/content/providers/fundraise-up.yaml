@@ -10,6 +10,7 @@ meta:
   deleted_by: null
   deletion_reason: null
 identity:
+  brand_id: brand-fundraise-up
   name: "Fundraise Up"
   slug: "fundraise-up"
   legal_name: "Fundraise Up Inc."

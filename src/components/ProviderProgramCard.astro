@@ -71,6 +71,7 @@ const operationalFacts = [
   </header>
 
   <div class="program-decision-sections">
+    {program.local_discovery && <section class="program-decision-section"><h4>Local participation &amp; booking</h4>{program.local_discovery.program_status === 'unverified' && <p><strong>This format is unverified and excluded from recommendations. Confirm a current program before planning.</strong></p>}<p>{program.local_discovery.participation_notes}</p><p>{program.local_discovery.scheduling.notes}</p><p>Seasonal availability: {program.local_discovery.seasonal_notes}</p><p>{program.local_discovery.program_status === 'in-kind-only' ? 'In-kind support only; not a cash fundraising offer.' : 'Brand program evidence does not confirm every local store or available date.'}</p><a href="/providers/local/">Check local participation by ZIP</a></section>}
     <section class="program-decision-section financial-terms" aria-labelledby={`${program.id}-financial-title`}>
       <h4 id={`${program.id}-financial-title`}>Financial terms</h4>
       {presentation.economicsInherited && sharedEconomicsShown ? (

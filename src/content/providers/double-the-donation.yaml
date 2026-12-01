@@ -10,6 +10,7 @@ meta:
   deleted_by: null
   deletion_reason: null
 identity:
+  brand_id: brand-double-the-donation
   name: "Double the Donation"
   slug: "double-the-donation"
   legal_name: null

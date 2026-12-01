@@ -1,0 +1,48 @@
+{
+  "provider_slug": "tidal-wave-auto-spa",
+  "locations": [
+    {
+      "id": "loc_tidal_apex",
+      "provider_slug": "tidal-wave-auto-spa",
+      "program_id": "prog_500078",
+      "participation_basis": "location-program-page",
+      "name": "Tidal Wave Apex",
+      "participation": "confirmed",
+      "sources": [
+        {
+          "url": "https://www.tidalwaveautospa.com/location/apex-nc/",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://www.tidalwaveautospa.com/location/apex-nc/",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://www.tidalwaveautospa.com/fundraising/",
+      "notes": "This individual location advertises wash-voucher fundraising. Obtain approval for the campaign and confirm voucher terms.",
+      "kind": "storefront",
+      "address": "1950 Lake Pine Dr",
+      "city": "Apex",
+      "state": "NC",
+      "zip": "27502",
+      "coordinates": {
+        "lat": 35.742772595217,
+        "lng": -78.822438596555,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1950+Lake+Pine+Dr%2C+Apex%2C+NC+&benchmark=Public_AR_Current&format=json",
+        "checked_at": "2026-11-28"
+      }
+    }
+  ]
+}

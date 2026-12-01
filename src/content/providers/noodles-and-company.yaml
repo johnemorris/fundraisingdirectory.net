@@ -1,0 +1,241 @@
+meta:
+  id: prov_500006
+  schema_version: 2
+  created_at: '2026-11-28'
+  created_by: user_000001
+  modified_at: '2026-11-28'
+  modified_by: user_000001
+  deleted: false
+  deleted_at: null
+  deleted_by: null
+  deletion_reason: null
+identity:
+  brand_id: brand-noodles-and-company
+  name: Noodles & Company
+  slug: noodles-and-company
+  legal_name: null
+  aliases: []
+  website: https://www.noodles.com/
+  fundraising_url: https://www.noodles.com/fundraising/
+  logo: null
+classification:
+  methods:
+    - restaurant-business-partnerships
+  products_services: []
+  organizations:
+    - schools
+    - nonprofits-charities
+    - clubs-community
+  outcomes:
+    - cash
+programs:
+  - id: prog_510060
+    name: Fundraiser Nights
+    slug: fundraiser-nights
+    url: https://www.noodles.com/fundraising/
+    method: restaurant-business-partnerships
+    products_services: []
+    channels:
+      - in-person
+    online_ordering: null
+    fulfillment:
+      - varies
+    inventory_model: unknown
+    upfront_cost: unknown
+    ease_to_raise: null
+    summary: Fundraiser Nights. Franchise rules and participation vary by location; third-party delivery excluded unless stated.
+    local_discovery:
+      participation_model: corporate-standardized
+      program_status: confirmed
+      reach: national-network
+      markets:
+        - wake-county-nc
+      booking_url: https://noodles.versaic.com/login
+      scheduling:
+        booking: required
+        days: []
+        time_blocks: []
+        notes: Advance online request required; 1–3 business day approval window.
+      seasonal_notes: Year-round
+      participation_notes: Franchise rules and participation vary by location; third-party delivery excluded unless stated.
+      source_ids:
+        - src_591006
+      research_id: wc_006
+    economics_mode: program-specific
+    economics:
+      status: known
+      arrangements:
+        - type: other
+          value:
+            kind: variable
+            description: 20% of qualifying sales under the current official Fundraiser Night program; approved restaurant/date and exclusions still apply.
+          basis: Program-specific qualifying activity
+          conditions:
+            - Not uniformly published; varies by format.
+          caveats:
+            - Confirm current written terms and location availability.
+      notes: []
+    requirements:
+      status: known
+      legal_status: []
+      age_range: null
+      grade_range: null
+      participation_requirements:
+        - Verified nonprofits; Schools; Booster clubs; Recognized community groups
+        - Not uniformly published; varies by format.
+      minimum_group_size: null
+      minimum_order: null
+      minimum_sales: null
+      other_restrictions:
+        - Franchise rules and participation vary by location; third-party delivery excluded unless stated.
+      editorial_summary: Verified nonprofits; Schools; Booster clubs; Recognized community groups
+    timing:
+      status: known
+      setup_lead_time: null
+      campaign_duration: null
+      fulfillment_time: null
+      funds_available_time: null
+      payout_time: null
+      payout_schedules: []
+      notes:
+        - Advance online request required; 1–3 business day approval window.
+        - Year-round
+    logistics:
+      status: known
+      notes:
+        - Franchise rules and participation vary by location; third-party delivery excluded unless stated.
+    outcomes:
+      - cash
+  - id: prog_510061
+    name: Previously imported voucher format — unverified
+    slug: noodles-for-a-cause
+    url: https://www.noodles.com/fundraising/
+    method: product-sales
+    products_services: []
+    channels:
+      - in-person
+    online_ordering: null
+    fulfillment:
+      - varies
+    inventory_model: unknown
+    upfront_cost: unknown
+    ease_to_raise: null
+    summary: The separate voucher format and 50% claim from the supplied inventory were not established in the current official program page. Do not plan a campaign using these claims.
+    local_discovery:
+      participation_model: corporate-standardized
+      program_status: unverified
+      reach: national-network
+      markets:
+        - wake-county-nc
+      booking_url: https://noodles.versaic.com/login
+      scheduling:
+        booking: required
+        days: []
+        time_blocks: []
+        notes: Advance online request required; 1–3 business day approval window.
+      seasonal_notes: Year-round
+      participation_notes: The separate voucher format and 50% claim from the supplied inventory were not established in the current official program page. Do not plan a campaign using these claims.
+      source_ids:
+        - src_591006
+      research_id: wc_006
+    economics_mode: program-specific
+    economics:
+      status: researched-unknown
+      arrangements: []
+      notes: []
+    requirements:
+      status: researched-unknown
+      legal_status: []
+      age_range: null
+      grade_range: null
+      participation_requirements: []
+      minimum_group_size: null
+      minimum_order: null
+      minimum_sales: null
+      other_restrictions: []
+      editorial_summary: null
+    timing:
+      status: researched-unknown
+      notes: []
+    logistics:
+      status: researched-unknown
+      notes: []
+    outcomes:
+      - cash
+geography:
+  scope:
+    - us-nationwide
+  countries:
+    - US
+  states: []
+  regions: []
+  notes: US participating Noodles & Company locations. Research reports Wake County presence; this does not certify all stores participate.
+content:
+  summary: Noodles Fundraiser Nights & Noodles for a Cause. Franchise rules and participation vary by location; third-party delivery excluded unless stated.
+  how_it_works: Request the provider's approval using its application or local contact process. Advance online request required; 1–3 business day approval window.
+  best_for: []
+  considerations:
+    - Franchise rules and participation vary by location; third-party delivery excluded unless stated.
+    - Not uniformly published; varies by format.
+    - 'Seasonal availability: Year-round'
+status:
+  lifecycle: active
+  first_verified_at: '2026-11-26'
+  last_verified_at: '2026-11-26'
+  next_review_at: null
+  inactive_since: null
+  inactive_reason: null
+verification:
+  level: partially-verified
+  review_status: needs-recheck
+  completeness: standard
+  first_researched_at: '2026-11-26'
+  reviewed_by: Wake County supplied research
+  verified_by: null
+  sources:
+    - id: src_500006
+      type: official-program
+      url: https://www.noodles.com/
+      title: 'Noodles & Company: program source supplied by Wake County research'
+      checked_at: '2026-11-26'
+      status: needs-recheck
+      supports:
+        - path: programs
+          status: current
+          notes: Imported from supplied research wc_006; brand program evidence does not confirm every store.
+      notes: Research inventory wc_006. Local participation and uncertain terms retain their qualifications.
+    - id: src_591006
+      type: official-program-page
+      url: https://www.noodles.com/fundraising/
+      title: Current official fundraising page
+      checked_at: '2026-11-28'
+      status: current
+      supports:
+        - path: programs
+          status: current
+          notes: Current Fundraiser Night page states 20% and links Versaic; the imported 25–30% rate and separate 50% voucher model are not supported here.
+      notes: Current Fundraiser Night page states 20% and links Versaic; the imported 25–30% rate and separate 50% voucher model are not supported here.
+provenance:
+  discovered_via:
+    - editorial-research
+  intake_origins:
+    - internal-research
+  legacy:
+    listed: false
+    name: null
+    url: null
+commercial_research:
+  affiliate_status: unknown
+  affiliate_program_url: null
+  affiliate_network: null
+  commission_structure: null
+  cookie_duration_days: null
+  eligibility_requirements: null
+  checked_at: null
+  approved_destination_url: null
+  internal_notes: No referral eligibility or commercial relationship established by this import.
+affiliation:
+  type: none
+  disclosure_required: false
+editorial:
+  featured: false

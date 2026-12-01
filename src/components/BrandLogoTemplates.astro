@@ -1,0 +1,7 @@
+---
+import BrandLogo from './BrandLogo.astro';
+import { getCollection } from 'astro:content';
+const providers = (await getCollection('providers')).filter(({data}) => !data.meta.deleted);
+---
+{providers.map(({data}) => <template data-brand-template={data.identity.slug}><BrandLogo brandId={data.identity.brand_id} name={data.identity.name} /></template>)}
+<template data-brand-template="fallback"><BrandLogo /></template>

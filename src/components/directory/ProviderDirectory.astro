@@ -1,4 +1,5 @@
 ---
+import BrandLogo from "../BrandLogo.astro";
 import { getCollection } from "astro:content";
 import Breadcrumbs from "../../components/Breadcrumbs.astro";
 import DiscoveryHero from "../../components/DiscoveryHero.astro";
@@ -64,6 +65,7 @@ const filterTones = Object.fromEntries([
       <p>For a planning checklist, read <a href="/Elementary-School-Fundraising.html">elementary school fundraising</a> or <a href="/High-School-Fundraising.html">high school fundraising</a>. For a tailored shortlist, <a href="/finder/?group=schools">start the Finder with schools selected</a>. You can also <a href="/providers/">browse every provider</a>.</p>
     </section>}
     <ProviderComparison providers={allProviders} />
+    <p><a href="/providers/local/">Find local fundraising opportunities by ZIP</a> · <a href="/local/wake-county-nc/">Wake County pilot guide</a>. Nearby participation is researched separately from brand availability.</p>
     <section class="directory-results" id="directory-results" aria-labelledby="provider-results-title" data-directory-results-panel>
       <div class="directory-results-heading">
         <div>
@@ -124,6 +126,7 @@ const filterTones = Object.fromEntries([
         const visibleOrganizations = classification.organizations.length <= 3 ? classification.organizations : [];
         return (
           <article class:list={["provider-card", semanticToneClass("method", classification.methods[0])]} data-organizations={classification.organizations.join(",")} data-methods={classification.methods.join(",")} data-products={classification.products_services.join(",")} data-search-text={buildProviderSearchText(provider.data)}>
+            <BrandLogo brandId={identity.brand_id} name={identity.name} />
             <div class="provider-card-top">
               <div>
                 <p class:list={["provider-research", { "research-neutral": provider.data.verification.level !== "verified" }]}>{provider.data.verification.level === "verified" && <span aria-hidden="true">✓</span>} {verificationLabel[provider.data.verification.level] ?? "Research needs review"}</p>

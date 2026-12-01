@@ -1,0 +1,20 @@
+{
+  "result": "PASS",
+  "basis": "Official Culver signature guidelines: no-tagline mark minimum 0.75 × 0.35 inches, 0.25-inch clearspace; measured visible pixels at CSS 96dpi, including native transparent margins.",
+  "measurements": [
+    {
+      "viewport": 1440,
+      "markWidth": 97.69200000000001,
+      "markHeight": 44.52,
+      "clearSpace": 29.851999999999975,
+      "alt": ""
+    },
+    {
+      "viewport": 390,
+      "markWidth": 97.69200000000001,
+      "markHeight": 44.52,
+      "clearSpace": 29.852000000000004,
+      "alt": ""
+    }
+  ]
+}

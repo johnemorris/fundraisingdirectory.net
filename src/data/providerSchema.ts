@@ -1,4 +1,5 @@
 import { z } from "astro/zod";
+import { localDiscoverySchema } from "./localMetadata.ts";
 import { GEOGRAPHY_SCOPES } from "./taxonomies/geography.ts";
 import { ORGANIZATION_TYPES } from "./taxonomies/organizations.ts";
 import {
@@ -412,6 +413,7 @@ export const providerProgramSchema = z.object({
   availability_state: availabilityStateSchema.optional(),
   geographic_restriction: geographicRestrictionSchema.optional(),
   feature_availability: z.array(featureAvailabilityItemSchema).min(1).optional(),
+  local_discovery: localDiscoverySchema.optional(),
   economics_mode: z.enum(PROGRAM_ECONOMICS_MODES),
   economics: programEconomicsSchema.optional(),
   requirements: programRequirementsSchema,
@@ -463,6 +465,7 @@ export const providerSchema = z.object({
     }
   }),
   identity: z.object({
+    brand_id: z.string().regex(/^brand-[a-z0-9-]+$/).optional(),
     name: z.string().min(1),
     slug: z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/),
     legal_name: nullableText,

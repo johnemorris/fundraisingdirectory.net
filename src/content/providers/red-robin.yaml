@@ -1,0 +1,252 @@
+meta:
+  id: prov_500005
+  schema_version: 2
+  created_at: '2026-11-28'
+  created_by: user_000001
+  modified_at: '2026-11-28'
+  modified_by: user_000001
+  deleted: false
+  deleted_at: null
+  deleted_by: null
+  deletion_reason: null
+identity:
+  brand_id: brand-red-robin
+  name: Red Robin
+  slug: red-robin
+  legal_name: null
+  aliases: []
+  website: https://www.redrobin.com/
+  fundraising_url: https://www.redrobin.com/
+  logo: null
+classification:
+  methods:
+    - restaurant-business-partnerships
+    - product-sales
+  products_services: []
+  organizations:
+    - schools
+    - nonprofits-charities
+    - clubs-community
+  outcomes:
+    - cash
+programs:
+  - id: prog_510050
+    name: Give-Back Fundraising
+    slug: give-back-fundraising
+    url: https://www.redrobin.com/
+    method: restaurant-business-partnerships
+    products_services: []
+    channels:
+      - in-person
+    online_ordering: null
+    fulfillment:
+      - varies
+    inventory_model: unknown
+    upfront_cost: unknown
+    ease_to_raise: null
+    summary: Give-Back Fundraising. Requires individual restaurant approval; excludes catering, third-party delivery, alcohol, gift cards, retail, tax, and gratuity.
+    local_discovery:
+      participation_model: corporate-standardized
+      program_status: confirmed
+      reach: national-network
+      markets:
+        - wake-county-nc
+      booking_url: https://www.redrobin.com/
+      scheduling:
+        booking: required
+        days: []
+        time_blocks: []
+        notes: All promotion must happen before arrival; no on-premises flyers or solicitation.
+      seasonal_notes: Year-round
+      participation_notes: Requires individual restaurant approval; excludes catering, third-party delivery, alcohol, gift cards, retail, tax, and gratuity.
+      source_ids:
+        - src_500005
+      research_id: wc_005
+    economics_mode: program-specific
+    economics:
+      status: known
+      arrangements:
+        - type: other
+          value:
+            kind: variable
+            description: 20% of eligible net food sales; $200 minimum qualifying event sales. Exclusions and restaurant approval apply.
+          basis: Program-specific qualifying activity
+          conditions:
+            - $200 minimum eligible net sales for event check; $500 minimum for gift card bulk order.
+          caveats:
+            - Confirm current written terms and location availability.
+      notes: []
+    requirements:
+      status: known
+      legal_status: []
+      age_range: null
+      grade_range: null
+      participation_requirements:
+        - 501(c)(3) nonprofits; Schools; Qualifying community groups
+        - $200 minimum eligible net sales for event check; $500 minimum for gift card bulk order.
+      minimum_group_size: null
+      minimum_order: null
+      minimum_sales: null
+      other_restrictions:
+        - Requires individual restaurant approval; excludes catering, third-party delivery, alcohol, gift cards, retail, tax, and gratuity.
+      editorial_summary: 501(c)(3) nonprofits; Schools; Qualifying community groups
+    timing:
+      status: known
+      notes:
+        - All promotion must happen before arrival; no on-premises flyers or solicitation.
+        - Year-round
+      setup_lead_time: null
+      campaign_duration: null
+      fulfillment_time: null
+      funds_available_time: null
+      payout_time: null
+      payout_schedules: []
+    logistics:
+      status: known
+      notes:
+        - Requires individual restaurant approval; excludes catering, third-party delivery, alcohol, gift cards, retail, tax, and gratuity.
+    outcomes:
+      - cash
+  - id: prog_510051
+    name: Bulk Gift Card Program
+    slug: bulk-gift-card-program
+    url: https://www.redrobin.com/
+    method: product-sales
+    products_services: []
+    channels:
+      - in-person
+    online_ordering: null
+    fulfillment:
+      - varies
+    inventory_model: unknown
+    upfront_cost: unknown
+    ease_to_raise: null
+    summary: Bulk Gift Card Program. Requires individual restaurant approval; excludes catering, third-party delivery, alcohol, gift cards, retail, tax, and gratuity.
+    local_discovery:
+      participation_model: corporate-standardized
+      program_status: confirmed
+      reach: national-network
+      markets:
+        - wake-county-nc
+      booking_url: https://www.redrobin.com/
+      scheduling:
+        booking: required
+        days: []
+        time_blocks: []
+        notes: All promotion must happen before arrival; no on-premises flyers or solicitation.
+      seasonal_notes: Year-round
+      participation_notes: Requires individual restaurant approval; excludes catering, third-party delivery, alcohol, gift cards, retail, tax, and gratuity.
+      source_ids:
+        - src_500005
+      research_id: wc_005
+    economics_mode: program-specific
+    economics:
+      status: known
+      arrangements:
+        - type: other
+          value:
+            kind: variable
+            description: 10% bulk gift-card discount; $500 minimum purchase in $25 increments. This is a purchase discount, not an event donation percentage.
+          basis: Program-specific qualifying activity
+          conditions:
+            - $200 minimum eligible net sales for event check; $500 minimum for gift card bulk order.
+          caveats:
+            - Confirm current written terms and location availability.
+      notes: []
+    requirements:
+      status: known
+      legal_status: []
+      age_range: null
+      grade_range: null
+      participation_requirements:
+        - 501(c)(3) nonprofits; Schools; Qualifying community groups
+        - $200 minimum eligible net sales for event check; $500 minimum for gift card bulk order.
+      minimum_group_size: null
+      minimum_order: null
+      minimum_sales: null
+      other_restrictions:
+        - Requires individual restaurant approval; excludes catering, third-party delivery, alcohol, gift cards, retail, tax, and gratuity.
+      editorial_summary: 501(c)(3) nonprofits; Schools; Qualifying community groups
+    timing:
+      status: known
+      notes:
+        - All promotion must happen before arrival; no on-premises flyers or solicitation.
+        - Year-round
+      setup_lead_time: null
+      campaign_duration: null
+      fulfillment_time: null
+      funds_available_time: null
+      payout_time: null
+      payout_schedules: []
+    logistics:
+      status: known
+      notes:
+        - Requires individual restaurant approval; excludes catering, third-party delivery, alcohol, gift cards, retail, tax, and gratuity.
+    outcomes:
+      - cash
+geography:
+  scope:
+    - us-nationwide
+  countries:
+    - US
+  states: []
+  regions: []
+  notes: US participating Red Robin restaurants. Research reports Wake County presence; this does not certify all stores participate.
+content:
+  summary: Red Robin Give-Back Fundraising & Bulk Gift Card Program. Requires individual restaurant approval; excludes catering, third-party delivery, alcohol, gift cards, retail, tax, and gratuity.
+  how_it_works: Request the provider's approval using its application or local contact process. All promotion must happen before arrival; no on-premises flyers or solicitation.
+  best_for: []
+  considerations:
+    - Requires individual restaurant approval; excludes catering, third-party delivery, alcohol, gift cards, retail, tax, and gratuity.
+    - $200 minimum eligible net sales for event check; $500 minimum for gift card bulk order.
+    - 'Seasonal availability: Year-round'
+status:
+  lifecycle: active
+  first_verified_at: '2026-11-26'
+  last_verified_at: '2026-11-26'
+  next_review_at: null
+  inactive_since: null
+  inactive_reason: null
+verification:
+  level: partially-verified
+  review_status: current
+  completeness: standard
+  first_researched_at: '2026-11-26'
+  reviewed_by: Wake County supplied research
+  verified_by: null
+  sources:
+    - id: src_500005
+      type: official-program
+      url: https://www.redrobin.com/
+      title: 'Red Robin: program source supplied by Wake County research'
+      checked_at: '2026-11-26'
+      status: current
+      supports:
+        - path: programs
+          status: current
+          notes: Imported from supplied research wc_005; brand program evidence does not confirm every store.
+      notes: Research inventory wc_005. Local participation and uncertain terms retain their qualifications.
+provenance:
+  discovered_via:
+    - editorial-research
+  intake_origins:
+    - internal-research
+  legacy:
+    listed: false
+    name: null
+    url: null
+commercial_research:
+  affiliate_status: unknown
+  affiliate_program_url: null
+  affiliate_network: null
+  commission_structure: null
+  cookie_duration_days: null
+  eligibility_requirements: null
+  checked_at: null
+  approved_destination_url: null
+  internal_notes: No referral eligibility or commercial relationship established by this import.
+affiliation:
+  type: none
+  disclosure_required: false
+editorial:
+  featured: false

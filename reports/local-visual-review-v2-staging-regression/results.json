@@ -1,0 +1,316 @@
+{
+  "result": "PASS",
+  "origin": "https://fundraisingdirectory-net-staging.red-pond-a702.workers.dev",
+  "observations": [
+    {
+      "label": "mobile ZIP matches",
+      "viewport": 390,
+      "scroll": 390
+    },
+    {
+      "label": "location selector updates address",
+      "viewport": 390,
+      "scroll": 390
+    },
+    {
+      "label": "390 /",
+      "viewport": 390,
+      "scroll": 390
+    },
+    {
+      "label": "390 /providers/local/",
+      "viewport": 390,
+      "scroll": 390
+    },
+    {
+      "label": "390 /local/wake-county-nc/",
+      "viewport": 390,
+      "scroll": 390
+    },
+    {
+      "label": "390 /providers/panda-express/",
+      "viewport": 390,
+      "scroll": 390
+    },
+    {
+      "label": "390 /providers/sky-zone/",
+      "viewport": 390,
+      "scroll": 390
+    },
+    {
+      "label": "390 /providers/culver-s/",
+      "viewport": 390,
+      "scroll": 390
+    },
+    {
+      "label": "390 /providers/?compare=sky-zone&compare=culver-s",
+      "viewport": 390,
+      "scroll": 390
+    },
+    {
+      "label": "390 /finder/?group=schools&method=product-sales",
+      "viewport": 390,
+      "scroll": 390
+    },
+    {
+      "label": "390 /search/?q=culver",
+      "viewport": 390,
+      "scroll": 390
+    },
+    {
+      "label": "820 /",
+      "viewport": 820,
+      "scroll": 820
+    },
+    {
+      "label": "820 /providers/local/",
+      "viewport": 820,
+      "scroll": 820
+    },
+    {
+      "label": "820 /local/wake-county-nc/",
+      "viewport": 820,
+      "scroll": 820
+    },
+    {
+      "label": "820 /providers/panda-express/",
+      "viewport": 820,
+      "scroll": 820
+    },
+    {
+      "label": "820 /providers/sky-zone/",
+      "viewport": 820,
+      "scroll": 820
+    },
+    {
+      "label": "820 /providers/culver-s/",
+      "viewport": 820,
+      "scroll": 820
+    },
+    {
+      "label": "820 /providers/?compare=sky-zone&compare=culver-s",
+      "viewport": 820,
+      "scroll": 820
+    },
+    {
+      "label": "820 /finder/?group=schools&method=product-sales",
+      "viewport": 820,
+      "scroll": 820
+    },
+    {
+      "label": "820 /search/?q=culver",
+      "viewport": 820,
+      "scroll": 820
+    },
+    {
+      "label": "1280 /",
+      "viewport": 1280,
+      "scroll": 1280
+    },
+    {
+      "label": "1280 /providers/local/",
+      "viewport": 1280,
+      "scroll": 1280
+    },
+    {
+      "label": "1280 /local/wake-county-nc/",
+      "viewport": 1280,
+      "scroll": 1280
+    },
+    {
+      "label": "1280 /providers/panda-express/",
+      "viewport": 1280,
+      "scroll": 1280
+    },
+    {
+      "label": "1280 /providers/sky-zone/",
+      "viewport": 1280,
+      "scroll": 1280
+    },
+    {
+      "label": "1280 /providers/culver-s/",
+      "viewport": 1280,
+      "scroll": 1280
+    },
+    {
+      "label": "1280 /providers/?compare=sky-zone&compare=culver-s",
+      "viewport": 1280,
+      "scroll": 1280
+    },
+    {
+      "label": "1280 /finder/?group=schools&method=product-sales",
+      "viewport": 1280,
+      "scroll": 1280
+    },
+    {
+      "label": "1280 /search/?q=culver",
+      "viewport": 1280,
+      "scroll": 1280
+    },
+    {
+      "label": "1440 /",
+      "viewport": 1440,
+      "scroll": 1440
+    },
+    {
+      "label": "1440 /providers/local/",
+      "viewport": 1440,
+      "scroll": 1440
+    },
+    {
+      "label": "1440 /local/wake-county-nc/",
+      "viewport": 1440,
+      "scroll": 1440
+    },
+    {
+      "label": "1440 /providers/panda-express/",
+      "viewport": 1440,
+      "scroll": 1440
+    },
+    {
+      "label": "1440 /providers/sky-zone/",
+      "viewport": 1440,
+      "scroll": 1440
+    },
+    {
+      "label": "1440 /providers/culver-s/",
+      "viewport": 1440,
+      "scroll": 1440
+    },
+    {
+      "label": "1440 /providers/?compare=sky-zone&compare=culver-s",
+      "viewport": 1440,
+      "scroll": 1440
+    },
+    {
+      "label": "1440 /finder/?group=schools&method=product-sales",
+      "viewport": 1440,
+      "scroll": 1440
+    },
+    {
+      "label": "1440 /search/?q=culver",
+      "viewport": 1440,
+      "scroll": 1440
+    }
+  ],
+  "scenarios": [
+    {
+      "zip": "27587",
+      "label": "Wake Forest",
+      "radius": 10,
+      "visibleBusinessCards": 8,
+      "status": "ZIP area 27587 intersects Wake County, our pilot market. Showing research within 10 miles, with location-dependent and nationwide options separately."
+    },
+    {
+      "zip": "27571",
+      "label": "Rolesville",
+      "radius": 10,
+      "visibleBusinessCards": 10,
+      "status": "ZIP area 27571 intersects Wake County, our pilot market. Showing research within 10 miles, with location-dependent and nationwide options separately."
+    },
+    {
+      "zip": "27604",
+      "label": "Raleigh",
+      "radius": 10,
+      "visibleBusinessCards": 11,
+      "status": "ZIP area 27604 intersects Wake County, our pilot market. Showing research within 10 miles, with location-dependent and nationwide options separately."
+    },
+    {
+      "zip": "27511",
+      "label": "Cary",
+      "radius": 10,
+      "visibleBusinessCards": 5,
+      "status": "ZIP area 27511 intersects Wake County, our pilot market. Showing research within 10 miles, with location-dependent and nationwide options separately."
+    },
+    {
+      "zip": "27502",
+      "label": "Apex",
+      "radius": 10,
+      "visibleBusinessCards": 4,
+      "status": "ZIP area 27502 intersects Wake County, our pilot market. Showing research within 10 miles, with location-dependent and nationwide options separately."
+    },
+    {
+      "zip": "27529",
+      "label": "Garner",
+      "radius": 10,
+      "visibleBusinessCards": 3,
+      "status": "ZIP area 27529 intersects Wake County, our pilot market. Showing research within 10 miles, with location-dependent and nationwide options separately."
+    },
+    {
+      "zip": "27545",
+      "label": "Knightdale",
+      "radius": 10,
+      "visibleBusinessCards": 10,
+      "status": "ZIP area 27545 intersects Wake County, our pilot market. Showing research within 10 miles, with location-dependent and nationwide options separately."
+    },
+    {
+      "zip": "27597",
+      "label": "Zebulon",
+      "radius": 10,
+      "visibleBusinessCards": 2,
+      "status": "ZIP area 27597 intersects Wake County, our pilot market. Showing research within 10 miles, with location-dependent and nationwide options separately."
+    },
+    {
+      "zip": "27591",
+      "label": "Wendell",
+      "radius": 10,
+      "visibleBusinessCards": 3,
+      "status": "ZIP area 27591 intersects Wake County, our pilot market. Showing research within 10 miles, with location-dependent and nationwide options separately."
+    },
+    {
+      "zip": "27540",
+      "label": "Holly Springs",
+      "radius": 10,
+      "visibleBusinessCards": 3,
+      "status": "ZIP area 27540 intersects Wake County, our pilot market. Showing research within 10 miles, with location-dependent and nationwide options separately."
+    },
+    {
+      "zip": "27701",
+      "label": "adjacent Durham",
+      "radius": 10,
+      "visibleBusinessCards": 2,
+      "status": "ZIP area 27701 is outside our populated Wake County market. Some researched locations are within your chosen radius. National options and relevant brand booking portals are separate below; this does not mean no local opportunities exist."
+    },
+    {
+      "zip": "27577",
+      "label": "adjacent Johnston",
+      "radius": 10,
+      "visibleBusinessCards": 0,
+      "status": "ZIP area 27577 is outside our populated Wake County market. We have no confirmed nearby matches in this inventory. National options and relevant brand booking portals are separate below; this does not mean no local opportunities exist."
+    },
+    {
+      "zip": "10001",
+      "label": "out of market",
+      "radius": 10,
+      "visibleBusinessCards": 0,
+      "status": "ZIP area 10001 is outside our populated Wake County market. We have no confirmed nearby matches in this inventory. National options and relevant brand booking portals are separate below; this does not mean no local opportunities exist."
+    },
+    {
+      "zip": "27588",
+      "label": "unsupported postal ZIP",
+      "radius": 10,
+      "visibleBusinessCards": 0,
+      "status": "ZIP 27588 is not represented in our Census reference. Some valid postal ZIPs have no ZIP area; check the code or try a neighboring ZIP. No distance is inferred. No confirmed local coverage is established in this inventory. National programs below still have eligibility restrictions."
+    },
+    {
+      "zip": "00000",
+      "label": "unsupported reference code",
+      "radius": 10,
+      "visibleBusinessCards": 0,
+      "status": "ZIP 00000 is not represented in our Census reference. Some valid postal ZIPs have no ZIP area; check the code or try a neighboring ZIP. No distance is inferred. No confirmed local coverage is established in this inventory. National programs below still have eligibility restrictions."
+    }
+  ],
+  "pageErrors": [],
+  "zipRequests": [
+    "https://fundraisingdirectory-net-staging.red-pond-a702.workers.dev/data/zcta/276.json",
+    "https://fundraisingdirectory-net-staging.red-pond-a702.workers.dev/data/zcta/275.json",
+    "https://fundraisingdirectory-net-staging.red-pond-a702.workers.dev/data/zcta/100.json",
+    "https://fundraisingdirectory-net-staging.red-pond-a702.workers.dev/data/zcta/000.json",
+    "https://fundraisingdirectory-net-staging.red-pond-a702.workers.dev/data/zcta/277.json"
+  ],
+  "notes": [
+    "No live emails, bookings, affiliate applications or analytics events sent.",
+    "Keyboard ZIP form, menu, disclosures and scrollable table checked; native labels/headings/status regions used.",
+    "No-JS search does not imply local matches; substantive hub remains usable."
+  ]
+}

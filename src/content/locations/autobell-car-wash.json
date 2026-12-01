@@ -1,0 +1,177 @@
+{
+  "provider_slug": "autobell-car-wash",
+  "locations": [
+    {
+      "id": "loc_autobell_wake_forest",
+      "provider_slug": "autobell-car-wash",
+      "program_id": "prog_500076",
+      "participation_basis": "card-redemption",
+      "name": "Autobell Wake Forest – 939 Gateway Commons Circle",
+      "participation": "confirmed",
+      "sources": [
+        {
+          "url": "https://www.autobell.com/location/north-carolina/wake-forest/939-gateway-commons-circle/",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://www.autobell.com/fundraising/",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://www.autobell.com/fundraising/",
+      "notes": "Official local page advertises fundraising. This is a card sale/redemption program; group approval is required, not a reserved restaurant-style event.",
+      "kind": "storefront",
+      "address": "939 Gateway Commons Circle",
+      "city": "Wake Forest",
+      "state": "NC",
+      "zip": "27587",
+      "coordinates": {
+        "lat": 35.9687621,
+        "lng": -78.49332,
+        "precision": "official-point",
+        "source_url": "https://www.autobell.com/location/north-carolina/wake-forest/939-gateway-commons-circle/",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_autobell_capital",
+      "provider_slug": "autobell-car-wash",
+      "program_id": "prog_500076",
+      "participation_basis": "card-redemption",
+      "name": "Autobell Raleigh – 8500 Capital Blvd",
+      "participation": "confirmed",
+      "sources": [
+        {
+          "url": "https://www.autobell.com/location/north-carolina/raleigh/8500-capital-blvd/",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://www.autobell.com/fundraising/",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://www.autobell.com/fundraising/",
+      "notes": "Official local page advertises fundraising. This is a card sale/redemption program; group approval is required, not a reserved restaurant-style event.",
+      "kind": "storefront",
+      "address": "8500 Capital Blvd",
+      "city": "Raleigh",
+      "state": "NC",
+      "zip": "27616",
+      "coordinates": {
+        "lat": 35.894766561511965,
+        "lng": -78.55867728720665,
+        "precision": "official-point",
+        "source_url": "https://www.autobell.com/location/north-carolina/raleigh/8500-capital-blvd/",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_autobell_millbrook",
+      "provider_slug": "autobell-car-wash",
+      "program_id": "prog_500076",
+      "participation_basis": "card-redemption",
+      "name": "Autobell Raleigh – 2108 E Millbrook Rd",
+      "participation": "confirmed",
+      "sources": [
+        {
+          "url": "https://www.autobell.com/location/north-carolina/raleigh/2108-e-millbrook-rd/",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://www.autobell.com/fundraising/",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://www.autobell.com/fundraising/",
+      "notes": "Official local page advertises fundraising. This is a card sale/redemption program; group approval is required, not a reserved restaurant-style event.",
+      "kind": "storefront",
+      "address": "2108 E Millbrook Rd",
+      "city": "Raleigh",
+      "state": "NC",
+      "zip": "27604",
+      "coordinates": {
+        "lat": 35.848770347216046,
+        "lng": -78.6008274064734,
+        "precision": "official-point",
+        "source_url": "https://www.autobell.com/location/north-carolina/raleigh/2108-e-millbrook-rd/",
+        "checked_at": "2026-11-28"
+      }
+    },
+    {
+      "id": "loc_autobell_falls",
+      "provider_slug": "autobell-car-wash",
+      "program_id": "prog_500076",
+      "participation_basis": "card-redemption",
+      "name": "Autobell Raleigh – 8309 Falls Of Neuse Rd",
+      "participation": "confirmed",
+      "sources": [
+        {
+          "url": "https://www.autobell.com/location/north-carolina/raleigh/8309-falls-of-neuse-rd/",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://www.autobell.com/fundraising/",
+          "title": "Official participation evidence",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://www.autobell.com/fundraising/",
+      "notes": "Official local page advertises fundraising. This is a card sale/redemption program; group approval is required, not a reserved restaurant-style event.",
+      "kind": "storefront",
+      "address": "8309 Falls Of Neuse Rd",
+      "city": "Raleigh",
+      "state": "NC",
+      "zip": "27615",
+      "coordinates": {
+        "lat": 35.89537223982792,
+        "lng": -78.61938848269517,
+        "precision": "official-point",
+        "source_url": "https://www.autobell.com/location/north-carolina/raleigh/8309-falls-of-neuse-rd/",
+        "checked_at": "2026-11-28"
+      }
+    }
+  ]
+}

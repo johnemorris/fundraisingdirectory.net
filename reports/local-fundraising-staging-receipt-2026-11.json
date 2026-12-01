@@ -1,0 +1,60 @@
+{
+  "checked_at": "2026-11-28T13:51:02.823Z",
+  "staging_url": "https://fundraisingdirectory-net-staging.red-pond-a702.workers.dev",
+  "code_commit": "fef63f7d87aef2163005c9582bc049e2cbc29a07",
+  "staging_version": "efb96809-3d6e-4e7c-a7a4-e72fe0901e19",
+  "status": {
+    "service": "FundraisingDirectory.net",
+    "version": "fef63f7d",
+    "buildTime": "2026-11-28T13:48:57.020Z",
+    "statusCode": 200,
+    "status": "OK",
+    "location": "preview"
+  },
+  "observations": [
+    {
+      "path": "/",
+      "status": 200,
+      "robots": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/providers/local/?zip=27587&radius=10",
+      "status": 200,
+      "robots": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/providers/local/?zip=bad&radius=999",
+      "status": 200,
+      "robots": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/local/wake-county-nc/",
+      "status": 200,
+      "robots": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/providers/lowes-foods/",
+      "status": 200,
+      "robots": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/providers/harris-teeter/",
+      "status": 200,
+      "robots": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/Candy.html",
+      "status": 200,
+      "robots": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/missing-staging-check",
+      "status": 404,
+      "robots": "noindex, nofollow, noarchive"
+    }
+  ],
+  "production_deployment_unchanged": true,
+  "production_deployment_id": "ea5c1112-2764-416b-a914-52f94eafcce1",
+  "production_version_id": "cedafadb-60a1-4bc9-9925-417397d8197d",
+  "note": "Only the isolated staging Worker was deployed. No production route, binding or deployment changed."
+}

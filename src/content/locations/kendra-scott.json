@@ -1,0 +1,46 @@
+{
+  "provider_slug": "kendra-scott",
+  "locations": [
+    {
+      "id": "loc_kendra_north_hills",
+      "provider_slug": "kendra-scott",
+      "program_id": "prog_500054",
+      "name": "Kendra Scott Raleigh North Hills",
+      "participation": "location-dependent",
+      "sources": [
+        {
+          "url": "https://www.kendrascott.com/stores/directory/store?StoreID=265056",
+          "title": "Official location identity",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://www.kendrascott.com/stores/directory/store?StoreID=265056",
+          "title": "Program inquiry only",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "booking"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://www.kendrascott.com/stores/directory/store?StoreID=265056",
+      "notes": "The official boutique page confirms this address. Confirm current Kendra Gives Back participation directly; the supplied Submittable portal is labeled DEMO.",
+      "kind": "storefront",
+      "address": "4321 Lassiter at North Hills Ave Suite F100",
+      "city": "Raleigh",
+      "state": "NC",
+      "zip": "27609",
+      "coordinates": {
+        "lat": 35.837496887499,
+        "lng": -78.643128328972,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=4321+Lassiter+at+North+Hills+Ave%2C+Raleigh%2C+NC+27609&benchmark=Public_AR_Current&format=json",
+        "checked_at": "2026-11-28"
+      }
+    }
+  ]
+}

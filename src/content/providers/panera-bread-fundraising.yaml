@@ -10,6 +10,7 @@ meta:
   deleted_by: null
   deletion_reason: null
 identity:
+  brand_id: brand-panera-bread-fundraising
   name: "Panera Bread Fundraising"
   slug: "panera-bread-fundraising"
   legal_name: "Panera Bread"
@@ -82,6 +83,23 @@ programs:
         countries:
           - "US"
         notes: "Dated promotional offer for qualifying events held December 1–21, 2026 at participating U.S. bakery-cafes; events must be booked at least 10 days before the event date (10-day advance booking requirement) and meet a $150 minimum net sales threshold; expires automatically after December 21, 2026."
+    local_discovery:
+      participation_model: corporate-standardized
+      program_status: confirmed
+      reach: national-network
+      markets:
+        - wake-county-nc
+      booking_url: https://fundraising.panerabread.com/locations
+      scheduling:
+        booking: required
+        days: []
+        time_blocks: []
+        notes: Book 2–3 weeks in advance (10–21 day cutoff at some locations); 4–8 p.m. in-cafe (all-day online promo code); max 1 event every 30 days.
+      seasonal_notes: Year-round standard program; Dec 1–21, 2026 30% promo
+      participation_notes: Location participation, standard rate (20% vs 25%), minimum sales ($100 vs $150), and promotional participation must be verified per cafe.
+      source_ids:
+        - src_500002
+      research_id: wc_002
     economics_mode: "program-specific"
     economics:
       status: "known"
@@ -353,6 +371,18 @@ verification:
           status: "current"
           notes: null
       notes: "Official location page documenting the 'DECEMBER 30% Fundraiser Night (12/1-12/21/26) Special Offer' alongside the standard 'Fundraiser Event' format, including the December 1–21, 2026 window, 30% give-back rate, $150 minimum net sales requirement, and 10-day cutoff."
+    - id: src_500002
+      type: official-program
+      url: https://fundraising.panerabread.com/
+      title: 'Panera Bread: program source supplied by Wake County research'
+      checked_at: '2026-11-26'
+      status: current
+      supports:
+        - path: programs
+          status: current
+          notes: Imported from supplied research wc_002; brand program evidence does not confirm every store.
+      notes: Research inventory wc_002. Local participation and uncertain terms retain their qualifications.
+
 provenance:
   discovered_via:
     - "editorial-research"

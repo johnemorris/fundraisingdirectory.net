@@ -1,0 +1,122 @@
+{
+  "result": "PASS",
+  "observations": [
+    {
+      "label": "mobile ZIP matches",
+      "viewport": 390,
+      "scroll": 390
+    },
+    {
+      "label": "390 /",
+      "viewport": 390,
+      "scroll": 390
+    },
+    {
+      "label": "390 /providers/local/",
+      "viewport": 390,
+      "scroll": 390
+    },
+    {
+      "label": "390 /local/wake-county-nc/",
+      "viewport": 390,
+      "scroll": 390
+    },
+    {
+      "label": "390 /providers/panda-express/",
+      "viewport": 390,
+      "scroll": 390
+    },
+    {
+      "label": "390 /providers/sky-zone/",
+      "viewport": 390,
+      "scroll": 390
+    },
+    {
+      "label": "820 /",
+      "viewport": 820,
+      "scroll": 820
+    },
+    {
+      "label": "820 /providers/local/",
+      "viewport": 820,
+      "scroll": 820
+    },
+    {
+      "label": "820 /local/wake-county-nc/",
+      "viewport": 820,
+      "scroll": 820
+    },
+    {
+      "label": "820 /providers/panda-express/",
+      "viewport": 820,
+      "scroll": 820
+    },
+    {
+      "label": "820 /providers/sky-zone/",
+      "viewport": 820,
+      "scroll": 820
+    },
+    {
+      "label": "1280 /",
+      "viewport": 1280,
+      "scroll": 1280
+    },
+    {
+      "label": "1280 /providers/local/",
+      "viewport": 1280,
+      "scroll": 1280
+    },
+    {
+      "label": "1280 /local/wake-county-nc/",
+      "viewport": 1280,
+      "scroll": 1280
+    },
+    {
+      "label": "1280 /providers/panda-express/",
+      "viewport": 1280,
+      "scroll": 1280
+    },
+    {
+      "label": "1280 /providers/sky-zone/",
+      "viewport": 1280,
+      "scroll": 1280
+    },
+    {
+      "label": "1440 /",
+      "viewport": 1440,
+      "scroll": 1440
+    },
+    {
+      "label": "1440 /providers/local/",
+      "viewport": 1440,
+      "scroll": 1440
+    },
+    {
+      "label": "1440 /local/wake-county-nc/",
+      "viewport": 1440,
+      "scroll": 1440
+    },
+    {
+      "label": "1440 /providers/panda-express/",
+      "viewport": 1440,
+      "scroll": 1440
+    },
+    {
+      "label": "1440 /providers/sky-zone/",
+      "viewport": 1440,
+      "scroll": 1440
+    }
+  ],
+  "pageErrors": [],
+  "zipRequests": [
+    "http://127.0.0.1:8789/data/zcta/276.json",
+    "http://127.0.0.1:8789/data/zcta/275.json",
+    "http://127.0.0.1:8789/data/zcta/100.json",
+    "http://127.0.0.1:8789/data/zcta/000.json"
+  ],
+  "notes": [
+    "No live emails, bookings, affiliate applications or analytics events sent.",
+    "Keyboard ZIP form, menu and scrollable table checked; native labels/headings/status regions used.",
+    "No-JS search does not imply local matches; substantive hub remains usable."
+  ]
+}

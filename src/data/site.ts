@@ -3,6 +3,8 @@ export const SITE_ROUTES = {
   home: "/",
   finder: "/finder/",
   directory: "/providers/",
+  local: "/providers/local/",
+  wakeCounty: "/local/wake-county-nc/",
   about: "/about/",
   contact: "/contact/",
   forProviders: "/for-providers/",
@@ -27,6 +29,7 @@ export const SITE_ROUTES = {
 export const SITE_CONTACT_EMAIL = "contact@fundraisingdirectory.net";
 
 export const PRIMARY_NAVIGATION = [
+  { key: "local", label: "Local Fundraising", href: SITE_ROUTES.local },
   { key: "ideas", label: "Fundraising Ideas", href: SITE_ROUTES.ideas },
   { key: "resources", label: "Fundraising Resources", href: SITE_ROUTES.resources },
   { key: "about", label: "About", href: SITE_ROUTES.about },

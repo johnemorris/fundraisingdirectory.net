@@ -1,0 +1,10 @@
+---
+import { BUSINESS_CATEGORIES, type BusinessCategory } from '../data/businessCategories';
+interface Props { category?: BusinessCategory; decorative?: boolean }
+const {category='fundraising',decorative=true}=Astro.props;
+const icon=BUSINESS_CATEGORIES[category];
+---
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" role={decorative?undefined:'img'} aria-hidden={decorative?'true':undefined} aria-label={decorative?undefined:icon.label}>
+  {icon.paths.map(path=><path d={path}/>)}
+</svg>
+<style lang="scss">svg { width:2rem; height:2rem; flex:none; }</style>

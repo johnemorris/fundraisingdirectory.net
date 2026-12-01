@@ -1,0 +1,175 @@
+meta:
+  id: prov_500010
+  schema_version: 2
+  created_at: '2026-11-28'
+  created_by: user_000001
+  modified_at: '2026-11-28'
+  modified_by: user_000001
+  deleted: false
+  deleted_at: null
+  deleted_by: null
+  deletion_reason: null
+identity:
+  brand_id: brand-mod-pizza
+  name: MOD Pizza
+  slug: mod-pizza
+  legal_name: null
+  aliases: []
+  website: https://modpizza.com/
+  fundraising_url: https://modpizza.com/
+  logo: null
+classification:
+  methods:
+    - restaurant-business-partnerships
+  products_services: []
+  organizations:
+    - schools
+    - sports-athletics
+    - nonprofits-charities
+    - clubs-community
+  outcomes:
+    - cash
+programs:
+  - id: prog_500020
+    name: MOD Pizza Community Fundraisers
+    slug: mod-pizza-community-fundraisers
+    url: https://modpizza.com/
+    method: restaurant-business-partnerships
+    products_services: []
+    channels:
+      - in-person
+    online_ordering: null
+    fulfillment:
+      - varies
+    inventory_model: unknown
+    upfront_cost: unknown
+    ease_to_raise: null
+    summary: MOD Pizza Community Fundraisers. Excludes tax, gift cards, retail, alcohol, refunds, and third-party delivery.
+    local_discovery:
+      participation_model: corporate-standardized
+      program_status: confirmed
+      reach: national-network
+      markets:
+        - wake-county-nc
+      booking_url: https://modpizza.com/
+      scheduling:
+        booking: required
+        days: []
+        time_blocks: []
+        notes: Strictly prohibits flyering in or immediately adjacent to restaurant.
+      seasonal_notes: Year-round
+      participation_notes: Excludes tax, gift cards, retail, alcohol, refunds, and third-party delivery.
+      source_ids:
+        - src_500010
+      research_id: wc_010
+    economics_mode: program-specific
+    economics:
+      status: known
+      arrangements:
+        - type: other
+          value:
+            kind: variable
+            description: 20% standard (up to 25% on select promotions) of net eligible food and beverage sales; check mailed 4–6 weeks post-event.
+          basis: Program-specific qualifying activity described by the provider
+          conditions:
+            - Applicant must be 18+ and authorized by organization.
+          caveats:
+            - Terms are from the November 26 research snapshot; confirm your format and location before booking.
+      notes: []
+    requirements:
+      status: known
+      legal_status: []
+      age_range: null
+      grade_range: null
+      participation_requirements:
+        - U.S. 501(c)(3) nonprofits; Nonprofit K-12 schools; Sports teams; Clubs
+        - Applicant must be 18+ and authorized by organization.
+      minimum_group_size: null
+      minimum_order: null
+      minimum_sales: null
+      other_restrictions:
+        - Excludes tax, gift cards, retail, alcohol, refunds, and third-party delivery.
+      editorial_summary: U.S. 501(c)(3) nonprofits; Nonprofit K-12 schools; Sports teams; Clubs
+    timing:
+      status: known
+      notes:
+        - Strictly prohibits flyering in or immediately adjacent to restaurant.
+        - Year-round
+      setup_lead_time: null
+      campaign_duration: null
+      fulfillment_time: null
+      funds_available_time: null
+      payout_time: null
+      payout_schedules: []
+    logistics:
+      status: known
+      notes:
+        - Excludes tax, gift cards, retail, alcohol, refunds, and third-party delivery.
+    outcomes:
+      - cash
+geography:
+  scope:
+    - us-nationwide
+  countries:
+    - US
+  states: []
+  regions: []
+  notes: US participating MOD Pizza restaurants. Research reports Wake County presence; this does not certify all stores participate.
+content:
+  summary: MOD Pizza Community Fundraisers. Excludes tax, gift cards, retail, alcohol, refunds, and third-party delivery.
+  how_it_works: Request the provider's approval using its application or local contact process. Strictly prohibits flyering in or immediately adjacent to restaurant.
+  best_for: []
+  considerations:
+    - Excludes tax, gift cards, retail, alcohol, refunds, and third-party delivery.
+    - Applicant must be 18+ and authorized by organization.
+    - 'Seasonal availability: Year-round'
+status:
+  lifecycle: active
+  first_verified_at: '2026-11-26'
+  last_verified_at: '2026-11-26'
+  next_review_at: null
+  inactive_since: null
+  inactive_reason: null
+verification:
+  level: partially-verified
+  review_status: current
+  completeness: standard
+  first_researched_at: '2026-11-26'
+  reviewed_by: Wake County supplied research
+  verified_by: null
+  sources:
+    - id: src_500010
+      type: official-program
+      url: https://modpizza.com/
+      title: 'MOD Pizza: program source supplied by Wake County research'
+      checked_at: '2026-11-26'
+      status: current
+      supports:
+        - path: programs
+          status: current
+          notes: Imported from supplied research wc_010; brand program evidence does not confirm every store.
+      notes: Research inventory wc_010. Local participation and uncertain terms retain their qualifications.
+provenance:
+  discovered_via:
+    - editorial-research
+  intake_origins:
+    - internal-research
+  legacy:
+    listed: false
+    name: null
+    url: null
+commercial_research:
+  affiliate_status: unknown
+  affiliate_program_url: null
+  affiliate_network: null
+  commission_structure: null
+  cookie_duration_days: null
+  eligibility_requirements: null
+  checked_at: null
+  approved_destination_url: null
+  internal_notes: No referral eligibility or commercial relationship established by this import.
+affiliation:
+  type: none
+  disclosure_required: false
+editorial:
+  featured: false

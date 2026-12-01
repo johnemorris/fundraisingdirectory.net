@@ -1,0 +1,141 @@
+{
+  "checked_at": "2026-11-29",
+  "baseline": "d77a21d6",
+  "unchanged_brand_records": 77,
+  "unchanged_previous_public_asset_bytes": 1724308,
+  "integrated": 84,
+  "changed": 7,
+  "changed_asset_bytes": 63443,
+  "usage_reviews": 6,
+  "unresolved_assets": 0,
+  "brands": [
+    {
+      "brand_id": "brand-bojangles",
+      "official_page": "https://bojanglesfranchising.com/",
+      "source_url": "https://bojanglesfranchising.com/wp-content/uploads/2023/03/Bojangles-red-1.png",
+      "asset": "/brands/brand-bojangles/primary.webp",
+      "bytes": 5636,
+      "restrictions": [
+        {
+          "url": "https://bojangles.com/terms-of-use/",
+          "notes": "Terms state Bojangles marks may not be used without prior written permission. Logo acquired from official franchise website; flag for owner review before publication."
+        }
+      ],
+      "publication_decision": {
+        "basis": "owner-directed-editorial-identification",
+        "decided_at": "2026-11-29",
+        "notes": "Owner explicitly directed integration of the seven authentic official logos, with actual usage restrictions documented separately for owner review. Editorial business identification only; no permission, affiliation or endorsement claimed."
+      },
+      "source_limitations": "Official business website and public official alternate revisited on 2026-11-29. The previously acquired logo is still displayed on the official franchise website. Original colors, proportions and identity retained. Main-site automated access remains challenged; no access-control bypass attempted."
+    },
+    {
+      "brand_id": "brand-charleston-wrap",
+      "official_page": "https://www.registercw.com/registrant/registration",
+      "source_url": "https://www.registercw.com/_next/static/media/logo-black.156eb8c5.png",
+      "asset": "/brands/brand-charleston-wrap/primary.webp",
+      "bytes": 4338,
+      "restrictions": [
+        {
+          "url": "https://charlestonwrap.com/terms-conditions/",
+          "notes": "Terms restrict reproduction/display beyond permitted non-commercial/purchasing uses without authorization. Logo acquired from the official participant-registration portal; flag owner review."
+        }
+      ],
+      "publication_decision": {
+        "basis": "owner-directed-editorial-identification",
+        "decided_at": "2026-11-29",
+        "notes": "Owner explicitly directed integration of the seven authentic official logos, with actual usage restrictions documented separately for owner review. Editorial business identification only; no permission, affiliation or endorsement claimed."
+      },
+      "source_limitations": "Official business website and public official alternate revisited on 2026-11-29. The previously acquired logo is still displayed on the official fundraiser registration header. Original colors, proportions and identity retained. Main-site automated access remains challenged; no access-control bypass attempted."
+    },
+    {
+      "brand_id": "brand-chuck-e-cheese",
+      "official_page": "https://www.chuckecheese.com/",
+      "source_url": "https://www.chuckecheese.com/",
+      "asset": "/brands/brand-chuck-e-cheese/primary.svg",
+      "bytes": 14916,
+      "restrictions": [
+        {
+          "url": "https://www.chuckecheese.com/copyright-and-trademarks/",
+          "notes": "Previously verified explicit policy restricts reproduction/display without written authorization. Acquired privately; requires owner review before publication."
+        }
+      ],
+      "publication_decision": {
+        "basis": "owner-directed-editorial-identification",
+        "decided_at": "2026-11-29",
+        "notes": "Owner explicitly directed integration of the seven authentic official logos, with actual usage restrictions documented separately for owner review. Editorial business identification only; no permission, affiliation or endorsement claimed."
+      },
+      "source_limitations": "Current official homepage header SVG revisited and exported with computed presentation styles; original vector paths, colors and proportions retained. Both desktop and footer variants were available; canonical header identity selected. The header includes white lettering; a navy component backing preserves its complete wordmark without recoloring."
+    },
+    {
+      "brand_id": "brand-every-org",
+      "official_page": "https://blog.every.org/",
+      "source_url": "https://res-4.cloudinary.com/everydotorg/image/upload/q_auto/v1/ghost-blog-images/dmxobe54qj4fg6a2giow.png",
+      "asset": "/brands/brand-every-org/primary.webp",
+      "bytes": 5806,
+      "restrictions": [
+        {
+          "url": "https://www.every.org/terms",
+          "text": "You may not copy, download, use, redesign, reconfigure, or retransmit anything from the Site without Every.org’s express prior written consent."
+        }
+      ],
+      "publication_decision": {
+        "basis": "owner-directed-editorial-identification",
+        "decided_at": "2026-11-29",
+        "notes": "Owner explicitly directed integration of the seven authentic official logos, with actual usage restrictions documented separately for owner review. Editorial business identification only; no permission, affiliation or endorsement claimed."
+      },
+      "source_limitations": "Official business website and public official alternate revisited on 2026-11-29. The previously acquired logo is still displayed on the official blog header. Original colors, proportions and identity retained. Main-site automated access remains challenged; no access-control bypass attempted."
+    },
+    {
+      "brand_id": "brand-give-inkind",
+      "official_page": "https://help.giveinkind.com/en/",
+      "source_url": "https://downloads.intercomcdn.com/i/o/166174/ebe151e0ca16de1bbd700dcd/f7a5ab70bc05729f8970b344efcecd3f.png",
+      "asset": "/brands/brand-give-inkind/primary.webp",
+      "bytes": 5550,
+      "restrictions": [
+        {
+          "url": "https://www.giveinkind.com/terms-service",
+          "text": "Sections 6.1 and 6.3 explicitly state accessing the site does not authorize logo use and restrict content copying/display without prior written permission."
+        }
+      ],
+      "publication_decision": {
+        "basis": "owner-directed-editorial-identification",
+        "decided_at": "2026-11-29",
+        "notes": "Owner explicitly directed integration of the seven authentic official logos, with actual usage restrictions documented separately for owner review. Editorial business identification only; no permission, affiliation or endorsement claimed."
+      },
+      "source_limitations": "Official business website and public official alternate revisited on 2026-11-29. The previously acquired logo is still displayed on the official help-center header. Original colors, proportions and identity retained. Main-site automated access remains challenged; no access-control bypass attempted."
+    },
+    {
+      "brand_id": "brand-harris-teeter",
+      "official_page": "https://www.harristeeter.com/stores/grocery/nc/cary/stonebridge-village/097/00331",
+      "source_url": "https://www.kroger.com/content/v2/binary/image/harristeeterlogo-white--harristeeterlogo-white.svg",
+      "asset": "/brands/brand-harris-teeter/primary.svg",
+      "bytes": 11029,
+      "restrictions": [],
+      "publication_decision": {
+        "basis": "owner-directed-editorial-identification",
+        "decided_at": "2026-11-29",
+        "notes": "Owner explicitly directed integration of the seven authentic official logos, with actual usage restrictions documented separately for owner review. Editorial business identification only; no permission, affiliation or endorsement claimed."
+      },
+      "source_limitations": "Current official store page links the parent-company CDN white Harris Teeter / Your Neighborhood Market SVG. The original vector paths, white color and proportions are unchanged; only the oversized transparent 576-square export canvas is reduced to viewBox 59 243 455 89, with clear margin around all artwork. Dark backing preserves contrast. This replaces the older contact-portal asset and resolves the identity-currency question."
+    },
+    {
+      "brand_id": "brand-jason-s-deli",
+      "official_page": "https://www.jasonsdeli.com/",
+      "source_url": "https://a.storyblok.com/f/303518/x/00187a3e5d/teacher-appreciation-flyer-may-2025.pdf",
+      "asset": "/brands/brand-jason-s-deli/primary.webp",
+      "bytes": 16168,
+      "restrictions": [
+        {
+          "url": "https://www.jasonsdeli.com/terms-and-conditions/",
+          "text": "We do not permit third parties to use Jason’s Deli Intellectual Property in any manner ... for any other purpose, commercial or otherwise, without our prior express written permission."
+        }
+      ],
+      "publication_decision": {
+        "basis": "owner-directed-editorial-identification",
+        "decided_at": "2026-11-29",
+        "notes": "Owner explicitly directed integration of the seven authentic official logos, with actual usage restrictions documented separately for owner review. Editorial business identification only; no permission, affiliation or endorsement claimed."
+      },
+      "source_limitations": "Official homepage revisited; Cloudflare still challenges automated access. Reusing the authentic red oval identity extracted intact from the official May 2025 flyer; no contrary current official identity found. Artwork, proportions and colors are unchanged. Header delivery could not be independently rendered in this run; source limitation is recorded separately from logo availability."
+    }
+  ]
+}

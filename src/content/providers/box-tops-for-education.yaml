@@ -10,6 +10,7 @@ meta:
   deleted_by: null
   deletion_reason: null
 identity:
+  brand_id: brand-box-tops-for-education
   name: "Box Tops for Education"
   slug: "box-tops-for-education"
   legal_name: "General Mills, Inc."

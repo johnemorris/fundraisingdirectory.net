@@ -1,6 +1,6 @@
 ---
 import { getCollection } from "astro:content";
-import ProviderLogo from "../../components/ProviderLogo.astro";
+import BrandLogo from "../../components/BrandLogo.astro";
 import ProviderBottomCta from "../../components/ProviderBottomCta.astro";
 import ProviderProgramCard from "../../components/ProviderProgramCard.astro";
 import ProviderVisual from "../../components/ProviderVisual.astro";
@@ -66,7 +66,7 @@ const sharedEconomicsRows = provider.data.economics?.status === "known"
   : [];
 ---
 
-<SiteLayout title={`${identity.name} Fundraising Programs & Requirements | FundraisingDirectory.net`} description={content.summary} socialImage={false} bodyClass="provider-profile">
+<SiteLayout title={`${identity.name} Fundraising Programs & Requirements | FundraisingDirectory.net`} description={content.summary} socialImage={false} bodyClass="provider-profile" noindex={status.lifecycle !== 'active'}>
   <StructuredData value={breadcrumbData([{ label: "Home", href: "/" }, { label: "Fundraising Providers", href: "/providers/" }, { label: identity.name }], `/providers/${identity.slug}/`)} />
   <nav class="provider-breadcrumbs" aria-label="Breadcrumb">
     <ol>
@@ -103,7 +103,7 @@ const sharedEconomicsRows = provider.data.economics?.status === "known"
         </div>
         <div class="provider-hero-main">
           <p class="hero-summary">{content.summary}</p>
-          {identity.logo && <ProviderLogo providerName={identity.name} src={identity.logo} />}
+          <BrandLogo brandId={identity.brand_id} name={identity.name} />
           <div class="hero-methods" aria-label="Fundraising methods">
             {classification.methods.map((method) => <a class={semanticClass("method", method)} href={`/providers/?method=${method}`}>{formatProviderLabel(method)}</a>)}
           </div>

@@ -1,0 +1,25 @@
+{
+  "result": "PASS",
+  "origin": "http://127.0.0.1:8789",
+  "checks": [
+    "84 gallery entries and decoded local logos; six separate usage reviews; accessible filters; desktop/mobile layout",
+    "1440px /providers/local/?zip=27610&radius=50#local-results: 49 decoded logos, no horizontal overflow",
+    "1440px /providers/: 83 decoded logos, no horizontal overflow",
+    "1440px /providers/panda-express/: 1 decoded logos, no horizontal overflow",
+    "1440px /finder/?group=schools&method=events-activities: 5 decoded logos, no horizontal overflow",
+    "1440px /providers/?compare=panera-bread-fundraising&compare=culver-s: 85 decoded logos, no horizontal overflow",
+    "1440px /search/?q=panera: 1 decoded logos, no horizontal overflow",
+    "1440px /: 9 decoded logos, no horizontal overflow",
+    "390px /providers/local/?zip=27610&radius=50#local-results: 49 decoded logos, no horizontal overflow",
+    "390px /providers/: 85 decoded logos, no horizontal overflow",
+    "390px /providers/panda-express/: 1 decoded logos, no horizontal overflow",
+    "390px /finder/?group=schools&method=events-activities: 5 decoded logos, no horizontal overflow",
+    "390px /providers/?compare=panera-bread-fundraising&compare=culver-s: 85 decoded logos, no horizontal overflow",
+    "390px /search/?q=panera: 1 decoded logos, no horizontal overflow",
+    "390px /: 9 decoded logos, no horizontal overflow",
+    "Gallery excluded from sitemap; no private review assets published",
+    "All seven completed brands render their authentic logos on existing provider profiles",
+    "Standalone owner artifact: all 84 acquired assets decode"
+  ],
+  "pageErrors": []
+}

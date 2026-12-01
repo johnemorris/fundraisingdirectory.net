@@ -1,0 +1,124 @@
+---
+import { getLocalIndex } from '../data/localCatalog';
+import { BUSINESS_CATEGORIES } from '../data/businessCategories';
+import { LOCAL_PILOT } from '../data/localPilot';
+import { RADIUS_OPTIONS } from '../lib/localMatching';
+const index=await getLocalIndex();
+const sections=[['nearby','Confirmed nearby opportunities'],['dependent','Location-dependent opportunities'],['national','Applicable national and online programs'],['inKind','In-kind support (not cash fundraising)']];
+---
+<section class="local-search" aria-labelledby="local-search-title">
+  <aside class="pilot-notice"><strong>Limited pilot · Wake County, NC</strong><p>Coverage is incomplete. More markets will follow as locations are researched. <a href="/for-providers/">Suggest a business or program</a>.</p></aside>
+  <h2 id="local-search-title">Search by ZIP</h2>
+  <p>Search nearby businesses and separate nationwide options.</p>
+  <form action="/providers/local/" method="get" data-local-form aria-describedby="local-search-status">
+    <label for="local-zip">US ZIP code<input id="local-zip" name="zip" inputmode="numeric" autocomplete="postal-code" pattern="[0-9]{5}" maxlength="5" value={LOCAL_PILOT.zip} required /></label>
+    <label for="local-radius">Radius<select id="local-radius" name="radius">{RADIUS_OPTIONS.map(radius=><option value={radius} selected={radius===LOCAL_PILOT.radius}>{radius} miles</option>)}</select></label>
+    <button class="button button-primary">Find opportunities</button>
+  </form>
+  <p>A listing is not event approval. Check the selected location’s participation, eligibility and booking conditions.</p>
+  <noscript><p>Interactive ZIP matching needs JavaScript. <a href="/local/wake-county-nc/">Read the Wake County guide and sourced location list</a>, or use the national program links below. No ZIP search results are implied without matching.</p></noscript>
+  <section id="local-results" aria-labelledby="local-results-title">
+  <h2 id="local-results-title">Fundraising opportunities</h2>
+  <p class="local-status" id="local-search-status" data-local-status role="status">Search uses ZIP-area data. National options below can be researched from anywhere in the US.</p>
+  <p class="distance-note">Distances are approximate straight lines from the searched ZIP area’s center, not driving routes.</p>
+  <fieldset class="category-filters" hidden><legend>Business type</legend><div><button type="button" data-local-category="all" aria-pressed="true">All <span data-category-count>0</span></button>{Object.entries(BUSINESS_CATEGORIES).map(([key,{label}])=><button type="button" data-local-category={key} aria-pressed="false">{label} <span data-category-count>0</span></button>)}</div></fieldset>
+  <p data-local-total role="status"></p><p class="sr-only" data-local-action-status role="status"></p>
+  <nav class="result-jumps" aria-label="Opportunity types">{sections.map(([key,title])=><a href={`#local-${key}-title`}>{({nearby:'Nearby',dependent:'Check participation',national:'Nationwide',inKind:'In-kind'})[key]}</a>)}</nav>
+  {sections.map(([key,title])=><section class="result-group" aria-labelledby={`local-${key}-title`}><h3 id={`local-${key}-title`}>{title}</h3><div class="result-group-meta"><p data-local-count={key}>{key==='national'?'National programs still have eligibility and geographic restrictions.':'Enter a ZIP to check this section.'}</p><a href="#local-results">Filter results ↑</a></div><ul data-local-results={key}>{key==='national'&&index.programs.filter(program=>program.national).map(program=><li><h4><a href={program.href}>{program.providerName}: {program.name}</a></h4><p>{program.summary}</p><p>Last checked {program.verified}. Read program eligibility in the profile.</p></li>)}</ul></section>)}
+  </section>
+  <p class="data-note">ZIP reference: US Census 2025 Gazetteer and 2020 county intersections. Some valid postal ZIPs, including some PO Box/new ZIP codes, have no ZCTA. Cross-county ZIP areas can span markets. <a href="/data/zcta/manifest.json">Geographic data provenance and coverage</a>.</p>
+  <script type="application/json" data-local-index set:html={JSON.stringify(index).replaceAll('<','\\u003c')} />
+</section>
+<script>
+  import { initializeLocalSearch } from '../lib/localSearch';
+  initializeLocalSearch();
+</script>
+<style lang="scss">
+  .pilot-notice { padding: 1.25rem; border-left: .25rem solid var(--teal); background: var(--ink); color:white; border-radius: .75rem; margin-bottom: 1.5rem; }
+  .pilot-notice a { color:white; text-decoration-color:var(--teal-bright); text-underline-offset:.2rem; }
+  .pilot-notice strong { color: white; font-size: 1.125rem; }
+  .pilot-notice p { margin: .5rem 0 0; }
+  .local-search { max-width: 76rem; margin: 0 auto; padding-block: 1.5rem 3rem; min-width: 0; }
+  h2 { color: var(--ink); font-size: clamp(1.75rem, 4vw, 2.5rem); line-height: 1.2; }
+  p { line-height: 1.7; }
+  form { display: flex; flex-wrap: wrap; gap: 1rem; align-items: end; padding: 1.25rem; border-radius: 1rem; background: var(--surface-alternate); }
+  label { display: grid; gap: .5rem; flex: 1; min-width: 8rem; }
+  input, select { width: 100%; min-height: 2.75rem; padding: .75rem; font: inherit; border: .0625rem solid var(--border); border-radius: .5rem; background: white; }
+  .local-status { padding: 1rem; border-left: .25rem solid var(--teal); background: var(--surface-elevated); }
+  #local-results { scroll-margin-top:1rem; }
+  .category-filters { border:0; margin:1rem 0; padding:0; }
+  .category-filters[hidden] { display:none; }
+  .category-filters legend { font-size:.875rem; font-weight:700; margin-bottom:.5rem; }
+  .category-filters > div { display:flex; flex-wrap:wrap; gap:.5rem; }
+  .category-filters button { min-height:2.75rem; padding:.5rem .75rem; border:.0625rem solid var(--border); border-radius:2rem; background:white; color:var(--ink); font:inherit; font-size:.875rem; cursor:pointer; }
+  .category-filters button[aria-pressed="true"] { background:var(--ink); color:white; border-color:var(--ink); }
+  .category-filters span { margin-left:.375rem; font-variant-numeric:tabular-nums; }
+  .result-jumps { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; margin-block: 1.5rem; }
+  .result-jumps a { display: inline-flex; align-items: center; min-height: 2.75rem; }
+  .result-group { margin-top: 2rem; }
+  .result-group-meta { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:.25rem .75rem; margin-bottom:.75rem; }
+  .result-group-meta p { margin:0; font-size:.875rem; }
+  .result-group-meta > a { display:inline-flex; align-items:center; min-height:2.75rem; font-size:.875rem; }
+  h3 { color: var(--ink); font-size: 1.5rem; scroll-margin-top: 1rem; }
+  ul { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,22rem),1fr)); gap: 1rem; list-style: none; padding: 0; }
+  ul :global(li) { min-width: 0; padding: 1.25rem; border: .0625rem solid var(--border); border-radius: 1rem; background: var(--surface-elevated); overflow-wrap: break-word; }
+  ul :global(h4) { margin: 0 0 .75rem; color: var(--ink); font-size: 1.125rem; }
+  ul :global(p) { line-height: 1.65; }
+  ul :global(a) { display: inline-flex; min-height: 2.75rem; align-items: center; text-underline-offset: .2rem; }
+  ul :global(summary) { cursor: pointer; min-height: 2.75rem; padding-block: .75rem; font-weight: 700; line-height: 1.5; }
+  .local-search > .result-group :global(details > summary) { cursor: pointer; min-height: 2.75rem; padding-block: .75rem; font-weight: 700; line-height: 1.5; }
+  ul :global(details[open]) { border-top: .0625rem solid var(--border); }
+  // Each card spans the same six grid tracks; subgrid aligns the content regions per row.
+  ul :global(.local-card) { display:grid; grid-template-rows:subgrid; grid-row:span 6; row-gap:.625rem; padding:1.125rem; }
+  ul :global(.local-card[hidden]) { display:none; }
+  ul :global(.local-card-header) { display:grid; grid-template-rows:3.5rem auto; justify-items:center; align-content:start; gap:.5rem; min-height:5.5rem; text-align:center; }
+  ul :global(.local-card-header h4) { width:100%; margin:0; font-size:1.1875rem; line-height:1.3; min-height:1.5rem; overflow-wrap:normal; word-break:normal; hyphens:none; text-wrap:balance; }
+  ul :global(.local-card-header h4 a) { display:inline; min-height:0; text-decoration:none; color:var(--ink); }
+  ul :global(.local-card-header h4 a:hover) { color:var(--teal); text-decoration:underline; text-underline-offset:.2rem; }
+  ul :global(.local-card-header h4 a:focus-visible) { outline:.1875rem solid var(--teal); outline-offset:.1875rem; border-radius:.125rem; }
+  ul :global(.local-card-body) { display:contents; }
+  ul :global(.local-program-region p) { margin:0 0 .375rem; }
+  ul :global(.local-program-region p:last-child) { margin-bottom:0; }
+  ul :global(.local-program-name) { font-size:.9375rem; font-weight:600; }
+  ul :global(.local-card label) { display:grid; gap:.375rem; font-size:.875rem; font-weight:650; margin-bottom:.5rem; min-width:0; }
+  ul :global(.local-card select) { width:100%; min-width:0; min-height:2.75rem; padding:.5rem; font:inherit; border:.0625rem solid var(--border); border-radius:.5rem; background:white; color:var(--ink); }
+  ul :global(.local-address) { padding-block:.125rem; }
+  ul :global(.local-address p) { margin:0; font-size:.9375rem; }
+  ul :global(.local-address [data-local-maps]) { font-size:.9375rem; line-height:1.5; min-height:2.75rem; }
+  ul :global(.single-location-row) { display:flex; justify-content:space-between; gap:.75rem; align-items:baseline; margin-bottom:.375rem; }
+  ul :global(.local-financial) { padding:.75rem; border-radius:.625rem; background:var(--surface-alternate); align-self:start; }
+  ul :global(.local-benefit) { display:grid; gap:.25rem; }
+  ul :global(.local-benefit-label) { font-size:.8125rem; font-weight:650; color:var(--ink); }
+  ul :global(.local-benefit-value) { font-size:1.375rem; line-height:1.35; font-weight:750; color:var(--teal); }
+  ul :global(.local-benefit-value[data-narrative='true']) { font-size:1.0625rem; line-height:1.5; font-weight:650; color:var(--teal-dark); }
+  ul :global(.local-financial p) { margin:.375rem 0 0; font-size:.875rem; line-height:1.5; }
+  ul :global(.local-financial-support) { color:var(--ink); }
+  ul :global(.local-promotion) { margin-top:.625rem; padding:.5rem; border-radius:.375rem; background:white; }
+  ul :global(.promotion-basis) { font-size:.8125rem; margin-left:.375rem; }
+  ul :global(.local-card details > summary) { box-sizing:border-box; padding-block:.5rem; min-height:2.75rem; }
+  ul :global(.local-promotion > strong) { color:var(--ink); font-size:.875rem; }
+  ul :global(.local-promotion[data-dated-status='upcoming']) { color:var(--ink); }
+  ul :global(.local-warning) { border-left:.1875rem solid var(--teal); padding-left:.625rem; }
+  ul :global(.local-participation), ul :global(.local-warning) { font-size:.875rem; line-height:1.5; }
+  ul :global(.local-card-footer) { align-self:end; padding-top:.25rem; }
+  ul :global(.local-checked) { font-size:.875rem; color:var(--ink); margin:0 0 .5rem; line-height:1.5; }
+  ul :global(.local-card-footer a) { width:100%; justify-content:center; text-align:center; box-sizing:border-box; }
+  // The noninteractive heading keeps actual focus and a quiet location marker, rather than the global control outline.
+  .result-group h3[tabindex='-1']:focus { outline:none; position:relative; }
+  .result-group h3[tabindex='-1']:focus::after { content:''; position:absolute; inset-inline-start:0; bottom:-.375rem; width:3rem; height:.1875rem; background:var(--teal); }
+  .local-search :global(.location-selector) { position:relative; min-width:0; margin-bottom:.5rem; }
+  .local-search :global(.location-label) { display:block; margin-bottom:.375rem; font-size:.875rem; font-weight:700; }
+  .local-search :global(.location-trigger) { width:100%; display:flex; align-items:center; justify-content:space-between; gap:.5rem; min-height:2.75rem; padding:.625rem .75rem; border:.0625rem solid var(--border); border-radius:.5rem; background:white; color:var(--ink); font:inherit; font-size:.875rem; cursor:pointer; text-align:left; }
+  .local-search :global(.location-option-row) { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:.25rem .75rem; width:100%; align-items:center; }
+  .local-search :global(.location-option-row > span:first-child) { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .local-search :global(.location-option-distance) { font-size:.875rem; font-variant-numeric:tabular-nums; color:var(--ink); white-space:nowrap; }
+  .local-search :global(.location-option-row small) { grid-column:1/-1; font-size:.75rem; }
+  .local-search :global(.location-options) { position:absolute; inset-inline:0; top:calc(100% + .25rem); z-index:40; max-height:min(17rem,45dvh); overflow-y:auto; overscroll-behavior:contain; border:.0625rem solid var(--border); border-radius:.5rem; box-shadow:0 .5rem 1.5rem #12304a26; background:white; padding:.25rem; }
+  .local-search :global(.location-options[hidden]) { display:none; }
+  .local-search :global(.location-selector[data-placement='above'] .location-options) { top:auto; bottom:calc(100% - 1rem); }
+  .local-search :global([role='option']) { padding:.75rem .625rem; min-height:2.75rem; box-sizing:border-box; color:var(--ink); font-size:.875rem; cursor:pointer; border-radius:.375rem; }
+  .local-search :global([role='option'][data-active='true']) { background:var(--surface-alternate); outline:.125rem solid var(--teal); outline-offset:-.125rem; }
+  .local-search :global([role='option'][aria-selected='true']) { font-weight:700; }
+  .local-search :global(.location-trigger:focus-visible) { outline:.1875rem solid var(--teal); outline-offset:.125rem; }
+  .data-note { color: var(--text-muted); font-size: .875rem; }
+</style>

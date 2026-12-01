@@ -1,0 +1,269 @@
+{
+  "comparison": "Accepted staging 223dde0e vs visual-review code, same ZIP 27610 / 50 mi / Chrome viewport, before staging replacement.",
+  "results": [
+    {
+      "width": 390,
+      "label": "before",
+      "cards": [
+        {
+          "brand": "smithfield-s-chicken-n-bar-b-q",
+          "height": 781.890625,
+          "footerGap": 12
+        },
+        {
+          "brand": "panera-bread-fundraising",
+          "height": 915.375,
+          "footerGap": 12
+        },
+        {
+          "brand": "sky-zone",
+          "height": 673.5,
+          "footerGap": 12
+        },
+        {
+          "brand": "goodberry-s-frozen-custard",
+          "height": 765.890625,
+          "footerGap": 12
+        },
+        {
+          "brand": "chuck-e-cheese",
+          "height": 658.5,
+          "footerGap": 12
+        },
+        {
+          "brand": "stars-and-strikes",
+          "height": 749.5,
+          "footerGap": 12
+        },
+        {
+          "brand": "jeremiah-s-italian-ice",
+          "height": 792.28125,
+          "footerGap": 12
+        },
+        {
+          "brand": "autobell-car-wash",
+          "height": 765.890625,
+          "footerGap": 12
+        },
+        {
+          "brand": "jason-s-deli",
+          "height": 743.890625,
+          "footerGap": 12
+        },
+        {
+          "brand": "lowes-foods",
+          "height": 749.5,
+          "footerGap": 12
+        },
+        {
+          "brand": "culver-s",
+          "height": 786.890625,
+          "footerGap": 12
+        },
+        {
+          "brand": "tidal-wave-auto-spa",
+          "height": 662.890625,
+          "footerGap": 12
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "label": "after",
+      "cards": [
+        {
+          "brand": "smithfield-s-chicken-n-bar-b-q",
+          "height": 612.921875,
+          "footerGap": 8
+        },
+        {
+          "brand": "panera-bread-fundraising",
+          "height": 672.015625,
+          "footerGap": 8
+        },
+        {
+          "brand": "sky-zone",
+          "height": 565.921875,
+          "footerGap": 8
+        },
+        {
+          "brand": "goodberry-s-frozen-custard",
+          "height": 649.921875,
+          "footerGap": 8
+        },
+        {
+          "brand": "chuck-e-cheese",
+          "height": 511.921875,
+          "footerGap": 8
+        },
+        {
+          "brand": "stars-and-strikes",
+          "height": 602.53125,
+          "footerGap": 8
+        },
+        {
+          "brand": "jeremiah-s-italian-ice",
+          "height": 636.3125,
+          "footerGap": 8
+        },
+        {
+          "brand": "autobell-car-wash",
+          "height": 631.921875,
+          "footerGap": 8
+        },
+        {
+          "brand": "jason-s-deli",
+          "height": 609.921875,
+          "footerGap": 8
+        },
+        {
+          "brand": "lowes-foods",
+          "height": 602.53125,
+          "footerGap": 8
+        },
+        {
+          "brand": "culver-s",
+          "height": 619.015625,
+          "footerGap": 8
+        },
+        {
+          "brand": "tidal-wave-auto-spa",
+          "height": 573.921875,
+          "footerGap": 8
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "label": "before",
+      "cards": [
+        {
+          "brand": "smithfield-s-chicken-n-bar-b-q",
+          "height": 862.59375,
+          "footerGap": 135.09375
+        },
+        {
+          "brand": "panera-bread-fundraising",
+          "height": 862.59375,
+          "footerGap": 12
+        },
+        {
+          "brand": "sky-zone",
+          "height": 862.59375,
+          "footerGap": 201.09375
+        },
+        {
+          "brand": "goodberry-s-frozen-custard",
+          "height": 739.5,
+          "footerGap": 12
+        },
+        {
+          "brand": "chuck-e-cheese",
+          "height": 739.5,
+          "footerGap": 93
+        },
+        {
+          "brand": "stars-and-strikes",
+          "height": 739.5,
+          "footerGap": 50.390625
+        },
+        {
+          "brand": "jeremiah-s-italian-ice",
+          "height": 765.890625,
+          "footerGap": 34
+        },
+        {
+          "brand": "autobell-car-wash",
+          "height": 765.890625,
+          "footerGap": 12
+        },
+        {
+          "brand": "jason-s-deli",
+          "height": 765.890625,
+          "footerGap": 60.390625
+        },
+        {
+          "brand": "lowes-foods",
+          "height": 786.890625,
+          "footerGap": 49.390625
+        },
+        {
+          "brand": "culver-s",
+          "height": 786.890625,
+          "footerGap": 12
+        },
+        {
+          "brand": "tidal-wave-auto-spa",
+          "height": 786.890625,
+          "footerGap": 162.390625
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "label": "after",
+      "cards": [
+        {
+          "brand": "smithfield-s-chicken-n-bar-b-q",
+          "height": 672.015625,
+          "footerGap": 67.09375
+        },
+        {
+          "brand": "panera-bread-fundraising",
+          "height": 672.015625,
+          "footerGap": 8
+        },
+        {
+          "brand": "sky-zone",
+          "height": 672.015625,
+          "footerGap": 114.09375
+        },
+        {
+          "brand": "goodberry-s-frozen-custard",
+          "height": 649.921875,
+          "footerGap": 8
+        },
+        {
+          "brand": "chuck-e-cheese",
+          "height": 649.921875,
+          "footerGap": 146
+        },
+        {
+          "brand": "stars-and-strikes",
+          "height": 649.921875,
+          "footerGap": 55.390625
+        },
+        {
+          "brand": "jeremiah-s-italian-ice",
+          "height": 631.921875,
+          "footerGap": 30
+        },
+        {
+          "brand": "autobell-car-wash",
+          "height": 631.921875,
+          "footerGap": 8
+        },
+        {
+          "brand": "jason-s-deli",
+          "height": 631.921875,
+          "footerGap": 30
+        },
+        {
+          "brand": "lowes-foods",
+          "height": 619.015625,
+          "footerGap": 24.484375
+        },
+        {
+          "brand": "culver-s",
+          "height": 619.015625,
+          "footerGap": 8
+        },
+        {
+          "brand": "tidal-wave-auto-spa",
+          "height": 619.015625,
+          "footerGap": 53.09375
+        }
+      ]
+    }
+  ]
+}

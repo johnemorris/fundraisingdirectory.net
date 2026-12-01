@@ -1,0 +1,735 @@
+[
+  {
+    "id": "loc_goodberrys_1146_kildaire_farm_rd",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1146+Kildaire+Farm+Rd%2C+Cary%2C+NC+27511&benchmark=Public_AR_Current&format=json",
+    "checked_at": "2026-11-28",
+    "input_address": "1146 Kildaire Farm Rd, Cary, NC 27511",
+    "matches": [
+      {
+        "tigerLine": {
+          "side": "L",
+          "tigerLineId": "72575776"
+        },
+        "coordinates": {
+          "x": -78.782954099193,
+          "y": 35.766419709209
+        },
+        "addressComponents": {
+          "zip": "27511",
+          "streetName": "KILDAIRE FARM",
+          "preType": "",
+          "city": "CARY",
+          "preDirection": "",
+          "suffixDirection": "",
+          "fromAddress": "1198",
+          "state": "NC",
+          "suffixType": "RD",
+          "toAddress": "1144",
+          "suffixQualifier": "",
+          "preQualifier": ""
+        },
+        "matchedAddress": "1146 KILDAIRE FARM RD, CARY, NC, 27511"
+      }
+    ]
+  },
+  {
+    "id": "loc_goodberrys_2325_davis_dr",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2325+Davis+Dr%2C+Cary%2C+NC+27519&benchmark=Public_AR_Current&format=json",
+    "checked_at": "2026-11-28",
+    "input_address": "2325 Davis Dr, Cary, NC 27519",
+    "matches": [
+      {
+        "tigerLine": {
+          "side": "L",
+          "tigerLineId": "647309330"
+        },
+        "coordinates": {
+          "x": -78.847088956945,
+          "y": 35.789332570119
+        },
+        "addressComponents": {
+          "zip": "27519",
+          "streetName": "DAVIS",
+          "preType": "",
+          "city": "CARY",
+          "preDirection": "",
+          "suffixDirection": "",
+          "fromAddress": "2301",
+          "state": "NC",
+          "suffixType": "DR",
+          "toAddress": "2337",
+          "suffixQualifier": "",
+          "preQualifier": ""
+        },
+        "matchedAddress": "2325 DAVIS DR, CARY, NC, 27519"
+      }
+    ]
+  },
+  {
+    "id": "loc_goodberrys_1407_garner_station_blvd",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1407+Garner+Station+Blvd%2C+Garner%2C+NC+27603&benchmark=Public_AR_Current&format=json",
+    "checked_at": "2026-11-28",
+    "input_address": "1407 Garner Station Blvd, Garner, NC 27603",
+    "matches": [
+      {
+        "tigerLine": {
+          "side": "L",
+          "tigerLineId": "72648681"
+        },
+        "coordinates": {
+          "x": -78.652796988774,
+          "y": 35.724772346739
+        },
+        "addressComponents": {
+          "zip": "27603",
+          "streetName": "GARNER STATION",
+          "preType": "",
+          "city": "RALEIGH",
+          "preDirection": "",
+          "suffixDirection": "",
+          "fromAddress": "1401",
+          "state": "NC",
+          "suffixType": "BLVD",
+          "toAddress": "1599",
+          "suffixQualifier": "",
+          "preQualifier": ""
+        },
+        "matchedAddress": "1407 GARNER STATION BLVD, RALEIGH, NC, 27603"
+      }
+    ]
+  },
+  {
+    "id": "loc_goodberrys_13260_strickland_rd",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=13260+Strickland+Rd%2C+Raleigh%2C+NC+27613&benchmark=Public_AR_Current&format=json",
+    "checked_at": "2026-11-28",
+    "input_address": "13260 Strickland Rd, Raleigh, NC 27613",
+    "matches": [
+      {
+        "tigerLine": {
+          "side": "R",
+          "tigerLineId": "72658529"
+        },
+        "coordinates": {
+          "x": -78.726692658072,
+          "y": 35.907335439706
+        },
+        "addressComponents": {
+          "zip": "27613",
+          "streetName": "STRICKLAND",
+          "preType": "",
+          "city": "RALEIGH",
+          "preDirection": "",
+          "suffixDirection": "",
+          "fromAddress": "13200",
+          "state": "NC",
+          "suffixType": "RD",
+          "toAddress": "13398",
+          "suffixQualifier": "",
+          "preQualifier": ""
+        },
+        "matchedAddress": "13260 STRICKLAND RD, RALEIGH, NC, 27613"
+      }
+    ]
+  },
+  {
+    "id": "loc_goodberrys_2042_clark_ave",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2042+Clark+Ave%2C+Raleigh%2C+NC+27605&benchmark=Public_AR_Current&format=json",
+    "checked_at": "2026-11-28",
+    "input_address": "2042 Clark Ave, Raleigh, NC 27605",
+    "matches": [
+      {
+        "tigerLine": {
+          "side": "R",
+          "tigerLineId": "648794997"
+        },
+        "coordinates": {
+          "x": -78.660057252881,
+          "y": 35.789030445758
+        },
+        "addressComponents": {
+          "zip": "27605",
+          "streetName": "CLARK",
+          "preType": "",
+          "city": "RALEIGH",
+          "preDirection": "",
+          "suffixDirection": "",
+          "fromAddress": "2000",
+          "state": "NC",
+          "suffixType": "AVE",
+          "toAddress": "2098",
+          "suffixQualifier": "",
+          "preQualifier": ""
+        },
+        "matchedAddress": "2042 CLARK AVE, RALEIGH, NC, 27605"
+      }
+    ]
+  },
+  {
+    "id": "loc_goodberrys_2421_spring_forest_rd",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2421+Spring+Forest+Rd%2C+Raleigh%2C+NC+27615&benchmark=Public_AR_Current&format=json",
+    "checked_at": "2026-11-28",
+    "input_address": "2421 Spring Forest Rd, Raleigh, NC 27615",
+    "matches": [
+      {
+        "tigerLine": {
+          "side": "R",
+          "tigerLineId": "639837137"
+        },
+        "coordinates": {
+          "x": -78.599283763382,
+          "y": 35.860817616254
+        },
+        "addressComponents": {
+          "zip": "27615",
+          "streetName": "SPRING FOREST",
+          "preType": "",
+          "city": "RALEIGH",
+          "preDirection": "",
+          "suffixDirection": "",
+          "fromAddress": "2589",
+          "state": "NC",
+          "suffixType": "RD",
+          "toAddress": "2401",
+          "suffixQualifier": "",
+          "preQualifier": ""
+        },
+        "matchedAddress": "2421 SPRING FOREST RD, RALEIGH, NC, 27615"
+      }
+    ]
+  },
+  {
+    "id": "loc_goodberrys_9700_strickland_rd",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=9700+Strickland+Rd%2C+Raleigh%2C+NC+27615&benchmark=Public_AR_Current&format=json",
+    "checked_at": "2026-11-28",
+    "input_address": "9700 Strickland Rd, Raleigh, NC 27615",
+    "matches": [
+      {
+        "tigerLine": {
+          "side": "R",
+          "tigerLineId": "640239303"
+        },
+        "coordinates": {
+          "x": -78.656972339418,
+          "y": 35.901866191779
+        },
+        "addressComponents": {
+          "zip": "27615",
+          "streetName": "STRICKLAND",
+          "preType": "",
+          "city": "RALEIGH",
+          "preDirection": "",
+          "suffixDirection": "",
+          "fromAddress": "9602",
+          "state": "NC",
+          "suffixType": "RD",
+          "toAddress": "9798",
+          "suffixQualifier": "",
+          "preQualifier": ""
+        },
+        "matchedAddress": "9700 STRICKLAND RD, RALEIGH, NC, 27615"
+      }
+    ]
+  },
+  {
+    "id": "loc_goodberrys_11736_retail_dr",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=11736+Retail+Dr%2C+Wake+Forest%2C+NC+27587&benchmark=Public_AR_Current&format=json",
+    "checked_at": "2026-11-28",
+    "input_address": "11736 Retail Dr, Wake Forest, NC 27587",
+    "matches": [
+      {
+        "tigerLine": {
+          "side": "R",
+          "tigerLineId": "639423659"
+        },
+        "coordinates": {
+          "x": -78.541990197882,
+          "y": 35.968418906118
+        },
+        "addressComponents": {
+          "zip": "27587",
+          "streetName": "RETAIL",
+          "preType": "",
+          "city": "WAKE FOREST",
+          "preDirection": "",
+          "suffixDirection": "",
+          "fromAddress": "11726",
+          "state": "NC",
+          "suffixType": "DR",
+          "toAddress": "11798",
+          "suffixQualifier": "",
+          "preQualifier": ""
+        },
+        "matchedAddress": "11736 RETAIL DR, WAKE FOREST, NC, 27587"
+      }
+    ]
+  },
+  {
+    "id": "loc_smithfields_wake_forest",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=12504+Capital+Blvd%2C+Wake+Forest%2C+NC+27587&benchmark=Public_AR_Current&format=json",
+    "checked_at": "2026-11-28",
+    "input_address": "12504 Capital Blvd, Wake Forest, NC 27587",
+    "matches": [
+      {
+        "tigerLine": {
+          "side": "R",
+          "tigerLineId": "656685650"
+        },
+        "coordinates": {
+          "x": -78.535060534738,
+          "y": 35.986393002476
+        },
+        "addressComponents": {
+          "zip": "27587",
+          "streetName": "CAPITAL",
+          "preType": "",
+          "city": "WAKE FOREST",
+          "preDirection": "",
+          "suffixDirection": "",
+          "fromAddress": "12500",
+          "state": "NC",
+          "suffixType": "BLVD",
+          "toAddress": "12698",
+          "suffixQualifier": "",
+          "preQualifier": ""
+        },
+        "matchedAddress": "12504 CAPITAL BLVD, WAKE FOREST, NC, 27587"
+      }
+    ]
+  },
+  {
+    "id": "loc_smithfields_knightdale",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=7304+Knightdale+Blvd%2C+Knightdale%2C+NC+27545&benchmark=Public_AR_Current&format=json",
+    "checked_at": "2026-11-28",
+    "input_address": "7304 Knightdale Blvd, Knightdale, NC 27545",
+    "matches": [
+      {
+        "tigerLine": {
+          "side": "R",
+          "tigerLineId": "208369521"
+        },
+        "coordinates": {
+          "x": -78.484667977541,
+          "y": 35.798327815705
+        },
+        "addressComponents": {
+          "zip": "27545",
+          "streetName": "KNIGHTDALE",
+          "preType": "",
+          "city": "KNIGHTDALE",
+          "preDirection": "",
+          "suffixDirection": "",
+          "fromAddress": "7210",
+          "state": "NC",
+          "suffixType": "BLVD",
+          "toAddress": "7398",
+          "suffixQualifier": "",
+          "preQualifier": ""
+        },
+        "matchedAddress": "7304 KNIGHTDALE BLVD, KNIGHTDALE, NC, 27545"
+      }
+    ]
+  },
+  {
+    "id": "loc_smithfields_morrisville",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=3578+Davis+Dr%2C+Morrisville%2C+NC+27560&benchmark=Public_AR_Current&format=json",
+    "checked_at": "2026-11-28",
+    "input_address": "3578 Davis Dr, Morrisville, NC 27560",
+    "matches": [
+      {
+        "tigerLine": {
+          "side": "R",
+          "tigerLineId": "635562506"
+        },
+        "coordinates": {
+          "x": -78.847632168054,
+          "y": 35.818818960329
+        },
+        "addressComponents": {
+          "zip": "27560",
+          "streetName": "DAVIS",
+          "preType": "",
+          "city": "MORRISVILLE",
+          "preDirection": "",
+          "suffixDirection": "",
+          "fromAddress": "3500",
+          "state": "NC",
+          "suffixType": "DR",
+          "toAddress": "3580",
+          "suffixQualifier": "",
+          "preQualifier": ""
+        },
+        "matchedAddress": "3578 DAVIS DR, MORRISVILLE, NC, 27560"
+      }
+    ]
+  },
+  {
+    "id": "loc_smithfields_zebulon",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=121+Wakelon+St%2C+Zebulon%2C+NC+27597&benchmark=Public_AR_Current&format=json",
+    "checked_at": "2026-11-28",
+    "input_address": "121 Wakelon St, Zebulon, NC 27597",
+    "matches": [
+      {
+        "tigerLine": {
+          "side": "L",
+          "tigerLineId": "645541391"
+        },
+        "coordinates": {
+          "x": -78.315488806069,
+          "y": 35.833246009265
+        },
+        "addressComponents": {
+          "zip": "27597",
+          "streetName": "WAKELON",
+          "preType": "",
+          "city": "ZEBULON",
+          "preDirection": "",
+          "suffixDirection": "",
+          "fromAddress": "101",
+          "state": "NC",
+          "suffixType": "ST",
+          "toAddress": "129",
+          "suffixQualifier": "",
+          "preQualifier": ""
+        },
+        "matchedAddress": "121 WAKELON ST, ZEBULON, NC, 27597"
+      }
+    ]
+  },
+  {
+    "id": "loc_smithfields_garner_jones_sausage",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=4000+Jones+Sausage+Rd%2C+Garner%2C+NC+27529&benchmark=Public_AR_Current&format=json",
+    "checked_at": "2026-11-28",
+    "input_address": "4000 Jones Sausage Rd, Garner, NC 27529",
+    "matches": [
+      {
+        "tigerLine": {
+          "side": "L",
+          "tigerLineId": "640560718"
+        },
+        "coordinates": {
+          "x": -78.58001876048,
+          "y": 35.726397584467
+        },
+        "addressComponents": {
+          "zip": "27529",
+          "streetName": "JONES SAUSAGE",
+          "preType": "",
+          "city": "GARNER",
+          "preDirection": "",
+          "suffixDirection": "",
+          "fromAddress": "4098",
+          "state": "NC",
+          "suffixType": "RD",
+          "toAddress": "4000",
+          "suffixQualifier": "",
+          "preQualifier": ""
+        },
+        "matchedAddress": "4000 JONES SAUSAGE RD, GARNER, NC, 27529"
+      }
+    ]
+  },
+  {
+    "id": "loc_smithfields_garner_veterans",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=5180+Veterans+Pkwy%2C+Garner%2C+NC+27529&benchmark=Public_AR_Current&format=json",
+    "checked_at": "2026-11-28",
+    "input_address": "5180 Veterans Pkwy, Garner, NC 27529",
+    "matches": []
+  },
+  {
+    "id": "loc_smithfields_fuquay_varina",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1440+E+Broad+St%2C+Fuquay+Varina%2C+NC+27526&benchmark=Public_AR_Current&format=json",
+    "checked_at": "2026-11-28",
+    "input_address": "1440 E Broad St, Fuquay Varina, NC 27526",
+    "matches": [
+      {
+        "tigerLine": {
+          "side": "R",
+          "tigerLineId": "647291313"
+        },
+        "coordinates": {
+          "x": -78.775269058094,
+          "y": 35.594690945729
+        },
+        "addressComponents": {
+          "zip": "27526",
+          "streetName": "BROAD",
+          "preType": "",
+          "city": "FUQUAY VARINA",
+          "preDirection": "E",
+          "suffixDirection": "",
+          "fromAddress": "1200",
+          "state": "NC",
+          "suffixType": "ST",
+          "toAddress": "1498",
+          "suffixQualifier": "",
+          "preQualifier": ""
+        },
+        "matchedAddress": "1440 E BROAD ST, FUQUAY VARINA, NC, 27526"
+      }
+    ]
+  },
+  {
+    "id": "loc_american_glenwood",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=6450+Glenwood+Ave%2C+Raleigh%2C+NC+&benchmark=Public_AR_Current&format=json",
+    "checked_at": "2026-11-28",
+    "input_address": "6450 Glenwood Ave, Raleigh, NC ",
+    "matches": [
+      {
+        "tigerLine": {
+          "side": "R",
+          "tigerLineId": "656694438"
+        },
+        "coordinates": {
+          "x": -78.705740997219,
+          "y": 35.858534750348
+        },
+        "addressComponents": {
+          "zip": "27612",
+          "streetName": "GLENWOOD",
+          "preType": "",
+          "city": "RALEIGH",
+          "preDirection": "",
+          "suffixDirection": "",
+          "fromAddress": "6100",
+          "state": "NC",
+          "suffixType": "AVE",
+          "toAddress": "6498",
+          "suffixQualifier": "",
+          "preQualifier": ""
+        },
+        "matchedAddress": "6450 GLENWOOD AVE, RALEIGH, NC, 27612"
+      }
+    ]
+  },
+  {
+    "id": "loc_american_new_bern",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=3810+New+Bern+Ave%2C+Raleigh%2C+NC+&benchmark=Public_AR_Current&format=json",
+    "checked_at": "2026-11-28",
+    "input_address": "3810 New Bern Ave, Raleigh, NC ",
+    "matches": [
+      {
+        "tigerLine": {
+          "side": "R",
+          "tigerLineId": "208361326"
+        },
+        "coordinates": {
+          "x": -78.575922569655,
+          "y": 35.797812496064
+        },
+        "addressComponents": {
+          "zip": "27610",
+          "streetName": "NEW BERN",
+          "preType": "",
+          "city": "RALEIGH",
+          "preDirection": "",
+          "suffixDirection": "",
+          "fromAddress": "3800",
+          "state": "NC",
+          "suffixType": "AVE",
+          "toAddress": "3898",
+          "suffixQualifier": "",
+          "preQualifier": ""
+        },
+        "matchedAddress": "3810 NEW BERN AVE, RALEIGH, NC, 27610"
+      }
+    ]
+  },
+  {
+    "id": "loc_american_six_forks",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=8909+Six+Forks+Rd%2C+Raleigh%2C+NC+&benchmark=Public_AR_Current&format=json",
+    "checked_at": "2026-11-28",
+    "input_address": "8909 Six Forks Rd, Raleigh, NC ",
+    "matches": [
+      {
+        "tigerLine": {
+          "side": "L",
+          "tigerLineId": "647298859"
+        },
+        "coordinates": {
+          "x": -78.652350376624,
+          "y": 35.901052665914
+        },
+        "addressComponents": {
+          "zip": "27615",
+          "streetName": "SIX FORKS",
+          "preType": "",
+          "city": "RALEIGH",
+          "preDirection": "",
+          "suffixDirection": "",
+          "fromAddress": "8901",
+          "state": "NC",
+          "suffixType": "RD",
+          "toAddress": "8999",
+          "suffixQualifier": "",
+          "preQualifier": ""
+        },
+        "matchedAddress": "8909 SIX FORKS RD, RALEIGH, NC, 27615"
+      }
+    ]
+  },
+  {
+    "id": "loc_american_garner",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1421+US-70%2C+Garner%2C+NC+27529&benchmark=Public_AR_Current&format=json",
+    "checked_at": "2026-11-28",
+    "input_address": "1421 US-70, Garner, NC 27529",
+    "matches": [
+      {
+        "tigerLine": {
+          "side": "L",
+          "tigerLineId": "647330050"
+        },
+        "coordinates": {
+          "x": -78.645162186119,
+          "y": 35.722462565423
+        },
+        "addressComponents": {
+          "zip": "27529",
+          "streetName": "70",
+          "preType": "US HWY",
+          "city": "GARNER",
+          "preDirection": "",
+          "suffixDirection": "",
+          "fromAddress": "1401",
+          "state": "NC",
+          "suffixType": "",
+          "toAddress": "1499",
+          "suffixQualifier": "",
+          "preQualifier": ""
+        },
+        "matchedAddress": "1421 US HWY 70, GARNER, NC, 27529"
+      }
+    ]
+  },
+  {
+    "id": "loc_tidal_apex",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1950+Lake+Pine+Dr%2C+Apex%2C+NC+&benchmark=Public_AR_Current&format=json",
+    "checked_at": "2026-11-28",
+    "input_address": "1950 Lake Pine Dr, Apex, NC ",
+    "matches": [
+      {
+        "tigerLine": {
+          "side": "L",
+          "tigerLineId": "208352544"
+        },
+        "coordinates": {
+          "x": -78.822438596555,
+          "y": 35.742772595217
+        },
+        "addressComponents": {
+          "zip": "27502",
+          "streetName": "LAKE PINE",
+          "preType": "",
+          "city": "APEX",
+          "preDirection": "",
+          "suffixDirection": "",
+          "fromAddress": "1998",
+          "state": "NC",
+          "suffixType": "DR",
+          "toAddress": "1900",
+          "suffixQualifier": "",
+          "preQualifier": ""
+        },
+        "matchedAddress": "1950 LAKE PINE DR, APEX, NC, 27502"
+      }
+    ]
+  },
+  {
+    "id": "loc_jasons_raleigh_brier_creek",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=8421+Brier+Creek+Pkwy%2C+Raleigh%2C+NC+27617&benchmark=Public_AR_Current&format=json",
+    "checked_at": "2026-11-28",
+    "input_address": "8421 Brier Creek Pkwy, Raleigh, NC 27617",
+    "matches": [
+      {
+        "tigerLine": {
+          "side": "L",
+          "tigerLineId": "208345914"
+        },
+        "coordinates": {
+          "x": -78.785654109758,
+          "y": 35.907336662182
+        },
+        "addressComponents": {
+          "zip": "27617",
+          "streetName": "BRIER CREEK",
+          "preType": "",
+          "city": "RALEIGH",
+          "preDirection": "",
+          "suffixDirection": "",
+          "fromAddress": "8301",
+          "state": "NC",
+          "suffixType": "PKWY",
+          "toAddress": "8519",
+          "suffixQualifier": "",
+          "preQualifier": ""
+        },
+        "matchedAddress": "8421 BRIER CREEK PKWY, RALEIGH, NC, 27617"
+      }
+    ]
+  },
+  {
+    "id": "loc_jasons_raleigh_spring_forest",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=909+Spring+Forest+Rd%2C+Raleigh%2C+NC+27609&benchmark=Public_AR_Current&format=json",
+    "checked_at": "2026-11-28",
+    "input_address": "909 Spring Forest Rd, Raleigh, NC 27609",
+    "matches": [
+      {
+        "tigerLine": {
+          "side": "L",
+          "tigerLineId": "72595836"
+        },
+        "coordinates": {
+          "x": -78.622557663563,
+          "y": 35.867054180424
+        },
+        "addressComponents": {
+          "zip": "27609",
+          "streetName": "SPRING FOREST",
+          "preType": "",
+          "city": "RALEIGH",
+          "preDirection": "",
+          "suffixDirection": "",
+          "fromAddress": "901",
+          "state": "NC",
+          "suffixType": "RD",
+          "toAddress": "999",
+          "suffixQualifier": "",
+          "preQualifier": ""
+        },
+        "matchedAddress": "909 SPRING FOREST RD, RALEIGH, NC, 27609"
+      }
+    ]
+  },
+  {
+    "id": "loc_kendra_north_hills",
+    "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=4321+Lassiter+at+North+Hills+Ave%2C+Raleigh%2C+NC+27609&benchmark=Public_AR_Current&format=json",
+    "checked_at": "2026-11-28",
+    "input_address": "4321 Lassiter at North Hills Ave, Raleigh, NC 27609",
+    "matches": [
+      {
+        "tigerLine": {
+          "side": "L",
+          "tigerLineId": "612814115"
+        },
+        "coordinates": {
+          "x": -78.643128328972,
+          "y": 35.837496887499
+        },
+        "addressComponents": {
+          "zip": "27609",
+          "streetName": "LASSITER AT NORTH HILLS",
+          "preType": "",
+          "city": "RALEIGH",
+          "preDirection": "",
+          "suffixDirection": "",
+          "fromAddress": "4301",
+          "state": "NC",
+          "suffixType": "AVE",
+          "toAddress": "4399",
+          "suffixQualifier": "",
+          "preQualifier": ""
+        },
+        "matchedAddress": "4321 LASSITER AT NORTH HILLS AVE, RALEIGH, NC, 27609"
+      }
+    ]
+  }
+]

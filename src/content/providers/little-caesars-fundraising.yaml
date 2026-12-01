@@ -10,6 +10,7 @@ meta:
   deleted_by: null
   deletion_reason: null
 identity:
+  brand_id: brand-little-caesars-fundraising
   name: "Little Caesars Fundraising"
   slug: "little-caesars-fundraising"
   legal_name: null

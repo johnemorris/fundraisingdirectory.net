@@ -1,0 +1,70 @@
+{
+  "checked_at": "2026-11-28T21:23:07.088Z",
+  "staging_url": "https://fundraisingdirectory-net-staging.red-pond-a702.workers.dev",
+  "code_commit": "223dde0e13125c23c6ed67f171e375ab1ab01a14",
+  "staging_version": "e8c05197-0a03-43dc-8c24-b8b056d0637f",
+  "status": {
+    "service": "FundraisingDirectory.net",
+    "version": "223dde0e",
+    "buildTime": "2026-11-28T21:22:10.080Z",
+    "statusCode": 200,
+    "status": "OK",
+    "location": "preview"
+  },
+  "observations": [
+    {
+      "path": "/",
+      "status": 200,
+      "robots": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/providers/local/?campaign=smoke",
+      "status": 200,
+      "robots": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/providers/local/?zip=bad&radius=999",
+      "status": 200,
+      "robots": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/local/wake-county-nc/",
+      "status": 200,
+      "robots": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/providers/culver-s/",
+      "status": 200,
+      "robots": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/providers/?compare=sky-zone&compare=culver-s",
+      "status": 200,
+      "robots": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/search/?q=culver",
+      "status": 200,
+      "robots": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/brands/brand-culver-s/primary.png",
+      "status": 200,
+      "robots": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/Candy.html/",
+      "status": 301,
+      "robots": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/missing-branding-staging-check",
+      "status": 404,
+      "robots": "noindex, nofollow, noarchive"
+    }
+  ],
+  "production_deployment_unchanged": true,
+  "production_deployment_id": "ea5c1112-2764-416b-a914-52f94eafcce1",
+  "production_version_id": "cedafadb-60a1-4bc9-9925-417397d8197d",
+  "note": "Only the isolated staging Worker was deployed. Production deployments compared equal before and after; no production routes or bindings changed."
+}

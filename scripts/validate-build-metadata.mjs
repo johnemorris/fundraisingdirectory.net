@@ -1,4 +1,4 @@
-import { readFile, readdir } from "node:fs/promises";
+import { readFile, readdir, access } from "node:fs/promises";
 import { loadEnv } from "vite";
 import { createAnalyticsBuildConfig } from "./analytics-config.mjs";
 import { resolveCommit, resolveLocation } from "./build-metadata.mjs";
@@ -18,6 +18,9 @@ if (status.service !== "FundraisingDirectory.net" || status.statusCode !== 200 |
 }
 if (status.version !== expectedVersion) throw new Error("Status version does not match the build commit");
 if (status.location !== resolveLocation(env)) throw new Error("Status location does not match the build environment");
+let hasReviewGallery = false;
+try { await access('dist/branding-review/index.html'); hasReviewGallery = true; } catch(error) { if(error.code !== 'ENOENT') throw error; }
+if (hasReviewGallery !== (status.location !== 'production')) throw new Error('Branding review gallery must exist only in development/preview builds');
 if (!/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}\.\d{3}Z$/.test(status.buildTime) || Number.isNaN(Date.parse(status.buildTime))) {
   throw new Error("Status build time is not a UTC ISO 8601 timestamp");
 }

@@ -1,0 +1,3397 @@
+{
+  "completed_at": "2026-11-29",
+  "updated_at": "2026-11-29",
+  "brands": [
+    {
+      "brand_id": "brand-99pledges",
+      "name": "99Pledges",
+      "official_page": "https://99pledges.com/",
+      "source_url": "https://99pledges.com/wp-content/uploads/2026/07/99-Pledges-Logo-WhiteGreen-New.svg",
+      "acquired_at": "2026-11-28",
+      "status": "integrated",
+      "notes": "Authentic business logo selected from its official website header/footer. Original artwork retained; no redraw or recolor.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://99pledges.com/",
+          "status": 200,
+          "error": null
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-99pledges/primary.svg",
+        "width": 300,
+        "height": 96,
+        "sha256": "d1d96c884d74c9e9d33aa83b037228ff47ef7e483cbf9c7f41e6a09daf20d0ff",
+        "surface": "dark",
+        "source": {
+          "url": "https://99pledges.com/wp-content/uploads/2026/07/99-Pledges-Logo-WhiteGreen-New.svg",
+          "checked_at": "2026-11-29",
+          "notes": "Authentic business logo selected from its official website header/footer. Original artwork retained; no redraw or recolor."
+        },
+        "acquired_at": "2026-11-28",
+        "original_sha256": "9b33a63d9710e04240dadd1f630c3661d7685e3db0d3eca47ab5fb8bc68ec6d3",
+        "optimization": {
+          "method": "SVG sanitized; CSS inlined; structural optimization at five-decimal precision",
+          "original_bytes": 12285,
+          "output_bytes": 9166
+        }
+      }
+    },
+    {
+      "brand_id": "brand-american-pride-xpress-carwash",
+      "name": "American Pride Xpress Carwash",
+      "official_page": "https://americanpridexpress.com/",
+      "source_url": "https://d2if3j13w19mqs.cloudfront.net/6a474f84d7378f9c545eb849/americanpridexpress.com/images/cf4c525c969d50bd3d3d8e14d19688f0bea7418abe2dbdadb48f23fd2108315f.avif",
+      "acquired_at": "2026-11-28",
+      "status": "integrated",
+      "notes": "Authentic business logo selected from its official website header/footer. Original artwork retained; no redraw or recolor. Browser-delivered original is AVIF despite .bin temporary extension; convert faithfully with Sharp.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://www.americanpridexpress.com/",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://americanpridexpress.com/",
+          "status": 200,
+          "note": "Official alternate domain/page visited for canonical logo."
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-american-pride-xpress-carwash/primary.webp",
+        "width": 300,
+        "height": 174,
+        "sha256": "838b449f9c70e49bd43e66a1127e9ede05d9f396d6fdb15b1ef0edde1203c870",
+        "surface": "light",
+        "source": {
+          "url": "https://d2if3j13w19mqs.cloudfront.net/6a474f84d7378f9c545eb849/americanpridexpress.com/images/cf4c525c969d50bd3d3d8e14d19688f0bea7418abe2dbdadb48f23fd2108315f.avif",
+          "checked_at": "2026-11-29",
+          "notes": "Authentic business logo selected from its official website header/footer. Original artwork retained; no redraw or recolor. Browser-delivered original is AVIF despite .bin temporary extension; convert faithfully with Sharp."
+        },
+        "acquired_at": "2026-11-28",
+        "original_sha256": "6bdf9029b275dbb4588c0a4c84643a717d91515b143ae74406410bef3b06403a",
+        "optimization": {
+          "method": "WEBP lossless encoding; metadata removed",
+          "original_bytes": 12898,
+          "output_bytes": 48654
+        }
+      }
+    },
+    {
+      "brand_id": "brand-autobell-car-wash",
+      "name": "Autobell Car Wash",
+      "official_page": "https://www.autobell.com/",
+      "source_url": "https://www.autobell.com/static/92e50a2e17e4220aadb5e9e2c4ae7e4d/d1948/autobell-logo.webp",
+      "acquired_at": "2026-11-28",
+      "status": "integrated",
+      "notes": "Authentic business logo selected from its official website header/footer. Original artwork retained; no redraw or recolor.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://www.autobell.com/",
+          "status": 200,
+          "error": null
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-autobell-car-wash/primary.webp",
+        "width": 266,
+        "height": 262,
+        "sha256": "351d0f4c5f9158391197255a01d061935a74cb51ba8e31e77a0477b4478ababf",
+        "surface": "light",
+        "source": {
+          "url": "https://www.autobell.com/static/92e50a2e17e4220aadb5e9e2c4ae7e4d/d1948/autobell-logo.webp",
+          "checked_at": "2026-11-29",
+          "notes": "Authentic business logo selected from its official website header/footer. Original artwork retained; no redraw or recolor."
+        },
+        "acquired_at": "2026-11-28",
+        "original_sha256": "14c994514f5d07217b6d8de77a885fd9cb64b8cb6cf0628f4984ab566664168d",
+        "optimization": {
+          "method": "WEBP lossless encoding; metadata removed",
+          "original_bytes": 9556,
+          "output_bytes": 37942
+        }
+      }
+    },
+    {
+      "brand_id": "brand-barnes-and-noble",
+      "name": "Barnes & Noble",
+      "official_page": "https://www.barnesandnobleinc.com/",
+      "source_url": "https://www.barnesandnobleinc.com/wp-content/uploads/logo_v4.svg",
+      "acquired_at": "2026-11-28",
+      "status": "integrated",
+      "notes": "Main shopping site has a seasonal holiday wordmark; stable canonical wordmark selected from the official corporate website. Both official sites visited.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://www.barnesandnoble.com/",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.barnesandnobleinc.com/",
+          "status": 200,
+          "note": "Official alternate domain/page visited for canonical logo."
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-barnes-and-noble/primary.svg",
+        "width": 981.66,
+        "height": 135.68,
+        "sha256": "e1a986d98a7c7894645dc35dd5fe625b7da3df3d2a578438a9689d31ce0694d7",
+        "surface": "light",
+        "source": {
+          "url": "https://www.barnesandnobleinc.com/wp-content/uploads/logo_v4.svg",
+          "checked_at": "2026-11-29",
+          "notes": "Main shopping site has a seasonal holiday wordmark; stable canonical wordmark selected from the official corporate website. Both official sites visited."
+        },
+        "acquired_at": "2026-11-28",
+        "original_sha256": "03614dc7294222910a9b452c0bae66735d99b9bc4d3afa4b4911c2c9788f32b2",
+        "optimization": {
+          "method": "SVG sanitized; CSS inlined; structural optimization at five-decimal precision",
+          "original_bytes": 4660,
+          "output_bytes": 3416
+        }
+      }
+    },
+    {
+      "brand_id": "brand-betterworld",
+      "name": "BetterWorld",
+      "official_page": "https://betterworld.org/",
+      "source_url": "https://betterworld.org/assets/brand/wordmark-denim.svg",
+      "acquired_at": "2026-11-28",
+      "status": "integrated",
+      "notes": "Authentic business logo selected from its official website header/footer. Original artwork retained; no redraw or recolor.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://betterworld.org/",
+          "status": 200,
+          "error": null
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-betterworld/primary.svg",
+        "width": 170,
+        "height": 25,
+        "sha256": "3d947d4caf49f7ab052be431077557665ca73346c64099bddad69b77143c749f",
+        "surface": "light",
+        "source": {
+          "url": "https://betterworld.org/assets/brand/wordmark-denim.svg",
+          "checked_at": "2026-11-29",
+          "notes": "Authentic business logo selected from its official website header/footer. Original artwork retained; no redraw or recolor."
+        },
+        "acquired_at": "2026-11-28",
+        "original_sha256": "a076bf2689d432df3950cd4762060094651be51bae27d1d8c89b4074b41771fa",
+        "optimization": {
+          "method": "SVG sanitized; CSS inlined; structural optimization at five-decimal precision",
+          "original_bytes": 3570,
+          "output_bytes": 3569
+        }
+      }
+    },
+    {
+      "brand_id": "brand-biscuitville",
+      "name": "Biscuitville",
+      "official_page": "https://biscuitville.com/",
+      "source_url": "https://biscuitville.com/wp-content/uploads/2024/09/logo.svg",
+      "acquired_at": "2026-11-28",
+      "status": "integrated",
+      "notes": "Authentic business logo selected from its official website header/footer. Original artwork retained; no redraw or recolor.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://biscuitville.com/",
+          "status": 200,
+          "error": null
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-biscuitville/primary.svg",
+        "width": 2592,
+        "height": 430.2,
+        "sha256": "c4ae9c5ad261644e860d4bbdfc31ab4abd3c6677ff6b7711f791941df409c32c",
+        "surface": "light",
+        "source": {
+          "url": "https://biscuitville.com/wp-content/uploads/2024/09/logo.svg",
+          "checked_at": "2026-11-29",
+          "notes": "Authentic business logo selected from its official website header/footer. Original artwork retained; no redraw or recolor."
+        },
+        "acquired_at": "2026-11-28",
+        "original_sha256": "840f0216d0e5008c4a324eab6ddca81476e64257776d9da0f605b76d6a976c30",
+        "optimization": {
+          "method": "SVG sanitized; CSS inlined; structural optimization at five-decimal precision",
+          "original_bytes": 11961,
+          "output_bytes": 10183
+        }
+      }
+    },
+    {
+      "brand_id": "brand-blaze-pizza",
+      "name": "Blaze Pizza",
+      "official_page": "https://www.blazepizza.com/",
+      "source_url": "https://a.storyblok.com/f/318392/870x240/293145d194/logo.svg",
+      "acquired_at": "2026-11-28",
+      "status": "integrated",
+      "notes": "Authentic business logo selected from its official website header/footer. Original artwork retained; no redraw or recolor.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://www.blazepizza.com/",
+          "status": 200,
+          "error": null
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-blaze-pizza/primary.svg",
+        "width": 870,
+        "height": 240,
+        "sha256": "3f3bf979f4e629891ab202fd951bd4c8072e8293e596483445519bba6a6f99b7",
+        "surface": "light",
+        "source": {
+          "url": "https://a.storyblok.com/f/318392/870x240/293145d194/logo.svg",
+          "checked_at": "2026-11-29",
+          "notes": "Authentic business logo selected from its official website header/footer. Original artwork retained; no redraw or recolor."
+        },
+        "acquired_at": "2026-11-28",
+        "original_sha256": "0e595ec679a11ec6a168680c6ff02bc85ee05dc4e0fde1ea16491bd2d4b5b1f4",
+        "optimization": {
+          "method": "SVG sanitized; CSS inlined; structural optimization at five-decimal precision",
+          "original_bytes": 9960,
+          "output_bytes": 6980
+        }
+      }
+    },
+    {
+      "brand_id": "brand-bojangles",
+      "name": "Bojangles",
+      "official_page": "https://bojanglesfranchising.com/",
+      "source_url": "https://bojanglesfranchising.com/wp-content/uploads/2023/03/Bojangles-red-1.png",
+      "acquired_at": "2026-11-28",
+      "status": "integrated",
+      "notes": "Official business website and public official alternate revisited on 2026-11-29. The previously acquired logo is still displayed on the official franchise website. Original colors, proportions and identity retained. Main-site automated access remains challenged; no access-control bypass attempted.",
+      "restrictions": [
+        {
+          "url": "https://bojangles.com/terms-of-use/",
+          "notes": "Terms state Bojangles marks may not be used without prior written permission. Logo acquired from official franchise website; flag for owner review before publication."
+        }
+      ],
+      "attempts": [
+        {
+          "url": "https://www.bojangles.com/",
+          "status": 403,
+          "error": null
+        },
+        {
+          "url": "https://bojanglesfranchising.com/",
+          "status": 200,
+          "note": "Official alternate domain/page visited for canonical logo."
+        },
+        {
+          "url": "https://www.bojangles.com/",
+          "status": 403
+        },
+        {
+          "url": "https://bojanglesfranchising.com/",
+          "status": 200
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-bojangles/primary.webp",
+        "width": 400,
+        "height": 125,
+        "sha256": "962ded907a6196164559e72819fab559ffb948e456823b047cd1fac481a7cb1e",
+        "surface": "light",
+        "source": {
+          "url": "https://bojanglesfranchising.com/wp-content/uploads/2023/03/Bojangles-red-1.png",
+          "checked_at": "2026-11-29",
+          "notes": "Official business website and public official alternate revisited on 2026-11-29. The previously acquired logo is still displayed on the official franchise website. Original colors, proportions and identity retained. Main-site automated access remains challenged; no access-control bypass attempted."
+        },
+        "acquired_at": "2026-11-28",
+        "original_sha256": "727e51f7aa3a97d56b49cecebbdc8564f1ada107f39578b08d065e9c36bfd172",
+        "optimization": {
+          "method": "WEBP lossless encoding; metadata removed",
+          "original_bytes": 6785,
+          "output_bytes": 5636
+        }
+      },
+      "publication_decision": {
+        "basis": "owner-directed-editorial-identification",
+        "decided_at": "2026-11-29",
+        "notes": "Owner explicitly directed integration of the seven authentic official logos, with actual usage restrictions documented separately for owner review. Editorial business identification only; no permission, affiliation or endorsement claimed."
+      }
+    },
+    {
+      "brand_id": "brand-bonfire",
+      "name": "Bonfire",
+      "official_page": "https://www.bonfire.com/",
+      "source_url": "https://framerusercontent.com/images/96XlMEYWXTVNQanEjvWZ2zbC37Q.svg?width=100&height=24",
+      "acquired_at": "2026-11-28",
+      "status": "integrated",
+      "notes": "Authentic business logo selected from its official website header/footer. Original artwork retained; no redraw or recolor.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://www.bonfire.com/",
+          "status": 200,
+          "error": null
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-bonfire/primary.svg",
+        "width": 100,
+        "height": 24,
+        "sha256": "06dfbe739efad7b03d9ea4a20d5faf9d550be99807bc26fe5615e6eef246a5a6",
+        "surface": "light",
+        "source": {
+          "url": "https://framerusercontent.com/images/96XlMEYWXTVNQanEjvWZ2zbC37Q.svg?width=100&height=24",
+          "checked_at": "2026-11-29",
+          "notes": "Authentic business logo selected from its official website header/footer. Original artwork retained; no redraw or recolor."
+        },
+        "acquired_at": "2026-11-28",
+        "original_sha256": "2659f5c414ae694bb420d22a0f3feac1b5d98887823e43c557823781feee2156",
+        "optimization": {
+          "method": "SVG sanitized; CSS inlined; structural optimization at five-decimal precision",
+          "original_bytes": 2742,
+          "output_bytes": 2763
+        }
+      }
+    },
+    {
+      "brand_id": "brand-booster",
+      "name": "Booster",
+      "official_page": "https://boosterthon.com/",
+      "source_url": "https://boosterthon.com/wp-content/uploads/2024/11/m-logo-color-e1779122483400.png",
+      "acquired_at": "2026-11-28",
+      "status": "integrated",
+      "notes": "Authentic business logo selected from its official website header/footer. Original artwork retained; no redraw or recolor. choosebooster.com redirects to boosterthon.com; selected its current official Boosterthon mark.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://www.choosebooster.com/",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://boosterthon.com/",
+          "status": 200,
+          "note": "Official alternate domain/page visited for canonical logo."
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-booster/primary.webp",
+        "width": 1265,
+        "height": 195,
+        "sha256": "c6b3b57a6ea111210d92d8c7816af430fe6e4fcf0ca2dc6365367916c8b06210",
+        "surface": "light",
+        "source": {
+          "url": "https://boosterthon.com/wp-content/uploads/2024/11/m-logo-color-e1779122483400.png",
+          "checked_at": "2026-11-29",
+          "notes": "Authentic business logo selected from its official website header/footer. Original artwork retained; no redraw or recolor. choosebooster.com redirects to boosterthon.com; selected its current official Boosterthon mark."
+        },
+        "acquired_at": "2026-11-28",
+        "original_sha256": "54ed1ebf0b08c2e155fd7d21e0d6eda7578fbd9011685f080a279b5c5878eb4f",
+        "optimization": {
+          "method": "WEBP lossless encoding; metadata removed",
+          "original_bytes": 55183,
+          "output_bytes": 33092
+        }
+      }
+    },
+    {
+      "brand_id": "brand-box-tops-for-education",
+      "name": "Box Tops for Education",
+      "official_page": "https://boxtops4education.com/",
+      "source_url": "https://edge.sitecorecloud.io/generalmill1621-cmsplatforme170-production28a1-f426/media/Project/GMI/BoxTops/BTFE/logo-box-tops-for-education.svg?iar=0",
+      "acquired_at": "2026-11-28",
+      "status": "integrated",
+      "notes": "Authentic business logo selected from its official website header/footer. Original artwork retained; no redraw or recolor.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://boxtops4education.com/",
+          "status": 200,
+          "error": null
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-box-tops-for-education/primary.svg",
+        "width": 105,
+        "height": 96,
+        "sha256": "b9b45cb70de82ceaddcb54387dd847bf8ab5ac1a8d6610e9d5a7f188b136abd0",
+        "surface": "light",
+        "source": {
+          "url": "https://edge.sitecorecloud.io/generalmill1621-cmsplatforme170-production28a1-f426/media/Project/GMI/BoxTops/BTFE/logo-box-tops-for-education.svg?iar=0",
+          "checked_at": "2026-11-29",
+          "notes": "Authentic business logo selected from its official website header/footer. Original artwork retained; no redraw or recolor."
+        },
+        "acquired_at": "2026-11-28",
+        "original_sha256": "4da2f3d0f901cf9a6387fbf258baea561cdb0c5ab977e9555cc057fec9b56676",
+        "optimization": {
+          "method": "SVG sanitized; CSS inlined; structural optimization at five-decimal precision",
+          "original_bytes": 11575,
+          "output_bytes": 11544
+        }
+      }
+    },
+    {
+      "brand_id": "brand-buffalo-wild-wings",
+      "name": "Buffalo Wild Wings",
+      "official_page": "https://www.buffalowildwings.com/",
+      "source_url": "https://www.buffalowildwings.com/assets/icons/bww-header-logo.svg",
+      "acquired_at": "2026-11-28",
+      "status": "integrated",
+      "notes": "Authentic business logo selected from its official website header/footer. Original artwork retained; no redraw or recolor. Visual review confirmed black wordmark/yellow emblem, so use a light surface.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://www.buffalowildwings.com/",
+          "status": 200,
+          "error": null
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-buffalo-wild-wings/primary.svg",
+        "width": 133,
+        "height": 60,
+        "sha256": "0d01db0938e15589cfbf3532f532090c6d2df7b03be2ca957cf94eb168798455",
+        "surface": "light",
+        "source": {
+          "url": "https://www.buffalowildwings.com/assets/icons/bww-header-logo.svg",
+          "checked_at": "2026-11-29",
+          "notes": "Authentic business logo selected from its official website header/footer. Original artwork retained; no redraw or recolor. Visual review confirmed black wordmark/yellow emblem, so use a light surface."
+        },
+        "acquired_at": "2026-11-28",
+        "original_sha256": "0965e61086d44b3d501dfa7de2f68d3c20f5f4ccdf32032393969fe6542c5e51",
+        "optimization": {
+          "method": "SVG sanitized; CSS inlined; structural optimization at five-decimal precision",
+          "original_bytes": 8844,
+          "output_bytes": 6075
+        }
+      }
+    },
+    {
+      "brand_id": "brand-california-pizza-kitchen",
+      "name": "California Pizza Kitchen",
+      "official_page": "https://www.cpk.com/",
+      "source_url": "https://www.cpk.com/",
+      "acquired_at": "2026-11-28",
+      "status": "integrated",
+      "notes": "Authentic business logo selected from its official website header/footer. Original artwork retained; no redraw or recolor. Inline SVG nodes exported with computed inherited presentation styles; raw SVG retained in raw-*.svg. Preserve geometry and colors during sanitization.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://www.cpk.com/",
+          "status": 200,
+          "error": null
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-california-pizza-kitchen/primary.svg",
+        "width": 536.528,
+        "height": 185.614,
+        "sha256": "c5329c12e27644d49d86a225cdbb85bc0944af1c8ae60486106036224f998733",
+        "surface": "light",
+        "source": {
+          "url": "https://www.cpk.com/",
+          "checked_at": "2026-11-29",
+          "notes": "Authentic business logo selected from its official website header/footer. Original artwork retained; no redraw or recolor. Inline SVG nodes exported with computed inherited presentation styles; raw SVG retained in raw-*.svg. Preserve geometry and colors during sanitization."
+        },
+        "acquired_at": "2026-11-28",
+        "original_sha256": "7d936e8232458b9742fd185becec816a3aa6eca5c49e4c3aea228c999b09b5d9",
+        "optimization": {
+          "method": "SVG sanitized; CSS inlined; structural optimization at five-decimal precision",
+          "original_bytes": 15523,
+          "output_bytes": 8136
+        }
+      },
+      "source_selector": "a.cpk-header-logo svg",
+      "extraction": {
+        "raw_sha256": "e7500c0629be3ecf6ad4cb23f050585347f67c8e7a037b31aa93d25844260d73",
+        "raw_bytes": 9127,
+        "crop": null,
+        "presentation_styles_materialized": true
+      }
+    },
+    {
+      "brand_id": "brand-cars-vehicle-donation",
+      "name": "CARS",
+      "official_page": "https://careasy.org/",
+      "source_url": "https://careasy.org/sites/indition/cars_2016/uploads/2020/420/assets/CARS-built.svg",
+      "acquired_at": "2026-11-28",
+      "status": "integrated",
+      "notes": "Authentic business logo selected from its official website header/footer. Original artwork retained; no redraw or recolor.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://careasy.org/",
+          "status": 200,
+          "error": null
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-cars-vehicle-donation/primary.svg",
+        "width": 240.9,
+        "height": 240.9,
+        "sha256": "af3b0d0c981633da7946f087107fe8e8e89c5edeb1271dc3693807dd4b1337f2",
+        "surface": "light",
+        "source": {
+          "url": "https://careasy.org/sites/indition/cars_2016/uploads/2020/420/assets/CARS-built.svg",
+          "checked_at": "2026-11-29",
+          "notes": "Authentic business logo selected from its official website header/footer. Original artwork retained; no redraw or recolor."
+        },
+        "acquired_at": "2026-11-28",
+        "original_sha256": "57b0359d1189b27e07f71913f7cdd34fcdc42bcb1b391f9d9548b0c380a9ebca",
+        "optimization": {
+          "method": "SVG sanitized; CSS inlined; structural optimization at five-decimal precision",
+          "original_bytes": 18571,
+          "output_bytes": 12968
+        }
+      }
+    },
+    {
+      "brand_id": "brand-charleston-wrap",
+      "name": "Charleston Wrap",
+      "official_page": "https://www.registercw.com/registrant/registration",
+      "source_url": "https://www.registercw.com/_next/static/media/logo-black.156eb8c5.png",
+      "acquired_at": "2026-11-28",
+      "status": "integrated",
+      "notes": "Official business website and public official alternate revisited on 2026-11-29. The previously acquired logo is still displayed on the official fundraiser registration header. Original colors, proportions and identity retained. Main-site automated access remains challenged; no access-control bypass attempted.",
+      "restrictions": [
+        {
+          "url": "https://charlestonwrap.com/terms-conditions/",
+          "notes": "Terms restrict reproduction/display beyond permitted non-commercial/purchasing uses without authorization. Logo acquired from the official participant-registration portal; flag owner review."
+        }
+      ],
+      "attempts": [
+        {
+          "url": "https://charlestonwrap.com/",
+          "status": 403,
+          "error": null
+        },
+        {
+          "url": "https://www.registercw.com/registrant/registration",
+          "status": 200,
+          "note": "Official alternate domain/page visited for canonical logo."
+        },
+        {
+          "url": "https://charlestonwrap.com/",
+          "status": 403
+        },
+        {
+          "url": "https://www.registercw.com/registrant/registration",
+          "status": 200
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-charleston-wrap/primary.webp",
+        "width": 518,
+        "height": 112,
+        "sha256": "e42b230bfb2f59eeb8c4793532c1eddd2e571cba9d003106c6b4f3c500ada626",
+        "surface": "light",
+        "source": {
+          "url": "https://www.registercw.com/_next/static/media/logo-black.156eb8c5.png",
+          "checked_at": "2026-11-29",
+          "notes": "Official business website and public official alternate revisited on 2026-11-29. The previously acquired logo is still displayed on the official fundraiser registration header. Original colors, proportions and identity retained. Main-site automated access remains challenged; no access-control bypass attempted."
+        },
+        "acquired_at": "2026-11-28",
+        "original_sha256": "a3990945c7c1ba8e4b8e23567f629fa1ceccec6a60caa8552fa6675bd672b85c",
+        "optimization": {
+          "method": "WEBP lossless encoding; metadata removed",
+          "original_bytes": 17727,
+          "output_bytes": 4338
+        }
+      },
+      "publication_decision": {
+        "basis": "owner-directed-editorial-identification",
+        "decided_at": "2026-11-29",
+        "notes": "Owner explicitly directed integration of the seven authentic official logos, with actual usage restrictions documented separately for owner review. Editorial business identification only; no permission, affiliation or endorsement claimed."
+      }
+    },
+    {
+      "brand_id": "brand-chick-fil-a",
+      "name": "Chick-fil-A",
+      "official_page": "https://www.chick-fil-a.com/",
+      "source_url": "https://www.chick-fil-a.com/wp-content/uploads/sites/2/2025/04/Chick-fil-A-header-logo.svg",
+      "acquired_at": "2026-11-28",
+      "status": "integrated",
+      "notes": "Authentic business logo selected from its official website header/footer. Original artwork retained; no redraw or recolor.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://www.chick-fil-a.com/",
+          "status": 200,
+          "error": null
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-chick-fil-a/primary.svg",
+        "width": 76,
+        "height": 77,
+        "sha256": "76882ad2210c2900469a8cac662b3e15fc6936502c8f9ce28c7683b5d2337ff3",
+        "surface": "light",
+        "source": {
+          "url": "https://www.chick-fil-a.com/wp-content/uploads/sites/2/2025/04/Chick-fil-A-header-logo.svg",
+          "checked_at": "2026-11-29",
+          "notes": "Authentic business logo selected from its official website header/footer. Original artwork retained; no redraw or recolor."
+        },
+        "acquired_at": "2026-11-28",
+        "original_sha256": "59876ecb0031dd80753e83346bd6295b4fdeefea82523602459680e0db74d493",
+        "optimization": {
+          "method": "SVG sanitized; CSS inlined; structural optimization at five-decimal precision",
+          "original_bytes": 5111,
+          "output_bytes": 3748
+        }
+      }
+    },
+    {
+      "brand_id": "brand-chipotle-community-fundraising",
+      "name": "Chipotle Community Fundraising",
+      "official_page": "https://community.chipotle.com/",
+      "source_url": "https://community.chipotle.com/wp-content/uploads/2020/07/logo_round.png",
+      "acquired_at": "2026-11-28",
+      "status": "integrated",
+      "notes": "Authentic business logo selected from its official website header/footer. Original artwork retained; no redraw or recolor.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://community.chipotle.com/",
+          "status": 200,
+          "error": null
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-chipotle-community-fundraising/primary.webp",
+        "width": 343,
+        "height": 343,
+        "sha256": "105dc9d4dd3815fac68c6d010d1b871ed4a047ff36e12cde4faabca6a59b6a6f",
+        "surface": "light",
+        "source": {
+          "url": "https://community.chipotle.com/wp-content/uploads/2020/07/logo_round.png",
+          "checked_at": "2026-11-29",
+          "notes": "Authentic business logo selected from its official website header/footer. Original artwork retained; no redraw or recolor."
+        },
+        "acquired_at": "2026-11-28",
+        "original_sha256": "f7a212c26157752c2c69fc5c54a40794265b9273f5150d590cdc76411360dd9a",
+        "optimization": {
+          "method": "WEBP lossless encoding; metadata removed",
+          "original_bytes": 9610,
+          "output_bytes": 9824
+        }
+      }
+    },
+    {
+      "brand_id": "brand-chuck-e-cheese",
+      "name": "Chuck E. Cheese",
+      "official_page": "https://www.chuckecheese.com/",
+      "source_url": "https://www.chuckecheese.com/",
+      "acquired_at": "2026-11-28",
+      "status": "integrated",
+      "notes": "Current official homepage header SVG revisited and exported with computed presentation styles; original vector paths, colors and proportions retained. Both desktop and footer variants were available; canonical header identity selected. The header includes white lettering; a navy component backing preserves its complete wordmark without recoloring.",
+      "restrictions": [
+        {
+          "url": "https://www.chuckecheese.com/copyright-and-trademarks/",
+          "notes": "Previously verified explicit policy restricts reproduction/display without written authorization. Acquired privately; requires owner review before publication."
+        }
+      ],
+      "attempts": [
+        {
+          "url": "https://www.chuckecheese.com/",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.chuckecheese.com/",
+          "status": 200
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-chuck-e-cheese/primary.svg",
+        "width": 222,
+        "height": 80,
+        "sha256": "4e053f053001105c45405a6402eed22f488e10619650314ba6f705ed5f279f9a",
+        "surface": "dark",
+        "source": {
+          "url": "https://www.chuckecheese.com/",
+          "checked_at": "2026-11-29",
+          "notes": "Current official homepage header SVG revisited and exported with computed presentation styles; original vector paths, colors and proportions retained. Both desktop and footer variants were available; canonical header identity selected. The header includes white lettering; a navy component backing preserves its complete wordmark without recoloring."
+        },
+        "acquired_at": "2026-11-28",
+        "original_sha256": "a09615ca67e18dfeb9967a8c0e5193338e0b8b5683c585af08a1f50b7a2eb8e0",
+        "optimization": {
+          "method": "SVG sanitized; CSS inlined; structural optimization at five-decimal precision",
+          "original_bytes": 16550,
+          "output_bytes": 14916
+        }
+      },
+      "publication_decision": {
+        "basis": "owner-directed-editorial-identification",
+        "decided_at": "2026-11-29",
+        "notes": "Owner explicitly directed integration of the seven authentic official logos, with actual usage restrictions documented separately for owner review. Editorial business identification only; no permission, affiliation or endorsement claimed."
+      },
+      "source_selector": "svg.cec-logo",
+      "extraction": {
+        "raw_sha256": "f7b0095bbd72f180e5e6c2f1440c6e938b816195b0d72a1a50bd0a78d817bfcf",
+        "raw_bytes": 12740,
+        "crop": null,
+        "presentation_styles_materialized": true
+      }
+    },
+    {
+      "brand_id": "brand-culver-s",
+      "name": "Culver's",
+      "official_page": "https://www.culvers.com/locator",
+      "source_url": "https://cdn.culvers.com/media-center/media-assets/Culvers-Logos.zip",
+      "acquired_at": "2026-11-28",
+      "status": "integrated",
+      "notes": "Existing official media PNG source retained, encoded losslessly for local delivery. Current official header SVG independently acquired as an alternate. Preserve the media signature’s native clearspace; alternate SVG clearspace requires separate review.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://www.culvers.com/locator",
+          "status": 200,
+          "error": null
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-culver-s/primary.webp",
+        "width": 1500,
+        "height": 900,
+        "sha256": "cfb5f5c7a67969a4ce6a8a386de319e8225bee1480f63c83f8faf9bb9be124dd",
+        "surface": "light",
+        "source": {
+          "url": "https://cdn.culvers.com/media-center/media-assets/Culvers-Logos.zip",
+          "checked_at": "2026-11-29",
+          "notes": "Existing official media PNG source retained, encoded losslessly for local delivery. Current official header SVG independently acquired as an alternate. Preserve the media signature’s native clearspace; alternate SVG clearspace requires separate review."
+        },
+        "acquired_at": "2026-11-28",
+        "original_sha256": "459aa1c65262e1180067fb57be5c6e6d0405f2cfbc8b5bc947d87ba43f690a72",
+        "optimization": {
+          "method": "WEBP lossless encoding; metadata removed",
+          "original_bytes": 37309,
+          "output_bytes": 12786
+        }
+      }
+    },
+    {
+      "brand_id": "brand-custom-ink-fundraising",
+      "name": "Custom Ink Fundraising",
+      "official_page": "https://www.customink.com/",
+      "source_url": "https://www.customink.com/",
+      "acquired_at": "2026-11-28",
+      "status": "integrated",
+      "notes": "Original base64 SVG decoded from the official homepage business-logo image. Original data URL remains in extra.json. Fundraising page header fails to render; the main official homepage supplies canonical business art.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://www.customink.com/fundraising/",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.customink.com/",
+          "status": 200,
+          "note": "Official alternate domain/page visited for canonical logo."
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-custom-ink-fundraising/primary.svg",
+        "width": 490,
+        "height": 182,
+        "sha256": "28cf69d7c76c9b86b8d62ec374d6845acaad5ea3effeba674f009c49d7ca3d01",
+        "surface": "light",
+        "source": {
+          "url": "https://www.customink.com/",
+          "checked_at": "2026-11-29",
+          "notes": "Original base64 SVG decoded from the official homepage business-logo image. Original data URL remains in extra.json. Fundraising page header fails to render; the main official homepage supplies canonical business art."
+        },
+        "acquired_at": "2026-11-28",
+        "original_sha256": "a3bb4a3af18791393a6a8aa72a4bb96029d3d35cfdef8d49a4c0d235245af353",
+        "optimization": {
+          "method": "SVG sanitized; CSS inlined; structural optimization at five-decimal precision",
+          "original_bytes": 15956,
+          "output_bytes": 10365
+        }
+      },
+      "source_selector": "img[alt=\"customink logo - inky\"]"
+    },
+    {
+      "brand_id": "brand-dave-and-buster-s",
+      "name": "Dave & Buster's",
+      "official_page": "https://www.daveandbusters.com/us/en/home",
+      "source_url": "https://cdn.cookielaw.org/logos/1bd10f21-7e5d-4460-9826-745cc47a693d/36a6183a-e69f-4032-8534-3404e08b8bb9/c3532f01-f618-4ab0-99e1-b24e3d689cde/3240x3240_D&B_Logo_.png",
+      "acquired_at": "2026-11-28",
+      "status": "integrated",
+      "notes": "Official homepage navigation uses a seasonal Marvel co-brand. Selected the canonical round Dave & Buster’s mark from its officially embedded cookie-banner image; original PNG611KB can be optimized/downscaled.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://www.daveandbusters.com/",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.daveandbusters.com/us/en/home",
+          "status": 200,
+          "note": "Official alternate domain/page visited for canonical logo."
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-dave-and-buster-s/primary.webp",
+        "width": 1200,
+        "height": 1200,
+        "sha256": "634004a639e55f68f2a74e7f4177b0227115f3925925f3fb273a46f8d35e034e",
+        "surface": "light",
+        "source": {
+          "url": "https://cdn.cookielaw.org/logos/1bd10f21-7e5d-4460-9826-745cc47a693d/36a6183a-e69f-4032-8534-3404e08b8bb9/c3532f01-f618-4ab0-99e1-b24e3d689cde/3240x3240_D&B_Logo_.png",
+          "checked_at": "2026-11-29",
+          "notes": "Official homepage navigation uses a seasonal Marvel co-brand. Selected the canonical round Dave & Buster’s mark from its officially embedded cookie-banner image; original PNG611KB can be optimized/downscaled."
+        },
+        "acquired_at": "2026-11-28",
+        "original_sha256": "3fa71a7d5ff776b5d3dc9f38af5ce03b8e3ab6c8c3f62cfe9ace4ac3e55b6e1b",
+        "optimization": {
+          "method": "WEBP lossless encoding; proportional high-quality resize to 1200 × 1200; metadata removed",
+          "original_bytes": 611406,
+          "output_bytes": 98016
+        }
+      }
+    },
+    {
+      "brand_id": "brand-dick-s-sporting-goods",
+      "name": "Dick's Sporting Goods",
+      "official_page": "https://www.dickssportinggoods.com/s/community-programs",
+      "source_url": "https://images.dickssportinggoods.com/assets/logo/waf_brand_header_final.png",
+      "acquired_at": "2026-11-28",
+      "status": "integrated",
+      "notes": "Official retail page HTTP403 still serves branded header art. Exact DICK’S rectangle extracted from the official multi-brand sprite at x60,y53,w209,h86; original candidate-0.png retained. No redraw/recolor; unrelated brands excluded.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://www.dickssportinggoods.com/s/community-programs",
+          "status": 403,
+          "error": null
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-dick-s-sporting-goods/primary.webp",
+        "width": 209,
+        "height": 86,
+        "sha256": "ac18ec9fd08b65eba8705ca56b60112f62fe8c11892ae07b8a12b822359cfca8",
+        "surface": "light",
+        "source": {
+          "url": "https://images.dickssportinggoods.com/assets/logo/waf_brand_header_final.png",
+          "checked_at": "2026-11-29",
+          "notes": "Official retail page HTTP403 still serves branded header art. Exact DICK’S rectangle extracted from the official multi-brand sprite at x60,y53,w209,h86; original candidate-0.png retained. No redraw/recolor; unrelated brands excluded."
+        },
+        "acquired_at": "2026-11-28",
+        "original_sha256": "fca9a5fecdac8dc531745d0f6dde18138ebf9cf8dfd00590e32b78c376cac870",
+        "optimization": {
+          "method": "WEBP lossless encoding; metadata removed",
+          "original_bytes": 15532,
+          "output_bytes": 11084
+        }
+      },
+      "extraction": {
+        "raw_sha256": "e2d1e949a331f12dbb743595d6963c48926128664d4a2814bea6bc27b7310fa0",
+        "raw_bytes": 80502,
+        "crop": {
+          "left": 60,
+          "top": 53,
+          "width": 209,
+          "height": 86
+        },
+        "presentation_styles_materialized": false
+      }
+    },
+    {
+      "brand_id": "brand-donorbox",
+      "name": "Donorbox",
+      "official_page": "https://donorbox.org/",
+      "source_url": "https://donorbox.org/landing_pages_assets/new-landing-pages/donorbox-logo-b007498227b575bbca83efad467e73805837c02601fc3d2da33ab7fc5772f1d0.svg",
+      "acquired_at": "2026-11-28",
+      "status": "integrated",
+      "notes": "Authentic business logo selected from its official website header/footer. Original artwork retained; no redraw or recolor.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://donorbox.org/",
+          "status": 200,
+          "error": null
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-donorbox/primary.svg",
+        "width": 997.69,
+        "height": 214.89,
+        "sha256": "3fcc135325d3b8ec31629b3bf1965bf73d4156b8b627da84da96fa7c52119150",
+        "surface": "light",
+        "source": {
+          "url": "https://donorbox.org/landing_pages_assets/new-landing-pages/donorbox-logo-b007498227b575bbca83efad467e73805837c02601fc3d2da33ab7fc5772f1d0.svg",
+          "checked_at": "2026-11-29",
+          "notes": "Authentic business logo selected from its official website header/footer. Original artwork retained; no redraw or recolor."
+        },
+        "acquired_at": "2026-11-28",
+        "original_sha256": "3e3b8bcc5cf513206500a21ae31d7ac9575e853fc31b33e13c66f2418af8654e",
+        "optimization": {
+          "method": "SVG sanitized; CSS inlined; structural optimization at five-decimal precision",
+          "original_bytes": 4999,
+          "output_bytes": 4486
+        }
+      }
+    },
+    {
+      "brand_id": "brand-donorschoose",
+      "name": "DonorsChoose",
+      "official_page": "https://www.donorschoose.org/media",
+      "source_url": "https://cdn.donorschoose.net/images/logo/DonorsChoose-Blue.png",
+      "acquired_at": "2026-11-29",
+      "status": "integrated",
+      "notes": "Official Media & Branding primary PNG for light backgrounds; higher-resolution original replaces small header bitmap. Official page identifies white variant for dark backgrounds and requests name DonorsChoose (no spaces, no .org). Terms explicitly permit media-page logos in alignment with brand guide. Preserve complete mark and source colors.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://www.donorschoose.org/",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.donorschoose.org/media",
+          "status": 200,
+          "note": "Official primary/white downloadable assets."
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-donorschoose/primary.webp",
+        "width": 1800,
+        "height": 600,
+        "sha256": "b8e30c6d1e8376e02cab44458cae9de5a1153c6353c409f585f6274c09872819",
+        "surface": "light",
+        "source": {
+          "url": "https://cdn.donorschoose.net/images/logo/DonorsChoose-Blue.png",
+          "checked_at": "2026-11-29",
+          "notes": "Official Media & Branding primary PNG for light backgrounds; higher-resolution original replaces small header bitmap. Official page identifies white variant for dark backgrounds and requests name DonorsChoose (no spaces, no .org). Terms explicitly permit media-page logos in alignment with brand guide. Preserve complete mark and source colors."
+        },
+        "acquired_at": "2026-11-29",
+        "original_sha256": "dde6100a66e3b6a2c0a31bd99facb11f1e5c754163c616d15bbeaf4016922423",
+        "optimization": {
+          "method": "WEBP lossless encoding; proportional high-quality resize to 1800 × 600; metadata removed",
+          "original_bytes": 26272,
+          "output_bytes": 60364
+        }
+      },
+      "usage_notes_url": "https://www.donorschoose.org/terms"
+    },
+    {
+      "brand_id": "brand-double-good",
+      "name": "Double Good",
+      "official_page": "https://www.doublegood.com/",
+      "source_url": "https://a-us.storyblok.com/f/1006745/459x288/f0d4e1e9c0/double-good-logo.svg",
+      "acquired_at": "2026-11-28",
+      "status": "integrated",
+      "notes": "Authentic business logo selected from its official website header/footer. Original artwork retained; no redraw or recolor.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://www.doublegood.com/",
+          "status": 200,
+          "error": null
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-double-good/primary.svg",
+        "width": 459,
+        "height": 288,
+        "sha256": "b5acca8930def8b8cbd8bd420f39c029101e5b2c45086a4df581d2d03cde358f",
+        "surface": "light",
+        "source": {
+          "url": "https://a-us.storyblok.com/f/1006745/459x288/f0d4e1e9c0/double-good-logo.svg",
+          "checked_at": "2026-11-29",
+          "notes": "Authentic business logo selected from its official website header/footer. Original artwork retained; no redraw or recolor."
+        },
+        "acquired_at": "2026-11-28",
+        "original_sha256": "a7d597d6b49e1bfda2323e1f3cffbbf9fe92a9f7bc3c337945ff7501b106679b",
+        "optimization": {
+          "method": "SVG sanitized; CSS inlined; structural optimization at five-decimal precision",
+          "original_bytes": 6732,
+          "output_bytes": 5366
+        }
+      }
+    },
+    {
+      "brand_id": "brand-double-the-donation",
+      "name": "Double the Donation",
+      "official_page": "https://doublethedonation.com/",
+      "source_url": "https://doublethedonation.com/wp-content/uploads/2025/11/DTD-horizontal-logo-300x63.png",
+      "acquired_at": "2026-11-28",
+      "status": "integrated",
+      "notes": "Authentic business logo selected from its official website header/footer. Original artwork retained; no redraw or recolor.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://doublethedonation.com/",
+          "status": 200,
+          "error": null
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-double-the-donation/primary.webp",
+        "width": 300,
+        "height": 63,
+        "sha256": "4d01aa8974e7f61373776f08d0dd1e2e3ae00283c50daad2701117938e4587fc",
+        "surface": "light",
+        "source": {
+          "url": "https://doublethedonation.com/wp-content/uploads/2025/11/DTD-horizontal-logo-300x63.png",
+          "checked_at": "2026-11-29",
+          "notes": "Authentic business logo selected from its official website header/footer. Original artwork retained; no redraw or recolor."
+        },
+        "acquired_at": "2026-11-28",
+        "original_sha256": "599a8485e26a4cecbfd7d25e86fcf058c8b57990cc8722a8cd2dc6f2499c029d",
+        "optimization": {
+          "method": "WEBP lossless encoding; metadata removed",
+          "original_bytes": 3938,
+          "output_bytes": 3030
+        }
+      }
+    },
+    {
+      "brand_id": "brand-dutch-mill-bulbs",
+      "name": "Dutch Mill Bulbs",
+      "official_page": "https://dutchmillbulbs.com/?v=cfcdc267f6a0",
+      "source_url": "https://dutchmillbulbs.com/wp-content/uploads/2025/06/Dutchmill-logo.webp",
+      "acquired_at": "2026-11-28",
+      "status": "integrated",
+      "notes": "Authentic business logo selected from its official website header/footer. Original artwork retained; no redraw or recolor.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://dutchmillbulbs.com/",
+          "status": 200,
+          "error": null
+        },
+        {
+          "url": "https://dutchmillbulbs.com/?v=cfcdc267f6a0",
+          "status": 200,
+          "note": "Official alternate domain/page visited for canonical logo."
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-dutch-mill-bulbs/primary.webp",
+        "width": 320,
+        "height": 320,
+        "sha256": "0c8be4fa02265c8964f5ce6ae744680c1a28a4cbd8b88f3b5eae9411c547962b",
+        "surface": "light",
+        "source": {
+          "url": "https://dutchmillbulbs.com/wp-content/uploads/2025/06/Dutchmill-logo.webp",
+          "checked_at": "2026-11-29",
+          "notes": "Authentic business logo selected from its official website header/footer. Original artwork retained; no redraw or recolor."
+        },
+        "acquired_at": "2026-11-28",
+        "original_sha256": "1f6628cd61058d39f1bb63fd919a841eb9da78b3c334c1841ed6b478ed806251",
+        "optimization": {
+          "method": "WEBP lossless encoding; metadata removed",
+          "original_bytes": 10204,
+          "output_bytes": 15282
+        }
+      }
+    },
+    {
+      "brand_id": "brand-eteamsponsor",
+      "name": "eTeamSponsor",
+      "official_page": "https://www.eteamsponsor.com/",
+      "source_url": "https://www.eteamsponsor.com/wp-content/uploads/2024/11/eTeamSponsorNewLogoTM.png",
+      "acquired_at": "2026-11-28",
+      "status": "integrated",
+      "notes": "Authentic business logo selected from its official website header/footer. Original artwork retained; no redraw or recolor. Prefer the full current 1276×258 wordmark over the compact e-symbol; visually reviewed on white.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://www.eteamsponsor.com/",
+          "status": 200,
+          "error": null
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-eteamsponsor/primary.webp",
+        "width": 1276,
+        "height": 258,
+        "sha256": "8cb01380b56cfb2a9a156d6884e9a489a4396f3104e04ad18302f2d089af8fd7",
+        "surface": "light",
+        "source": {
+          "url": "https://www.eteamsponsor.com/wp-content/uploads/2024/11/eTeamSponsorNewLogoTM.png",
+          "checked_at": "2026-11-29",
+          "notes": "Authentic business logo selected from its official website header/footer. Original artwork retained; no redraw or recolor. Prefer the full current 1276×258 wordmark over the compact e-symbol; visually reviewed on white."
+        },
+        "acquired_at": "2026-11-28",
+        "original_sha256": "4768893f21ecf97efcbc43d0c94ec6131b3aebc012196e28e5195067e6a92d0a",
+        "optimization": {
+          "method": "WEBP lossless encoding; metadata removed",
+          "original_bytes": 11422,
+          "output_bytes": 19372
+        }
+      }
+    },
+    {
+      "brand_id": "brand-every-org",
+      "name": "Every.org",
+      "official_page": "https://blog.every.org/",
+      "source_url": "https://res-4.cloudinary.com/everydotorg/image/upload/q_auto/v1/ghost-blog-images/dmxobe54qj4fg6a2giow.png",
+      "acquired_at": "2026-11-29",
+      "status": "integrated",
+      "notes": "Official business website and public official alternate revisited on 2026-11-29. The previously acquired logo is still displayed on the official blog header. Original colors, proportions and identity retained. Main-site automated access remains challenged; no access-control bypass attempted.",
+      "restrictions": [
+        {
+          "url": "https://www.every.org/terms",
+          "text": "You may not copy, download, use, redesign, reconfigure, or retransmit anything from the Site without Every.org’s express prior written consent."
+        }
+      ],
+      "attempts": [
+        {
+          "url": "https://www.every.org/",
+          "outcome": "Visited official primary site; alternate public official resource used after delivery block"
+        },
+        {
+          "url": "https://blog.every.org/",
+          "outcome": "Official identity resource inspected"
+        },
+        {
+          "url": "https://res-4.cloudinary.com/everydotorg/image/upload/q_auto/v1/ghost-blog-images/dmxobe54qj4fg6a2giow.png",
+          "outcome": "7001 bytes acquired"
+        },
+        {
+          "url": "https://www.every.org/",
+          "status": 429
+        },
+        {
+          "url": "https://blog.every.org/",
+          "status": 200
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-every-org/primary.webp",
+        "width": 960,
+        "height": 224,
+        "sha256": "6311fe9fef675b3cf5d18c22252482953b56b64e5a7bd810f0ce59e3d9ea865b",
+        "surface": "dark",
+        "source": {
+          "url": "https://res-4.cloudinary.com/everydotorg/image/upload/q_auto/v1/ghost-blog-images/dmxobe54qj4fg6a2giow.png",
+          "checked_at": "2026-11-29",
+          "notes": "Official business website and public official alternate revisited on 2026-11-29. The previously acquired logo is still displayed on the official blog header. Original colors, proportions and identity retained. Main-site automated access remains challenged; no access-control bypass attempted."
+        },
+        "acquired_at": "2026-11-29",
+        "original_sha256": "3b1e1edeb227f463179105b116900abf0da475a3f807602e530684f5de3b4f4d",
+        "optimization": {
+          "method": "WEBP lossless encoding; metadata removed",
+          "original_bytes": 7001,
+          "output_bytes": 5806
+        }
+      },
+      "publication_decision": {
+        "basis": "owner-directed-editorial-identification",
+        "decided_at": "2026-11-29",
+        "notes": "Owner explicitly directed integration of the seven authentic official logos, with actual usage restrictions documented separately for owner review. Editorial business identification only; no permission, affiliation or endorsement claimed."
+      }
+    },
+    {
+      "brand_id": "brand-freddy-s-frozen-custard-and-steakburgers",
+      "name": "Freddy's Frozen Custard & Steakburgers",
+      "official_page": "https://www.freddys.com/media-kit",
+      "source_url": "https://www.freddys.com/themes/custom/freddys/FreddysLogo.svg",
+      "acquired_at": "2026-11-29",
+      "status": "integrated",
+      "notes": "Actual official business logo extracted from linked header/footer CSS/image source. Unmodified original artwork.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://www.freddys.com/media-kit",
+          "outcome": "Visited official page and inspected rendered identity/CSS assets"
+        },
+        {
+          "url": "https://www.freddys.com/themes/custom/freddys/FreddysLogo.svg",
+          "outcome": "Downloaded 14104 bytes"
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-freddy-s-frozen-custard-and-steakburgers/primary.svg",
+        "width": 853,
+        "height": 308,
+        "sha256": "ac3328b601d437ccdf2ad5c4cbc9e198b4ad4ea9d0e2b6339f0c0f82545cc90d",
+        "surface": "light",
+        "source": {
+          "url": "https://www.freddys.com/themes/custom/freddys/FreddysLogo.svg",
+          "checked_at": "2026-11-29",
+          "notes": "Actual official business logo extracted from linked header/footer CSS/image source. Unmodified original artwork."
+        },
+        "acquired_at": "2026-11-29",
+        "original_sha256": "a178f3779b829af7de76e1c97cffa57dfb51bd8e33684687630cab15d0bfa589",
+        "optimization": {
+          "method": "SVG sanitized; CSS inlined; structural optimization at five-decimal precision",
+          "original_bytes": 14104,
+          "output_bytes": 11126
+        }
+      }
+    },
+    {
+      "brand_id": "brand-fundingfactory",
+      "name": "FundingFactory",
+      "official_page": "https://www.fundingfactory.com/",
+      "source_url": "https://www.fundingfactory.com/assets/img/public-logo.png",
+      "acquired_at": "2026-11-29",
+      "status": "integrated",
+      "notes": "Authentic logo linked/displayed by official site; downloaded unmodified.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://www.fundingfactory.com/",
+          "outcome": "Visited official website"
+        },
+        {
+          "url": "https://www.fundingfactory.com/assets/img/public-logo.png",
+          "outcome": "Downloaded 3417 bytes"
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-fundingfactory/primary.webp",
+        "width": 309,
+        "height": 63,
+        "sha256": "296f3e257dd4f29883552093a33c2e3cee8f74352d9073f0abed2dfcc27306cf",
+        "surface": "dark",
+        "source": {
+          "url": "https://www.fundingfactory.com/assets/img/public-logo.png",
+          "checked_at": "2026-11-29",
+          "notes": "Authentic logo linked/displayed by official site; downloaded unmodified."
+        },
+        "acquired_at": "2026-11-29",
+        "original_sha256": "38316eb9bb47cdd7e5727d26a30ddba4842cfe76b78193f1a7774488ec8ed048",
+        "optimization": {
+          "method": "WEBP lossless encoding; metadata removed",
+          "original_bytes": 3417,
+          "output_bytes": 2274
+        }
+      }
+    },
+    {
+      "brand_id": "brand-fundraise-up",
+      "name": "Fundraise Up",
+      "official_page": "https://fundraiseup.com/",
+      "source_url": "https://fundraiseup.com/",
+      "acquired_at": "2026-11-29",
+      "status": "integrated",
+      "notes": "Official rendered header SVG extracted without redrawing; inherited fill/stroke/color and presentation styles resolved from computed official-site styles onto the original nodes.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://fundraiseup.com/",
+          "outcome": "Visited official website"
+        },
+        {
+          "url": "https://fundraiseup.com/#official-header-inline-svg",
+          "outcome": "Downloaded 9573 bytes"
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-fundraise-up/primary.svg",
+        "width": 152,
+        "height": 28,
+        "sha256": "935bf21af9c57b0b538e5178855eedb572f2dbf1c07c6a72b6cab481e0c7897b",
+        "surface": "dark",
+        "source": {
+          "url": "https://fundraiseup.com/",
+          "checked_at": "2026-11-29",
+          "notes": "Official rendered header SVG extracted without redrawing; inherited fill/stroke/color and presentation styles resolved from computed official-site styles onto the original nodes."
+        },
+        "acquired_at": "2026-11-29",
+        "original_sha256": "2700038f42937c099801ac3a02610a9cf443d5c85c6bfd8668e256a407f66ef7",
+        "optimization": {
+          "method": "SVG sanitized; CSS inlined; structural optimization at five-decimal precision",
+          "original_bytes": 12379,
+          "output_bytes": 7240
+        }
+      },
+      "source_selector": "Official header inline SVG; original geometry with computed presentation styles materialized"
+    },
+    {
+      "brand_id": "brand-fundraising-com",
+      "name": "Fundraising.com",
+      "official_page": "https://fundraising.com/",
+      "source_url": "https://fundraising.com/wp-content/uploads/2024/07/fundraising.png",
+      "acquired_at": "2026-11-29",
+      "status": "integrated",
+      "notes": "Authentic logo linked/displayed by official site; downloaded unmodified.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://fundraising.com/",
+          "outcome": "Visited official website"
+        },
+        {
+          "url": "https://fundraising.com/wp-content/uploads/2024/07/fundraising.png",
+          "outcome": "Downloaded 5164 bytes"
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-fundraising-com/primary.webp",
+        "width": 1042,
+        "height": 149,
+        "sha256": "334dd495999af01b290964352c3daed66710c59f5640563f78ef300e7edf1f50",
+        "surface": "dark",
+        "source": {
+          "url": "https://fundraising.com/wp-content/uploads/2024/07/fundraising.png",
+          "checked_at": "2026-11-29",
+          "notes": "Authentic logo linked/displayed by official site; downloaded unmodified."
+        },
+        "acquired_at": "2026-11-29",
+        "original_sha256": "496ec43bfb9592b98111e7f5624ad1841775e6df084a88cfc248a372ed1d14fe",
+        "optimization": {
+          "method": "WEBP lossless encoding; metadata removed",
+          "original_bytes": 5164,
+          "output_bytes": 4246
+        }
+      }
+    },
+    {
+      "brand_id": "brand-funds2orgs",
+      "name": "Funds2Orgs",
+      "official_page": "https://funds2orgs.com/",
+      "source_url": "https://funds2orgs.com/wp-content/uploads/2025/06/footer-logo.png",
+      "acquired_at": "2026-11-29",
+      "status": "integrated",
+      "notes": "Authentic logo linked/displayed by official site; downloaded unmodified.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://funds2orgs.com/",
+          "outcome": "Visited official website"
+        },
+        {
+          "url": "https://funds2orgs.com/wp-content/uploads/2025/06/footer-logo.png",
+          "outcome": "Downloaded 3469 bytes"
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-funds2orgs/primary.webp",
+        "width": 270,
+        "height": 77,
+        "sha256": "c0bc8d196cd59c442b2e9198a022757881b47fd6c5e87f4c65a8317517257ba4",
+        "surface": "light",
+        "source": {
+          "url": "https://funds2orgs.com/wp-content/uploads/2025/06/footer-logo.png",
+          "checked_at": "2026-11-29",
+          "notes": "Authentic logo linked/displayed by official site; downloaded unmodified."
+        },
+        "acquired_at": "2026-11-29",
+        "original_sha256": "60823f6ee7d7a2eb3da473a7e5f300c5fa9d061ea4d57de8fdbd8ad484dde49f",
+        "optimization": {
+          "method": "WEBP lossless encoding; metadata removed",
+          "original_bytes": 3469,
+          "output_bytes": 3192
+        }
+      }
+    },
+    {
+      "brand_id": "brand-give-inkind",
+      "name": "Give InKind",
+      "official_page": "https://help.giveinkind.com/en/",
+      "source_url": "https://downloads.intercomcdn.com/i/o/166174/ebe151e0ca16de1bbd700dcd/f7a5ab70bc05729f8970b344efcecd3f.png",
+      "acquired_at": "2026-11-29",
+      "status": "integrated",
+      "notes": "Official business website and public official alternate revisited on 2026-11-29. The previously acquired logo is still displayed on the official help-center header. Original colors, proportions and identity retained. Main-site automated access remains challenged; no access-control bypass attempted.",
+      "restrictions": [
+        {
+          "url": "https://www.giveinkind.com/terms-service",
+          "text": "Sections 6.1 and 6.3 explicitly state accessing the site does not authorize logo use and restrict content copying/display without prior written permission."
+        }
+      ],
+      "attempts": [
+        {
+          "url": "https://www.giveinkind.com/",
+          "outcome": "Visited official primary site; alternate public official resource used after delivery block"
+        },
+        {
+          "url": "https://help.giveinkind.com/en/",
+          "outcome": "Official identity resource inspected"
+        },
+        {
+          "url": "https://downloads.intercomcdn.com/i/o/166174/ebe151e0ca16de1bbd700dcd/f7a5ab70bc05729f8970b344efcecd3f.png",
+          "outcome": "12036 bytes acquired"
+        },
+        {
+          "url": "https://www.giveinkind.com/",
+          "status": 403
+        },
+        {
+          "url": "https://help.giveinkind.com/en/",
+          "status": 200
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-give-inkind/primary.webp",
+        "width": 417,
+        "height": 140,
+        "sha256": "64d8a2f036cd4230cb0b14bf846d90c40d089e0d043375867ad0346d172c07ca",
+        "surface": "dark",
+        "source": {
+          "url": "https://downloads.intercomcdn.com/i/o/166174/ebe151e0ca16de1bbd700dcd/f7a5ab70bc05729f8970b344efcecd3f.png",
+          "checked_at": "2026-11-29",
+          "notes": "Official business website and public official alternate revisited on 2026-11-29. The previously acquired logo is still displayed on the official help-center header. Original colors, proportions and identity retained. Main-site automated access remains challenged; no access-control bypass attempted."
+        },
+        "acquired_at": "2026-11-29",
+        "original_sha256": "9d916daeffe66a5151c0bd85d56d0b503d7f958b2b9c305534dd9ebfb203689c",
+        "optimization": {
+          "method": "WEBP lossless encoding; metadata removed",
+          "original_bytes": 12036,
+          "output_bytes": 5550
+        }
+      },
+      "publication_decision": {
+        "basis": "owner-directed-editorial-identification",
+        "decided_at": "2026-11-29",
+        "notes": "Owner explicitly directed integration of the seven authentic official logos, with actual usage restrictions documented separately for owner review. Editorial business identification only; no permission, affiliation or endorsement claimed."
+      }
+    },
+    {
+      "brand_id": "brand-givebutter",
+      "name": "Givebutter",
+      "official_page": "https://givebutter.com/",
+      "source_url": "https://cdn.prod.website-files.com/612f5131b9c94ecd0fe9c722/64ec8eeda89150e4b43c6d16_Givebutter_Logo_H_Black.svg",
+      "acquired_at": "2026-11-29",
+      "status": "integrated",
+      "notes": "Authentic logo linked/displayed by official site; downloaded unmodified.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://givebutter.com/",
+          "outcome": "Visited official website"
+        },
+        {
+          "url": "https://cdn.prod.website-files.com/612f5131b9c94ecd0fe9c722/64ec8eeda89150e4b43c6d16_Givebutter_Logo_H_Black.svg",
+          "outcome": "Downloaded 6764 bytes"
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-givebutter/primary.svg",
+        "width": 1200,
+        "height": 208.1,
+        "sha256": "be764f0f6b647516de0aed14cdf2deffc5d002cdf58a85f89aa97d89e3c2430d",
+        "surface": "light",
+        "source": {
+          "url": "https://cdn.prod.website-files.com/612f5131b9c94ecd0fe9c722/64ec8eeda89150e4b43c6d16_Givebutter_Logo_H_Black.svg",
+          "checked_at": "2026-11-29",
+          "notes": "Authentic logo linked/displayed by official site; downloaded unmodified."
+        },
+        "acquired_at": "2026-11-29",
+        "original_sha256": "c8b78584b2e81cc2a6abd7603d5016d9e277088690042a66e9cf8a9b0ed09af5",
+        "optimization": {
+          "method": "SVG sanitized; CSS inlined; structural optimization at five-decimal precision",
+          "original_bytes": 6764,
+          "output_bytes": 5040
+        }
+      }
+    },
+    {
+      "brand_id": "brand-giving-bean",
+      "name": "Giving Bean",
+      "official_page": "https://givingbean.com/",
+      "source_url": "https://givingbean.com/wp-content/uploads/2024/04/Giving-Bean-Logo-transparent-title-aligned.png",
+      "acquired_at": "2026-11-29",
+      "status": "integrated",
+      "notes": "Authentic logo linked/displayed by official site; downloaded unmodified.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://givingbean.com/",
+          "outcome": "Visited official website"
+        },
+        {
+          "url": "https://givingbean.com/wp-content/uploads/2024/04/Giving-Bean-Logo-transparent-title-aligned.png",
+          "outcome": "Downloaded 107652 bytes"
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-giving-bean/primary.webp",
+        "width": 867,
+        "height": 194,
+        "sha256": "019d5799e88e21b8908dc3a2049024e69101904c1328680478c9eb691d0dfdb1",
+        "surface": "light",
+        "source": {
+          "url": "https://givingbean.com/wp-content/uploads/2024/04/Giving-Bean-Logo-transparent-title-aligned.png",
+          "checked_at": "2026-11-29",
+          "notes": "Authentic logo linked/displayed by official site; downloaded unmodified."
+        },
+        "acquired_at": "2026-11-29",
+        "original_sha256": "f6dd4919c4ccfeb93320ff439627b05b6ae034a43514847b030499ecdc0b6074",
+        "optimization": {
+          "method": "WEBP lossless encoding; metadata removed",
+          "original_bytes": 107652,
+          "output_bytes": 60048
+        }
+      }
+    },
+    {
+      "brand_id": "brand-globalgiving",
+      "name": "GlobalGiving",
+      "official_page": "https://www.globalgiving.org/aboutus/news-media/brand-assets/",
+      "source_url": "https://assets.globalgiving.org/brand/GlobalGivingLogos.zip",
+      "acquired_at": "2026-11-29",
+      "status": "integrated",
+      "notes": "Official brand-assets page explicitly supplies logos to represent GlobalGiving. Preferred full-color horizontal PNG extracted unmodified from supplied archive. Follow official guide: full-color mark minimum width 1.2 inches (30.5 mm), safe area of the letter a height; no distortion/recoloring. Guide https://assets.globalgiving.org/brand/GlobalGiving_BrandGuide_Nov2022.pdf . Generic website terms restrict content reuse but this logo resource is specifically supplied for representation.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://www.globalgiving.org/",
+          "outcome": "Visited official primary site; alternate public official resource used after delivery block"
+        },
+        {
+          "url": "https://www.globalgiving.org/aboutus/news-media/brand-assets/",
+          "outcome": "Official identity resource inspected"
+        },
+        {
+          "url": "https://assets.globalgiving.org/brand/GlobalGivingLogos.zip",
+          "outcome": "25246 bytes acquired"
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-globalgiving/primary.webp",
+        "width": 1800,
+        "height": 360,
+        "sha256": "d6854f5643fe050554cb3cfa336c1283cf0d2cfe81173ff743e9c8218e820604",
+        "surface": "light",
+        "source": {
+          "url": "https://assets.globalgiving.org/brand/GlobalGivingLogos.zip",
+          "checked_at": "2026-11-29",
+          "notes": "Official brand-assets page explicitly supplies logos to represent GlobalGiving. Preferred full-color horizontal PNG extracted unmodified from supplied archive. Follow official guide: full-color mark minimum width 1.2 inches (30.5 mm), safe area of the letter a height; no distortion/recoloring. Guide https://assets.globalgiving.org/brand/GlobalGiving_BrandGuide_Nov2022.pdf . Generic website terms restrict content reuse but this logo resource is specifically supplied for representation."
+        },
+        "acquired_at": "2026-11-29",
+        "original_sha256": "146a4dca6c8434b3dbaa9528cdb09e5cc1d5bf717bf6b082a6f379eadfe621e5",
+        "optimization": {
+          "method": "WEBP lossless encoding; proportional high-quality resize to 1800 × 360; metadata removed",
+          "original_bytes": 25246,
+          "output_bytes": 46254
+        }
+      }
+    },
+    {
+      "brand_id": "brand-gofundme",
+      "name": "GoFundMe",
+      "official_page": "https://www.gofundme.com/",
+      "source_url": "https://www.gofundme.com/",
+      "acquired_at": "2026-11-29",
+      "status": "integrated",
+      "notes": "Official rendered header SVG extracted without redrawing; inherited fill/stroke/color and presentation styles resolved from computed official-site styles onto the original nodes.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://www.gofundme.com/",
+          "outcome": "Visited official website"
+        },
+        {
+          "url": "https://www.gofundme.com/#official-header-inline-svg",
+          "outcome": "Downloaded 4815 bytes"
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-gofundme/primary.svg",
+        "width": 105,
+        "height": 36,
+        "sha256": "4e2f660c21a41e7c9b04ad443b9f9bc3fca25a79579abb851abd3372aeca497f",
+        "surface": "light",
+        "source": {
+          "url": "https://www.gofundme.com/",
+          "checked_at": "2026-11-29",
+          "notes": "Official rendered header SVG extracted without redrawing; inherited fill/stroke/color and presentation styles resolved from computed official-site styles onto the original nodes."
+        },
+        "acquired_at": "2026-11-29",
+        "original_sha256": "9643d8cc9bc66ff716ee68e6effb3b3ebbb7df20e5e43e03d4785c3b1f77ee41",
+        "optimization": {
+          "method": "SVG sanitized; CSS inlined; structural optimization at five-decimal precision",
+          "original_bytes": 5614,
+          "output_bytes": 5128
+        }
+      },
+      "source_selector": "Official header inline SVG; original geometry with computed presentation styles materialized"
+    },
+    {
+      "brand_id": "brand-goodberry-s-frozen-custard",
+      "name": "Goodberry's Frozen Custard",
+      "official_page": "https://www.goodberrys.com/",
+      "source_url": "https://www.goodberrys.com/wp-content/uploads/2023/02/Goodberrys_logo.png",
+      "acquired_at": "2026-11-29",
+      "status": "integrated",
+      "notes": "Authentic logo linked/displayed by official site; downloaded unmodified.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://www.goodberrys.com/",
+          "outcome": "Visited official website"
+        },
+        {
+          "url": "https://www.goodberrys.com/wp-content/uploads/2023/02/Goodberrys_logo.png",
+          "outcome": "Downloaded 35698 bytes"
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-goodberry-s-frozen-custard/primary.webp",
+        "width": 1800,
+        "height": 808,
+        "sha256": "2bebc8397dcddf551d54e9a85fd75adf087f0ef33d9e703bc59a246ba4d6aeae",
+        "surface": "light",
+        "source": {
+          "url": "https://www.goodberrys.com/wp-content/uploads/2023/02/Goodberrys_logo.png",
+          "checked_at": "2026-11-29",
+          "notes": "Authentic logo linked/displayed by official site; downloaded unmodified."
+        },
+        "acquired_at": "2026-11-29",
+        "original_sha256": "865ae62b1b42804cb49910752ac9d1723fb52ded5e5ef4f946aaf4d18dc0b5c0",
+        "optimization": {
+          "method": "WEBP lossless encoding; proportional high-quality resize to 1800 × 808; metadata removed",
+          "original_bytes": 35698,
+          "output_bytes": 171028
+        }
+      }
+    },
+    {
+      "brand_id": "brand-graham-pelton",
+      "name": "Graham-Pelton",
+      "official_page": "https://grahampelton.com/",
+      "source_url": "https://grahampelton.com/wp-content/uploads/2024/05/Logo-svg-1.svg",
+      "acquired_at": "2026-11-29",
+      "status": "integrated",
+      "notes": "Authentic logo linked/displayed by official site; downloaded unmodified.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://grahampelton.com/",
+          "outcome": "Visited official website"
+        },
+        {
+          "url": "https://grahampelton.com/wp-content/uploads/2024/05/Logo-svg-1.svg",
+          "outcome": "Downloaded 8333 bytes"
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-graham-pelton/primary.svg",
+        "width": 146,
+        "height": 60,
+        "sha256": "7f687182dfd4a513441cd7f6118af4af9645aa6bdf60a01595ff2e798239e09e",
+        "surface": "light",
+        "source": {
+          "url": "https://grahampelton.com/wp-content/uploads/2024/05/Logo-svg-1.svg",
+          "checked_at": "2026-11-29",
+          "notes": "Authentic logo linked/displayed by official site; downloaded unmodified."
+        },
+        "acquired_at": "2026-11-29",
+        "original_sha256": "913acb03a71b5b9451d7d99a82bb4fa122351e33b09ce5f0bc8b5fd073eae058",
+        "optimization": {
+          "method": "SVG sanitized; CSS inlined; structural optimization at five-decimal precision",
+          "original_bytes": 8333,
+          "output_bytes": 6051
+        }
+      }
+    },
+    {
+      "brand_id": "brand-grantstation",
+      "name": "GrantStation",
+      "official_page": "https://grantstation.com/",
+      "source_url": "https://grantstation.com/themes/custom/grantstation/primary-logo.png",
+      "acquired_at": "2026-11-29",
+      "status": "integrated",
+      "notes": "Authentic logo linked/displayed by official site; downloaded unmodified.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://grantstation.com/",
+          "outcome": "Visited official website"
+        },
+        {
+          "url": "https://grantstation.com/themes/custom/grantstation/primary-logo.png",
+          "outcome": "Downloaded 17899 bytes"
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-grantstation/primary.webp",
+        "width": 1280,
+        "height": 196,
+        "sha256": "c0195268870034a117387ca8825a7f50251b1d364c13a399ded57e8456190c06",
+        "surface": "light",
+        "source": {
+          "url": "https://grantstation.com/themes/custom/grantstation/primary-logo.png",
+          "checked_at": "2026-11-29",
+          "notes": "Authentic logo linked/displayed by official site; downloaded unmodified."
+        },
+        "acquired_at": "2026-11-29",
+        "original_sha256": "3728465aac11624140e0fc8d1b4fe6f6a8ec044ec58172ee366c9ac0ee2bd15d",
+        "optimization": {
+          "method": "WEBP lossless encoding; metadata removed",
+          "original_bytes": 17899,
+          "output_bytes": 7364
+        }
+      }
+    },
+    {
+      "brand_id": "brand-groupraise",
+      "name": "GroupRaise",
+      "official_page": "https://www.groupraise.com/",
+      "source_url": "https://www.groupraise.com/assets/v4/logo/navbar_logo_production-585a7f6024b7b4f2c6a9dab44453f2ced02faff35f13eb8071bafc8ec1359a0c.png",
+      "acquired_at": "2026-11-29",
+      "status": "integrated",
+      "notes": "Authentic logo linked/displayed by official site; downloaded unmodified.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://www.groupraise.com/",
+          "outcome": "Visited official website"
+        },
+        {
+          "url": "https://www.groupraise.com/assets/v4/logo/navbar_logo_production-585a7f6024b7b4f2c6a9dab44453f2ced02faff35f13eb8071bafc8ec1359a0c.png",
+          "outcome": "Downloaded 21787 bytes"
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-groupraise/primary.webp",
+        "width": 315,
+        "height": 70,
+        "sha256": "2b74e135201ef56035c4b872f238f1b4ddb59fce89aab20ac084cda8e71e3546",
+        "surface": "light",
+        "source": {
+          "url": "https://www.groupraise.com/assets/v4/logo/navbar_logo_production-585a7f6024b7b4f2c6a9dab44453f2ced02faff35f13eb8071bafc8ec1359a0c.png",
+          "checked_at": "2026-11-29",
+          "notes": "Authentic logo linked/displayed by official site; downloaded unmodified."
+        },
+        "acquired_at": "2026-11-29",
+        "original_sha256": "37e0d8a995c4e7966943c6ad7ce7dc285e8ac8a9df1f91db838c129cbb304743",
+        "optimization": {
+          "method": "WEBP lossless encoding; metadata removed",
+          "original_bytes": 21787,
+          "output_bytes": 2244
+        }
+      }
+    },
+    {
+      "brand_id": "brand-harris-teeter",
+      "name": "Harris Teeter",
+      "official_page": "https://www.harristeeter.com/stores/grocery/nc/cary/stonebridge-village/097/00331",
+      "source_url": "https://www.kroger.com/content/v2/binary/image/harristeeterlogo-white--harristeeterlogo-white.svg",
+      "acquired_at": "2026-11-29",
+      "status": "integrated",
+      "notes": "Current official store page links the parent-company CDN white Harris Teeter / Your Neighborhood Market SVG. The original vector paths, white color and proportions are unchanged; only the oversized transparent 576-square export canvas is reduced to viewBox 59 243 455 89, with clear margin around all artwork. Dark backing preserves contrast. This replaces the older contact-portal asset and resolves the identity-currency question.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://www.harristeeter.com/together-in-education",
+          "outcome": "Visited official primary site; alternate public official resource used after delivery block"
+        },
+        {
+          "url": "https://contact.harristeeter.com/",
+          "outcome": "Official identity resource inspected"
+        },
+        {
+          "url": "https://524a46f620ebf7430cbb-ff351be97d87d912351fdd9d3302ac8b.ssl.cf1.rackcdn.com/e99d899222782b47e0720b0b233f028b-PNG.PNG",
+          "outcome": "31373 bytes acquired"
+        },
+        {
+          "url": "https://www.harristeeter.com/",
+          "outcome": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.harristeeter.com/\nCall log:\n\u001b[2m  - navigating to \"https://www.harristeeter.com/\", waiting until \"domcontentloaded\"\u001b[22m\n"
+        },
+        {
+          "url": "https://www.harristeeter.com/stores/grocery/nc/cary/stonebridge-village/097/00331",
+          "outcome": "Official store page supplies both multicolor Harris Teeter logo and white Your Neighborhood Market identity."
+        },
+        {
+          "url": "https://www.kroger.com/content/v2/binary/image/harristeeterlogo-white--harristeeterlogo-white.svg",
+          "status": 200,
+          "bytes": 12737
+        },
+        {
+          "url": "https://www.harristeeter.com/cdn/images/multiColor-3yMN113.svg",
+          "status": 200,
+          "bytes": 7685
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-harris-teeter/primary.svg",
+        "width": 455,
+        "height": 89,
+        "sha256": "49385d059bf713bf062518e9fe7994eec79f058356dd920c58c8ac5264cee323",
+        "surface": "dark",
+        "source": {
+          "url": "https://www.kroger.com/content/v2/binary/image/harristeeterlogo-white--harristeeterlogo-white.svg",
+          "checked_at": "2026-11-29",
+          "notes": "Current official store page links the parent-company CDN white Harris Teeter / Your Neighborhood Market SVG. The original vector paths, white color and proportions are unchanged; only the oversized transparent 576-square export canvas is reduced to viewBox 59 243 455 89, with clear margin around all artwork. Dark backing preserves contrast. This replaces the older contact-portal asset and resolves the identity-currency question."
+        },
+        "acquired_at": "2026-11-29",
+        "original_sha256": "f0de4744ade0889d7029921971e91deb544a91f78aedb427b70486964ed96d10",
+        "optimization": {
+          "method": "SVG sanitized; CSS inlined; structural optimization at five-decimal precision",
+          "original_bytes": 12739,
+          "output_bytes": 11029
+        }
+      },
+      "publication_decision": {
+        "basis": "owner-directed-editorial-identification",
+        "decided_at": "2026-11-29",
+        "notes": "Owner explicitly directed integration of the seven authentic official logos, with actual usage restrictions documented separately for owner review. Editorial business identification only; no permission, affiliation or endorsement claimed."
+      },
+      "source_selector": "official store page linked Harris Teeter logo",
+      "extraction": {
+        "raw_sha256": "67cf6c308d7004ea4d088b2b24ff9f61eed6b371f359b1ea1a67d10db61dc2f6",
+        "raw_bytes": 12737,
+        "crop": {
+          "type": "transparent-export-canvas-only",
+          "original_viewBox": "0 0 576 576",
+          "output_viewBox": "59 243 455 89"
+        },
+        "presentation_styles_materialized": false
+      }
+    },
+    {
+      "brand_id": "brand-help-hope-live",
+      "name": "Help Hope Live",
+      "official_page": "https://helphopelive.org/",
+      "source_url": "https://helphopelive.org/",
+      "acquired_at": "2026-11-29",
+      "status": "integrated",
+      "notes": "Official rendered header SVG extracted without redrawing; inherited fill/stroke/color and presentation styles resolved from computed official-site styles onto the original nodes.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://helphopelive.org/",
+          "outcome": "Visited official website"
+        },
+        {
+          "url": "https://helphopelive.org/#official-header-inline-svg",
+          "outcome": "Downloaded 13991 bytes"
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-help-hope-live/primary.svg",
+        "width": 463,
+        "height": 134.17,
+        "sha256": "fbbca4c2b0ef915745a610cd43c6eceb96e2f1f06e062dc1cac59193de2246eb",
+        "surface": "dark",
+        "source": {
+          "url": "https://helphopelive.org/",
+          "checked_at": "2026-11-29",
+          "notes": "Official rendered header SVG extracted without redrawing; inherited fill/stroke/color and presentation styles resolved from computed official-site styles onto the original nodes."
+        },
+        "acquired_at": "2026-11-29",
+        "original_sha256": "962d831cf3232eb77fdc6eb71724a761b85f4ebbc4b894e0f007a7562050e57f",
+        "optimization": {
+          "method": "SVG sanitized; CSS inlined; structural optimization at five-decimal precision",
+          "original_bytes": 15424,
+          "output_bytes": 14819
+        }
+      },
+      "source_selector": "Official header inline SVG; original geometry with computed presentation styles materialized"
+    },
+    {
+      "brand_id": "brand-instrumentl",
+      "name": "Instrumentl",
+      "official_page": "https://www.instrumentl.com/",
+      "source_url": "https://www.instrumentl.com/",
+      "acquired_at": "2026-11-29",
+      "status": "integrated",
+      "notes": "Official rendered header SVG extracted without redrawing; inherited fill/stroke/color and presentation styles resolved from computed official-site styles onto the original nodes.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://www.instrumentl.com/",
+          "outcome": "Visited official website"
+        },
+        {
+          "url": "https://www.instrumentl.com/#official-header-inline-svg",
+          "outcome": "Downloaded 9444 bytes"
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-instrumentl/primary.svg",
+        "width": 6022,
+        "height": 1096,
+        "sha256": "5e2b9bf646c37c2f3657f035e2d68158d164d4495f50be55a074a11146b02240",
+        "surface": "light",
+        "source": {
+          "url": "https://www.instrumentl.com/",
+          "checked_at": "2026-11-29",
+          "notes": "Official rendered header SVG extracted without redrawing; inherited fill/stroke/color and presentation styles resolved from computed official-site styles onto the original nodes."
+        },
+        "acquired_at": "2026-11-29",
+        "original_sha256": "c0b31b70d6581dba74f55d189e0b463ce7fa9c1d6a40c4025d25bbf6bbd8587c",
+        "optimization": {
+          "method": "SVG sanitized; CSS inlined; structural optimization at five-decimal precision",
+          "original_bytes": 9709,
+          "output_bytes": 7567
+        }
+      },
+      "source_selector": "Official header inline SVG; original geometry with computed presentation styles materialized"
+    },
+    {
+      "brand_id": "brand-jason-s-deli",
+      "name": "Jason's Deli",
+      "official_page": "https://www.jasonsdeli.com/",
+      "source_url": "https://a.storyblok.com/f/303518/x/00187a3e5d/teacher-appreciation-flyer-may-2025.pdf",
+      "acquired_at": "2026-11-29",
+      "status": "integrated",
+      "notes": "Official homepage revisited; Cloudflare still challenges automated access. Reusing the authentic red oval identity extracted intact from the official May 2025 flyer; no contrary current official identity found. Artwork, proportions and colors are unchanged. Header delivery could not be independently rendered in this run; source limitation is recorded separately from logo availability.",
+      "restrictions": [
+        {
+          "url": "https://www.jasonsdeli.com/terms-and-conditions/",
+          "text": "We do not permit third parties to use Jason’s Deli Intellectual Property in any manner ... for any other purpose, commercial or otherwise, without our prior express written permission."
+        }
+      ],
+      "attempts": [
+        {
+          "url": "https://fundraising.jasonsdeli.com/",
+          "outcome": "Cloudflare challenge /403"
+        },
+        {
+          "url": "https://www.jasonsdeli.com/",
+          "outcome": "Cloudflare challenge /403"
+        },
+        {
+          "url": "https://jobs.jasonsdeli.com/",
+          "outcome": "DNS resolution failed"
+        },
+        {
+          "url": "https://careers.jasonsdeli.com/",
+          "outcome": "DNS resolution failed"
+        },
+        {
+          "url": "https://rns.jasonsdeli.com/dinein/D%20Oct25%20Printable%20Menu.pdf",
+          "outcome": "403"
+        },
+        {
+          "url": "https://a.storyblok.com/f/303518/x/00187a3e5d/teacher-appreciation-flyer-may-2025.pdf",
+          "outcome": "Official flyer downloaded; logo extracted intact; visual review passed"
+        },
+        {
+          "url": "https://www.jasonsdeli.com/",
+          "status": 403
+        },
+        {
+          "url": "https://a.storyblok.com/f/303518/x/00187a3e5d/teacher-appreciation-flyer-may-2025.pdf",
+          "outcome": "Previously acquired official PDF/logo retained; official fundraising page revisited through web source reader."
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-jason-s-deli/primary.webp",
+        "width": 1584,
+        "height": 625,
+        "sha256": "5dcc7957fd8a7902b46fccad403e28b751fe91a4d933e41c8b41c0cc17ffc655",
+        "surface": "light",
+        "source": {
+          "url": "https://a.storyblok.com/f/303518/x/00187a3e5d/teacher-appreciation-flyer-may-2025.pdf",
+          "checked_at": "2026-11-29",
+          "notes": "Official homepage revisited; Cloudflare still challenges automated access. Reusing the authentic red oval identity extracted intact from the official May 2025 flyer; no contrary current official identity found. Artwork, proportions and colors are unchanged. Header delivery could not be independently rendered in this run; source limitation is recorded separately from logo availability."
+        },
+        "acquired_at": "2026-11-29",
+        "original_sha256": "de3937d91330a14cf740d822e2c01cde05496fa16f8779fdcd6b019e31f76710",
+        "optimization": {
+          "method": "WEBP lossless encoding; metadata removed",
+          "original_bytes": 52188,
+          "output_bytes": 16168
+        }
+      },
+      "publication_decision": {
+        "basis": "owner-directed-editorial-identification",
+        "decided_at": "2026-11-29",
+        "notes": "Owner explicitly directed integration of the seven authentic official logos, with actual usage restrictions documented separately for owner review. Editorial business identification only; no permission, affiliation or endorsement claimed."
+      }
+    },
+    {
+      "brand_id": "brand-jeremiah-s-italian-ice",
+      "name": "Jeremiah's Italian Ice",
+      "official_page": "https://jeremiahsice.com/",
+      "source_url": "https://cdn.jeremiahsice.com/wp-content/uploads/2024/08/13101904/main-logo-silhouette_jelati-01.svg",
+      "acquired_at": "2026-11-29",
+      "status": "integrated",
+      "notes": "Authentic logo linked/displayed by official site; downloaded unmodified.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://jeremiahsice.com/",
+          "outcome": "Visited official website"
+        },
+        {
+          "url": "https://cdn.jeremiahsice.com/wp-content/uploads/2024/08/13101904/main-logo-silhouette_jelati-01.svg",
+          "outcome": "Downloaded 13919 bytes"
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-jeremiah-s-italian-ice/primary.svg",
+        "width": 908.4,
+        "height": 133.5,
+        "sha256": "bfdeff1133b48aed2ce83837990524d2ed9be8f76735636f1b8f51609717b2fd",
+        "surface": "dark",
+        "source": {
+          "url": "https://cdn.jeremiahsice.com/wp-content/uploads/2024/08/13101904/main-logo-silhouette_jelati-01.svg",
+          "checked_at": "2026-11-29",
+          "notes": "Authentic logo linked/displayed by official site; downloaded unmodified."
+        },
+        "acquired_at": "2026-11-29",
+        "original_sha256": "bc99754ba3899ccbc5d6dfca4bb126833b73721d8f5678ba911e6f1090b10190",
+        "optimization": {
+          "method": "SVG sanitized; CSS inlined; structural optimization at five-decimal precision",
+          "original_bytes": 13919,
+          "output_bytes": 9586
+        }
+      }
+    },
+    {
+      "brand_id": "brand-kendra-scott",
+      "name": "Kendra Scott",
+      "official_page": "https://www.kendrascott.com/",
+      "source_url": "https://res.cloudinary.com/kendra-scott/image/upload/UIImages/images/kendra-scott-logo.svg",
+      "acquired_at": "2026-11-29",
+      "status": "integrated",
+      "notes": "Authentic logo linked/displayed by official site; downloaded unmodified.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://www.kendrascott.com/",
+          "outcome": "Visited official website"
+        },
+        {
+          "url": "https://res.cloudinary.com/kendra-scott/image/upload/UIImages/images/kendra-scott-logo.svg",
+          "outcome": "Downloaded 10128 bytes"
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-kendra-scott/primary.svg",
+        "width": 250,
+        "height": 43,
+        "sha256": "61a798b09ffdba1a565da561d10cc48e86e8c4a29ef159ba54694aa144ce1988",
+        "surface": "light",
+        "source": {
+          "url": "https://res.cloudinary.com/kendra-scott/image/upload/UIImages/images/kendra-scott-logo.svg",
+          "checked_at": "2026-11-29",
+          "notes": "Authentic logo linked/displayed by official site; downloaded unmodified."
+        },
+        "acquired_at": "2026-11-29",
+        "original_sha256": "bce9c3707a2f9b52d5899da1a6ed85490a6d1e45d4de2d685cb841e6cb8b74f7",
+        "optimization": {
+          "method": "SVG sanitized; CSS inlined; structural optimization at five-decimal precision",
+          "original_bytes": 10128,
+          "output_bytes": 6837
+        }
+      }
+    },
+    {
+      "brand_id": "brand-kona-ice",
+      "name": "Kona Ice",
+      "official_page": "https://www.kona-ice.com/",
+      "source_url": "https://www.kona-ice.com/wp-content/uploads/2022/10/kona_logo_white.png",
+      "acquired_at": "2026-11-29",
+      "status": "integrated",
+      "notes": "Authentic logo linked/displayed by official site; downloaded unmodified.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://www.kona-ice.com/",
+          "outcome": "Visited official website"
+        },
+        {
+          "url": "https://www.kona-ice.com/wp-content/uploads/2022/10/kona_logo_white.png",
+          "outcome": "Downloaded 6008 bytes"
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-kona-ice/primary.webp",
+        "width": 486,
+        "height": 99,
+        "sha256": "6f8700d86a169fa69406ba8dd3d2e5811dd311e2c0a0f37d79727cf2538377a1",
+        "surface": "dark",
+        "source": {
+          "url": "https://www.kona-ice.com/wp-content/uploads/2022/10/kona_logo_white.png",
+          "checked_at": "2026-11-29",
+          "notes": "Authentic logo linked/displayed by official site; downloaded unmodified."
+        },
+        "acquired_at": "2026-11-29",
+        "original_sha256": "53a567c2dedd665c13c40b0577f1fa4e1a23e9727d1e6743349d514b44cadc40",
+        "optimization": {
+          "method": "WEBP lossless encoding; metadata removed",
+          "original_bytes": 6008,
+          "output_bytes": 2662
+        }
+      }
+    },
+    {
+      "brand_id": "brand-krispy-kreme-fundraising",
+      "name": "Krispy Kreme Fundraising",
+      "official_page": "https://www.krispykreme.com/",
+      "source_url": "https://cdn.sanity.io/images/9tlw6prn/production/f46105b8143448db799e96bda8fc1c5fba8c68c5-366x126.svg",
+      "acquired_at": "2026-11-29",
+      "status": "integrated",
+      "notes": "Authentic logo linked/displayed by official site; downloaded unmodified.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://www.krispykreme.com/",
+          "outcome": "Visited official website"
+        },
+        {
+          "url": "https://cdn.sanity.io/images/9tlw6prn/production/f46105b8143448db799e96bda8fc1c5fba8c68c5-366x126.svg",
+          "outcome": "Downloaded 22808 bytes"
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-krispy-kreme-fundraising/primary.svg",
+        "width": 366,
+        "height": 126,
+        "sha256": "7ee934b1e694c4efe8b8083a03cd42fbcd178839fd2f114850b15acbf03095a9",
+        "surface": "light",
+        "source": {
+          "url": "https://cdn.sanity.io/images/9tlw6prn/production/f46105b8143448db799e96bda8fc1c5fba8c68c5-366x126.svg",
+          "checked_at": "2026-11-29",
+          "notes": "Authentic logo linked/displayed by official site; downloaded unmodified."
+        },
+        "acquired_at": "2026-11-29",
+        "original_sha256": "1dec96903791794f37d0f4b0e22e4c05d84f60f2ee231061a3b708bfcd56e6f1",
+        "optimization": {
+          "method": "SVG sanitized; CSS inlined; structural optimization at five-decimal precision",
+          "original_bytes": 22808,
+          "output_bytes": 15287
+        }
+      }
+    },
+    {
+      "brand_id": "brand-little-caesars-fundraising",
+      "name": "Little Caesars Fundraising",
+      "official_page": "https://fundraising.littlecaesars.com/",
+      "source_url": "https://fundraising.littlecaesars.com/assets/LCF-Chhj67mV.svg",
+      "acquired_at": "2026-11-29",
+      "status": "integrated",
+      "notes": "Authentic logo linked/displayed by official site; downloaded unmodified.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://fundraising.littlecaesars.com/",
+          "outcome": "Visited official website"
+        },
+        {
+          "url": "https://fundraising.littlecaesars.com/assets/LCF-Chhj67mV.svg",
+          "outcome": "Downloaded 13132 bytes"
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-little-caesars-fundraising/primary.svg",
+        "width": 469.6,
+        "height": 155.1,
+        "sha256": "fbfc7f844ce86a2cdec24f2c053cd083f23d69f676dd040f291c6adddc8e86c3",
+        "surface": "light",
+        "source": {
+          "url": "https://fundraising.littlecaesars.com/assets/LCF-Chhj67mV.svg",
+          "checked_at": "2026-11-29",
+          "notes": "Authentic logo linked/displayed by official site; downloaded unmodified."
+        },
+        "acquired_at": "2026-11-29",
+        "original_sha256": "25217b84bdbc2c21a41cae5a3838d735ec4e0b0efb22f6780c6bb40dd0fd2de1",
+        "optimization": {
+          "method": "SVG sanitized; CSS inlined; structural optimization at five-decimal precision",
+          "original_bytes": 13132,
+          "output_bytes": 12841
+        }
+      }
+    },
+    {
+      "brand_id": "brand-lowes-foods",
+      "name": "Lowes Foods",
+      "official_page": "https://www.lowesfoods.com/",
+      "source_url": "https://www.lowesfoods.com/-/media/alex-lee/lf/lowes_foodssvg.svg?la=en&hash=DA79FA9A7E82CE5DF2BC8E650956266F",
+      "acquired_at": "2026-11-29",
+      "status": "integrated",
+      "notes": "Authentic logo linked/displayed by official site; downloaded unmodified.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://www.lowesfoods.com/",
+          "outcome": "Visited official website"
+        },
+        {
+          "url": "https://www.lowesfoods.com/-/media/alex-lee/lf/lowes_foodssvg.svg?la=en&hash=DA79FA9A7E82CE5DF2BC8E650956266F",
+          "outcome": "Downloaded 5507 bytes"
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-lowes-foods/primary.svg",
+        "width": 185,
+        "height": 113.8,
+        "sha256": "ab5c71cec8e484adcd44cba7d848fd8b4c6f863dd27ef42aec381e8a89c3a6b6",
+        "surface": "light",
+        "source": {
+          "url": "https://www.lowesfoods.com/-/media/alex-lee/lf/lowes_foodssvg.svg?la=en&hash=DA79FA9A7E82CE5DF2BC8E650956266F",
+          "checked_at": "2026-11-29",
+          "notes": "Authentic logo linked/displayed by official site; downloaded unmodified."
+        },
+        "acquired_at": "2026-11-29",
+        "original_sha256": "48a0b0ba2b12a2f6ed553b9378dd63d050ee1014bb93daf410bc4a603f12c21b",
+        "optimization": {
+          "method": "SVG sanitized; CSS inlined; structural optimization at five-decimal precision",
+          "original_bytes": 5507,
+          "output_bytes": 3995
+        }
+      }
+    },
+    {
+      "brand_id": "brand-mod-pizza",
+      "name": "MOD Pizza",
+      "official_page": "https://modpizza.com/",
+      "source_url": "https://modpizza.com/wp-content/themes/modpizza/dist/images/mod_logo_v4.svg",
+      "acquired_at": "2026-11-29",
+      "status": "integrated",
+      "notes": "Actual official business logo extracted from linked header/footer CSS/image source. Unmodified original artwork.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://modpizza.com/",
+          "outcome": "Visited official page and inspected rendered identity/CSS assets"
+        },
+        {
+          "url": "https://modpizza.com/wp-content/themes/modpizza/dist/images/mod_logo_v4.svg",
+          "outcome": "Downloaded 1259 bytes"
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-mod-pizza/primary.svg",
+        "width": 201,
+        "height": 36,
+        "sha256": "02a0d43db72cdf9256ef0096f1814d238cfdb2d5b8286e5c8e228a143341a5b0",
+        "surface": "light",
+        "source": {
+          "url": "https://modpizza.com/wp-content/themes/modpizza/dist/images/mod_logo_v4.svg",
+          "checked_at": "2026-11-29",
+          "notes": "Actual official business logo extracted from linked header/footer CSS/image source. Unmodified original artwork."
+        },
+        "acquired_at": "2026-11-29",
+        "original_sha256": "a1acb933a46f976a96261793eb092753855ffc95a03f05d7201b9bcbcbd55e28",
+        "optimization": {
+          "method": "SVG sanitized; CSS inlined; structural optimization at five-decimal precision",
+          "original_bytes": 1259,
+          "output_bytes": 1161
+        }
+      }
+    },
+    {
+      "brand_id": "brand-noodles-and-company",
+      "name": "Noodles & Company",
+      "official_page": "https://www.noodles.com/",
+      "source_url": "https://www.noodles.com/themes/custom/noodles/images/logo--full.svg",
+      "acquired_at": "2026-11-29",
+      "status": "integrated",
+      "notes": "Actual official business logo extracted from linked header/footer CSS/image source. Unmodified original artwork.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://www.noodles.com/",
+          "outcome": "Visited official page and inspected rendered identity/CSS assets"
+        },
+        {
+          "url": "https://www.noodles.com/themes/custom/noodles/images/logo--full.svg",
+          "outcome": "Downloaded 5833 bytes"
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-noodles-and-company/primary.svg",
+        "width": 119,
+        "height": 24,
+        "sha256": "f0a12ba28a5baddab36aec131127854dd775c630006b1ec5ace30551e2ca9c36",
+        "surface": "light",
+        "source": {
+          "url": "https://www.noodles.com/themes/custom/noodles/images/logo--full.svg",
+          "checked_at": "2026-11-29",
+          "notes": "Actual official business logo extracted from linked header/footer CSS/image source. Unmodified original artwork."
+        },
+        "acquired_at": "2026-11-29",
+        "original_sha256": "8644f8134e9d9d056e99355acd7308b1ca959272acb12231ca7e2875bced926a",
+        "optimization": {
+          "method": "SVG sanitized; CSS inlined; structural optimization at five-decimal precision",
+          "original_bytes": 5833,
+          "output_bytes": 5859
+        }
+      }
+    },
+    {
+      "brand_id": "brand-nothing-bundt-cakes",
+      "name": "Nothing Bundt Cakes",
+      "official_page": "https://www.nothingbundtcakes.com/",
+      "source_url": "https://www.nothingbundtcakes.com/media/logo/websites/1/Nbc_LOGOS_304.png",
+      "acquired_at": "2026-11-29",
+      "status": "integrated",
+      "notes": "Actual official business logo extracted from linked header/footer CSS/image source. Unmodified original artwork.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://www.nothingbundtcakes.com/",
+          "outcome": "Visited official website"
+        },
+        {
+          "url": "https://www.nothingbundtcakes.com/media/logo/websites/1/251103_hp_navigationlogo_santahat_desktop.png",
+          "outcome": "Downloaded 343481 bytes"
+        },
+        {
+          "url": "https://www.nothingbundtcakes.com/",
+          "outcome": "Visited official page and inspected rendered identity/CSS assets"
+        },
+        {
+          "url": "https://www.nothingbundtcakes.com/media/logo/websites/1/Nbc_LOGOS_304.png",
+          "outcome": "Downloaded 67729 bytes"
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-nothing-bundt-cakes/primary.webp",
+        "width": 304,
+        "height": 304,
+        "sha256": "18270d51680aa981b8a98e67c9956ef1216cd34e465a49eebf6d425b0f94683b",
+        "surface": "light",
+        "source": {
+          "url": "https://www.nothingbundtcakes.com/media/logo/websites/1/Nbc_LOGOS_304.png",
+          "checked_at": "2026-11-29",
+          "notes": "Actual official business logo extracted from linked header/footer CSS/image source. Unmodified original artwork."
+        },
+        "acquired_at": "2026-11-29",
+        "original_sha256": "4f8acab20e48f4c6ec9e655a5d84fd414fbd257cd0a19fe8524fc237d3af3727",
+        "optimization": {
+          "method": "WEBP lossless encoding; metadata removed",
+          "original_bytes": 67729,
+          "output_bytes": 38132
+        }
+      }
+    },
+    {
+      "brand_id": "brand-onecause",
+      "name": "OneCause",
+      "official_page": "https://www.onecause.com/",
+      "source_url": "https://www.onecause.com/wp-content/uploads/2025/10/OneCause-Bonterra-logo_gradient.svg",
+      "acquired_at": "2026-11-29",
+      "status": "integrated",
+      "notes": "Authentic official header logo downloaded directly from its displayed official/CDN URL.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://www.onecause.com/",
+          "status": 200
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-onecause/primary.svg",
+        "width": 500,
+        "height": 105,
+        "sha256": "b244ace8a706881e488a6c9c8ef2400f10bdca0c4ee638d4d196b3e9de33155a",
+        "surface": "light",
+        "source": {
+          "url": "https://www.onecause.com/wp-content/uploads/2025/10/OneCause-Bonterra-logo_gradient.svg",
+          "checked_at": "2026-11-29",
+          "notes": "Authentic official header logo downloaded directly from its displayed official/CDN URL."
+        },
+        "acquired_at": "2026-11-29",
+        "original_sha256": "bb380fa3c81cd16fc2a406d4c5e56da9fd22e9105fca7ef1061baffe854675a6",
+        "optimization": {
+          "method": "SVG sanitized; CSS inlined; structural optimization at five-decimal precision",
+          "original_bytes": 9041,
+          "output_bytes": 7734
+        }
+      }
+    },
+    {
+      "brand_id": "brand-panda-express",
+      "name": "Panda Express",
+      "official_page": "https://www.pandarg.com/logos",
+      "source_url": "https://www.pandarg.com/sites/default/files/styles/media_popup_scale/public/2026-07/PX%20Logo_Lockup_No%20Registered%20R_0.png?itok=p9E0Vl43",
+      "acquired_at": "2026-11-29",
+      "status": "integrated",
+      "notes": "Authentic full-color Panda Express business logo selected from official Panda Restaurant Group Logos download gallery. Official gallery states brand logos are available for print and digital use; no media-kit/permission prerequisite imposed.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://community.pandaexpress.com/",
+          "status": 403
+        },
+        {
+          "url": "https://www.pandarg.com/media-center",
+          "status": 200
+        },
+        {
+          "url": "https://www.pandarg.com/brand-assets",
+          "status": 200
+        },
+        {
+          "url": "https://www.pandarg.com/logos",
+          "status": 200
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-panda-express/primary.webp",
+        "width": 1200,
+        "height": 1200,
+        "sha256": "614ae83c44b4262aed53cff7194fee059f9c59df6139c2f804a1016ba317f615",
+        "surface": "light",
+        "source": {
+          "url": "https://www.pandarg.com/sites/default/files/styles/media_popup_scale/public/2026-07/PX%20Logo_Lockup_No%20Registered%20R_0.png?itok=p9E0Vl43",
+          "checked_at": "2026-11-29",
+          "notes": "Authentic full-color Panda Express business logo selected from official Panda Restaurant Group Logos download gallery. Official gallery states brand logos are available for print and digital use; no media-kit/permission prerequisite imposed."
+        },
+        "acquired_at": "2026-11-29",
+        "original_sha256": "e285fac3c9c8ce83b4f3a1d355ccd6e699e10657308df47cfa07f3996c160889",
+        "optimization": {
+          "method": "WEBP lossless encoding; proportional high-quality resize to 1200 × 1200; metadata removed",
+          "original_bytes": 197773,
+          "output_bytes": 169258
+        }
+      }
+    },
+    {
+      "brand_id": "brand-panera-bread-fundraising",
+      "name": "Panera Bread Fundraising",
+      "official_page": "https://www.panerabread.com/en-us/home.html",
+      "source_url": "https://www.panerabread.com/content/dam/panerabread/menu-omni/integrated-web/branding/panera-bread-logo-no-mother-bread.svg",
+      "acquired_at": "2026-11-29",
+      "status": "integrated",
+      "notes": "Authentic official header logo downloaded directly from its displayed official/CDN URL.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://www.panerabread.com/",
+          "status": 200
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-panera-bread-fundraising/primary.svg",
+        "width": 654.13,
+        "height": 244.64,
+        "sha256": "9ea9e6a6e65ab359b81f4a7827fba466177eab64353c9f9c5caacc9ddc7cd8f1",
+        "surface": "light",
+        "source": {
+          "url": "https://www.panerabread.com/content/dam/panerabread/menu-omni/integrated-web/branding/panera-bread-logo-no-mother-bread.svg",
+          "checked_at": "2026-11-29",
+          "notes": "Authentic official header logo downloaded directly from its displayed official/CDN URL."
+        },
+        "acquired_at": "2026-11-29",
+        "original_sha256": "dcc29db2c40f5936d8fe0416971af1ae366efe493f0a96d1bd8cf6a6d2f82537",
+        "optimization": {
+          "method": "SVG sanitized; CSS inlined; structural optimization at five-decimal precision",
+          "original_bytes": 3110,
+          "output_bytes": 2963
+        }
+      }
+    },
+    {
+      "brand_id": "brand-patronicity",
+      "name": "Patronicity",
+      "official_page": "https://www.patronicity.com/home",
+      "source_url": "https://patronicity-media-1.s3.amazonaws.com/static/logo/patronicity-logo--primary.svg",
+      "acquired_at": "2026-11-29",
+      "status": "integrated",
+      "notes": "Authentic logo asset resolved from computed CSS background of official header home link.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://www.patronicity.com/home",
+          "status": 200
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-patronicity/primary.svg",
+        "width": 176,
+        "height": 48,
+        "sha256": "e7e13ed45133f94096ae8cf08939cb2b61323f0086fdba945c844a1d59611676",
+        "surface": "light",
+        "source": {
+          "url": "https://patronicity-media-1.s3.amazonaws.com/static/logo/patronicity-logo--primary.svg",
+          "checked_at": "2026-11-29",
+          "notes": "Authentic logo asset resolved from computed CSS background of official header home link."
+        },
+        "acquired_at": "2026-11-29",
+        "original_sha256": "8aa84adc282f8e6e3bddd99804c9bd14429087c1e32aa5341f1edf4031a95e71",
+        "optimization": {
+          "method": "SVG sanitized; CSS inlined; structural optimization at five-decimal precision",
+          "original_bytes": 3418,
+          "output_bytes": 2220
+        }
+      }
+    },
+    {
+      "brand_id": "brand-pledge-it",
+      "name": "Pledge It",
+      "official_page": "https://www.pledgeit.org/",
+      "source_url": "https://cdn.prod.website-files.com/6698138750266cd85c2ca415/66bb7d0763de941328bf17f1_logo-light.svg",
+      "acquired_at": "2026-11-29",
+      "status": "integrated",
+      "notes": "Authentic official header logo downloaded directly from its displayed official/CDN URL.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://www.pledgeit.org/",
+          "status": 200
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-pledge-it/primary.svg",
+        "width": 126,
+        "height": 26,
+        "sha256": "4166283af82a9bf4cbfa90130e562b0f79a58138a9be0fa0ddddb51d96587322",
+        "surface": "light",
+        "source": {
+          "url": "https://cdn.prod.website-files.com/6698138750266cd85c2ca415/66bb7d0763de941328bf17f1_logo-light.svg",
+          "checked_at": "2026-11-29",
+          "notes": "Authentic official header logo downloaded directly from its displayed official/CDN URL."
+        },
+        "acquired_at": "2026-11-29",
+        "original_sha256": "91d731eb7fe56459ff11f5b45907ae564637412e3b7989ece9be7c35b5c494d5",
+        "optimization": {
+          "method": "SVG sanitized; CSS inlined; structural optimization at five-decimal precision",
+          "original_bytes": 9441,
+          "output_bytes": 6743
+        }
+      }
+    },
+    {
+      "brand_id": "brand-publix",
+      "name": "Publix",
+      "official_page": "https://www.publix.com/",
+      "source_url": "https://images.publixcdn.com/cms/images/publix/publix_brandmark.svg?h=64&iar=0&w=64&hash=CB071CA76A3C8ABF53EAE77B1073BEAC",
+      "acquired_at": "2026-11-29",
+      "status": "integrated",
+      "notes": "Authentic business logo displayed by official site header, downloaded from linked official CDN. Source page inspection captured exact asset URL.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://www.publix.com/",
+          "status": 200
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-publix/primary.svg",
+        "width": 216,
+        "height": 216,
+        "sha256": "d3a023a83cc6b65988463c7f225634288aaef55c7784ba13f314810b3ca2bbab",
+        "surface": "light",
+        "source": {
+          "url": "https://images.publixcdn.com/cms/images/publix/publix_brandmark.svg?h=64&iar=0&w=64&hash=CB071CA76A3C8ABF53EAE77B1073BEAC",
+          "checked_at": "2026-11-29",
+          "notes": "Authentic business logo displayed by official site header, downloaded from linked official CDN. Source page inspection captured exact asset URL."
+        },
+        "acquired_at": "2026-11-29",
+        "original_sha256": "178b920e48333f0f57c4790e3aa248ab31515140da8cc2ea129b8e13bd8fde41",
+        "optimization": {
+          "method": "SVG sanitized; CSS inlined; structural optimization at five-decimal precision",
+          "original_bytes": 1322,
+          "output_bytes": 1080
+        }
+      }
+    },
+    {
+      "brand_id": "brand-raiseright",
+      "name": "RaiseRight",
+      "official_page": "https://www.raiseright.com/",
+      "source_url": "https://www.raiseright.com/hubfs/raw_assets/public/raiseright-theme/images/rr-logo-full.svg",
+      "acquired_at": "2026-11-29",
+      "status": "integrated",
+      "notes": "Authentic official header logo downloaded directly from its displayed official/CDN URL.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://www.raiseright.com/",
+          "status": 200
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-raiseright/primary.svg",
+        "width": 203,
+        "height": 36,
+        "sha256": "67f91771cb55ee2617a64e23316f791987f836bf883c890fd9e9304cf7fe3ef2",
+        "surface": "light",
+        "source": {
+          "url": "https://www.raiseright.com/hubfs/raw_assets/public/raiseright-theme/images/rr-logo-full.svg",
+          "checked_at": "2026-11-29",
+          "notes": "Authentic official header logo downloaded directly from its displayed official/CDN URL."
+        },
+        "acquired_at": "2026-11-29",
+        "original_sha256": "74b9bdf2b755ce28cc9d0c5e8ff9373722eb610e468f4d16d3f41deddc86a410",
+        "optimization": {
+          "method": "SVG sanitized; CSS inlined; structural optimization at five-decimal precision",
+          "original_bytes": 10578,
+          "output_bytes": 7557
+        }
+      }
+    },
+    {
+      "brand_id": "brand-raising-cane-s",
+      "name": "Raising Cane's",
+      "official_page": "https://www.raisingcanes.com/newsroom/",
+      "source_url": "https://images.prismic.io/raisingcanes-develop/55b96855-7603-4307-9ac5-253883b0d266_raising-canes-web-logo_0825_square.png",
+      "acquired_at": "2026-11-29",
+      "status": "integrated",
+      "notes": "Authentic business logo displayed by official site header, downloaded from linked official CDN. Source page inspection captured exact asset URL.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://www.raisingcanescommunity.com/",
+          "status": 403
+        },
+        {
+          "url": "https://www.raisingcanes.com/newsroom/",
+          "status": 403,
+          "note": "Official rendered header/SSR logo URL was visible despite non-200 page status; image CDN delivered 200."
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-raising-cane-s/primary.webp",
+        "width": 1000,
+        "height": 1000,
+        "sha256": "8b4a05a6a1c4a4d76998df244cbcde1b4e5c8d695434bb41f2818618acb12156",
+        "surface": "light",
+        "source": {
+          "url": "https://images.prismic.io/raisingcanes-develop/55b96855-7603-4307-9ac5-253883b0d266_raising-canes-web-logo_0825_square.png",
+          "checked_at": "2026-11-29",
+          "notes": "Authentic business logo displayed by official site header, downloaded from linked official CDN. Source page inspection captured exact asset URL."
+        },
+        "acquired_at": "2026-11-29",
+        "original_sha256": "3c39ae7b468a57f9fb304ce956b239de6171fc263e1ab9e12c965ec39567c459",
+        "optimization": {
+          "method": "WEBP lossless encoding; metadata removed",
+          "original_bytes": 84597,
+          "output_bytes": 40372
+        }
+      }
+    },
+    {
+      "brand_id": "brand-read-a-thon",
+      "name": "Read-A-Thon",
+      "official_page": "https://www.read-a-thon.com/",
+      "source_url": "https://www.read-a-thon.com/info/resources/images/rat/home/read-a-thon-logo-new.png",
+      "acquired_at": "2026-11-29",
+      "status": "integrated",
+      "notes": "Authentic official header logo downloaded directly from its displayed official/CDN URL.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://www.read-a-thon.com/",
+          "status": 200
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-read-a-thon/primary.webp",
+        "width": 233,
+        "height": 50,
+        "sha256": "2275aa786807e50922dd160b431d9edcda1d41dea6b99c8b621dbe6ed03dc419",
+        "surface": "dark",
+        "source": {
+          "url": "https://www.read-a-thon.com/info/resources/images/rat/home/read-a-thon-logo-new.png",
+          "checked_at": "2026-11-29",
+          "notes": "Authentic official header logo downloaded directly from its displayed official/CDN URL."
+        },
+        "acquired_at": "2026-11-29",
+        "original_sha256": "4cecc2197e39a316a27c81d8454fb307e4be8f3aff57782d32a6990d674d3475",
+        "optimization": {
+          "method": "WEBP lossless encoding; metadata removed",
+          "original_bytes": 13949,
+          "output_bytes": 10526
+        }
+      }
+    },
+    {
+      "brand_id": "brand-red-robin",
+      "name": "Red Robin",
+      "official_page": "https://www.redrobin.com/",
+      "source_url": "https://www.redrobin.com/themes/custom/redrobin/images/rr-logo--red.svg",
+      "acquired_at": "2026-11-29",
+      "status": "integrated",
+      "notes": "Authentic logo asset resolved from computed CSS background of official header home link.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://www.redrobin.com/",
+          "status": 200
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-red-robin/primary.svg",
+        "width": 136,
+        "height": 51,
+        "sha256": "bf2e5c20926357eb2e7fbc48b55dbeb29b8da5a030d309f51152f216a3bd194a",
+        "surface": "light",
+        "source": {
+          "url": "https://www.redrobin.com/themes/custom/redrobin/images/rr-logo--red.svg",
+          "checked_at": "2026-11-29",
+          "notes": "Authentic logo asset resolved from computed CSS background of official header home link."
+        },
+        "acquired_at": "2026-11-29",
+        "original_sha256": "2b84a16bb65902375dc0eadafc184248bef1ecc474fd9aec4ee87dd3fbe40479",
+        "optimization": {
+          "method": "SVG sanitized; CSS inlined; structural optimization at five-decimal precision",
+          "original_bytes": 5356,
+          "output_bytes": 5231
+        }
+      }
+    },
+    {
+      "brand_id": "brand-savearound",
+      "name": "SaveAround",
+      "official_page": "https://savearound.com/",
+      "source_url": "https://cdn.shopify.com/s/files/1/1384/0969/files/SA-Logo-_E4F3F8.svg",
+      "acquired_at": "2026-11-29",
+      "status": "integrated",
+      "notes": "Authentic official header logo downloaded directly from its displayed official/CDN URL.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://savearound.com/",
+          "status": 200
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-savearound/primary.svg",
+        "width": 890,
+        "height": 250.1,
+        "sha256": "144816dde4d8847e53d20b13a16db909b6a1acf1ea58feb8c175c9bd1bc30611",
+        "surface": "dark",
+        "source": {
+          "url": "https://cdn.shopify.com/s/files/1/1384/0969/files/SA-Logo-_E4F3F8.svg",
+          "checked_at": "2026-11-29",
+          "notes": "Authentic official header logo downloaded directly from its displayed official/CDN URL."
+        },
+        "acquired_at": "2026-11-29",
+        "original_sha256": "9d099ea42cba176553f2ae6858c269dabea18af3893d404c2bf1b9ab923b87fe",
+        "optimization": {
+          "method": "SVG sanitized; CSS inlined; structural optimization at five-decimal precision",
+          "original_bytes": 255332,
+          "output_bytes": 3993
+        }
+      }
+    },
+    {
+      "brand_id": "brand-savers-fundrive",
+      "name": "Savers FUNDrive",
+      "official_page": "https://fundrive.savers.com/",
+      "source_url": "https://fundrive.savers.com/Images/FUNDrive_Header_Logo_Desktop.png",
+      "acquired_at": "2026-11-29",
+      "status": "integrated",
+      "notes": "Authentic official header logo downloaded directly from its displayed official/CDN URL. Official FUNDrive program wordmark matches existing Savers FUNDrive listing; parent can choose to obtain corporate Savers alternative.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://fundrive.savers.com/",
+          "status": 200
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-savers-fundrive/primary.webp",
+        "width": 171,
+        "height": 50,
+        "sha256": "6c292aedbf8762c8f4a3f6d9a1581897ce64d57c576dc45cbfd416abfe206cf1",
+        "surface": "light",
+        "source": {
+          "url": "https://fundrive.savers.com/Images/FUNDrive_Header_Logo_Desktop.png",
+          "checked_at": "2026-11-29",
+          "notes": "Authentic official header logo downloaded directly from its displayed official/CDN URL. Official FUNDrive program wordmark matches existing Savers FUNDrive listing; parent can choose to obtain corporate Savers alternative."
+        },
+        "acquired_at": "2026-11-29",
+        "original_sha256": "25c0c25b13e099b1ae6c0d65edcf1635bf06a8a1fb5b7118e90d703c7f9fb8bb",
+        "optimization": {
+          "method": "WEBP lossless encoding; metadata removed",
+          "original_bytes": 6440,
+          "output_bytes": 1900
+        }
+      }
+    },
+    {
+      "brand_id": "brand-shopraise",
+      "name": "ShopRaise",
+      "official_page": "https://shopraise.com/",
+      "source_url": "https://shopraise.com/",
+      "acquired_at": "2026-11-29",
+      "status": "integrated",
+      "notes": "Authentic inline header SVG; original paths and geometry preserved. Computed official-page presentation colors/styles copied onto original nodes so inherited CSS/currentColor render correctly standalone. Raw original retained privately; no redrawing.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://shopraise.com/",
+          "status": 200
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-shopraise/primary.svg",
+        "width": 567.46,
+        "height": 126.12,
+        "sha256": "baca47c1decf74b408b7ae8078b9816700590411ab607003420f699430e24b69",
+        "surface": "light",
+        "source": {
+          "url": "https://shopraise.com/",
+          "checked_at": "2026-11-29",
+          "notes": "Authentic inline header SVG; original paths and geometry preserved. Computed official-page presentation colors/styles copied onto original nodes so inherited CSS/currentColor render correctly standalone. Raw original retained privately; no redrawing."
+        },
+        "acquired_at": "2026-11-29",
+        "original_sha256": "ab54d69f64546054e3e5b2d4362d2cfefc70395f9c4518ef7854f6d762eb8d58",
+        "optimization": {
+          "method": "SVG sanitized; CSS inlined; structural optimization at five-decimal precision",
+          "original_bytes": 7583,
+          "output_bytes": 5202
+        }
+      }
+    },
+    {
+      "brand_id": "brand-sky-zone",
+      "name": "Sky Zone",
+      "official_page": "https://www.skyzone.com/",
+      "source_url": "https://www.skyzone.com/wp-content/uploads/2025/07/SkyZone_Logo_RGB_Lockup_White-1-scaled.png.webp",
+      "acquired_at": "2026-11-29",
+      "status": "integrated",
+      "notes": "Authentic official header logo downloaded directly from its displayed official/CDN URL.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://www.skyzone.com/",
+          "status": 200
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-sky-zone/primary.webp",
+        "width": 1800,
+        "height": 252,
+        "sha256": "d305e0629d7ad05a9cf18ff68e0dafab3a95707442533ed1b81c4cf7f6ca8fc7",
+        "surface": "dark",
+        "source": {
+          "url": "https://www.skyzone.com/wp-content/uploads/2025/07/SkyZone_Logo_RGB_Lockup_White-1-scaled.png.webp",
+          "checked_at": "2026-11-29",
+          "notes": "Authentic official header logo downloaded directly from its displayed official/CDN URL."
+        },
+        "acquired_at": "2026-11-29",
+        "original_sha256": "6986323e945a76a3a47c8e9bb8a1653ac9348566e5954bfeda4de82e5001cd7b",
+        "optimization": {
+          "method": "WEBP lossless encoding; proportional high-quality resize to 1800 × 252; metadata removed",
+          "original_bytes": 38662,
+          "output_bytes": 20924
+        }
+      }
+    },
+    {
+      "brand_id": "brand-smithfield-s-chicken-n-bar-b-q",
+      "name": "Smithfield's Chicken 'N Bar-B-Q",
+      "official_page": "https://www.scnbnc.com/",
+      "source_url": "https://www.scnbnc.com/wp-content/uploads/2024/02/SCNB_FlagLogo-1.png",
+      "acquired_at": "2026-11-29",
+      "status": "integrated",
+      "notes": "Authentic official header logo downloaded directly from its displayed official/CDN URL.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://www.scnbnc.com/",
+          "status": 200
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-smithfield-s-chicken-n-bar-b-q/primary.webp",
+        "width": 471,
+        "height": 84,
+        "sha256": "4869aee5363d0fa238938f38d7a0526930a573b244b08a2a63c6084016898b73",
+        "surface": "light",
+        "source": {
+          "url": "https://www.scnbnc.com/wp-content/uploads/2024/02/SCNB_FlagLogo-1.png",
+          "checked_at": "2026-11-29",
+          "notes": "Authentic official header logo downloaded directly from its displayed official/CDN URL."
+        },
+        "acquired_at": "2026-11-29",
+        "original_sha256": "cdcceea93c07b24a10164d93d4061f82e119fd0f58f6cf2bd867981a2081aa40",
+        "optimization": {
+          "method": "WEBP lossless encoding; metadata removed",
+          "original_bytes": 21004,
+          "output_bytes": 10340
+        }
+      }
+    },
+    {
+      "brand_id": "brand-snap-raise",
+      "name": "Snap! Raise",
+      "official_page": "https://www.snapraise.com/",
+      "source_url": "https://www.snapraise.com/wp-content/uploads/Snap-Mobile_1-line-1-Color.svg",
+      "acquired_at": "2026-11-29",
+      "status": "integrated",
+      "notes": "Authentic official header logo downloaded directly from its displayed official/CDN URL. Current official site uses Snap! Mobile corporate wordmark; this is the company mark, not an invented Snap! Raise treatment.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://www.snapraise.com/",
+          "status": 200
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-snap-raise/primary.svg",
+        "width": 817.3,
+        "height": 100,
+        "sha256": "c7da4e36c54aea1d910cbf44af4e95e53bacb53ebf5f00a112ad6e7f97ef5c7f",
+        "surface": "light",
+        "source": {
+          "url": "https://www.snapraise.com/wp-content/uploads/Snap-Mobile_1-line-1-Color.svg",
+          "checked_at": "2026-11-29",
+          "notes": "Authentic official header logo downloaded directly from its displayed official/CDN URL. Current official site uses Snap! Mobile corporate wordmark; this is the company mark, not an invented Snap! Raise treatment."
+        },
+        "acquired_at": "2026-11-29",
+        "original_sha256": "e82f7d6b720d6d54fb4ed7ca105497ba37ff7b3c927681da068f00619d8a75db",
+        "optimization": {
+          "method": "SVG sanitized; CSS inlined; structural optimization at five-decimal precision",
+          "original_bytes": 4566,
+          "output_bytes": 3439
+        }
+      }
+    },
+    {
+      "brand_id": "brand-stars-and-strikes",
+      "name": "Stars and Strikes",
+      "official_page": "https://starsandstrikes.com/",
+      "source_url": "https://starsandstrikes.com/wp-content/uploads/2024/04/logo.svg",
+      "acquired_at": "2026-11-29",
+      "status": "integrated",
+      "notes": "Authentic official header logo downloaded directly from its displayed official/CDN URL.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://www.starsandstrikes.com/",
+          "status": 200
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-stars-and-strikes/primary.svg",
+        "width": 320.79,
+        "height": 41.21,
+        "sha256": "04dec2dbe935ed28d2e10a489865a7eddac7cf0df8cadef699839e42a11ed39f",
+        "surface": "dark",
+        "source": {
+          "url": "https://starsandstrikes.com/wp-content/uploads/2024/04/logo.svg",
+          "checked_at": "2026-11-29",
+          "notes": "Authentic official header logo downloaded directly from its displayed official/CDN URL."
+        },
+        "acquired_at": "2026-11-29",
+        "original_sha256": "2fdd1039cfb940cd94cb1de5d07b5a2e19378f49c5722fc50db07f6f5c817034",
+        "optimization": {
+          "method": "SVG sanitized; CSS inlined; structural optimization at five-decimal precision",
+          "original_bytes": 8264,
+          "output_bytes": 7490
+        }
+      }
+    },
+    {
+      "brand_id": "brand-streamlabs-charity",
+      "name": "Streamlabs Charity",
+      "official_page": "https://streamlabscharity.com/",
+      "source_url": "https://cdn.streamlabscharity.com/static/imgs/streamlabs-charity-logo.svg",
+      "acquired_at": "2026-11-29",
+      "status": "integrated",
+      "notes": "Authentic official header logo downloaded directly from its displayed official/CDN URL.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://streamlabscharity.com/",
+          "status": 200
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-streamlabs-charity/primary.svg",
+        "width": 1092,
+        "height": 135,
+        "sha256": "6d29263c73046e6922e1f09688885e49ef0a2cedeef6c1ad1b2e0195b6a205c1",
+        "surface": "light",
+        "source": {
+          "url": "https://cdn.streamlabscharity.com/static/imgs/streamlabs-charity-logo.svg",
+          "checked_at": "2026-11-29",
+          "notes": "Authentic official header logo downloaded directly from its displayed official/CDN URL."
+        },
+        "acquired_at": "2026-11-29",
+        "original_sha256": "495d697814804ad5ff33c65b08af0e5264ff7f109687f909d8355f225363ba0d",
+        "optimization": {
+          "method": "SVG sanitized; CSS inlined; structural optimization at five-decimal precision",
+          "original_bytes": 16387,
+          "output_bytes": 11079
+        }
+      }
+    },
+    {
+      "brand_id": "brand-supportnow",
+      "name": "SupportNow",
+      "official_page": "https://www.supportnow.org/",
+      "source_url": "https://www.supportnow.org/assets/logo-primary-046265d51b9102c1230549db61d63947f83a55a951fd9539e7ad80287453bad9.png",
+      "acquired_at": "2026-11-29",
+      "status": "integrated",
+      "notes": "Authentic official header logo downloaded directly from its displayed official/CDN URL.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://www.supportnow.org/",
+          "status": 200
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-supportnow/primary.webp",
+        "width": 1800,
+        "height": 261,
+        "sha256": "8f7155fa45a2a4cd0ca597fe955825018e333c9dc5bceb8c9b684f7e5930f55a",
+        "surface": "light",
+        "source": {
+          "url": "https://www.supportnow.org/assets/logo-primary-046265d51b9102c1230549db61d63947f83a55a951fd9539e7ad80287453bad9.png",
+          "checked_at": "2026-11-29",
+          "notes": "Authentic official header logo downloaded directly from its displayed official/CDN URL."
+        },
+        "acquired_at": "2026-11-29",
+        "original_sha256": "d79e93dc8c3874115a820f473e868df2d53e359a7b394fd001ae1d69f4284985",
+        "optimization": {
+          "method": "WEBP lossless encoding; proportional high-quality resize to 1800 × 261; metadata removed",
+          "original_bytes": 25930,
+          "output_bytes": 42898
+        }
+      }
+    },
+    {
+      "brand_id": "brand-texas-roadhouse",
+      "name": "Texas Roadhouse",
+      "official_page": "https://careers.texasroadhouse.com/",
+      "source_url": "https://cdn.phenompeople.com/CareerConnectResources/TTYTRSUS/images/T_CMYK_THICK_STROKE_RWHITE_LOGO-1695219220008.png",
+      "acquired_at": "2026-11-29",
+      "status": "integrated",
+      "notes": "Authentic Texas Roadhouse logo displayed by official careers site header, downloaded from its linked Phenom CDN. Primary restaurant and investor sites returned 403; no challenge bypass attempted.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://www.texasroadhouse.com/",
+          "status": 403
+        },
+        {
+          "url": "https://investor.texasroadhouse.com/",
+          "status": 403
+        },
+        {
+          "url": "https://careers.texasroadhouse.com/",
+          "status": 200
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-texas-roadhouse/primary.webp",
+        "width": 1200,
+        "height": 640,
+        "sha256": "2858405b3ac9353e9d44b8eeae3cf1264344b70ed7ef9b1ae2302b89f58afaee",
+        "surface": "dark",
+        "source": {
+          "url": "https://cdn.phenompeople.com/CareerConnectResources/TTYTRSUS/images/T_CMYK_THICK_STROKE_RWHITE_LOGO-1695219220008.png",
+          "checked_at": "2026-11-29",
+          "notes": "Authentic Texas Roadhouse logo displayed by official careers site header, downloaded from its linked Phenom CDN. Primary restaurant and investor sites returned 403; no challenge bypass attempted."
+        },
+        "acquired_at": "2026-11-29",
+        "original_sha256": "35871ac67b04636d8c208b11d8bb057fdc1554306cc8d56d4a1d5c04dee8f56e",
+        "optimization": {
+          "method": "WEBP lossless encoding; proportional high-quality resize to 1200 × 640; metadata removed",
+          "original_bytes": 198028,
+          "output_bytes": 158266
+        }
+      }
+    },
+    {
+      "brand_id": "brand-tidal-wave-auto-spa",
+      "name": "Tidal Wave Auto Spa",
+      "official_page": "https://www.tidalwaveautospa.com/",
+      "source_url": "https://www.tidalwaveautospa.com/wp-content/uploads/2023/06/header-logo%402x.png",
+      "acquired_at": "2026-11-29",
+      "status": "integrated",
+      "notes": "Authentic official header logo downloaded directly from its displayed official/CDN URL.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://www.tidalwaveautospa.com/",
+          "status": 200
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-tidal-wave-auto-spa/primary.webp",
+        "width": 416,
+        "height": 222,
+        "sha256": "14613f0d729ca55c4e200c5bbbfb3a3b9439f517897266d4218adc26096c6cc0",
+        "surface": "light",
+        "source": {
+          "url": "https://www.tidalwaveautospa.com/wp-content/uploads/2023/06/header-logo%402x.png",
+          "checked_at": "2026-11-29",
+          "notes": "Authentic official header logo downloaded directly from its displayed official/CDN URL."
+        },
+        "acquired_at": "2026-11-29",
+        "original_sha256": "8906bad7e0a4434273bc0de00e8c758d5f336dea3e3306a002c0fd1a2aa52bb4",
+        "optimization": {
+          "method": "WEBP lossless encoding; metadata removed",
+          "original_bytes": 10669,
+          "output_bytes": 9954
+        }
+      }
+    },
+    {
+      "brand_id": "brand-tiltify",
+      "name": "Tiltify",
+      "official_page": "https://tiltify.com/",
+      "source_url": "https://tiltify.com/",
+      "acquired_at": "2026-11-29",
+      "status": "integrated",
+      "notes": "Authentic inline header SVG; original paths and geometry preserved. Computed official-page presentation colors/styles copied onto original nodes so inherited CSS/currentColor render correctly standalone. Raw original retained privately; no redrawing.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://tiltify.com/",
+          "status": 200
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-tiltify/primary.svg",
+        "width": 480,
+        "height": 105,
+        "sha256": "b63a727eff07c8436079caf727858bf5c04501b0a0978a7acc7c56541a567420",
+        "surface": "light",
+        "source": {
+          "url": "https://tiltify.com/",
+          "checked_at": "2026-11-29",
+          "notes": "Authentic inline header SVG; original paths and geometry preserved. Computed official-page presentation colors/styles copied onto original nodes so inherited CSS/currentColor render correctly standalone. Raw original retained privately; no redrawing."
+        },
+        "acquired_at": "2026-11-29",
+        "original_sha256": "b452015399ffa9aa29c2743df75c47943b7ba6704133dfc6eaca38a3907db45e",
+        "optimization": {
+          "method": "SVG sanitized; CSS inlined; structural optimization at five-decimal precision",
+          "original_bytes": 5310,
+          "output_bytes": 3919
+        }
+      }
+    },
+    {
+      "brand_id": "brand-urban-air-adventure-park",
+      "name": "Urban Air Adventure Park",
+      "official_page": "https://www.urbanair.com/",
+      "source_url": "https://www.urbanair.com/images/logo-horizontal-black-outline.png",
+      "acquired_at": "2026-11-29",
+      "status": "integrated",
+      "notes": "Authentic official header logo downloaded directly from its displayed official/CDN URL.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://www.urbanair.com/",
+          "status": 200
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-urban-air-adventure-park/primary.webp",
+        "width": 300,
+        "height": 96,
+        "sha256": "dcf0dbf4ee013686abed9f948ea2fd7d60732b8a31151de68e0cd15b4c4a5c09",
+        "surface": "light",
+        "source": {
+          "url": "https://www.urbanair.com/images/logo-horizontal-black-outline.png",
+          "checked_at": "2026-11-29",
+          "notes": "Authentic official header logo downloaded directly from its displayed official/CDN URL."
+        },
+        "acquired_at": "2026-11-29",
+        "original_sha256": "529409ad8acc103afb9d5f852a7e9c3beaa5042ae89304e73a5ec1d7eaefaae2",
+        "optimization": {
+          "method": "WEBP lossless encoding; metadata removed",
+          "original_bytes": 6870,
+          "output_bytes": 6452
+        }
+      }
+    },
+    {
+      "brand_id": "brand-waggle",
+      "name": "Waggle",
+      "official_page": "https://www.waggle.org/",
+      "source_url": "https://d2fd9vvpbdt6ig.cloudfront.net/cms/02e81519-06a5-408e-9601-911ca8c6ba02.png",
+      "acquired_at": "2026-11-29",
+      "status": "integrated",
+      "notes": "Authentic business logo displayed by official site header, downloaded from linked official CDN. Source page inspection captured exact asset URL.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://www.waggle.org/",
+          "status": 200
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-waggle/primary.webp",
+        "width": 900,
+        "height": 325,
+        "sha256": "00286080f18686557eac698a4854e875638bb4b6bff1389cba834d4dd5a79e15",
+        "surface": "light",
+        "source": {
+          "url": "https://d2fd9vvpbdt6ig.cloudfront.net/cms/02e81519-06a5-408e-9601-911ca8c6ba02.png",
+          "checked_at": "2026-11-29",
+          "notes": "Authentic business logo displayed by official site header, downloaded from linked official CDN. Source page inspection captured exact asset URL."
+        },
+        "acquired_at": "2026-11-29",
+        "original_sha256": "1a8449f1a85859e067ef26e9f97eb2d54dd1531156313530f415e9aef8811db0",
+        "optimization": {
+          "method": "WEBP lossless encoding; metadata removed",
+          "original_bytes": 11196,
+          "output_bytes": 9792
+        }
+      }
+    },
+    {
+      "brand_id": "brand-worlds-finest-chocolate",
+      "name": "World's Finest Chocolate",
+      "official_page": "https://worldsfinestchocolate.com/",
+      "source_url": "https://worldsfinestchocolate.com/",
+      "acquired_at": "2026-11-29",
+      "status": "integrated",
+      "notes": "Authentic inline header SVG; original paths and geometry preserved. Computed official-page presentation colors/styles copied onto original nodes so inherited CSS/currentColor render correctly standalone. Raw original retained privately; no redrawing.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://worldsfinestchocolate.com/",
+          "status": 200
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-worlds-finest-chocolate/primary.svg",
+        "width": 994,
+        "height": 240,
+        "sha256": "2ce5d90c007525710cce494cdb20642480bdc64ca6d6c0fb4d066954f5eceaba",
+        "surface": "light",
+        "source": {
+          "url": "https://worldsfinestchocolate.com/",
+          "checked_at": "2026-11-29",
+          "notes": "Authentic inline header SVG; original paths and geometry preserved. Computed official-page presentation colors/styles copied onto original nodes so inherited CSS/currentColor render correctly standalone. Raw original retained privately; no redrawing."
+        },
+        "acquired_at": "2026-11-29",
+        "original_sha256": "b407fea0a19ed4c307842e5b29c8b009109adfe936e2727b88a38e68b738d6d4",
+        "optimization": {
+          "method": "SVG sanitized; CSS inlined; structural optimization at five-decimal precision",
+          "original_bytes": 25597,
+          "output_bytes": 11028
+        }
+      }
+    },
+    {
+      "brand_id": "brand-yougivegoods",
+      "name": "YouGiveGoods",
+      "official_page": "https://yougivegoods.com/",
+      "source_url": "https://yougivegoods.com/svgs/Logo.svg",
+      "acquired_at": "2026-11-29",
+      "status": "integrated",
+      "notes": "Authentic official header logo downloaded directly from its displayed official/CDN URL.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://yougivegoods.com/",
+          "status": 200
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-yougivegoods/primary.svg",
+        "width": 224,
+        "height": 93,
+        "sha256": "1968ae77a739b692f2f28aa15e220ef3168f50030cfdda59b95cbac700b725d9",
+        "surface": "light",
+        "source": {
+          "url": "https://yougivegoods.com/svgs/Logo.svg",
+          "checked_at": "2026-11-29",
+          "notes": "Authentic official header logo downloaded directly from its displayed official/CDN URL."
+        },
+        "acquired_at": "2026-11-29",
+        "original_sha256": "7802f0634ce46002c70e9f85380824a028e7d0aa2d13c72c5f47b6c7171df5a8",
+        "optimization": {
+          "method": "SVG sanitized; CSS inlined; structural optimization at five-decimal precision",
+          "original_bytes": 5437,
+          "output_bytes": 3913
+        }
+      }
+    },
+    {
+      "brand_id": "brand-zaxby-s",
+      "name": "Zaxby's",
+      "official_page": "https://www.zaxbysamg.com/joinourteam",
+      "source_url": "https://images.squarespace-cdn.com/content/v1/5e4b4ff833aa16031245466e/84c48036-02c0-4a0d-8077-1f411ac3d85d/01-Zaxbys-PrimaryLogo-FullColor.jpg?format=1500w",
+      "acquired_at": "2026-11-29",
+      "status": "integrated",
+      "notes": "Current primary Zaxbys wordmark/rooster downloaded from the official Avants Management Group licensed Zaxbys franchisee website. Main corporate, opportunity, global, rewards, location and public PDF routes returned 403. Corporate careers alternatives displayed an I-love-Zax treatment or GS co-brand, which were not chosen. Authentic isolated full-color primary logo visually reviewed; no redrawing or auth bypass.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://www.zaxbys.com/",
+          "status": 403
+        },
+        {
+          "url": "https://opportunity.zaxbys.com/",
+          "status": 403
+        },
+        {
+          "url": "https://global.zaxbys.com/welcome.html",
+          "status": 403
+        },
+        {
+          "url": "https://www.zaxbys.com/locations/index.html",
+          "status": 403
+        },
+        {
+          "url": "https://www.rewards.zaxbys.com/",
+          "status": 403
+        },
+        {
+          "url": "https://www.zaxbys.com/uploads/Zaxbys_Retail_List_3ab79faf42.pdf",
+          "status": 403
+        },
+        {
+          "url": "https://www.applyzaxbys.com/",
+          "status": 200
+        },
+        {
+          "url": "https://zaxwork.com/",
+          "status": 200
+        },
+        {
+          "url": "https://www.zaxbysamg.com/joinourteam",
+          "status": 200
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-zaxby-s/primary.webp",
+        "width": 1480,
+        "height": 1200,
+        "sha256": "74c5f8618868fb5c9c83409dbe5e10f331b59579d4130a63702622d31397d2f2",
+        "surface": "light",
+        "source": {
+          "url": "https://images.squarespace-cdn.com/content/v1/5e4b4ff833aa16031245466e/84c48036-02c0-4a0d-8077-1f411ac3d85d/01-Zaxbys-PrimaryLogo-FullColor.jpg?format=1500w",
+          "checked_at": "2026-11-29",
+          "notes": "Current primary Zaxbys wordmark/rooster downloaded from the official Avants Management Group licensed Zaxbys franchisee website. Main corporate, opportunity, global, rewards, location and public PDF routes returned 403. Corporate careers alternatives displayed an I-love-Zax treatment or GS co-brand, which were not chosen. Authentic isolated full-color primary logo visually reviewed; no redrawing or auth bypass."
+        },
+        "acquired_at": "2026-11-29",
+        "original_sha256": "8de9a979e714aea8072961c8213eced005f0faf54effc774f9855d7be75c6bb3",
+        "optimization": {
+          "method": "WEBP lossless encoding; proportional high-quality resize to 1480 × 1200; metadata removed",
+          "original_bytes": 39226,
+          "output_bytes": 222886
+        }
+      }
+    },
+    {
+      "brand_id": "brand-zeffy",
+      "name": "Zeffy",
+      "official_page": "https://www.zeffy.com/",
+      "source_url": "https://cdn.prod.website-files.com/60af7f6d21134db12548f5b9/68b046acaf3ffdcca102e6a8_zeffy.svg",
+      "acquired_at": "2026-11-29",
+      "status": "integrated",
+      "notes": "Authentic official header logo downloaded directly from its displayed official/CDN URL.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://www.zeffy.com/",
+          "status": 200
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-zeffy/primary.svg",
+        "width": 150,
+        "height": 46,
+        "sha256": "52b3ec64db44b6f8fec598755dfd06dcb76796a115a719086552add6a8d49d5b",
+        "surface": "dark",
+        "source": {
+          "url": "https://cdn.prod.website-files.com/60af7f6d21134db12548f5b9/68b046acaf3ffdcca102e6a8_zeffy.svg",
+          "checked_at": "2026-11-29",
+          "notes": "Authentic official header logo downloaded directly from its displayed official/CDN URL."
+        },
+        "acquired_at": "2026-11-29",
+        "original_sha256": "794dd4e6dc64080a68909596428bc0dc942c8fbb351c4819cded049c5174bba7",
+        "optimization": {
+          "method": "SVG sanitized; CSS inlined; structural optimization at five-decimal precision",
+          "original_bytes": 5016,
+          "output_bytes": 3699
+        }
+      }
+    }
+  ]
+}

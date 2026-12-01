@@ -1,0 +1,350 @@
+{
+  "completed_at": "2026-11-29",
+  "method": "Original and optimized artwork rasterized into identical 300 × 180 white review canvases; normalized mean absolute RGB channel difference. Full decoded integrity and owner contact sheets reviewed separately.",
+  "acquired": 84,
+  "integrated": 77,
+  "review_only": 7,
+  "primary_bytes": 1756888,
+  "original_bytes": 2548996,
+  "public_files": 78,
+  "public_bytes": 1724308,
+  "maximum_channel_difference": 0.006191624304042604,
+  "comparisons": [
+    {
+      "brand_id": "brand-99pledges",
+      "mean_absolute_channel_difference": 0.000006148632292423142
+    },
+    {
+      "brand_id": "brand-american-pride-xpress-carwash",
+      "mean_absolute_channel_difference": 0
+    },
+    {
+      "brand_id": "brand-autobell-car-wash",
+      "mean_absolute_channel_difference": 0.0017390946502057615
+    },
+    {
+      "brand_id": "brand-barnes-and-noble",
+      "mean_absolute_channel_difference": 0.000023989348825950133
+    },
+    {
+      "brand_id": "brand-betterworld",
+      "mean_absolute_channel_difference": 0
+    },
+    {
+      "brand_id": "brand-biscuitville",
+      "mean_absolute_channel_difference": 0
+    },
+    {
+      "brand_id": "brand-blaze-pizza",
+      "mean_absolute_channel_difference": 0.000031905107722101184
+    },
+    {
+      "brand_id": "brand-bojangles",
+      "mean_absolute_channel_difference": 0.0025557007988380536
+    },
+    {
+      "brand_id": "brand-bonfire",
+      "mean_absolute_channel_difference": 0
+    },
+    {
+      "brand_id": "brand-booster",
+      "mean_absolute_channel_difference": 0.0017339385136770759
+    },
+    {
+      "brand_id": "brand-box-tops-for-education",
+      "mean_absolute_channel_difference": 0
+    },
+    {
+      "brand_id": "brand-buffalo-wild-wings",
+      "mean_absolute_channel_difference": 0.000036673928830791576
+    },
+    {
+      "brand_id": "brand-california-pizza-kitchen",
+      "mean_absolute_channel_difference": 0.00004313725490196078
+    },
+    {
+      "brand_id": "brand-cars-vehicle-donation",
+      "mean_absolute_channel_difference": 0.000004817235536189785
+    },
+    {
+      "brand_id": "brand-charleston-wrap",
+      "mean_absolute_channel_difference": 0.001695352214960058
+    },
+    {
+      "brand_id": "brand-chick-fil-a",
+      "mean_absolute_channel_difference": 0.0000030985233599612682
+    },
+    {
+      "brand_id": "brand-chipotle-community-fundraising",
+      "mean_absolute_channel_difference": 0
+    },
+    {
+      "brand_id": "brand-chuck-e-cheese",
+      "mean_absolute_channel_difference": 0
+    },
+    {
+      "brand_id": "brand-culver-s",
+      "mean_absolute_channel_difference": 0.0011596949891067537
+    },
+    {
+      "brand_id": "brand-custom-ink-fundraising",
+      "mean_absolute_channel_difference": 7.020091987412249e-7
+    },
+    {
+      "brand_id": "brand-dave-and-buster-s",
+      "mean_absolute_channel_difference": 0.0018944323408375697
+    },
+    {
+      "brand_id": "brand-dick-s-sporting-goods",
+      "mean_absolute_channel_difference": 0
+    },
+    {
+      "brand_id": "brand-donorbox",
+      "mean_absolute_channel_difference": 0.000009319777293633503
+    },
+    {
+      "brand_id": "brand-donorschoose",
+      "mean_absolute_channel_difference": 0.0019106269668361171
+    },
+    {
+      "brand_id": "brand-double-good",
+      "mean_absolute_channel_difference": 0
+    },
+    {
+      "brand_id": "brand-double-the-donation",
+      "mean_absolute_channel_difference": 0
+    },
+    {
+      "brand_id": "brand-dutch-mill-bulbs",
+      "mean_absolute_channel_difference": 0.00035821834906802225
+    },
+    {
+      "brand_id": "brand-eteamsponsor",
+      "mean_absolute_channel_difference": 0.00011709029290728636
+    },
+    {
+      "brand_id": "brand-every-org",
+      "mean_absolute_channel_difference": 0.0005242072137496975
+    },
+    {
+      "brand_id": "brand-freddy-s-frozen-custard-and-steakburgers",
+      "mean_absolute_channel_difference": 0.000004333091261195836
+    },
+    {
+      "brand_id": "brand-fundingfactory",
+      "mean_absolute_channel_difference": 0
+    },
+    {
+      "brand_id": "brand-fundraise-up",
+      "mean_absolute_channel_difference": 0
+    },
+    {
+      "brand_id": "brand-fundraising-com",
+      "mean_absolute_channel_difference": 0.0003931251512950859
+    },
+    {
+      "brand_id": "brand-funds2orgs",
+      "mean_absolute_channel_difference": 0
+    },
+    {
+      "brand_id": "brand-give-inkind",
+      "mean_absolute_channel_difference": 0.0000036068748487049143
+    },
+    {
+      "brand_id": "brand-givebutter",
+      "mean_absolute_channel_difference": 0.00000617283950617284
+    },
+    {
+      "brand_id": "brand-giving-bean",
+      "mean_absolute_channel_difference": 0.0025145727426773177
+    },
+    {
+      "brand_id": "brand-globalgiving",
+      "mean_absolute_channel_difference": 0.0011064149116436696
+    },
+    {
+      "brand_id": "brand-gofundme",
+      "mean_absolute_channel_difference": 0
+    },
+    {
+      "brand_id": "brand-goodberry-s-frozen-custard",
+      "mean_absolute_channel_difference": 0.005624183006535948
+    },
+    {
+      "brand_id": "brand-graham-pelton",
+      "mean_absolute_channel_difference": 0.00001764705882352941
+    },
+    {
+      "brand_id": "brand-grantstation",
+      "mean_absolute_channel_difference": 0.0018035584604212055
+    },
+    {
+      "brand_id": "brand-groupraise",
+      "mean_absolute_channel_difference": 0.00192638586298717
+    },
+    {
+      "brand_id": "brand-harris-teeter",
+      "mean_absolute_channel_difference": 0.002187436456063907
+    },
+    {
+      "brand_id": "brand-help-hope-live",
+      "mean_absolute_channel_difference": 0
+    },
+    {
+      "brand_id": "brand-instrumentl",
+      "mean_absolute_channel_difference": 0
+    },
+    {
+      "brand_id": "brand-jason-s-deli",
+      "mean_absolute_channel_difference": 0.004204623577826192
+    },
+    {
+      "brand_id": "brand-jeremiah-s-italian-ice",
+      "mean_absolute_channel_difference": 0.000004962478818687969
+    },
+    {
+      "brand_id": "brand-kendra-scott",
+      "mean_absolute_channel_difference": 0.000004986686032437666
+    },
+    {
+      "brand_id": "brand-kona-ice",
+      "mean_absolute_channel_difference": 0
+    },
+    {
+      "brand_id": "brand-krispy-kreme-fundraising",
+      "mean_absolute_channel_difference": 0.0000014766400387315419
+    },
+    {
+      "brand_id": "brand-little-caesars-fundraising",
+      "mean_absolute_channel_difference": 2.904865649963689e-7
+    },
+    {
+      "brand_id": "brand-lowes-foods",
+      "mean_absolute_channel_difference": 0.00000832728152989591
+    },
+    {
+      "brand_id": "brand-mod-pizza",
+      "mean_absolute_channel_difference": 0
+    },
+    {
+      "brand_id": "brand-noodles-and-company",
+      "mean_absolute_channel_difference": 0
+    },
+    {
+      "brand_id": "brand-nothing-bundt-cakes",
+      "mean_absolute_channel_difference": 0.0029503510045993707
+    },
+    {
+      "brand_id": "brand-onecause",
+      "mean_absolute_channel_difference": 0.0000022512708787218592
+    },
+    {
+      "brand_id": "brand-panda-express",
+      "mean_absolute_channel_difference": 0.003441515371580731
+    },
+    {
+      "brand_id": "brand-panera-bread-fundraising",
+      "mean_absolute_channel_difference": 0
+    },
+    {
+      "brand_id": "brand-patronicity",
+      "mean_absolute_channel_difference": 0.000016243040426046964
+    },
+    {
+      "brand_id": "brand-pledge-it",
+      "mean_absolute_channel_difference": 0.000006221253933672235
+    },
+    {
+      "brand_id": "brand-publix",
+      "mean_absolute_channel_difference": 0
+    },
+    {
+      "brand_id": "brand-raiseright",
+      "mean_absolute_channel_difference": 0.000005228758169934641
+    },
+    {
+      "brand_id": "brand-raising-cane-s",
+      "mean_absolute_channel_difference": 0.0032751876059065603
+    },
+    {
+      "brand_id": "brand-read-a-thon",
+      "mean_absolute_channel_difference": 0
+    },
+    {
+      "brand_id": "brand-red-robin",
+      "mean_absolute_channel_difference": 0
+    },
+    {
+      "brand_id": "brand-savearound",
+      "mean_absolute_channel_difference": 0.0000010409101912369887
+    },
+    {
+      "brand_id": "brand-savers-fundrive",
+      "mean_absolute_channel_difference": 0
+    },
+    {
+      "brand_id": "brand-shopraise",
+      "mean_absolute_channel_difference": 0
+    },
+    {
+      "brand_id": "brand-sky-zone",
+      "mean_absolute_channel_difference": 0.0008136528685548294
+    },
+    {
+      "brand_id": "brand-smithfield-s-chicken-n-bar-b-q",
+      "mean_absolute_channel_difference": 0.0027923505204550956
+    },
+    {
+      "brand_id": "brand-snap-raise",
+      "mean_absolute_channel_difference": 0.000014354877753570564
+    },
+    {
+      "brand_id": "brand-stars-and-strikes",
+      "mean_absolute_channel_difference": 0
+    },
+    {
+      "brand_id": "brand-streamlabs-charity",
+      "mean_absolute_channel_difference": 0.000005470830307431614
+    },
+    {
+      "brand_id": "brand-supportnow",
+      "mean_absolute_channel_difference": 0.0049361413701282985
+    },
+    {
+      "brand_id": "brand-texas-roadhouse",
+      "mean_absolute_channel_difference": 0.006191624304042604
+    },
+    {
+      "brand_id": "brand-tidal-wave-auto-spa",
+      "mean_absolute_channel_difference": 0.005277850399419027
+    },
+    {
+      "brand_id": "brand-tiltify",
+      "mean_absolute_channel_difference": 0
+    },
+    {
+      "brand_id": "brand-urban-air-adventure-park",
+      "mean_absolute_channel_difference": 0
+    },
+    {
+      "brand_id": "brand-waggle",
+      "mean_absolute_channel_difference": 0.0008770757685790365
+    },
+    {
+      "brand_id": "brand-worlds-finest-chocolate",
+      "mean_absolute_channel_difference": 0.00004069232631324135
+    },
+    {
+      "brand_id": "brand-yougivegoods",
+      "mean_absolute_channel_difference": 0.000045001210360687486
+    },
+    {
+      "brand_id": "brand-zaxby-s",
+      "mean_absolute_channel_difference": 0.0003956669087388042
+    },
+    {
+      "brand_id": "brand-zeffy",
+      "mean_absolute_channel_difference": 0
+    }
+  ]
+}

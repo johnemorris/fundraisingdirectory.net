@@ -1,0 +1,60 @@
+{
+  "provider_slug": "stars-and-strikes",
+  "locations": [
+    {
+      "id": "loc_stars_raleigh",
+      "provider_slug": "stars-and-strikes",
+      "program_id": "prog_510370",
+      "additional_program_ids": [
+        "prog_510371",
+        "prog_510372"
+      ],
+      "participation_basis": "booking-directory",
+      "name": "Stars and Strikes Raleigh",
+      "participation": "confirmed",
+      "sources": [
+        {
+          "url": "https://starsandstrikes.com/our-locations/",
+          "title": "Business location source (see research ID)",
+          "checked_at": "2026-11-26",
+          "supports": [
+            "identity"
+          ]
+        },
+        {
+          "url": "https://starsandstrikes.com/locations/raleigh-nc/",
+          "title": "Program participation research",
+          "checked_at": "2026-11-26",
+          "supports": [
+            "booking"
+          ]
+        },
+        {
+          "url": "https://starsandstrikes.com/events/fundraisers/",
+          "title": "Official fundraiser options and Raleigh request selector",
+          "checked_at": "2026-11-28",
+          "supports": [
+            "participation",
+            "booking"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-11-28",
+      "booking_url": "https://starsandstrikes.com/events/fundraisers/",
+      "notes": "Raleigh is selectable in the official fundraiser request form for Spirit Nights, arcade-card sales and bowling packages. Ask for format-specific terms and approval; no date is reserved.",
+      "kind": "storefront",
+      "address": "4020 Capital Blvd",
+      "city": "Raleigh",
+      "state": "NC",
+      "zip": "27604",
+      "coordinates": {
+        "lat": 35.835380082353,
+        "lng": -78.582060455308,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=4020+Capital+Blvd+Raleigh+NC+27604&benchmark=Public_AR_Current&format=json",
+        "checked_at": "2026-11-28"
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "checked_at": "2026-11-29T03:21:31.154Z",
+  "staging_url": "https://fundraisingdirectory-net-staging.red-pond-a702.workers.dev",
+  "code_commit": "3f06e245b3cb0d98b7dad6257338e7a57fee1f48",
+  "staging_version": "bf3b4fb0-c2d0-47f4-8e29-aca053c46c38",
+  "status": {
+    "service": "FundraisingDirectory.net",
+    "version": "3f06e245",
+    "buildTime": "2026-11-29T03:20:10.404Z",
+    "statusCode": 200,
+    "status": "OK",
+    "location": "preview"
+  },
+  "observations": [
+    {
+      "path": "/",
+      "status": 200,
+      "robots": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/providers/local/?zip=27587&radius=50#local-results",
+      "status": 200,
+      "robots": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/providers/local/?zip=abcde&radius=999",
+      "status": 200,
+      "robots": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/providers/local/?zip=27610&radius=50&category=services",
+      "status": 200,
+      "robots": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/local/wake-county-nc/",
+      "status": 200,
+      "robots": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/providers/goodberry-s-frozen-custard/",
+      "status": 200,
+      "robots": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/brands/brand-goodberry-s-frozen-custard/primary.png",
+      "status": 200,
+      "robots": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/Candy.html/",
+      "status": 301,
+      "robots": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/missing-visual-review-route",
+      "status": 404,
+      "robots": "noindex, nofollow, noarchive"
+    }
+  ],
+  "production_deployment_unchanged": true,
+  "production_deployment_id": "ea5c1112-2764-416b-a914-52f94eafcce1",
+  "production_version_id": "cedafadb-60a1-4bc9-9925-417397d8197d",
+  "preserved_data": "Provider YAML, normalized geographic records, original research and public ZCTA data byte-unchanged from 589b71f; lockfile unchanged."
+}
