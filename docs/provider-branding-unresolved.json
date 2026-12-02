@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T20:18:06.070Z",
+  "generated_at": "2026-12-01T19:59:51.477Z",
   "note": "Unresolved assets are editorial tasks, not assertions that logo use is prohibited. Explicit restrictions remain separate from undelivered/unreviewed assets.",
   "usage_reviews": [
     {
@@ -95,6 +95,22 @@
         {
           "url": "https://www.jasonsdeli.com/terms-and-conditions/",
           "text": "We do not permit third parties to use Jason’s Deli Intellectual Property in any manner ... for any other purpose, commercial or otherwise, without our prior express written permission."
+        }
+      ]
+    },
+    {
+      "brand_id": "brand-shake-shack",
+      "name": "Shake Shack",
+      "acquisition_status": "integrated",
+      "publication_decision": {
+        "basis": "owner-directed-editorial-identification",
+        "decided_at": "2026-12-01",
+        "notes": "Owner task FDIR-20261201-ANTI-01 explicitly requests acquisition of the three outstanding authentic business logos and deployment of the changes to staging. Integrated solely for independent editorial identification under that direction; usage restriction remains recorded, with no license, permission, affiliation or endorsement claimed."
+      },
+      "restrictions": [
+        {
+          "url": "https://shakeshack.com/terms-conditions",
+          "notes": "Official terms restrict third-party intellectual property use without prior permission. Restriction retained for owner review; editorial integration does not assert permission or affiliation."
         }
       ]
     }

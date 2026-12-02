@@ -87,7 +87,7 @@ try{
  assert.equal(await page.locator('[data-local-results=nearby] li').count(),0);
  assert.ok(await page.locator('[data-local-results=national] li').count()>0);
  await page.unroute('**/data/zcta/100.json');
- const checks=[['27587','Wake Forest','Culver'],['27571','Rolesville','Lowes Foods'],['27604','Raleigh','Sky Zone'],['27511','Cary','Goodberry'],['27502','Apex','Tidal Wave'],['27529','Garner','Smithfield'],['27545','Knightdale','Smithfield'],['27597','Zebulon','Zebulon'],['27591','Wendell','Jeremiah'],['27540','Holly Springs','Panera'],['27701','adjacent Durham','Panera'],['27577','adjacent Johnston',null],['10001','out of market',null],['27588','unsupported postal ZIP',null],['00000','unsupported reference code',null]];
+ const checks=[['27587','Wake Forest','Culver'],['27571','Rolesville','Lowes Foods'],['27604','Raleigh','Sky Zone'],['27511','Cary','Goodberry'],['27502','Apex','Tidal Wave'],['27529','Garner','Smithfield'],['27545','Knightdale','Smithfield'],['27597','Zebulon','Zebulon'],['27591','Wendell','Jeremiah'],['27540','Holly Springs','Panera'],['27701','adjacent Durham','Panera'],['27577','Johnston','Panera'],['10001','out of market',null],['27588','unsupported postal ZIP',null],['00000','unsupported reference code',null]];
  for(const [zip,label,expected]of checks){
    await visit(`/providers/local/?zip=${zip}&radius=10`);await page.waitForFunction(()=>!document.querySelector('[data-local-status]').textContent.includes('Looking up'));
    const status=await page.locator('[data-local-status]').innerText();const nearby=page.locator('[data-local-results=nearby]');

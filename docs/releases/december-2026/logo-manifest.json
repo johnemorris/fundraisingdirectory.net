@@ -1,0 +1,135 @@
+{
+  "acquired_at": "2026-12-01",
+  "brands": [
+    {
+      "id": "brand-alpaca-chicken",
+      "reviewed": true,
+      "official_page": "https://www.alpacachicken.com/",
+      "source_url": "https://www.alpacachicken.com/",
+      "original_path": "/private/tmp/growth-logos/brand-alpaca-chicken/candidate-0.svg",
+      "status": "acquired",
+      "suggested_surface": "light",
+      "notes": "Official website logo visually reviewed December 1; original proportions and colors preserved for independent editorial identification. No affiliation or permission asserted."
+    },
+    {
+      "id": "brand-jenis",
+      "reviewed": true,
+      "official_page": "https://jenis.com/#hang_open",
+      "source_url": "https://jenis.com/cdn/shop/files/Jenis_Ice_Cream_Logo_300x.png?v=1694546149",
+      "original_path": "/private/tmp/growth-logos/brand-jenis/candidate-0.png",
+      "status": "acquired",
+      "suggested_surface": "light",
+      "notes": "Official website logo visually reviewed December 1; original proportions and colors preserved for independent editorial identification. No affiliation or permission asserted."
+    },
+    {
+      "id": "brand-quickies-car-wash",
+      "reviewed": true,
+      "official_page": "https://carwashquickies.com/",
+      "source_url": "https://carwashquickies.com/wp-content/uploads/2026/11/quickies-car-wash-logo-260.webp",
+      "original_path": "/private/tmp/growth-logos/brand-quickies-car-wash/candidate-0.webp",
+      "status": "acquired",
+      "suggested_surface": "light",
+      "notes": "Official website logo visually reviewed December 1; original proportions and colors preserved for independent editorial identification. No affiliation or permission asserted."
+    },
+    {
+      "id": "brand-hangry-joes",
+      "reviewed": true,
+      "official_page": "https://hangryjoes.com/",
+      "source_url": "https://vibe.filesafe.space/1791295108223231057/attachments/73b6e21e-3f52-467f-84a2-d2b35b098c71.png",
+      "original_path": "/private/tmp/growth-logos/brand-hangry-joes/selected.png",
+      "status": "acquired",
+      "suggested_surface": "light",
+      "notes": "Official website logo visually reviewed December 1; original proportions and colors preserved for independent editorial identification. No affiliation or permission asserted."
+    },
+    {
+      "id": "brand-carolina-car-wash",
+      "reviewed": true,
+      "official_page": "https://www.carolinacarwashanddetail.com/",
+      "source_url": "https://irp.cdn-website.com/2936a12c/dms3rep/multi/opt/CarolinaCW_Detail_Logo_Resized-removebg-preview-309w.png",
+      "original_path": "/private/tmp/growth-logos/brand-carolina-car-wash/candidate-0.png",
+      "status": "acquired",
+      "suggested_surface": "light",
+      "notes": "Official website logo visually reviewed December 1; original proportions and colors preserved for independent editorial identification. No affiliation or permission asserted."
+    },
+    {
+      "id": "brand-galaxy-fun-park",
+      "reviewed": true,
+      "official_page": "https://galaxyfunpark.com/",
+      "source_url": "https://galaxyfunpark.com/wp-content/uploads/2016/05/galaxy-fun-park_transparent.png",
+      "original_path": "/private/tmp/growth-logos/brand-galaxy-fun-park/candidate-0.png",
+      "status": "acquired",
+      "suggested_surface": "light",
+      "notes": "Official website logo visually reviewed December 1; original proportions and colors preserved for independent editorial identification. No affiliation or permission asserted."
+    },
+    {
+      "id": "brand-bumble-brews",
+      "reviewed": true,
+      "official_page": "https://www.bumblebrewsplaycafe.com/parties",
+      "source_url": "https://5553b17c47602ffb9b38.cdn6.editmysite.com/uploads/b/5553b17c47602ffb9b38818b4a939341686dc0810778f26267e7b89355fccf80/Primary%20Logo-2_1777481587.png?width=2400&optimize=medium",
+      "original_path": "/private/tmp/growth-logos/brand-bumble-brews/selected.png",
+      "status": "acquired",
+      "suggested_surface": "light",
+      "notes": "Official website logo visually reviewed December 1; original proportions and colors preserved for independent editorial identification. No affiliation or permission asserted."
+    },
+    {
+      "id": "brand-nc-fun-services",
+      "reviewed": true,
+      "official_page": "https://funservicesnc.com/",
+      "source_url": "https://funservicesnc.com/wp-content/uploads/2020/03/NCFS-LOGO-email-266x106.png",
+      "original_path": "/private/tmp/growth-logos/brand-nc-fun-services/candidate-0.png",
+      "status": "acquired",
+      "suggested_surface": "light",
+      "notes": "Official website logo visually reviewed December 1; original proportions and colors preserved for independent editorial identification. No affiliation or permission asserted."
+    },
+    {
+      "id": "brand-durham-bulls",
+      "reviewed": true,
+      "official_page": "https://www.mlb.com/milb/durham",
+      "source_url": "https://images.ctfassets.net/iiozhi00a8lc/5TkXqAlPJLNFMuWOZpZveo/85082d45bc9e9e77eb731b03815242e9/t234-durham.svg",
+      "original_path": "/private/tmp/growth-logos/brand-durham-bulls/candidate-0.svg",
+      "status": "acquired",
+      "suggested_surface": "light",
+      "notes": "Official website logo visually reviewed December 1; original proportions and colors preserved for independent editorial identification. No affiliation or permission asserted."
+    },
+    {
+      "id": "brand-maple-view",
+      "reviewed": true,
+      "official_page": "https://mapleviewfarm.com/",
+      "source_url": "https://mapleviewfarm.com/wp-content/uploads/2014/01/logo80.png",
+      "original_path": "/private/tmp/growth-logos/brand-maple-view/candidate-0.png",
+      "status": "acquired",
+      "suggested_surface": "light",
+      "notes": "Official website logo visually reviewed December 1; original proportions and colors preserved for independent editorial identification. No affiliation or permission asserted."
+    },
+    {
+      "id": "brand-piada",
+      "reviewed": true,
+      "official_page": "https://mypiada.com/",
+      "source_url": "https://mypiada.com/assets/logo-black-8eca9e441a11651a9823379ac629f12fbe2c2e3a8a463f4e53270ecd487a0210.png",
+      "original_path": "/private/tmp/growth-logos/brand-piada/candidate-0.png",
+      "status": "acquired",
+      "suggested_surface": "light",
+      "notes": "Official website logo visually reviewed December 1; original proportions and colors preserved for independent editorial identification. No affiliation or permission asserted."
+    },
+    {
+      "id": "brand-brixx",
+      "reviewed": true,
+      "official_page": "https://brixxpizza.com/",
+      "source_url": "https://brixxpizza.com/wp-content/uploads/elementor/thumbs/brixx-logo-simple-r9fkol23x3i1yxiep5b4z958dwpzohtybulyqlgirk.png",
+      "original_path": "/private/tmp/growth-logos/brand-brixx/candidate-0.png",
+      "status": "acquired",
+      "suggested_surface": "dark",
+      "notes": "Official website logo visually reviewed December 1; original proportions and colors preserved for independent editorial identification. No affiliation or permission asserted."
+    },
+    {
+      "id": "brand-city-barbeque",
+      "reviewed": true,
+      "official_page": "https://www.citybbq.com/",
+      "source_url": "https://www.citybbq.com/sites/default/files/styles/fallback_style/public/side-images/blue-center-side-bar.png?itok=FnCtgdGy",
+      "original_path": "/private/tmp/city-logo.png",
+      "status": "acquired",
+      "suggested_surface": "dark",
+      "notes": "White City Barbeque monogram linked from official homepage, visually reviewed; retain original art."
+    }
+  ]
+}

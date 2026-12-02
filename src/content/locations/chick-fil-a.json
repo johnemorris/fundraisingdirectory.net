@@ -1,0 +1,43 @@
+{
+  "provider_slug": "chick-fil-a",
+  "locations": [
+    {
+      "id": "loc_dec26_058",
+      "provider_slug": "chick-fil-a",
+      "program_id": "prog_500028",
+      "name": "Chick-fil-A — Smithfield-Selma",
+      "participation": "location-dependent",
+      "sources": [
+        {
+          "url": "https://www.chick-fil-a.com/locations/browse/nc",
+          "title": "Chick-fil-A NC store list",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "identity",
+            "booking",
+            "terms"
+          ]
+        }
+      ],
+      "market": "johnston-county-nc",
+      "verified_at": "2026-12-01",
+      "booking_url": "https://www.chick-fil-a.com/locations/browse/nc",
+      "notes": "Program exists; this exact location has not been established as a participant. Obtain store approval and written terms. December research dec26_058. County is a desk-reviewed research market; exact event/location approval remains required.",
+      "local_terms_override": {
+        "economics": {
+          "status": "researched-unknown",
+          "arrangements": [],
+          "notes": []
+        },
+        "notes": [
+          "Do not inherit brand economics as verified store-specific terms."
+        ]
+      },
+      "kind": "storefront",
+      "address": "201 S Endurance Way",
+      "city": "Selma",
+      "state": "NC",
+      "zip": "27576"
+    }
+  ]
+}

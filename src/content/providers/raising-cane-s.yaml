@@ -3,7 +3,7 @@ meta:
   schema_version: 2
   created_at: '2026-11-28'
   created_by: user_000001
-  modified_at: '2026-11-28'
+  modified_at: '2026-12-01'
   modified_by: user_000001
   deleted: false
   deleted_at: null
@@ -16,7 +16,7 @@ identity:
   legal_name: null
   aliases: []
   website: https://www.raisingcanescommunity.com/
-  fundraising_url: https://www.raisingcanescommunity.com/
+  fundraising_url: https://raisingcanes.com/fundraiser/
   logo: null
 classification:
   methods:
@@ -33,7 +33,7 @@ programs:
   - id: prog_500014
     name: Raising Cane's Spirit Night Fundraisers & Community Requests
     slug: raising-cane-s-spirit-night-fundraisers-and-community-requests
-    url: https://www.raisingcanescommunity.com/
+    url: https://raisingcanes.com/fundraiser/
     method: restaurant-business-partnerships
     products_services: []
     channels:
@@ -51,7 +51,7 @@ programs:
       reach: national-network
       markets:
         - wake-county-nc
-      booking_url: https://www.raisingcanescommunity.com/
+      booking_url: https://www.raisingcanes.com/contact-us
       scheduling:
         booking: required
         days: []
@@ -69,12 +69,11 @@ programs:
         - type: other
           value:
             kind: variable
-            description: Typically 15% of net food and beverage sales during Spirit Night; also offers in-kind donations and youth sports sponsorships.
-          basis: Program-specific qualifying activity described by the provider
-          conditions:
-            - Federal tax ID required for non-school nonprofits; no published fixed sales floor.
+            description: 15% of qualifying net sales at approved participating restaurants.
+          basis: Qualified organization benefit, not publisher commission
+          conditions: []
           caveats:
-            - Terms are from the November 26 research snapshot; confirm your format and location before booking.
+            - Confirm current eligibility, location and fulfillment restrictions.
       notes: []
     requirements:
       status: known
@@ -149,6 +148,17 @@ verification:
           status: current
           notes: Imported from supplied research wc_007; brand program evidence does not confirm every store.
       notes: Research inventory wc_007. Local participation and uncertain terms retain their qualifications.
+    - id: src_591149
+      type: official-program-page
+      url: https://raisingcanes.com/fundraiser/
+      title: December official-source review
+      checked_at: '2026-12-01'
+      status: current
+      supports:
+        - path: programs
+          status: current
+          notes: Current spirit-night terms; legacy portal accessibility not resolved.
+      notes: Current spirit-night terms; legacy portal accessibility not resolved.
 provenance:
   discovered_via:
     - editorial-research

@@ -119,7 +119,7 @@ test("Givebutter preserves existing pricing and eligibility while adding multi-p
   assert.equal(program?.economics?.arrangements[4].value.percent, 1.9);
   assert.equal(program?.economics?.arrangements[5].value.percent, 1.75);
   assert.equal(program?.economics?.arrangements[6].value.percent, 1);
-  assert.deepEqual(program?.economics?.arrangements[6].effective_window, { start_date: "2026-12-01", end_date: "2026-12-02" });
+  assert.deepEqual(program?.economics?.arrangements[6].effective_window, { start_date: "2026-12-01T00:00:00-05:00", end_date: "2026-12-02T05:59:59.999-05:00" });
 
   assert.ok(program?.requirements.participation_requirements.some((req) => req.includes("Stripe Connect")));
   assert.ok(program?.requirements.other_restrictions.some((res) => res.includes("registration fundraising with event tickets")));
@@ -210,7 +210,7 @@ test("schema validates availability states, geographic restrictions, and dated p
   assert.equal(providerSchema.safeParse(emptyGeoRestriction).success, false);
 });
 
-test("Stage 1 intake batch round-trips cleanly against the canonical provider corpus", async () => {
+test("Stage 1 historical intake preserves its snapshot and exposes the reviewed December timestamp correction", async () => {
   const existing = await loadExistingProviders();
   const raw = await readFile("docs/provider-intake/2026-11-18-stage1-provider-refresh.json", "utf8");
   const parsed = parseIntakeJson(raw);
@@ -221,6 +221,14 @@ test("Stage 1 intake batch round-trips cleanly against the canonical provider co
   assert.equal(run.summary.publishReady, 3);
   for (const record of run.records) {
     assert.equal(record.duplicate.classification, "update-candidate");
-    assert.equal(record.publication?.diff.length, 0, `Unexpected diff for ${record.normalized?.identity?.slug}`);
+    if (record.normalized?.identity?.slug === 'givebutter') {
+      assert.equal(record.publication.diff.length, 1);
+      const change = record.publication.diff[0];
+      assert.equal(change.path, 'programs');
+      assert.equal(change.destructive, true, 'Historical date-only snapshot requires explicit destructive-update review');
+      const restored = structuredClone(change.before);
+      restored[0].economics.arrangements[6].effective_window = {start_date:'2026-12-01',end_date:'2026-12-02'};
+      assert.equal(JSON.stringify(restored), JSON.stringify(change.after));
+    } else assert.equal(record.publication?.diff.length, 0, `Unexpected diff for ${record.normalized?.identity?.slug}`);
   }
 });

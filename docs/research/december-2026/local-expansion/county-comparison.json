@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-01",
+  "metric": "Confirmed locally hosted opportunity locations per 100 land square miles in this research sample; excludes supplier headquarters, in-kind and restricted-beneficiary leads; not a market census.",
+  "counties": [
+    {
+      "fips": "37183",
+      "name": "Wake",
+      "market": "wake-county-nc",
+      "land_area_sq_mi": null,
+      "area_vintage": "Census profile displayed December 1, 2026; rounded to 0.1 square mile",
+      "area_source_url": null,
+      "research_candidates": 29,
+      "unique_businesses": 13,
+      "confirmed_local_opportunities": 5,
+      "confirmed_unique_businesses": 4,
+      "confirmed_per_100_sq_mi": null
+    },
+    {
+      "fips": "37101",
+      "name": "Johnston",
+      "market": "johnston-county-nc",
+      "land_area_sq_mi": 792,
+      "area_vintage": "Census profile displayed December 1, 2026; rounded to 0.1 square mile",
+      "area_source_url": "https://data.census.gov/profile/Johnston_County,_North_Carolina?g=050XX00US37101",
+      "research_candidates": 10,
+      "unique_businesses": 8,
+      "confirmed_local_opportunities": 2,
+      "confirmed_unique_businesses": 1,
+      "confirmed_per_100_sq_mi": 0.25
+    },
+    {
+      "fips": "37069",
+      "name": "Franklin",
+      "market": "franklin-county-nc",
+      "land_area_sq_mi": 491.9,
+      "area_vintage": "Census profile displayed December 1, 2026; rounded to 0.1 square mile",
+      "area_source_url": "https://data.census.gov/profile/Franklin_County,_North_Carolina?g=050XX00US37069",
+      "research_candidates": 5,
+      "unique_businesses": 5,
+      "confirmed_local_opportunities": 1,
+      "confirmed_unique_businesses": 1,
+      "confirmed_per_100_sq_mi": 0.2
+    },
+    {
+      "fips": "37063",
+      "name": "Durham",
+      "market": "durham-county-nc",
+      "land_area_sq_mi": 287.6,
+      "area_vintage": "Census profile displayed December 1, 2026; rounded to 0.1 square mile",
+      "area_source_url": "https://data.census.gov/profile/Durham_County,_North_Carolina?g=050XX00US37063",
+      "research_candidates": 17,
+      "unique_businesses": 10,
+      "confirmed_local_opportunities": 9,
+      "confirmed_unique_businesses": 5,
+      "confirmed_per_100_sq_mi": 3.13
+    },
+    {
+      "fips": "37135",
+      "name": "Orange",
+      "market": "orange-county-nc",
+      "land_area_sq_mi": 397.6,
+      "area_vintage": "Census profile displayed December 1, 2026; rounded to 0.1 square mile",
+      "area_source_url": "https://data.census.gov/profile/Orange_County,_North_Carolina?g=050XX00US37135",
+      "research_candidates": 6,
+      "unique_businesses": 6,
+      "confirmed_local_opportunities": 3,
+      "confirmed_unique_businesses": 3,
+      "confirmed_per_100_sq_mi": 0.75
+    }
+  ]
+}

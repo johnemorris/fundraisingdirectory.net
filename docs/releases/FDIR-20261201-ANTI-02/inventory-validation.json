@@ -1,0 +1,24 @@
+{
+  "result": "PASS",
+  "baseline": "f8f44a92",
+  "unchangedPaths": [
+    "src/content/providers",
+    "src/content/locations",
+    "src/data/localCities.ts",
+    "src/data/localMarkets.ts",
+    "src/data/localPilot.ts",
+    "src/data/branding",
+    "public/brands",
+    "src/lib/localMatching.ts",
+    "src/lib/localCards.ts",
+    "package.json",
+    "package-lock.json"
+  ],
+  "providers": 100,
+  "programs": 135,
+  "geographicRecords": 111,
+  "cityMappings": 20,
+  "hostedLogos": 100,
+  "registeredAssets": 101,
+  "newDependencies": 0
+}

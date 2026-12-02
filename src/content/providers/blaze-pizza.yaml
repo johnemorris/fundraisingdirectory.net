@@ -3,7 +3,7 @@ meta:
   schema_version: 2
   created_at: '2026-11-28'
   created_by: user_000001
-  modified_at: '2026-11-28'
+  modified_at: '2026-12-01'
   modified_by: user_000001
   deleted: false
   deleted_at: null
@@ -68,12 +68,11 @@ programs:
         - type: other
           value:
             kind: variable
-            description: 20%–25% of net sales (excluding alcohol, tax, and gift cards) via dine-in flyer or direct app/web promo code for pickup/curbside/carryout; paid by check.
-          basis: Program-specific qualifying activity described by the provider
-          conditions:
-            - Varies by location.
+            description: 20% of qualifying net sales, excluding alcohol; delivery excluded; direct online carryout/pickup only.
+          basis: Qualified organization benefit, not publisher commission
+          conditions: []
           caveats:
-            - Terms are from the November 26 research snapshot; confirm your format and location before booking.
+            - Confirm current eligibility, location and fulfillment restrictions.
       notes: []
     requirements:
       status: known
@@ -148,6 +147,17 @@ verification:
           status: current
           notes: Imported from supplied research wc_004; brand program evidence does not confirm every store.
       notes: Research inventory wc_004. Local participation and uncertain terms retain their qualifications.
+    - id: src_591148
+      type: official-program-page
+      url: https://www.blazepizza.com/fundraising
+      title: December official-source review
+      checked_at: '2026-12-01'
+      status: current
+      supports:
+        - path: programs
+          status: current
+          notes: Brand instructions support 20%; do not universalize historical 25% offers.
+      notes: Brand instructions support 20%; do not universalize historical 25% offers.
 provenance:
   discovered_via:
     - editorial-research

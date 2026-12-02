@@ -1,0 +1,68 @@
+{
+  "provider_slug": "hangry-joes",
+  "locations": [
+    {
+      "id": "loc_dec26_032",
+      "provider_slug": "hangry-joes",
+      "program_id": "prog_590036",
+      "participation_basis": "location-program-page",
+      "name": "Hangry Joe’s Hot Chicken & Wings — Durham NC-54",
+      "participation": "confirmed",
+      "sources": [
+        {
+          "url": "https://hangryjoesdurham.com/fundraising",
+          "title": "Hangry Joe’s Durham fundraising",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "identity",
+            "participation",
+            "booking",
+            "terms"
+          ]
+        }
+      ],
+      "market": "durham-county-nc",
+      "verified_at": "2026-12-01",
+      "booking_url": "https://hangryjoesdurham.com/fundraising",
+      "notes": "Local operator publishes explicit program. December research dec26_032. County is a desk-reviewed research market; exact event/location approval remains required. Census address match; county 37063.",
+      "local_terms_override": {
+        "economics": {
+          "status": "known",
+          "arrangements": [
+            {
+              "type": "other",
+              "value": {
+                "kind": "variable",
+                "description": "20% of event sales."
+              },
+              "basis": "Organization fundraising benefit; not publisher compensation",
+              "conditions": [
+                "Recommended Mon–Wed 5–8 pm. Show flyer or mention organization before payment.",
+                "No usable current calendar availability confirmed."
+              ],
+              "caveats": [
+                "Obtain written terms and exact location approval."
+              ]
+            }
+          ],
+          "notes": []
+        },
+        "notes": [
+          "Do not inherit brand economics as verified store-specific terms."
+        ]
+      },
+      "kind": "storefront",
+      "address": "1125 NC-54 #201",
+      "city": "Durham",
+      "state": "NC",
+      "zip": "27707",
+      "coordinates": {
+        "lat": 35.918767044955,
+        "lng": -78.961581048194,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/geographies/onelineaddress?address=1125+NC-54+%23201%2C+Durham%2C+NC+27707&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+        "checked_at": "2026-12-01"
+      }
+    }
+  ]
+}

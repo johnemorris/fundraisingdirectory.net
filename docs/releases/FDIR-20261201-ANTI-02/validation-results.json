@@ -1,0 +1,1236 @@
+{
+  "task": "FDIR-20261201-ANTI-02",
+  "date": "2026-12-01",
+  "baseline": "f8f44a92",
+  "status": "PASS",
+  "automated": {
+    "command": "npm test",
+    "passed": 182,
+    "failed": 0
+  },
+  "builds": {
+    "preview": "PASS",
+    "productionMode": "PASS with test-only G-TEST12345; not deployed"
+  },
+  "inventory": {
+    "result": "PASS",
+    "baseline": "f8f44a92",
+    "unchangedPaths": [
+      "src/content/providers",
+      "src/content/locations",
+      "src/data/localCities.ts",
+      "src/data/localMarkets.ts",
+      "src/data/localPilot.ts",
+      "src/data/branding",
+      "public/brands",
+      "src/lib/localMatching.ts",
+      "src/lib/localCards.ts",
+      "package.json",
+      "package-lock.json"
+    ],
+    "providers": 100,
+    "programs": 135,
+    "geographicRecords": 111,
+    "cityMappings": 20,
+    "hostedLogos": 100,
+    "registeredAssets": 101,
+    "newDependencies": 0
+  },
+  "browser": {
+    "selection": {
+      "result": "PASS",
+      "origin": "https://fundraisingdirectory-net-staging.red-pond-a702.workers.dev",
+      "checks": [
+        "/: grouped city/ZIP columns, opaque navy/teal styles, filtering/no-results, deferred commit, keyboard/typeahead, focus, Tab/Shift+Tab, outside click and top-layer clipping protection",
+        "/providers/local/: grouped city/ZIP columns, opaque navy/teal styles, filtering/no-results, deferred commit, keyboard/typeahead, focus, Tab/Shift+Tab, outside click and top-layer clipping protection",
+        "320px /: menu <=18rem, internal scrolling, aligned ZIPs, viewport-safe placement and no overflow",
+        "320px /providers/local/?zip=27513&radius=25: menu <=18rem, internal scrolling, aligned ZIPs, viewport-safe placement and no overflow",
+        "390px /: menu <=18rem, internal scrolling, aligned ZIPs, viewport-safe placement and no overflow",
+        "390px /providers/local/?zip=27513&radius=25: menu <=18rem, internal scrolling, aligned ZIPs, viewport-safe placement and no overflow",
+        "820px /: menu <=18rem, internal scrolling, aligned ZIPs, viewport-safe placement and no overflow",
+        "820px /providers/local/?zip=27513&radius=25: menu <=18rem, internal scrolling, aligned ZIPs, viewport-safe placement and no overflow",
+        "1280px /: menu <=18rem, internal scrolling, aligned ZIPs, viewport-safe placement and no overflow",
+        "1280px /providers/local/?zip=27513&radius=25: menu <=18rem, internal scrolling, aligned ZIPs, viewport-safe placement and no overflow",
+        "1440px /: menu <=18rem, internal scrolling, aligned ZIPs, viewport-safe placement and no overflow",
+        "1440px /providers/local/?zip=27513&radius=25: menu <=18rem, internal scrolling, aligned ZIPs, viewport-safe placement and no overflow",
+        "Short mobile viewport placement and height adaptation",
+        "Shared business selector preserves typeahead, deferred selection, focus and location-specific participation/terms",
+        "Fixed-position platform fallback works when Popover API is unavailable"
+      ],
+      "pageErrors": []
+    },
+    "city": {
+      "result": "PASS",
+      "origin": "https://fundraisingdirectory-net-staging.red-pond-a702.workers.dev",
+      "observations": [
+        {
+          "path": "/",
+          "cities": 20,
+          "groups": 5,
+          "defaults": "27610 / 50",
+          "brandedKeyboard": true,
+          "manualZipSync": true,
+          "radiusPreserved": true
+        },
+        {
+          "path": "/providers/local/",
+          "cities": 20,
+          "groups": 5,
+          "defaults": "27610 / 50",
+          "brandedKeyboard": true,
+          "manualZipSync": true,
+          "radiusPreserved": true
+        },
+        {
+          "homepageEntry": "city -> ZIP -> direct results",
+          "campaignPreserved": true,
+          "categoryPreserved": true
+        },
+        {
+          "history": "Back/Forward/reload restore city from ZIP",
+          "nationwideManualZip": true,
+          "unrelatedParameters": true
+        },
+        {
+          "width": 320,
+          "path": "/",
+          "overflow": false,
+          "touchTarget": true
+        },
+        {
+          "width": 320,
+          "path": "/providers/local/?zip=27701&radius=25",
+          "overflow": false,
+          "touchTarget": true
+        },
+        {
+          "width": 390,
+          "path": "/",
+          "overflow": false,
+          "touchTarget": true
+        },
+        {
+          "width": 390,
+          "path": "/providers/local/?zip=27701&radius=25",
+          "overflow": false,
+          "touchTarget": true
+        },
+        {
+          "width": 820,
+          "path": "/",
+          "overflow": false,
+          "touchTarget": true
+        },
+        {
+          "width": 820,
+          "path": "/providers/local/?zip=27701&radius=25",
+          "overflow": false,
+          "touchTarget": true
+        },
+        {
+          "width": 1280,
+          "path": "/",
+          "overflow": false,
+          "touchTarget": true
+        },
+        {
+          "width": 1280,
+          "path": "/providers/local/?zip=27701&radius=25",
+          "overflow": false,
+          "touchTarget": true
+        },
+        {
+          "width": 1440,
+          "path": "/",
+          "overflow": false,
+          "touchTarget": true
+        },
+        {
+          "width": 1440,
+          "path": "/providers/local/?zip=27701&radius=25",
+          "overflow": false,
+          "touchTarget": true
+        },
+        {
+          "authenticNewLogos": 3,
+          "decoded": true
+        }
+      ],
+      "pageErrors": [],
+      "sourceMappings": 20
+    },
+    "business": {
+      "result": "PASS",
+      "origin": "https://fundraisingdirectory-net-staging.red-pond-a702.workers.dev",
+      "platform": "MacIntel",
+      "checks": [
+        "Homepage Enter handoff waits for populated results, preserves parameters and shows a card",
+        "Native Back returns to homepage",
+        "Finder handoff lands at results with ZIP/group state",
+        "Direct navigation retains the search/pilot introduction",
+        "Category filters, visible counts, URL state and Back restoration",
+        "Invalid ZIP stays at the accessible error/input; no default local results inferred",
+        "Mac Chrome DOM dropdown: bounded popup, deferred keyboard commit, typeahead, Escape, Tab and location safeguards",
+        "Pointer switching updates the full Maps address; concise labels and separate distances",
+        "390px results: no overflow or technical/missing-logo copy",
+        "820px results: no overflow or technical/missing-logo copy",
+        "1280px results: no overflow or technical/missing-logo copy",
+        "1440px results: no overflow or technical/missing-logo copy",
+        "Shared category-icon fallback across directory/profile/search/seasonal/Finder",
+        "Default-motion handoff lands immediately, without a smooth-scroll delay"
+      ],
+      "pageErrors": []
+    },
+    "local": {
+      "result": "PASS",
+      "origin": "https://fundraisingdirectory-net-staging.red-pond-a702.workers.dev",
+      "observations": [
+        {
+          "label": "mobile ZIP matches",
+          "viewport": 390,
+          "scroll": 390
+        },
+        {
+          "label": "location selector updates address",
+          "viewport": 390,
+          "scroll": 390
+        },
+        {
+          "label": "390 /",
+          "viewport": 390,
+          "scroll": 390
+        },
+        {
+          "label": "390 /providers/local/",
+          "viewport": 390,
+          "scroll": 390
+        },
+        {
+          "label": "390 /local/wake-county-nc/",
+          "viewport": 390,
+          "scroll": 390
+        },
+        {
+          "label": "390 /providers/panda-express/",
+          "viewport": 390,
+          "scroll": 390
+        },
+        {
+          "label": "390 /providers/sky-zone/",
+          "viewport": 390,
+          "scroll": 390
+        },
+        {
+          "label": "390 /providers/culver-s/",
+          "viewport": 390,
+          "scroll": 390
+        },
+        {
+          "label": "390 /providers/?compare=sky-zone&compare=culver-s",
+          "viewport": 390,
+          "scroll": 390
+        },
+        {
+          "label": "390 /finder/?group=schools&method=product-sales",
+          "viewport": 390,
+          "scroll": 390
+        },
+        {
+          "label": "390 /search/?q=culver",
+          "viewport": 390,
+          "scroll": 390
+        },
+        {
+          "label": "820 /",
+          "viewport": 820,
+          "scroll": 820
+        },
+        {
+          "label": "820 /providers/local/",
+          "viewport": 820,
+          "scroll": 820
+        },
+        {
+          "label": "820 /local/wake-county-nc/",
+          "viewport": 820,
+          "scroll": 820
+        },
+        {
+          "label": "820 /providers/panda-express/",
+          "viewport": 820,
+          "scroll": 820
+        },
+        {
+          "label": "820 /providers/sky-zone/",
+          "viewport": 820,
+          "scroll": 820
+        },
+        {
+          "label": "820 /providers/culver-s/",
+          "viewport": 820,
+          "scroll": 820
+        },
+        {
+          "label": "820 /providers/?compare=sky-zone&compare=culver-s",
+          "viewport": 820,
+          "scroll": 820
+        },
+        {
+          "label": "820 /finder/?group=schools&method=product-sales",
+          "viewport": 820,
+          "scroll": 820
+        },
+        {
+          "label": "820 /search/?q=culver",
+          "viewport": 820,
+          "scroll": 820
+        },
+        {
+          "label": "1280 /",
+          "viewport": 1280,
+          "scroll": 1280
+        },
+        {
+          "label": "1280 /providers/local/",
+          "viewport": 1280,
+          "scroll": 1280
+        },
+        {
+          "label": "1280 /local/wake-county-nc/",
+          "viewport": 1280,
+          "scroll": 1280
+        },
+        {
+          "label": "1280 /providers/panda-express/",
+          "viewport": 1280,
+          "scroll": 1280
+        },
+        {
+          "label": "1280 /providers/sky-zone/",
+          "viewport": 1280,
+          "scroll": 1280
+        },
+        {
+          "label": "1280 /providers/culver-s/",
+          "viewport": 1280,
+          "scroll": 1280
+        },
+        {
+          "label": "1280 /providers/?compare=sky-zone&compare=culver-s",
+          "viewport": 1280,
+          "scroll": 1280
+        },
+        {
+          "label": "1280 /finder/?group=schools&method=product-sales",
+          "viewport": 1280,
+          "scroll": 1280
+        },
+        {
+          "label": "1280 /search/?q=culver",
+          "viewport": 1280,
+          "scroll": 1280
+        },
+        {
+          "label": "1440 /",
+          "viewport": 1440,
+          "scroll": 1440
+        },
+        {
+          "label": "1440 /providers/local/",
+          "viewport": 1440,
+          "scroll": 1440
+        },
+        {
+          "label": "1440 /local/wake-county-nc/",
+          "viewport": 1440,
+          "scroll": 1440
+        },
+        {
+          "label": "1440 /providers/panda-express/",
+          "viewport": 1440,
+          "scroll": 1440
+        },
+        {
+          "label": "1440 /providers/sky-zone/",
+          "viewport": 1440,
+          "scroll": 1440
+        },
+        {
+          "label": "1440 /providers/culver-s/",
+          "viewport": 1440,
+          "scroll": 1440
+        },
+        {
+          "label": "1440 /providers/?compare=sky-zone&compare=culver-s",
+          "viewport": 1440,
+          "scroll": 1440
+        },
+        {
+          "label": "1440 /finder/?group=schools&method=product-sales",
+          "viewport": 1440,
+          "scroll": 1440
+        },
+        {
+          "label": "1440 /search/?q=culver",
+          "viewport": 1440,
+          "scroll": 1440
+        }
+      ],
+      "scenarios": [
+        {
+          "zip": "27587",
+          "label": "Wake Forest",
+          "radius": 10,
+          "visibleBusinessCards": 9,
+          "status": "ZIP area 27587 intersects Wake County, Franklin County, within our researched markets. Showing research within 10 miles, with location-dependent and nationwide options separately."
+        },
+        {
+          "zip": "27571",
+          "label": "Rolesville",
+          "radius": 10,
+          "visibleBusinessCards": 11,
+          "status": "ZIP area 27571 intersects Wake County, within our researched markets. Showing research within 10 miles, with location-dependent and nationwide options separately."
+        },
+        {
+          "zip": "27604",
+          "label": "Raleigh",
+          "radius": 10,
+          "visibleBusinessCards": 13,
+          "status": "ZIP area 27604 intersects Wake County, within our researched markets. Showing research within 10 miles, with location-dependent and nationwide options separately."
+        },
+        {
+          "zip": "27511",
+          "label": "Cary",
+          "radius": 10,
+          "visibleBusinessCards": 8,
+          "status": "ZIP area 27511 intersects Wake County, within our researched markets. Showing research within 10 miles, with location-dependent and nationwide options separately."
+        },
+        {
+          "zip": "27502",
+          "label": "Apex",
+          "radius": 10,
+          "visibleBusinessCards": 6,
+          "status": "ZIP area 27502 intersects Wake County, within our researched markets. Showing research within 10 miles, with location-dependent and nationwide options separately."
+        },
+        {
+          "zip": "27529",
+          "label": "Garner",
+          "radius": 10,
+          "visibleBusinessCards": 3,
+          "status": "ZIP area 27529 intersects Wake County, Johnston County, within our researched markets. Showing research within 10 miles, with location-dependent and nationwide options separately."
+        },
+        {
+          "zip": "27545",
+          "label": "Knightdale",
+          "radius": 10,
+          "visibleBusinessCards": 12,
+          "status": "ZIP area 27545 intersects Wake County, within our researched markets. Showing research within 10 miles, with location-dependent and nationwide options separately."
+        },
+        {
+          "zip": "27597",
+          "label": "Zebulon",
+          "radius": 10,
+          "visibleBusinessCards": 2,
+          "status": "ZIP area 27597 intersects Wake County, Johnston County, Franklin County, within our researched markets. Showing research within 10 miles, with location-dependent and nationwide options separately."
+        },
+        {
+          "zip": "27591",
+          "label": "Wendell",
+          "radius": 10,
+          "visibleBusinessCards": 3,
+          "status": "ZIP area 27591 intersects Wake County, Johnston County, within our researched markets. Showing research within 10 miles, with location-dependent and nationwide options separately."
+        },
+        {
+          "zip": "27540",
+          "label": "Holly Springs",
+          "radius": 10,
+          "visibleBusinessCards": 3,
+          "status": "ZIP area 27540 intersects Wake County, within our researched markets. Showing research within 10 miles, with location-dependent and nationwide options separately."
+        },
+        {
+          "zip": "27701",
+          "label": "adjacent Durham",
+          "radius": 10,
+          "visibleBusinessCards": 5,
+          "status": "ZIP area 27701 intersects Durham County, within our researched markets. Showing research within 10 miles, with location-dependent and nationwide options separately."
+        },
+        {
+          "zip": "27577",
+          "label": "Johnston",
+          "radius": 10,
+          "visibleBusinessCards": 1,
+          "status": "ZIP area 27577 intersects Johnston County, within our researched markets. Showing research within 10 miles, with location-dependent and nationwide options separately."
+        },
+        {
+          "zip": "10001",
+          "label": "out of market",
+          "radius": 10,
+          "visibleBusinessCards": 0,
+          "status": "ZIP area 10001 is outside our populated research markets. We have no confirmed nearby matches in this inventory. National options and relevant brand booking portals are separate below; this does not mean no local opportunities exist."
+        },
+        {
+          "zip": "27588",
+          "label": "unsupported postal ZIP",
+          "radius": 10,
+          "visibleBusinessCards": 0,
+          "status": "ZIP 27588 is not represented in our Census reference. Some valid postal ZIPs have no ZIP area; check the code or try a neighboring ZIP. No distance is inferred. No confirmed local coverage is established in this inventory. National programs below still have eligibility restrictions."
+        },
+        {
+          "zip": "00000",
+          "label": "unsupported reference code",
+          "radius": 10,
+          "visibleBusinessCards": 0,
+          "status": "ZIP 00000 is not represented in our Census reference. Some valid postal ZIPs have no ZIP area; check the code or try a neighboring ZIP. No distance is inferred. No confirmed local coverage is established in this inventory. National programs below still have eligibility restrictions."
+        }
+      ],
+      "pageErrors": [],
+      "zipRequests": [
+        "https://fundraisingdirectory-net-staging.red-pond-a702.workers.dev/data/zcta/276.json",
+        "https://fundraisingdirectory-net-staging.red-pond-a702.workers.dev/data/zcta/275.json",
+        "https://fundraisingdirectory-net-staging.red-pond-a702.workers.dev/data/zcta/100.json",
+        "https://fundraisingdirectory-net-staging.red-pond-a702.workers.dev/data/zcta/000.json",
+        "https://fundraisingdirectory-net-staging.red-pond-a702.workers.dev/data/zcta/277.json"
+      ],
+      "notes": [
+        "No live emails, bookings, affiliate applications or analytics events sent.",
+        "Keyboard ZIP form, menu, disclosures and scrollable table checked; native labels/headings/status regions used.",
+        "No-JS search does not imply local matches; substantive hub remains usable."
+      ]
+    },
+    "branding": {
+      "result": "PASS",
+      "origin": "https://fundraisingdirectory-net-staging.red-pond-a702.workers.dev",
+      "checks": [
+        "100 gallery entries; 100 decoded local logos; 0 intentional category fallbacks; accessible filters; desktop/mobile layout",
+        "1440px /providers/local/?zip=27610&radius=50#local-results: 65 decoded logos, no horizontal overflow",
+        "1440px /providers/: 99 decoded logos, no horizontal overflow",
+        "1440px /providers/panda-express/: 1 decoded logos, no horizontal overflow",
+        "1440px /finder/?group=schools&method=events-activities: 5 decoded logos, no horizontal overflow",
+        "1440px /providers/?compare=panera-bread-fundraising&compare=culver-s: 101 decoded logos, no horizontal overflow",
+        "1440px /search/?q=panera: 1 decoded logos, no horizontal overflow",
+        "1440px /: 9 decoded logos, no horizontal overflow",
+        "390px /providers/local/?zip=27610&radius=50#local-results: 65 decoded logos, no horizontal overflow",
+        "390px /providers/: 101 decoded logos, no horizontal overflow",
+        "390px /providers/panda-express/: 1 decoded logos, no horizontal overflow",
+        "390px /finder/?group=schools&method=events-activities: 5 decoded logos, no horizontal overflow",
+        "390px /providers/?compare=panera-bread-fundraising&compare=culver-s: 101 decoded logos, no horizontal overflow",
+        "390px /search/?q=panera: 1 decoded logos, no horizontal overflow",
+        "390px /: 9 decoded logos, no horizontal overflow",
+        "Gallery excluded from sitemap; no private review assets published",
+        "All 8 owner-directed integrations render authentic logos on existing provider profiles",
+        "Standalone owner artifact: all 84 acquired assets decode"
+      ],
+      "pageErrors": []
+    },
+    "audit": {
+      "observations": [
+        {
+          "page": "/",
+          "width": 390,
+          "scroll": 390
+        },
+        {
+          "page": "/finder/",
+          "width": 390,
+          "scroll": 390
+        },
+        {
+          "page": "/providers/",
+          "width": 390,
+          "scroll": 390
+        },
+        {
+          "page": "/ideas/",
+          "width": 390,
+          "scroll": 390
+        },
+        {
+          "page": "/providers/givebutter/",
+          "width": 390,
+          "scroll": 390
+        },
+        {
+          "page": "/Candy.html",
+          "width": 390,
+          "scroll": 390
+        },
+        {
+          "page": "/for-providers/",
+          "width": 390,
+          "scroll": 390
+        },
+        {
+          "page": "/contact/",
+          "width": 390,
+          "scroll": 390
+        },
+        {
+          "page": "/providers/schools/",
+          "width": 390,
+          "scroll": 390
+        },
+        {
+          "page": "/privacy/",
+          "width": 390,
+          "scroll": 390
+        },
+        {
+          "page": "/search/?q=candy",
+          "width": 390,
+          "scroll": 390
+        },
+        {
+          "page": "comparison, four providers",
+          "width": 390,
+          "scroll": 390
+        },
+        {
+          "page": "mobile method filters",
+          "width": 390,
+          "scroll": 390
+        },
+        {
+          "page": "Get Listed final step",
+          "width": 390,
+          "scroll": 390
+        },
+        {
+          "paneraDate": "2026-11-30T12:00:00Z",
+          "status": "Upcoming dated offer — verify availability"
+        },
+        {
+          "paneraDate": "2026-12-01T12:00:00Z",
+          "status": "Within stated dates — verify availability"
+        },
+        {
+          "paneraDate": "2026-12-21T12:00:00Z",
+          "status": "Within stated dates — verify availability"
+        },
+        {
+          "paneraDate": "2026-12-22T12:00:00Z",
+          "status": "Offer ended — verify current terms"
+        },
+        {
+          "timestampProvider": "givebutter",
+          "after": "2026-12-02T11:00:00Z",
+          "status": "expired on open page, seasonal list and local search"
+        },
+        {
+          "timestampProvider": "globalgiving",
+          "after": "2026-12-02T17:00:01Z",
+          "status": "expired on open page, seasonal list and local search"
+        },
+        {
+          "page": "desktop /",
+          "width": 1440,
+          "scroll": 1440
+        },
+        {
+          "page": "desktop /providers/",
+          "width": 1440,
+          "scroll": 1440
+        },
+        {
+          "page": "desktop /providers/schools/",
+          "width": 1440,
+          "scroll": 1440
+        },
+        {
+          "page": "desktop /providers/givebutter/",
+          "width": 1440,
+          "scroll": 1440
+        },
+        {
+          "page": "desktop /Fundraising-Articles.html",
+          "width": 1440,
+          "scroll": 1440
+        }
+      ],
+      "errors": [],
+      "googleRequestsBeforeConsent": 0,
+      "formSubmission": "intercepted locally; no email sent",
+      "result": "PASS"
+    }
+  },
+  "visualReview": {
+    "desktop": true,
+    "mobile": true,
+    "widths": [
+      320,
+      390,
+      820,
+      1280,
+      1440
+    ],
+    "shortViewportHeight": 420,
+    "opaqueBackgrounds": true,
+    "activeTextContrastReviewed": true,
+    "alignedCityZipColumns": true
+  },
+  "staging": {
+    "url": "https://fundraisingdirectory-net-staging.red-pond-a702.workers.dev",
+    "sha": "bd5ef29a1b8f23e1a35ce8f7963437449e6c34b0",
+    "runtimeVersion": "bd5ef29a",
+    "workerVersion": "eac3617b-25fd-4a60-bafc-d4dda6a60ebb",
+    "previousWorkerVersion": "7c540e92-8cc5-4f02-ae8c-2f909e78b38d",
+    "deployed": true,
+    "releaseVerification": {
+      "result": "PASS",
+      "checked_at": "2026-12-01T21:33:11.176Z",
+      "origin": "https://fundraisingdirectory-net-staging.red-pond-a702.workers.dev",
+      "expected_sha": "bd5ef29a1b8f23e1a35ce8f7963437449e6c34b0",
+      "status": {
+        "service": "FundraisingDirectory.net",
+        "version": "bd5ef29a",
+        "buildTime": "2026-12-01T21:27:50.535Z",
+        "statusCode": 200,
+        "status": "OK",
+        "location": "preview"
+      },
+      "footer_matches": true,
+      "analytics_environment_correct": true,
+      "gallery_status": 200,
+      "brands": 100,
+      "authentic_logos": 100,
+      "brand_files": 101,
+      "asset_bytes": 2471568,
+      "profiles": 100,
+      "local_payload_matches": true,
+      "locations": 111,
+      "programs": 81,
+      "sitemap_urls": 128,
+      "checks": [
+        {
+          "path": "/brands/brand-99pledges/primary.svg",
+          "bytes": 9166,
+          "sha256": "d1d96c884d74c9e9d33aa83b037228ff47ef7e483cbf9c7f41e6a09daf20d0ff"
+        },
+        {
+          "path": "/brands/brand-american-pride-xpress-carwash/primary.webp",
+          "bytes": 48654,
+          "sha256": "838b449f9c70e49bd43e66a1127e9ede05d9f396d6fdb15b1ef0edde1203c870"
+        },
+        {
+          "path": "/brands/brand-autobell-car-wash/primary.webp",
+          "bytes": 37942,
+          "sha256": "351d0f4c5f9158391197255a01d061935a74cb51ba8e31e77a0477b4478ababf"
+        },
+        {
+          "path": "/brands/brand-barnes-and-noble/primary.svg",
+          "bytes": 3416,
+          "sha256": "e1a986d98a7c7894645dc35dd5fe625b7da3df3d2a578438a9689d31ce0694d7"
+        },
+        {
+          "path": "/brands/brand-betterworld/primary.svg",
+          "bytes": 3569,
+          "sha256": "3d947d4caf49f7ab052be431077557665ca73346c64099bddad69b77143c749f"
+        },
+        {
+          "path": "/brands/brand-biscuitville/primary.svg",
+          "bytes": 10183,
+          "sha256": "c4ae9c5ad261644e860d4bbdfc31ab4abd3c6677ff6b7711f791941df409c32c"
+        },
+        {
+          "path": "/brands/brand-blaze-pizza/primary.svg",
+          "bytes": 6980,
+          "sha256": "3f3bf979f4e629891ab202fd951bd4c8072e8293e596483445519bba6a6f99b7"
+        },
+        {
+          "path": "/brands/brand-bojangles/primary.webp",
+          "bytes": 5636,
+          "sha256": "962ded907a6196164559e72819fab559ffb948e456823b047cd1fac481a7cb1e"
+        },
+        {
+          "path": "/brands/brand-bonfire/primary.svg",
+          "bytes": 2763,
+          "sha256": "06dfbe739efad7b03d9ea4a20d5faf9d550be99807bc26fe5615e6eef246a5a6"
+        },
+        {
+          "path": "/brands/brand-booster/primary.webp",
+          "bytes": 33092,
+          "sha256": "c6b3b57a6ea111210d92d8c7816af430fe6e4fcf0ca2dc6365367916c8b06210"
+        },
+        {
+          "path": "/brands/brand-box-tops-for-education/primary.svg",
+          "bytes": 11544,
+          "sha256": "b9b45cb70de82ceaddcb54387dd847bf8ab5ac1a8d6610e9d5a7f188b136abd0"
+        },
+        {
+          "path": "/brands/brand-buffalo-wild-wings/primary.svg",
+          "bytes": 6075,
+          "sha256": "0d01db0938e15589cfbf3532f532090c6d2df7b03be2ca957cf94eb168798455"
+        },
+        {
+          "path": "/brands/brand-california-pizza-kitchen/primary.svg",
+          "bytes": 8136,
+          "sha256": "c5329c12e27644d49d86a225cdbb85bc0944af1c8ae60486106036224f998733"
+        },
+        {
+          "path": "/brands/brand-cars-vehicle-donation/primary.svg",
+          "bytes": 12968,
+          "sha256": "af3b0d0c981633da7946f087107fe8e8e89c5edeb1271dc3693807dd4b1337f2"
+        },
+        {
+          "path": "/brands/brand-charleston-wrap/primary.webp",
+          "bytes": 4338,
+          "sha256": "e42b230bfb2f59eeb8c4793532c1eddd2e571cba9d003106c6b4f3c500ada626"
+        },
+        {
+          "path": "/brands/brand-chick-fil-a/primary.svg",
+          "bytes": 3748,
+          "sha256": "76882ad2210c2900469a8cac662b3e15fc6936502c8f9ce28c7683b5d2337ff3"
+        },
+        {
+          "path": "/brands/brand-chipotle-community-fundraising/primary.webp",
+          "bytes": 9824,
+          "sha256": "105dc9d4dd3815fac68c6d010d1b871ed4a047ff36e12cde4faabca6a59b6a6f"
+        },
+        {
+          "path": "/brands/brand-chuck-e-cheese/primary.svg",
+          "bytes": 14916,
+          "sha256": "4e053f053001105c45405a6402eed22f488e10619650314ba6f705ed5f279f9a"
+        },
+        {
+          "path": "/brands/brand-culver-s/primary.webp",
+          "bytes": 12786,
+          "sha256": "cfb5f5c7a67969a4ce6a8a386de319e8225bee1480f63c83f8faf9bb9be124dd"
+        },
+        {
+          "path": "/brands/brand-culver-s/dark.png",
+          "bytes": 35258,
+          "sha256": "0214ecb920f7e4050b813ab524f17cd2e37f66e5335447beaf36c055e9c1ccd3"
+        },
+        {
+          "path": "/brands/brand-custom-ink-fundraising/primary.svg",
+          "bytes": 10365,
+          "sha256": "28cf69d7c76c9b86b8d62ec374d6845acaad5ea3effeba674f009c49d7ca3d01"
+        },
+        {
+          "path": "/brands/brand-dave-and-buster-s/primary.webp",
+          "bytes": 98016,
+          "sha256": "634004a639e55f68f2a74e7f4177b0227115f3925925f3fb273a46f8d35e034e"
+        },
+        {
+          "path": "/brands/brand-dick-s-sporting-goods/primary.webp",
+          "bytes": 11084,
+          "sha256": "ac18ec9fd08b65eba8705ca56b60112f62fe8c11892ae07b8a12b822359cfca8"
+        },
+        {
+          "path": "/brands/brand-donorbox/primary.svg",
+          "bytes": 4486,
+          "sha256": "3fcc135325d3b8ec31629b3bf1965bf73d4156b8b627da84da96fa7c52119150"
+        },
+        {
+          "path": "/brands/brand-donorschoose/primary.webp",
+          "bytes": 60364,
+          "sha256": "b8e30c6d1e8376e02cab44458cae9de5a1153c6353c409f585f6274c09872819"
+        },
+        {
+          "path": "/brands/brand-double-good/primary.svg",
+          "bytes": 5366,
+          "sha256": "b5acca8930def8b8cbd8bd420f39c029101e5b2c45086a4df581d2d03cde358f"
+        },
+        {
+          "path": "/brands/brand-double-the-donation/primary.webp",
+          "bytes": 3030,
+          "sha256": "4d01aa8974e7f61373776f08d0dd1e2e3ae00283c50daad2701117938e4587fc"
+        },
+        {
+          "path": "/brands/brand-dutch-mill-bulbs/primary.webp",
+          "bytes": 15282,
+          "sha256": "0c8be4fa02265c8964f5ce6ae744680c1a28a4cbd8b88f3b5eae9411c547962b"
+        },
+        {
+          "path": "/brands/brand-eteamsponsor/primary.webp",
+          "bytes": 19372,
+          "sha256": "8cb01380b56cfb2a9a156d6884e9a489a4396f3104e04ad18302f2d089af8fd7"
+        },
+        {
+          "path": "/brands/brand-every-org/primary.webp",
+          "bytes": 5806,
+          "sha256": "6311fe9fef675b3cf5d18c22252482953b56b64e5a7bd810f0ce59e3d9ea865b"
+        },
+        {
+          "path": "/brands/brand-freddy-s-frozen-custard-and-steakburgers/primary.svg",
+          "bytes": 11126,
+          "sha256": "ac3328b601d437ccdf2ad5c4cbc9e198b4ad4ea9d0e2b6339f0c0f82545cc90d"
+        },
+        {
+          "path": "/brands/brand-fundingfactory/primary.webp",
+          "bytes": 2274,
+          "sha256": "296f3e257dd4f29883552093a33c2e3cee8f74352d9073f0abed2dfcc27306cf"
+        },
+        {
+          "path": "/brands/brand-fundraise-up/primary.svg",
+          "bytes": 7240,
+          "sha256": "935bf21af9c57b0b538e5178855eedb572f2dbf1c07c6a72b6cab481e0c7897b"
+        },
+        {
+          "path": "/brands/brand-fundraising-com/primary.webp",
+          "bytes": 4246,
+          "sha256": "334dd495999af01b290964352c3daed66710c59f5640563f78ef300e7edf1f50"
+        },
+        {
+          "path": "/brands/brand-funds2orgs/primary.webp",
+          "bytes": 3192,
+          "sha256": "c0bc8d196cd59c442b2e9198a022757881b47fd6c5e87f4c65a8317517257ba4"
+        },
+        {
+          "path": "/brands/brand-give-inkind/primary.webp",
+          "bytes": 5550,
+          "sha256": "64d8a2f036cd4230cb0b14bf846d90c40d089e0d043375867ad0346d172c07ca"
+        },
+        {
+          "path": "/brands/brand-givebutter/primary.svg",
+          "bytes": 5040,
+          "sha256": "be764f0f6b647516de0aed14cdf2deffc5d002cdf58a85f89aa97d89e3c2430d"
+        },
+        {
+          "path": "/brands/brand-giving-bean/primary.webp",
+          "bytes": 60048,
+          "sha256": "019d5799e88e21b8908dc3a2049024e69101904c1328680478c9eb691d0dfdb1"
+        },
+        {
+          "path": "/brands/brand-globalgiving/primary.webp",
+          "bytes": 46254,
+          "sha256": "d6854f5643fe050554cb3cfa336c1283cf0d2cfe81173ff743e9c8218e820604"
+        },
+        {
+          "path": "/brands/brand-gofundme/primary.svg",
+          "bytes": 5128,
+          "sha256": "4e2f660c21a41e7c9b04ad443b9f9bc3fca25a79579abb851abd3372aeca497f"
+        },
+        {
+          "path": "/brands/brand-goodberry-s-frozen-custard/primary.webp",
+          "bytes": 171028,
+          "sha256": "2bebc8397dcddf551d54e9a85fd75adf087f0ef33d9e703bc59a246ba4d6aeae"
+        },
+        {
+          "path": "/brands/brand-graham-pelton/primary.svg",
+          "bytes": 6051,
+          "sha256": "7f687182dfd4a513441cd7f6118af4af9645aa6bdf60a01595ff2e798239e09e"
+        },
+        {
+          "path": "/brands/brand-grantstation/primary.webp",
+          "bytes": 7364,
+          "sha256": "c0195268870034a117387ca8825a7f50251b1d364c13a399ded57e8456190c06"
+        },
+        {
+          "path": "/brands/brand-groupraise/primary.webp",
+          "bytes": 2244,
+          "sha256": "2b74e135201ef56035c4b872f238f1b4ddb59fce89aab20ac084cda8e71e3546"
+        },
+        {
+          "path": "/brands/brand-harris-teeter/primary.svg",
+          "bytes": 11029,
+          "sha256": "49385d059bf713bf062518e9fe7994eec79f058356dd920c58c8ac5264cee323"
+        },
+        {
+          "path": "/brands/brand-help-hope-live/primary.svg",
+          "bytes": 14819,
+          "sha256": "fbbca4c2b0ef915745a610cd43c6eceb96e2f1f06e062dc1cac59193de2246eb"
+        },
+        {
+          "path": "/brands/brand-instrumentl/primary.svg",
+          "bytes": 7567,
+          "sha256": "5e2b9bf646c37c2f3657f035e2d68158d164d4495f50be55a074a11146b02240"
+        },
+        {
+          "path": "/brands/brand-jason-s-deli/primary.webp",
+          "bytes": 16168,
+          "sha256": "5dcc7957fd8a7902b46fccad403e28b751fe91a4d933e41c8b41c0cc17ffc655"
+        },
+        {
+          "path": "/brands/brand-jeremiah-s-italian-ice/primary.svg",
+          "bytes": 9586,
+          "sha256": "bfdeff1133b48aed2ce83837990524d2ed9be8f76735636f1b8f51609717b2fd"
+        },
+        {
+          "path": "/brands/brand-kendra-scott/primary.svg",
+          "bytes": 6837,
+          "sha256": "61a798b09ffdba1a565da561d10cc48e86e8c4a29ef159ba54694aa144ce1988"
+        },
+        {
+          "path": "/brands/brand-kona-ice/primary.webp",
+          "bytes": 2662,
+          "sha256": "6f8700d86a169fa69406ba8dd3d2e5811dd311e2c0a0f37d79727cf2538377a1"
+        },
+        {
+          "path": "/brands/brand-krispy-kreme-fundraising/primary.svg",
+          "bytes": 15287,
+          "sha256": "7ee934b1e694c4efe8b8083a03cd42fbcd178839fd2f114850b15acbf03095a9"
+        },
+        {
+          "path": "/brands/brand-little-caesars-fundraising/primary.svg",
+          "bytes": 12841,
+          "sha256": "fbfc7f844ce86a2cdec24f2c053cd083f23d69f676dd040f291c6adddc8e86c3"
+        },
+        {
+          "path": "/brands/brand-lowes-foods/primary.svg",
+          "bytes": 3995,
+          "sha256": "ab5c71cec8e484adcd44cba7d848fd8b4c6f863dd27ef42aec381e8a89c3a6b6"
+        },
+        {
+          "path": "/brands/brand-mod-pizza/primary.svg",
+          "bytes": 1161,
+          "sha256": "02a0d43db72cdf9256ef0096f1814d238cfdb2d5b8286e5c8e228a143341a5b0"
+        },
+        {
+          "path": "/brands/brand-noodles-and-company/primary.svg",
+          "bytes": 5859,
+          "sha256": "f0a12ba28a5baddab36aec131127854dd775c630006b1ec5ace30551e2ca9c36"
+        },
+        {
+          "path": "/brands/brand-nothing-bundt-cakes/primary.webp",
+          "bytes": 38132,
+          "sha256": "18270d51680aa981b8a98e67c9956ef1216cd34e465a49eebf6d425b0f94683b"
+        },
+        {
+          "path": "/brands/brand-onecause/primary.svg",
+          "bytes": 7734,
+          "sha256": "b244ace8a706881e488a6c9c8ef2400f10bdca0c4ee638d4d196b3e9de33155a"
+        },
+        {
+          "path": "/brands/brand-panda-express/primary.webp",
+          "bytes": 169258,
+          "sha256": "614ae83c44b4262aed53cff7194fee059f9c59df6139c2f804a1016ba317f615"
+        },
+        {
+          "path": "/brands/brand-panera-bread-fundraising/primary.svg",
+          "bytes": 2963,
+          "sha256": "9ea9e6a6e65ab359b81f4a7827fba466177eab64353c9f9c5caacc9ddc7cd8f1"
+        },
+        {
+          "path": "/brands/brand-patronicity/primary.svg",
+          "bytes": 2220,
+          "sha256": "e7e13ed45133f94096ae8cf08939cb2b61323f0086fdba945c844a1d59611676"
+        },
+        {
+          "path": "/brands/brand-pledge-it/primary.svg",
+          "bytes": 6743,
+          "sha256": "4166283af82a9bf4cbfa90130e562b0f79a58138a9be0fa0ddddb51d96587322"
+        },
+        {
+          "path": "/brands/brand-publix/primary.svg",
+          "bytes": 1080,
+          "sha256": "d3a023a83cc6b65988463c7f225634288aaef55c7784ba13f314810b3ca2bbab"
+        },
+        {
+          "path": "/brands/brand-raiseright/primary.svg",
+          "bytes": 7557,
+          "sha256": "67f91771cb55ee2617a64e23316f791987f836bf883c890fd9e9304cf7fe3ef2"
+        },
+        {
+          "path": "/brands/brand-raising-cane-s/primary.webp",
+          "bytes": 40372,
+          "sha256": "8b4a05a6a1c4a4d76998df244cbcde1b4e5c8d695434bb41f2818618acb12156"
+        },
+        {
+          "path": "/brands/brand-read-a-thon/primary.webp",
+          "bytes": 10526,
+          "sha256": "2275aa786807e50922dd160b431d9edcda1d41dea6b99c8b621dbe6ed03dc419"
+        },
+        {
+          "path": "/brands/brand-red-robin/primary.svg",
+          "bytes": 5231,
+          "sha256": "bf2e5c20926357eb2e7fbc48b55dbeb29b8da5a030d309f51152f216a3bd194a"
+        },
+        {
+          "path": "/brands/brand-savearound/primary.svg",
+          "bytes": 3993,
+          "sha256": "144816dde4d8847e53d20b13a16db909b6a1acf1ea58feb8c175c9bd1bc30611"
+        },
+        {
+          "path": "/brands/brand-savers-fundrive/primary.webp",
+          "bytes": 1900,
+          "sha256": "6c292aedbf8762c8f4a3f6d9a1581897ce64d57c576dc45cbfd416abfe206cf1"
+        },
+        {
+          "path": "/brands/brand-shopraise/primary.svg",
+          "bytes": 5202,
+          "sha256": "baca47c1decf74b408b7ae8078b9816700590411ab607003420f699430e24b69"
+        },
+        {
+          "path": "/brands/brand-sky-zone/primary.webp",
+          "bytes": 20924,
+          "sha256": "d305e0629d7ad05a9cf18ff68e0dafab3a95707442533ed1b81c4cf7f6ca8fc7"
+        },
+        {
+          "path": "/brands/brand-smithfield-s-chicken-n-bar-b-q/primary.webp",
+          "bytes": 10340,
+          "sha256": "4869aee5363d0fa238938f38d7a0526930a573b244b08a2a63c6084016898b73"
+        },
+        {
+          "path": "/brands/brand-snap-raise/primary.svg",
+          "bytes": 3439,
+          "sha256": "c7da4e36c54aea1d910cbf44af4e95e53bacb53ebf5f00a112ad6e7f97ef5c7f"
+        },
+        {
+          "path": "/brands/brand-stars-and-strikes/primary.svg",
+          "bytes": 7490,
+          "sha256": "04dec2dbe935ed28d2e10a489865a7eddac7cf0df8cadef699839e42a11ed39f"
+        },
+        {
+          "path": "/brands/brand-streamlabs-charity/primary.svg",
+          "bytes": 11079,
+          "sha256": "6d29263c73046e6922e1f09688885e49ef0a2cedeef6c1ad1b2e0195b6a205c1"
+        },
+        {
+          "path": "/brands/brand-supportnow/primary.webp",
+          "bytes": 42898,
+          "sha256": "8f7155fa45a2a4cd0ca597fe955825018e333c9dc5bceb8c9b684f7e5930f55a"
+        },
+        {
+          "path": "/brands/brand-texas-roadhouse/primary.webp",
+          "bytes": 158266,
+          "sha256": "2858405b3ac9353e9d44b8eeae3cf1264344b70ed7ef9b1ae2302b89f58afaee"
+        },
+        {
+          "path": "/brands/brand-tidal-wave-auto-spa/primary.webp",
+          "bytes": 9954,
+          "sha256": "14613f0d729ca55c4e200c5bbbfb3a3b9439f517897266d4218adc26096c6cc0"
+        },
+        {
+          "path": "/brands/brand-tiltify/primary.svg",
+          "bytes": 3919,
+          "sha256": "b63a727eff07c8436079caf727858bf5c04501b0a0978a7acc7c56541a567420"
+        },
+        {
+          "path": "/brands/brand-urban-air-adventure-park/primary.webp",
+          "bytes": 6452,
+          "sha256": "dcf0dbf4ee013686abed9f948ea2fd7d60732b8a31151de68e0cd15b4c4a5c09"
+        },
+        {
+          "path": "/brands/brand-waggle/primary.webp",
+          "bytes": 9792,
+          "sha256": "00286080f18686557eac698a4854e875638bb4b6bff1389cba834d4dd5a79e15"
+        },
+        {
+          "path": "/brands/brand-worlds-finest-chocolate/primary.svg",
+          "bytes": 11028,
+          "sha256": "2ce5d90c007525710cce494cdb20642480bdc64ca6d6c0fb4d066954f5eceaba"
+        },
+        {
+          "path": "/brands/brand-yougivegoods/primary.svg",
+          "bytes": 3913,
+          "sha256": "1968ae77a739b692f2f28aa15e220ef3168f50030cfdda59b95cbac700b725d9"
+        },
+        {
+          "path": "/brands/brand-zaxby-s/primary.webp",
+          "bytes": 222886,
+          "sha256": "74c5f8618868fb5c9c83409dbe5e10f331b59579d4130a63702622d31397d2f2"
+        },
+        {
+          "path": "/brands/brand-zeffy/primary.svg",
+          "bytes": 3699,
+          "sha256": "52b3ec64db44b6f8fec598755dfd06dcb76796a115a719086552add6a8d49d5b"
+        },
+        {
+          "path": "/brands/brand-alpaca-chicken/primary.svg",
+          "bytes": 4817,
+          "sha256": "f05bbbadabd801185a5b5eb4a6f64ba736239e6abcddc19f2483227524051887"
+        },
+        {
+          "path": "/brands/brand-city-barbeque/primary.webp",
+          "bytes": 512,
+          "sha256": "8993b48ed82a34a19e8e89795259aeb0f0e81f8b49dbd8ae2e3126973201e8ab"
+        },
+        {
+          "path": "/brands/brand-jenis/primary.webp",
+          "bytes": 12660,
+          "sha256": "b4f87e5d8775ede6e9b7290bfe7b2b51878398dcfb4afb6ca677ef9bd8dad541"
+        },
+        {
+          "path": "/brands/brand-quickies-car-wash/primary.webp",
+          "bytes": 27902,
+          "sha256": "fba2f961dd0707150fa0c4edb86bb079d7c7c238f1d6113327dd1abfb5a0fa49"
+        },
+        {
+          "path": "/brands/brand-hangry-joes/primary.webp",
+          "bytes": 220602,
+          "sha256": "00982372d8c1df2bddb47b2a3d64e90015518b10fd4b127d2fdce5b2387d2d63"
+        },
+        {
+          "path": "/brands/brand-carolina-car-wash/primary.webp",
+          "bytes": 60564,
+          "sha256": "8eb4f84683daa6bff364bccbae924dbbf72e3ddcd7bd9186bfaddb5bde007b2d"
+        },
+        {
+          "path": "/brands/brand-galaxy-fun-park/primary.webp",
+          "bytes": 10752,
+          "sha256": "3c1ea1ce5bd9deae65110d06da799687f1a3674bbe2419c30d30baea58db8602"
+        },
+        {
+          "path": "/brands/brand-bumble-brews/primary.webp",
+          "bytes": 186504,
+          "sha256": "d6bad2b69173b8f89e2f7fb08bb880430a9a32699848b5ac1caabb1db3706c2c"
+        },
+        {
+          "path": "/brands/brand-nc-fun-services/primary.webp",
+          "bytes": 15054,
+          "sha256": "2ad475cae6916b6a688e07beea47037170d876ea8af44743d2f0a9a80ee09766"
+        },
+        {
+          "path": "/brands/brand-durham-bulls/primary.svg",
+          "bytes": 23331,
+          "sha256": "6dc22eaaa289ffaa7f837359e6eb43e843921c81f2ffb2447c1b4a3b82c9ef26"
+        },
+        {
+          "path": "/brands/brand-buds-tavern/primary.webp",
+          "bytes": 85968,
+          "sha256": "d02bd448353eb2edc72e09ba92059b8b4c969495db3b1fb006110f7076b0ca30"
+        },
+        {
+          "path": "/brands/brand-maple-view/primary.webp",
+          "bytes": 3148,
+          "sha256": "0242f6eab2150841fbad6659d5140b5b43d9129461d8cecabb6366684f237168"
+        },
+        {
+          "path": "/brands/brand-quail-ridge/primary.webp",
+          "bytes": 21184,
+          "sha256": "c5080b75c74769394c222e3a50dbf8122a7e4fab86a108a334ee9a0283d2291c"
+        },
+        {
+          "path": "/brands/brand-piada/primary.webp",
+          "bytes": 8464,
+          "sha256": "7a77974cf310e9842968c328b8e0329238396f5efc7618d9a5cd65b221c6f80c"
+        },
+        {
+          "path": "/brands/brand-shake-shack/primary.svg",
+          "bytes": 1475,
+          "sha256": "35ccd1bec811d97b4920232a688dd71fa301b2cfe93ba1561a62d98d7f48a269"
+        },
+        {
+          "path": "/brands/brand-brixx/primary.webp",
+          "bytes": 880,
+          "sha256": "efbc12bfb0b498b9ce0243ea47bde9ddefcfa6ff5f4d06780a28a304627ba03a"
+        }
+      ]
+    },
+    "routeValidation": {
+      "result": "PASS",
+      "indexablePages": 128,
+      "legacyRoutes": 39,
+      "direct301Variants": 78,
+      "queryCanonical": true,
+      "robotsAndSitemap": true,
+      "genuine404": true
+    },
+    "noindex": true,
+    "productionRoutes": [],
+    "analyticsActive": false,
+    "productionDeployed": false,
+    "mainMerged": false,
+    "notes": [
+      "Initial checks ran during deployment propagation; all final checks passed after bd5ef29a was confirmed.",
+      "Screenshots refreshed from the deployed staging build.",
+      "Local Worker stopped after validation."
+    ]
+  },
+  "remaining": {
+    "implementationBlockers": [],
+    "mainMerge": "Owner approval required",
+    "production": "Not authorized; not deployed"
+  },
+  "checkedAt": "2026-12-01T21:34:16.377Z"
+}

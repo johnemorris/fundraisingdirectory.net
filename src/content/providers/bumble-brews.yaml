@@ -1,0 +1,160 @@
+meta:
+  id: prov_500051
+  schema_version: 2
+  created_at: '2026-12-01'
+  created_by: user_000001
+  modified_at: '2026-12-01'
+  modified_by: user_000001
+  deleted: false
+  deleted_at: null
+  deleted_by: null
+  deletion_reason: null
+identity:
+  brand_id: brand-bumble-brews
+  name: Bumble Brews Play Cafe
+  slug: bumble-brews
+  legal_name: null
+  aliases: []
+  website: https://www.bumblebrewsplaycafe.com/
+  fundraising_url: https://www.bumblebrewsplaycafe.com/
+  logo: null
+classification:
+  methods:
+    - events-activities
+  products_services: []
+  organizations:
+    - schools
+    - pto-pta
+    - nonprofits-charities
+programs:
+  - id: prog_590039
+    name: Spirit Nights
+    slug: spirit-nights
+    url: https://www.bumblebrewsplaycafe.com/
+    method: events-activities
+    products_services: []
+    channels:
+      - in-person
+    online_ordering: null
+    fulfillment:
+      - varies
+    inventory_model: unknown
+    upfront_cost: unknown
+    ease_to_raise: null
+    summary: Spirit Nights share attendee proceeds with approved groups; the venue must confirm the percentage and event terms.
+    local_discovery:
+      participation_model: regional-store-network
+      program_status: confirmed
+      reach: regional-network
+      markets:
+        - wake-county-nc
+      booking_url: mailto:info@bumblebrewsplaycafe.com
+      scheduling:
+        booking: required
+        days: []
+        time_blocks: []
+        notes: Email the operator for a Spirit Night date, local rate and written agreement.
+      seasonal_notes: Confirm available dates, seasonal slots and lead times with the operator.
+      participation_notes: Corporate program verification does not establish participation at every storefront. Do not confuse paid sponsored Open Play packages with fundraiser economics.
+      source_ids:
+        - src_591139
+      research_id: december-2026:bumble-brews
+    economics_mode: program-specific
+    economics:
+      status: researched-unknown
+      arrangements: []
+      notes: []
+    requirements:
+      status: known
+      legal_status: []
+      age_range: null
+      grade_range: null
+      participation_requirements:
+        - Schools, daycares and organizations.
+      minimum_group_size: null
+      minimum_order: null
+      minimum_sales: null
+      other_restrictions:
+        - Do not confuse paid sponsored Open Play packages with fundraiser economics.
+      editorial_summary: Schools, daycares and organizations.
+    timing:
+      status: known
+      notes:
+        - Email the operator for a Spirit Night date, local rate and written agreement.
+      setup_lead_time: null
+      campaign_duration: null
+      fulfillment_time: null
+      funds_available_time: null
+      payout_time: null
+      payout_schedules: []
+    logistics:
+      status: known
+      notes:
+        - Do not confuse paid sponsored Open Play packages with fundraiser economics.
+    outcomes:
+      - cash
+geography:
+  scope:
+    - us-regional
+  countries:
+    - US
+  states:
+    - NC
+  regions: []
+  notes: Researched North Carolina program coverage only; store and territory availability require confirmation.
+content:
+  summary: Spirit Nights share attendee proceeds with approved groups; the venue must confirm the percentage and event terms.
+  how_it_works: Email the operator for a Spirit Night date, local rate and written agreement.
+  best_for: []
+  considerations:
+    - Do not confuse paid sponsored Open Play packages with fundraiser economics.
+status:
+  lifecycle: active
+  first_verified_at: '2026-12-01'
+  last_verified_at: '2026-12-01'
+  next_review_at: null
+  inactive_since: null
+  inactive_reason: null
+verification:
+  level: partially-verified
+  review_status: current
+  completeness: standard
+  first_researched_at: '2026-12-01'
+  reviewed_by: December official-source research
+  verified_by: null
+  sources:
+    - id: src_591139
+      type: official-program-page
+      url: https://www.bumblebrewsplaycafe.com/uploads/b/77c2a9e0-685d-11ee-8a80-59368a75ef5b/NewCorporate%20Events%202.pdf
+      title: Bumble Brews official partnership brochure
+      checked_at: '2026-12-01'
+      status: current
+      supports:
+        - path: programs
+          status: current
+          notes: 'Brochure pp.1–2 lists Raleigh/Cary addresses and Spirit Nights: schools, daycares and organizations receive part of attendee proceeds; rate not published. Paid sponsored play tiers are separate, not fundraising returns.'
+      notes: 'Brochure pp.1–2 lists Raleigh/Cary addresses and Spirit Nights: schools, daycares and organizations receive part of attendee proceeds; rate not published. Paid sponsored play tiers are separate, not fundraising returns.'
+provenance:
+  discovered_via:
+    - editorial-research
+  intake_origins:
+    - internal-research
+  legacy:
+    listed: false
+    name: null
+    url: null
+commercial_research:
+  affiliate_status: unknown
+  affiliate_program_url: null
+  affiliate_network: null
+  commission_structure: null
+  cookie_duration_days: null
+  eligibility_requirements: null
+  checked_at: null
+  approved_destination_url: null
+  internal_notes: No referral eligibility or commercial relationship established by this import.
+affiliation:
+  type: none
+  disclosure_required: false
+editorial:
+  featured: false

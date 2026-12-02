@@ -1,0 +1,99 @@
+{
+  "provider_slug": "bumble-brews",
+  "locations": [
+    {
+      "id": "loc_dec26_036",
+      "provider_slug": "bumble-brews",
+      "program_id": "prog_590039",
+      "participation_basis": "location-program-page",
+      "name": "Bumble Brews Play Cafe — Raleigh",
+      "participation": "confirmed",
+      "sources": [
+        {
+          "url": "https://www.bumblebrewsplaycafe.com/uploads/b/77c2a9e0-685d-11ee-8a80-59368a75ef5b/NewCorporate%20Events%202.pdf",
+          "title": "Bumble Brews official partnership brochure",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "identity",
+            "participation",
+            "booking",
+            "terms"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-12-01",
+      "booking_url": "mailto:info@bumblebrewsplaycafe.com",
+      "notes": "Both venues are named in operator’s fundraiser brochure. December research dec26_036. County is a desk-reviewed research market; exact event/location approval remains required. Census address match; county 37183.",
+      "local_terms_override": {
+        "economics": {
+          "status": "researched-unknown",
+          "arrangements": [],
+          "notes": []
+        },
+        "notes": [
+          "Do not inherit brand economics as verified store-specific terms."
+        ]
+      },
+      "kind": "storefront",
+      "address": "1028 Oberlin Rd Suite 242",
+      "city": "Raleigh",
+      "state": "NC",
+      "zip": "27605",
+      "coordinates": {
+        "lat": 35.797237714221,
+        "lng": -78.660168420865,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/geographies/onelineaddress?address=1028+Oberlin+Rd+Suite+242%2C+Raleigh%2C+NC+27605&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+        "checked_at": "2026-12-01"
+      }
+    },
+    {
+      "id": "loc_dec26_037",
+      "provider_slug": "bumble-brews",
+      "program_id": "prog_590039",
+      "participation_basis": "location-program-page",
+      "name": "Bumble Brews Play Cafe — Cary",
+      "participation": "confirmed",
+      "sources": [
+        {
+          "url": "https://www.bumblebrewsplaycafe.com/uploads/b/77c2a9e0-685d-11ee-8a80-59368a75ef5b/NewCorporate%20Events%202.pdf",
+          "title": "Bumble Brews official partnership brochure",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "identity",
+            "participation",
+            "booking",
+            "terms"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-12-01",
+      "booking_url": "mailto:info@bumblebrewsplaycafe.com",
+      "notes": "Both venues are named in operator’s fundraiser brochure. December research dec26_037. County is a desk-reviewed research market; exact event/location approval remains required. Census address match; county 37183.",
+      "local_terms_override": {
+        "economics": {
+          "status": "researched-unknown",
+          "arrangements": [],
+          "notes": []
+        },
+        "notes": [
+          "Do not inherit brand economics as verified store-specific terms."
+        ]
+      },
+      "kind": "storefront",
+      "address": "2464 SW Cary Pkwy",
+      "city": "Cary",
+      "state": "NC",
+      "zip": "27513",
+      "coordinates": {
+        "lat": 35.763500557079,
+        "lng": -78.822383033167,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/geographies/onelineaddress?address=2464+SW+Cary+Pkwy%2C+Cary%2C+NC+27513&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+        "checked_at": "2026-12-01"
+      }
+    }
+  ]
+}

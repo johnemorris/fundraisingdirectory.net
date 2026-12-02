@@ -10,7 +10,7 @@ const integrated=acquisition.brands.filter(record=>record.status==='integrated')
   <main class="branding-review interior-shell">
     <p class="eyebrow">Owner review · {acquisition.completed_at}</p>
     <h1>Provider logo acquisition gallery</h1>
-    <p>{brands.length} businesses processed · {integrated} logos integrated · {brands.length-integrated} acquired assets held for owner review.</p>
+    <p>{brands.length} businesses processed · {integrated} logos integrated · {brands.length-integrated} businesses awaiting official artwork.</p>
     <p>Marks identify independent businesses; they do not imply affiliation or endorsement. Logo availability and usage restrictions are tracked separately. Recorded restrictions remain visible for owner review following the directed editorial integrations.</p>
     <form role="search" data-gallery-filter><label for="brand-gallery-query">Find a business<input id="brand-gallery-query" type="search" autocomplete="off" /></label><label for="brand-gallery-status">Review filter<select id="brand-gallery-status"><option value="all">All businesses</option><option value="integrated">Integrated logos</option><option value="usage-review">Usage restrictions recorded</option></select></label></form>
     <p role="status" data-gallery-count>{brands.length} businesses shown</p>
@@ -20,9 +20,9 @@ const integrated=acquisition.brands.filter(record=>record.status==='integrated')
         return <article data-gallery-brand={brand.id} data-gallery-name={brand.name.toLowerCase()} data-gallery-status={record.status} data-gallery-usage-review={record.restrictions.length>0?'true':'false'}>
           <div class="gallery-mark"><BrandLogo brandId={brand.id} name={brand.name} decorative={false}/></div>
           <h2>{brand.name}</h2>
-          <p class:list={['acquisition-status',{'review-needed':record.status==='review-needed'}]}>{record.status==='integrated'?'Official logo integrated':'Acquired · owner review required'}</p>
+          <p class:list={['acquisition-status',{'review-needed':record.status==='review-needed'}]}>{record.status==='integrated'?'Official logo integrated':record.status==='unavailable'?'Official artwork pending':'Acquired · owner review required'}</p>
           {record.restrictions.length>0&&<p class="review-needed">Usage restrictions recorded · owner review</p>}
-          <p>Acquired {record.acquired_at} · {record.asset?.path.split('.').at(-1)?.toUpperCase()} · {record.asset?`${(record.asset.optimization.output_bytes/1024).toFixed(1)} KB`:''}</p>
+          <p>{record.asset?'Acquired':'Checked'} {record.acquired_at} · {record.asset?.path.split('.').at(-1)?.toUpperCase()} · {record.asset?`${(record.asset.optimization.output_bytes/1024).toFixed(1)} KB`:''}</p>
           <details><summary>Source and review notes</summary><p>{record.notes}</p><p><a href={record.official_page}>Official website visited</a> · {record.source_url&&<a href={record.source_url}>Original asset source</a>}</p>{record.restrictions.map(restriction=><p><a href={restriction.url}>{restriction.notes??restriction.text??'Source restriction recorded for owner review.'}</a></p>)}<p>{record.asset?.optimization.method}</p></details>
         </article>;
       })}

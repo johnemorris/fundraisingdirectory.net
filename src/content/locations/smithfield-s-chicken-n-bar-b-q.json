@@ -302,6 +302,114 @@
         "source_url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1440+E+Broad+St%2C+Fuquay+Varina%2C+NC+27526&benchmark=Public_AR_Current&format=json",
         "checked_at": "2026-11-28"
       }
+    },
+    {
+      "id": "loc_dec26_047",
+      "provider_slug": "smithfield-s-chicken-n-bar-b-q",
+      "program_id": "prog_500030",
+      "name": "Smithfield’s Chicken ’N Bar-B-Q — Clayton Highway 70",
+      "participation": "location-dependent",
+      "sources": [
+        {
+          "url": "https://www.scnbnc.com/door-dash/",
+          "title": "Smithfield’s official selected-store list",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "identity",
+            "booking",
+            "terms"
+          ]
+        },
+        {
+          "url": "https://www.scnbnc.com/fundraising/",
+          "title": "Smithfield’s fundraising",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "booking",
+            "terms"
+          ]
+        }
+      ],
+      "market": "johnston-county-nc",
+      "verified_at": "2026-12-01",
+      "booking_url": "https://www.scnbnc.com/fundraising/",
+      "notes": "Program exists; this exact location has not been established as a participant. Obtain store approval and written terms. December research dec26_047. County is a desk-reviewed research market; exact event/location approval remains required. Census address match; county 37101.",
+      "local_terms_override": {
+        "economics": {
+          "status": "researched-unknown",
+          "arrangements": [],
+          "notes": []
+        },
+        "notes": [
+          "Do not inherit brand economics as verified store-specific terms."
+        ]
+      },
+      "kind": "storefront",
+      "address": "10414 Highway 70 West",
+      "city": "Clayton",
+      "state": "NC",
+      "zip": "27520",
+      "coordinates": {
+        "lat": 35.643063918108,
+        "lng": -78.453313570852,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/geographies/onelineaddress?address=10414+Highway+70+West%2C+Clayton%2C+NC+27520&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+        "checked_at": "2026-12-01"
+      }
+    },
+    {
+      "id": "loc_dec26_049",
+      "provider_slug": "smithfield-s-chicken-n-bar-b-q",
+      "program_id": "prog_500030",
+      "name": "Smithfield’s Chicken ’N Bar-B-Q — McCullers",
+      "participation": "location-dependent",
+      "sources": [
+        {
+          "url": "https://www.scnbnc.com/door-dash/",
+          "title": "Smithfield’s official selected-store list",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "identity",
+            "booking",
+            "terms"
+          ]
+        },
+        {
+          "url": "https://www.scnbnc.com/fundraising/",
+          "title": "Smithfield’s fundraising",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "booking",
+            "terms"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-12-01",
+      "booking_url": "https://www.scnbnc.com/fundraising/",
+      "notes": "Program exists; this exact location has not been established as a participant. Obtain store approval and written terms. December research dec26_049. County is a desk-reviewed research market; exact event/location approval remains required. Census address match; county 37183.",
+      "local_terms_override": {
+        "economics": {
+          "status": "researched-unknown",
+          "arrangements": [],
+          "notes": []
+        },
+        "notes": [
+          "Do not inherit brand economics as verified store-specific terms."
+        ]
+      },
+      "kind": "storefront",
+      "address": "7911 Fayetteville Rd",
+      "city": "Raleigh",
+      "state": "NC",
+      "zip": "27603",
+      "coordinates": {
+        "lat": 35.666135473401,
+        "lng": -78.698074396639,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/geographies/onelineaddress?address=7911+Fayetteville+Rd%2C+Raleigh%2C+NC+27603&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+        "checked_at": "2026-12-01"
+      }
     }
   ]
 }

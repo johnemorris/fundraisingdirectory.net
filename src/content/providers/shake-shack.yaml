@@ -1,0 +1,173 @@
+meta:
+  id: prov_500058
+  schema_version: 2
+  created_at: '2026-12-01'
+  created_by: user_000001
+  modified_at: '2026-12-01'
+  modified_by: user_000001
+  deleted: false
+  deleted_at: null
+  deleted_by: null
+  deletion_reason: null
+identity:
+  brand_id: brand-shake-shack
+  name: Shake Shack
+  slug: shake-shack
+  legal_name: null
+  aliases: []
+  website: https://shakeshack.com/
+  fundraising_url: https://shakeshack.com/fundraising
+  logo: null
+classification:
+  methods:
+    - restaurant-business-partnerships
+  products_services: []
+  organizations:
+    - schools
+    - pto-pta
+    - nonprofits-charities
+programs:
+  - id: prog_590046
+    name: Donation Days
+    slug: donation-days
+    url: https://shakeshack.com/fundraising
+    method: restaurant-business-partnerships
+    products_services: []
+    channels:
+      - in-person
+    online_ordering: null
+    fulfillment:
+      - varies
+    inventory_model: unknown
+    upfront_cost: unknown
+    ease_to_raise: null
+    summary: Eligible nonprofits can request Donation Days for a share of qualifying orders; selected-store approval and written delivery eligibility are required.
+    local_discovery:
+      participation_model: regional-store-network
+      program_status: confirmed
+      reach: regional-network
+      markets:
+        - wake-county-nc
+      booking_url: https://shakeshack.com/fundraising
+      scheduling:
+        booking: required
+        days: []
+        time_blocks: []
+        notes: Apply at least two weeks ahead; supply EIN and accurate legal name; ask about threshold/payment form.
+      seasonal_notes: Confirm available dates, seasonal slots and lead times with the operator.
+      participation_notes: Corporate program verification does not establish participation at every storefront. $100 donation threshold; card rather than check below threshold. Page conflicts on app delivery; obtain written terms, do not promise delivery credit.
+      source_ids:
+        - src_591146
+      research_id: december-2026:shake-shack
+    economics_mode: program-specific
+    economics:
+      status: known
+      arrangements:
+        - type: other
+          value:
+            kind: variable
+            description: 25% of qualifying orders; delivery eligibility conflict unresolved.
+          basis: Organization fundraising benefit; not publisher compensation
+          conditions:
+            - $100 donation threshold; card rather than check below threshold.
+            - Page conflicts on app delivery; obtain written terms, do not promise delivery credit.
+          caveats:
+            - Obtain written terms and exact location approval.
+      notes: []
+    requirements:
+      status: known
+      legal_status: []
+      age_range: null
+      grade_range: null
+      participation_requirements:
+        - 501(c)(3); personal, for-profit, political, and religious-purpose requests excluded.
+      minimum_group_size: null
+      minimum_order: null
+      minimum_sales: null
+      other_restrictions:
+        - $100 donation threshold; card rather than check below threshold.
+        - Page conflicts on app delivery; obtain written terms, do not promise delivery credit.
+      editorial_summary: 501(c)(3); personal, for-profit, political, and religious-purpose requests excluded.
+    timing:
+      status: known
+      notes:
+        - Apply at least two weeks ahead; supply EIN and accurate legal name; ask about threshold/payment form.
+      setup_lead_time: null
+      campaign_duration: null
+      fulfillment_time: null
+      funds_available_time: null
+      payout_time: null
+      payout_schedules: []
+    logistics:
+      status: known
+      notes:
+        - $100 donation threshold; card rather than check below threshold.
+        - Page conflicts on app delivery; obtain written terms, do not promise delivery credit.
+    outcomes:
+      - cash
+geography:
+  scope:
+    - us-regional
+  countries:
+    - US
+  states:
+    - NC
+  regions: []
+  notes: Researched North Carolina program coverage only; store and territory availability require confirmation.
+content:
+  summary: Eligible nonprofits can request Donation Days for a share of qualifying orders; selected-store approval and written delivery eligibility are required.
+  how_it_works: Apply at least two weeks ahead; supply EIN and accurate legal name; ask about threshold/payment form.
+  best_for: []
+  considerations:
+    - $100 donation threshold; card rather than check below threshold.
+    - Page conflicts on app delivery; obtain written terms, do not promise delivery credit.
+status:
+  lifecycle: active
+  first_verified_at: '2026-12-01'
+  last_verified_at: '2026-12-01'
+  next_review_at: null
+  inactive_since: null
+  inactive_reason: null
+verification:
+  level: partially-verified
+  review_status: current
+  completeness: standard
+  first_researched_at: '2026-12-01'
+  reviewed_by: December official-source research
+  verified_by: null
+  sources:
+    - id: src_591146
+      type: official-program-page
+      url: https://shakeshack.com/fundraising
+      title: Shake Shack Donation Days
+      checked_at: '2026-12-01'
+      status: current
+      supports:
+        - path: programs
+          status: current
+          notes: 25% Donation Days; apply two weeks ahead, 501(c)(3) required; $100 donation threshold, donation card instead below threshold. FAQ excludes delivery despite earlier page delivery language.
+      notes: 25% Donation Days; apply two weeks ahead, 501(c)(3) required; $100 donation threshold, donation card instead below threshold. FAQ excludes delivery despite earlier page delivery language.
+provenance:
+  discovered_via:
+    - editorial-research
+  intake_origins:
+    - internal-research
+  legacy:
+    listed: false
+    name: null
+    url: null
+commercial_research:
+  affiliate_status: unknown
+  affiliate_program_url: null
+  affiliate_network: null
+  commission_structure: null
+  cookie_duration_days: null
+  eligibility_requirements: null
+  checked_at: null
+  approved_destination_url: null
+  internal_notes: No referral eligibility or commercial relationship established by this import.
+affiliation:
+  type: none
+  disclosure_required: false
+editorial:
+  featured: false

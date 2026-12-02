@@ -1,0 +1,224 @@
+{
+  "provider_slug": "jenis",
+  "locations": [
+    {
+      "id": "loc_dec26_028",
+      "provider_slug": "jenis",
+      "program_id": "prog_590034",
+      "participation_basis": "booking-directory",
+      "name": "Jeni’s Splendid Ice Creams — Village District",
+      "participation": "confirmed",
+      "sources": [
+        {
+          "url": "https://fundraising.jenis.com/locations/village-district",
+          "title": "Jeni’s Village District",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "identity",
+            "participation",
+            "booking",
+            "terms"
+          ]
+        },
+        {
+          "url": "https://fundraising.jenis.com/",
+          "title": "Jeni’s ice cream socials",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "booking",
+            "terms"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-12-01",
+      "booking_url": "https://fundraising.jenis.com/",
+      "notes": "Shop-specific fundraising page. Approval and available date remain required. December research dec26_028. County is a desk-reviewed research market; exact event/location approval remains required. Census address match; county 37183.",
+      "local_terms_override": {
+        "economics": {
+          "status": "known",
+          "arrangements": [
+            {
+              "type": "other",
+              "value": {
+                "kind": "variable",
+                "description": "25% of all in-store sales during approved event, not just supporter purchases."
+              },
+              "basis": "Organization fundraising benefit; not publisher compensation",
+              "conditions": [
+                "Monday–Thursday, end before 7 pm, maximum three hours.",
+                "One location per event and one event per 30 days. Delivery, website, tips and gift cards excluded.",
+                "Some midday slots are June–September only; do not offer those in December."
+              ],
+              "caveats": [
+                "Obtain written terms and exact location approval."
+              ]
+            }
+          ],
+          "notes": []
+        },
+        "notes": [
+          "Do not inherit brand economics as verified store-specific terms."
+        ]
+      },
+      "kind": "storefront",
+      "address": "2014 Cameron Street",
+      "city": "Raleigh",
+      "state": "NC",
+      "zip": "27605",
+      "coordinates": {
+        "lat": 35.790976728753,
+        "lng": -78.659600705328,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/geographies/onelineaddress?address=2014+Cameron+Street%2C+Raleigh%2C+NC+27605&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+        "checked_at": "2026-12-01"
+      }
+    },
+    {
+      "id": "loc_dec26_029",
+      "provider_slug": "jenis",
+      "program_id": "prog_590034",
+      "participation_basis": "booking-directory",
+      "name": "Jeni’s Splendid Ice Creams — Brightleaf",
+      "participation": "confirmed",
+      "sources": [
+        {
+          "url": "https://fundraising.jenis.com/locations/brightleaf",
+          "title": "Jeni’s Brightleaf",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "identity",
+            "participation",
+            "booking",
+            "terms"
+          ]
+        },
+        {
+          "url": "https://fundraising.jenis.com/",
+          "title": "Jeni’s ice cream socials",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "booking",
+            "terms"
+          ]
+        }
+      ],
+      "market": "durham-county-nc",
+      "verified_at": "2026-12-01",
+      "booking_url": "https://fundraising.jenis.com/",
+      "notes": "Shop-specific fundraising page. Approval and available date remain required. December research dec26_029. County is a desk-reviewed research market; exact event/location approval remains required. Census address match; county 37063.",
+      "local_terms_override": {
+        "economics": {
+          "status": "known",
+          "arrangements": [
+            {
+              "type": "other",
+              "value": {
+                "kind": "variable",
+                "description": "25% of all in-store sales during approved event, not just supporter purchases."
+              },
+              "basis": "Organization fundraising benefit; not publisher compensation",
+              "conditions": [
+                "Monday–Thursday, end before 7 pm, maximum three hours.",
+                "One location per event and one event per 30 days. Delivery, website, tips and gift cards excluded.",
+                "Some midday slots are June–September only; do not offer those in December."
+              ],
+              "caveats": [
+                "Obtain written terms and exact location approval."
+              ]
+            }
+          ],
+          "notes": []
+        },
+        "notes": [
+          "Do not inherit brand economics as verified store-specific terms."
+        ]
+      },
+      "kind": "storefront",
+      "address": "908 W Main St",
+      "city": "Durham",
+      "state": "NC",
+      "zip": "27701",
+      "coordinates": {
+        "lat": 36.00015402567,
+        "lng": -78.909340890409,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/geographies/onelineaddress?address=908+W+Main+St%2C+Durham%2C+NC+27701&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+        "checked_at": "2026-12-01"
+      }
+    },
+    {
+      "id": "loc_dec26_030",
+      "provider_slug": "jenis",
+      "program_id": "prog_590034",
+      "participation_basis": "booking-directory",
+      "name": "Jeni’s Splendid Ice Creams — University Place",
+      "participation": "confirmed",
+      "sources": [
+        {
+          "url": "https://fundraising.jenis.com/locations/university-place",
+          "title": "Jeni’s University Place",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "identity",
+            "participation",
+            "booking",
+            "terms"
+          ]
+        },
+        {
+          "url": "https://fundraising.jenis.com/",
+          "title": "Jeni’s ice cream socials",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "booking",
+            "terms"
+          ]
+        }
+      ],
+      "market": "orange-county-nc",
+      "verified_at": "2026-12-01",
+      "booking_url": "https://fundraising.jenis.com/",
+      "notes": "Shop-specific fundraising page. Approval and available date remain required. December research dec26_030. County is a desk-reviewed research market; exact event/location approval remains required. Census address match; county 37135.",
+      "local_terms_override": {
+        "economics": {
+          "status": "known",
+          "arrangements": [
+            {
+              "type": "other",
+              "value": {
+                "kind": "variable",
+                "description": "25% of all in-store sales during approved event, not just supporter purchases."
+              },
+              "basis": "Organization fundraising benefit; not publisher compensation",
+              "conditions": [
+                "Monday–Thursday, end before 7 pm, maximum three hours.",
+                "One location per event and one event per 30 days. Delivery, website, tips and gift cards excluded.",
+                "Some midday slots are June–September only; do not offer those in December."
+              ],
+              "caveats": [
+                "Obtain written terms and exact location approval."
+              ]
+            }
+          ],
+          "notes": []
+        },
+        "notes": [
+          "Do not inherit brand economics as verified store-specific terms."
+        ]
+      },
+      "kind": "storefront",
+      "address": "223 S Estes Drive Space #223se",
+      "city": "Chapel Hill",
+      "state": "NC",
+      "zip": "27514",
+      "coordinates": {
+        "lat": 35.926203044456,
+        "lng": -79.027527995747,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/geographies/onelineaddress?address=223+S+Estes+Drive+Space+%23223se%2C+Chapel+Hill%2C+NC+27514&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+        "checked_at": "2026-12-01"
+      }
+    }
+  ]
+}

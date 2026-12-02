@@ -1,4 +1,5 @@
 ---
+import PilotCitySelector from './PilotCitySelector.astro';
 import { getLocalIndex } from '../data/localCatalog';
 import { BUSINESS_CATEGORIES } from '../data/businessCategories';
 import { LOCAL_PILOT } from '../data/localPilot';
@@ -7,10 +8,11 @@ const index=await getLocalIndex();
 const sections=[['nearby','Confirmed nearby opportunities'],['dependent','Location-dependent opportunities'],['national','Applicable national and online programs'],['inKind','In-kind support (not cash fundraising)']];
 ---
 <section class="local-search" aria-labelledby="local-search-title">
-  <aside class="pilot-notice"><strong>Limited pilot · Wake County, NC</strong><p>Coverage is incomplete. More markets will follow as locations are researched. <a href="/for-providers/">Suggest a business or program</a>.</p></aside>
-  <h2 id="local-search-title">Search by ZIP</h2>
+  <aside class="pilot-notice"><strong>Researched Triangle coverage</strong><p>Wake, Durham, Orange, Johnston and Franklin counties have researched programs. Coverage is incomplete; confirmed locations and operator-dependent options are labeled separately. <a href="/for-providers/">Suggest a business or program</a>.</p></aside>
+  <h2 id="local-search-title">Search by city or ZIP</h2>
   <p>Search nearby businesses and separate nationwide options.</p>
   <form action="/providers/local/" method="get" data-local-form aria-describedby="local-search-status">
+    <PilotCitySelector id="local-city" />
     <label for="local-zip">US ZIP code<input id="local-zip" name="zip" inputmode="numeric" autocomplete="postal-code" pattern="[0-9]{5}" maxlength="5" value={LOCAL_PILOT.zip} required /></label>
     <label for="local-radius">Radius<select id="local-radius" name="radius">{RADIUS_OPTIONS.map(radius=><option value={radius} selected={radius===LOCAL_PILOT.radius}>{radius} miles</option>)}</select></label>
     <button class="button button-primary">Find opportunities</button>
@@ -34,6 +36,8 @@ const sections=[['nearby','Confirmed nearby opportunities'],['dependent','Locati
   initializeLocalSearch();
 </script>
 <style lang="scss">
+  @use '../styles/selection-control' as selection;
+  #local-results { @include selection.control; }
   .pilot-notice { padding: 1.25rem; border-left: .25rem solid var(--teal); background: var(--ink); color:white; border-radius: .75rem; margin-bottom: 1.5rem; }
   .pilot-notice a { color:white; text-decoration-color:var(--teal-bright); text-underline-offset:.2rem; }
   .pilot-notice strong { color: white; font-size: 1.125rem; }
@@ -69,7 +73,8 @@ const sections=[['nearby','Confirmed nearby opportunities'],['dependent','Locati
   .local-search > .result-group :global(details > summary) { cursor: pointer; min-height: 2.75rem; padding-block: .75rem; font-weight: 700; line-height: 1.5; }
   ul :global(details[open]) { border-top: .0625rem solid var(--border); }
   // Each card spans the same six grid tracks; subgrid aligns the content regions per row.
-  ul :global(.local-card) { display:grid; grid-template-rows:subgrid; grid-row:span 6; row-gap:.625rem; padding:1.125rem; }
+  ul :global(.local-card) { display:grid; grid-template-columns:minmax(0,1fr); grid-template-rows:subgrid; grid-row:span 6; row-gap:.625rem; padding:1.125rem; }
+  ul :global(.local-card > *) { min-width:0; }
   ul :global(.local-card[hidden]) { display:none; }
   ul :global(.local-card-header) { display:grid; grid-template-rows:3.5rem auto; justify-items:center; align-content:start; gap:.5rem; min-height:5.5rem; text-align:center; }
   ul :global(.local-card-header h4) { width:100%; margin:0; font-size:1.1875rem; line-height:1.3; min-height:1.5rem; overflow-wrap:normal; word-break:normal; hyphens:none; text-wrap:balance; }
@@ -106,19 +111,5 @@ const sections=[['nearby','Confirmed nearby opportunities'],['dependent','Locati
   // The noninteractive heading keeps actual focus and a quiet location marker, rather than the global control outline.
   .result-group h3[tabindex='-1']:focus { outline:none; position:relative; }
   .result-group h3[tabindex='-1']:focus::after { content:''; position:absolute; inset-inline-start:0; bottom:-.375rem; width:3rem; height:.1875rem; background:var(--teal); }
-  .local-search :global(.location-selector) { position:relative; min-width:0; margin-bottom:.5rem; }
-  .local-search :global(.location-label) { display:block; margin-bottom:.375rem; font-size:.875rem; font-weight:700; }
-  .local-search :global(.location-trigger) { width:100%; display:flex; align-items:center; justify-content:space-between; gap:.5rem; min-height:2.75rem; padding:.625rem .75rem; border:.0625rem solid var(--border); border-radius:.5rem; background:white; color:var(--ink); font:inherit; font-size:.875rem; cursor:pointer; text-align:left; }
-  .local-search :global(.location-option-row) { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:.25rem .75rem; width:100%; align-items:center; }
-  .local-search :global(.location-option-row > span:first-child) { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
-  .local-search :global(.location-option-distance) { font-size:.875rem; font-variant-numeric:tabular-nums; color:var(--ink); white-space:nowrap; }
-  .local-search :global(.location-option-row small) { grid-column:1/-1; font-size:.75rem; }
-  .local-search :global(.location-options) { position:absolute; inset-inline:0; top:calc(100% + .25rem); z-index:40; max-height:min(17rem,45dvh); overflow-y:auto; overscroll-behavior:contain; border:.0625rem solid var(--border); border-radius:.5rem; box-shadow:0 .5rem 1.5rem #12304a26; background:white; padding:.25rem; }
-  .local-search :global(.location-options[hidden]) { display:none; }
-  .local-search :global(.location-selector[data-placement='above'] .location-options) { top:auto; bottom:calc(100% - 1rem); }
-  .local-search :global([role='option']) { padding:.75rem .625rem; min-height:2.75rem; box-sizing:border-box; color:var(--ink); font-size:.875rem; cursor:pointer; border-radius:.375rem; }
-  .local-search :global([role='option'][data-active='true']) { background:var(--surface-alternate); outline:.125rem solid var(--teal); outline-offset:-.125rem; }
-  .local-search :global([role='option'][aria-selected='true']) { font-weight:700; }
-  .local-search :global(.location-trigger:focus-visible) { outline:.1875rem solid var(--teal); outline-offset:.125rem; }
   .data-note { color: var(--text-muted); font-size: .875rem; }
 </style>

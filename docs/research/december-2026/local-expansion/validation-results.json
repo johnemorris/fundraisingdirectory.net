@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-01",
+  "result": "pass",
+  "baseline_commit": "4798765e667e79284cb183b29ffd64c051575d0e",
+  "research_candidates": 67,
+  "unique_businesses": 33,
+  "reused_canonical_businesses": 13,
+  "proposed_new_businesses": 20,
+  "participation_counts": {
+    "confirmed": 22,
+    "in-kind-only": 2,
+    "location-dependent": 37,
+    "restricted-beneficiary": 1,
+    "unverified": 5
+  },
+  "confirmed_host_venues": 20,
+  "confirmed_non_host_operators": 2,
+  "existing_provider_batch_locations": 9,
+  "checks": [
+    "validate.mjs: normalized schema, deduplication, baseline references, evidence, dates, county totals, economics overrides and 64 existing ZCTA county-compatibility checks passed",
+    "Repository intake validator: zero new providers and nine linked locations validated, no writes",
+    "CSV: 67 rows, exact candidate ID parity, held verification dates empty",
+    "Markdown relative links resolve",
+    "No tracked files modified; this assignment wrote only the requested research directory"
+  ],
+  "unrelated_untracked_files_observed_and_preserved": [
+    "docs/research/december-2026/monetization-and-provider-opportunities.md"
+  ],
+  "not_performed": [
+    "Merchant outreach or event requests",
+    "Exact-address geocoding or county polygon intersection",
+    "Application build/UI tests: no application changes",
+    "Commit, merge, push or deploy"
+  ],
+  "limitations": [
+    "67 counts location/operator leads, not unique businesses or confirmed participants",
+    "County assignments provisional; Kona target county is not a verified service area",
+    "Cached extracts possible; no current event availability guaranteed",
+    "Schema-valid batch requires editorial/geographic review and merge-aware ingestion"
+  ]
+}

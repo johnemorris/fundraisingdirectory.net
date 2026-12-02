@@ -1,5 +1,9 @@
 # Provider branding operations
 
+FDIR-20261201-ANTI-01 follow-up: **100/100 canonical businesses now have authentic hosted logos, with 101 registered variants and no missing assets**. Bud’s Tavern, Quail Ridge Books and Shake Shack were acquired from their own official calendar/blog/storefront through the same centralized workflow. Shake Shack’s explicit condition remains recorded with the task’s owner-directed editorial integration decision; all seven usage-review items remain. See [follow-up report](releases/FDIR-20261201-ANTI-01/README.md). The December and November counts below describe their historical release snapshots.
+
+December staging growth release: **100 canonical brands, 97 authentic hosted logos, 98 registered asset variants**. Thirteen new logos use the same centralized acquisition, integrity, optimization and component workflow. Bud’s Tavern (wrong catering identity found), Quail Ridge Books (blocked official asset retrieval), and Shake Shack (blocked asset access and explicit IP permission restriction) retain accessible category fallbacks. No substitute or invented logos are used. Shake Shack adds a seventh separate usage-review item; six previously recorded conditions remain intact. The November gallery artifact remains a historical 84-business review. See [release notes](releases/december-2026/README.md).
+
 Production release — November 30, 2026: centralized provider branding is released with Local Fundraising Phase 1. Coverage is 84/84 authentic hosted business logos, 85 registered variants. The six recorded usage conditions remain open for owner review; release does not imply permission or affiliation.
 
 Brand identity is separate from programs, branches, territories and factual verification. Every provider links through `identity.brand_id` to one business record in `src/data/branding/catalog.json`. Locations still reference provider/program IDs and inherit branding; they never own copied logos. The historical nullable `identity.logo` field remains accepted for compatibility but is no longer rendered. Representative photographs in `visuals.ts` remain illustrative content, not brand marks.
@@ -34,7 +38,7 @@ Dry run is the default. The command validates the entire proposed catalog and re
 
 Validation rejects missing/orphan/duplicate brand references, unsupported usage, bad dates, unsafe SVG, checksum/dimension mismatches, duplicate physical assets and unregistered files. `BrandLogo.astro` owns all sizing, surface, aspect ratio, accessibility and category-icon fallback treatment. Adjacent company names make logos decorative (`alt=""`); standalone usage supplies a business-specific alt. A shared browser handler replaces failed asset loads with the business-category icon; visitors never see missing-logo messages. Category icons are neutral presentation, not fabricated brand marks. CSR Finder/search/comparison/local cards clone server-rendered BrandLogo templates; they do not construct a separate logo system. Templates are limited to discovery pages, not every profile/guide.
 
-## Current coverage and backlog
+## November acquisition snapshot and review workflow
 
 All **84 canonical businesses now render authentic hosted logos**. The seven formerly held assets were revisited on November 29, 2026 and integrated under the owner’s explicit editorial-identification direction. Harris Teeter now uses the official parent-company CDN SVG linked from its current store page, resolving the older contact-portal identity question. Six businesses retain explicit usage restrictions for owner review: Bojangles, Charleston Wrap, Chuck E. Cheese, Every.org, Give InKind and Jason’s Deli. Availability and usage review are separate; an integration decision does not assert permission or affiliation.
 

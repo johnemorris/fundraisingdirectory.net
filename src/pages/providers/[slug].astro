@@ -5,7 +5,7 @@ import ProviderBottomCta from "../../components/ProviderBottomCta.astro";
 import ProviderProgramCard from "../../components/ProviderProgramCard.astro";
 import ProviderVisual from "../../components/ProviderVisual.astro";
 import { formatProviderLabel } from "../../data/providerLabels";
-import { providerOutboundRel } from "../../data/providerLinks";
+import { providerOutboundRel, providerOutboundDestination } from "../../data/providerLinks";
 import { formatEconomicArrangement, RESEARCH_STATE_COPY } from "../../data/providerPresentation";
 import { semanticClass } from "../../data/semanticTaxonomy";
 import { getProviderVisual } from "../../data/visuals";
@@ -57,7 +57,7 @@ const availabilitySummary = availabilityAreas.length > 0
   ? formatList(availabilityAreas)
   : formatList(geography.scope.map(formatProviderLabel));
 const researchColumnCount = Number(content.best_for.length > 0) + Number(content.considerations.length > 0) + 1;
-const outboundUrl = identity.fundraising_url ?? identity.website;
+const outboundUrl = providerOutboundDestination(provider.data);
 const outboundRel = providerOutboundRel(affiliation.type);
 const inheritedPrograms = programs.filter((program) => program.economics_mode === "inherit-provider");
 const sharedEconomicsShown = Boolean(provider.data.economics && inheritedPrograms.length > 0);

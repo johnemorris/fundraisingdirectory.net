@@ -1,0 +1,52 @@
+{
+  "provider_slug": "shake-shack",
+  "locations": [
+    {
+      "id": "loc_dec26_060",
+      "provider_slug": "shake-shack",
+      "program_id": "prog_590046",
+      "name": "Shake Shack — Morrisville",
+      "participation": "location-dependent",
+      "sources": [
+        {
+          "url": "https://shakeshack.com/location/morrisville",
+          "title": "Shake Shack Morrisville",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "identity",
+            "booking",
+            "terms"
+          ]
+        },
+        {
+          "url": "https://shakeshack.com/fundraising",
+          "title": "Shake Shack Donation Days",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "booking",
+            "terms"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-12-01",
+      "booking_url": "https://shakeshack.com/fundraising",
+      "notes": "Program exists; this exact location has not been established as a participant. Obtain store approval and written terms. December research dec26_060. County is a desk-reviewed research market; exact event/location approval remains required.",
+      "local_terms_override": {
+        "economics": {
+          "status": "researched-unknown",
+          "arrangements": [],
+          "notes": []
+        },
+        "notes": [
+          "Do not inherit brand economics as verified store-specific terms."
+        ]
+      },
+      "kind": "storefront",
+      "address": "1600 Village Market Place",
+      "city": "Morrisville",
+      "state": "NC",
+      "zip": "27560"
+    }
+  ]
+}

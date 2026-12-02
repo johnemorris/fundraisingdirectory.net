@@ -1,0 +1,167 @@
+{
+  "provider_slug": "barnes-and-noble",
+  "locations": [
+    {
+      "id": "loc_dec26_051",
+      "provider_slug": "barnes-and-noble",
+      "program_id": "prog_500056",
+      "name": "Barnes & Noble — Southpoint",
+      "participation": "location-dependent",
+      "sources": [
+        {
+          "url": "https://stores.barnesandnoble.com/?searchText=Durham",
+          "title": "Barnes & Noble store locator",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "identity",
+            "booking",
+            "terms"
+          ]
+        },
+        {
+          "url": "https://www.barnesandnobleinc.com/our-stores-communities/bookfairs/",
+          "title": "Barnes & Noble Bookfairs",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "booking",
+            "terms"
+          ]
+        }
+      ],
+      "market": "durham-county-nc",
+      "verified_at": "2026-12-01",
+      "booking_url": "https://stores.barnesandnoble.com/?searchText=Durham",
+      "notes": "Program exists; this exact location has not been established as a participant. Obtain store approval and written terms. December research dec26_051. County is a desk-reviewed research market; exact event/location approval remains required. Census address match; county 37063.",
+      "local_terms_override": {
+        "economics": {
+          "status": "researched-unknown",
+          "arrangements": [],
+          "notes": []
+        },
+        "notes": [
+          "Do not inherit brand economics as verified store-specific terms."
+        ]
+      },
+      "kind": "storefront",
+      "address": "8030 Renaissance Parkway Suite 855",
+      "city": "Durham",
+      "state": "NC",
+      "zip": "27713",
+      "coordinates": {
+        "lat": 35.903437415101,
+        "lng": -78.94541548691,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/geographies/onelineaddress?address=8030+Renaissance+Parkway+Suite+855%2C+Durham%2C+NC+27713&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+        "checked_at": "2026-12-01"
+      }
+    },
+    {
+      "id": "loc_dec26_052",
+      "provider_slug": "barnes-and-noble",
+      "program_id": "prog_500056",
+      "name": "Barnes & Noble — New Hope Commons",
+      "participation": "location-dependent",
+      "sources": [
+        {
+          "url": "https://stores.barnesandnoble.com/?searchText=Durham",
+          "title": "Barnes & Noble store locator",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "identity",
+            "booking",
+            "terms"
+          ]
+        },
+        {
+          "url": "https://www.barnesandnobleinc.com/our-stores-communities/bookfairs/",
+          "title": "Barnes & Noble Bookfairs",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "booking",
+            "terms"
+          ]
+        }
+      ],
+      "market": "durham-county-nc",
+      "verified_at": "2026-12-01",
+      "booking_url": "https://stores.barnesandnoble.com/?searchText=Durham",
+      "notes": "Program exists; this exact location has not been established as a participant. Obtain store approval and written terms. December research dec26_052. County is a desk-reviewed research market; exact event/location approval remains required. Census address match; county 37063.",
+      "local_terms_override": {
+        "economics": {
+          "status": "researched-unknown",
+          "arrangements": [],
+          "notes": []
+        },
+        "notes": [
+          "Do not inherit brand economics as verified store-specific terms."
+        ]
+      },
+      "kind": "storefront",
+      "address": "5400 New Hope Commons",
+      "city": "Durham",
+      "state": "NC",
+      "zip": "27707",
+      "coordinates": {
+        "lat": 35.954381671657,
+        "lng": -78.994524129857,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/geographies/onelineaddress?address=5400+New+Hope+Commons%2C+Durham%2C+NC+27707&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+        "checked_at": "2026-12-01"
+      }
+    },
+    {
+      "id": "loc_dec26_053",
+      "provider_slug": "barnes-and-noble",
+      "program_id": "prog_500056",
+      "name": "Barnes & Noble — Chapel Hill",
+      "participation": "location-dependent",
+      "sources": [
+        {
+          "url": "https://stores.barnesandnoble.com/?searchText=Durham",
+          "title": "Barnes & Noble store locator",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "identity",
+            "booking",
+            "terms"
+          ]
+        },
+        {
+          "url": "https://www.barnesandnobleinc.com/our-stores-communities/bookfairs/",
+          "title": "Barnes & Noble Bookfairs",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "booking",
+            "terms"
+          ]
+        }
+      ],
+      "market": "orange-county-nc",
+      "verified_at": "2026-12-01",
+      "booking_url": "https://stores.barnesandnoble.com/?searchText=Durham",
+      "notes": "Program exists; this exact location has not been established as a participant. Obtain store approval and written terms. December research dec26_053. County is a desk-reviewed research market; exact event/location approval remains required. Census address match; county 37135.",
+      "local_terms_override": {
+        "economics": {
+          "status": "researched-unknown",
+          "arrangements": [],
+          "notes": []
+        },
+        "notes": [
+          "Do not inherit brand economics as verified store-specific terms."
+        ]
+      },
+      "kind": "storefront",
+      "address": "201 S Estes Dr #200A",
+      "city": "Chapel Hill",
+      "state": "NC",
+      "zip": "27514",
+      "coordinates": {
+        "lat": 35.927638400723,
+        "lng": -79.03013811002,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/geographies/onelineaddress?address=201+S+Estes+Dr+%23200A%2C+Chapel+Hill%2C+NC+27514&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+        "checked_at": "2026-12-01"
+      }
+    }
+  ]
+}

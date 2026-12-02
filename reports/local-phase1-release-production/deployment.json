@@ -1,0 +1,27 @@
+{
+  "result": "GO",
+  "verified_at": "2026-12-01T02:58:35.969Z",
+  "production_url": "https://fundraisingdirectory.net",
+  "production_sha": "4798765e667e79284cb183b29ffd64c051575d0e",
+  "short_sha": "4798765e",
+  "runtime_merge_sha": "114e54b5e13f262463ad11a251333208dab51f39",
+  "followup_scope": "release verification only; approved runtime source unchanged",
+  "status": {
+    "service": "FundraisingDirectory.net",
+    "version": "4798765e",
+    "buildTime": "2026-12-01T02:56:15.495Z",
+    "statusCode": 200,
+    "status": "OK",
+    "location": "production"
+  },
+  "footer": "0.0.1.4798765e",
+  "active_deployment_id": "a2c66914-e6e8-48a5-b55e-33ae9c427847",
+  "active_version_id": "68b9a016-81f5-4a60-b73a-de755de00a46",
+  "traffic_percentage": 100,
+  "cloudflare_build_id": "0d19a686-6e69-4b7d-acf7-04db9210f2c6",
+  "cloudflare_build_url": "https://dash.cloudflare.com/9eca24c8b8a31ef5146e49fb77524086/workers/services/view/fundraisingdirectory-net/production/builds/0d19a686-6e69-4b7d-acf7-04db9210f2c6",
+  "build_conclusion": "success",
+  "build_completed_at": "2026-12-01T02:56:31Z",
+  "previous_production_sha": "e3a7cf4f97bbad3750270d92fb3994e6891e3094",
+  "rollback_version": "cedafadb-60a1-4bc9-9925-417397d8197d"
+}

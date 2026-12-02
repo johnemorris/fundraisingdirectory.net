@@ -1,0 +1,67 @@
+{
+  "provider_slug": "quickies-car-wash",
+  "locations": [
+    {
+      "id": "loc_dec26_031",
+      "provider_slug": "quickies-car-wash",
+      "program_id": "prog_590035",
+      "participation_basis": "location-program-page",
+      "name": "Quickies Car Wash — Quickies Cary",
+      "participation": "confirmed",
+      "sources": [
+        {
+          "url": "https://carwashquickies.com/fundraising/",
+          "title": "Quickies Cary fundraising",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "identity",
+            "participation",
+            "booking",
+            "terms"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-12-01",
+      "booking_url": "https://carwashquickies.com/fundraising/",
+      "notes": "Single local business explicitly offers fundraiser. December research dec26_031. County is a desk-reviewed research market; exact event/location approval remains required. Census address match; county 37183.",
+      "local_terms_override": {
+        "economics": {
+          "status": "known",
+          "arrangements": [
+            {
+              "type": "other",
+              "value": {
+                "kind": "variable",
+                "description": "50% of wash purchases through assigned fundraising link."
+              },
+              "basis": "Organization fundraising benefit; not publisher compensation",
+              "conditions": [
+                "Minimums, payout timing and coupon restrictions not published in reviewed page."
+              ],
+              "caveats": [
+                "Obtain written terms and exact location approval."
+              ]
+            }
+          ],
+          "notes": []
+        },
+        "notes": [
+          "Do not inherit brand economics as verified store-specific terms."
+        ]
+      },
+      "kind": "storefront",
+      "address": "102 Baines Court",
+      "city": "Cary",
+      "state": "NC",
+      "zip": "27511",
+      "coordinates": {
+        "lat": 35.75791649242,
+        "lng": -78.781156970086,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/geographies/onelineaddress?address=102+Baines+Court%2C+Cary%2C+NC+27511&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+        "checked_at": "2026-12-01"
+      }
+    }
+  ]
+}

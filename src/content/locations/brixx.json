@@ -1,0 +1,221 @@
+{
+  "provider_slug": "brixx",
+  "locations": [
+    {
+      "id": "loc_dec26_061",
+      "provider_slug": "brixx",
+      "program_id": "prog_590047",
+      "name": "Brixx Wood Fired Pizza + Craft Bar — Cary Bradford",
+      "participation": "location-dependent",
+      "sources": [
+        {
+          "url": "https://brixxpizza.com/locations/",
+          "title": "Brixx official locations",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "identity",
+            "booking",
+            "terms"
+          ]
+        },
+        {
+          "url": "https://brixxpizza.com/our-community/",
+          "title": "Brixx Buxx fundraising",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "booking",
+            "terms"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-12-01",
+      "booking_url": "https://brixxpizza.com/our-community/",
+      "notes": "Brand explicitly advertises network-wide program, but exact local participation/terms approval not captured. December research dec26_061. County is a desk-reviewed research market; exact event/location approval remains required. Census address match; county 37183.",
+      "local_terms_override": {
+        "economics": {
+          "status": "researched-unknown",
+          "arrangements": [],
+          "notes": []
+        },
+        "notes": [
+          "Do not inherit brand economics as verified store-specific terms."
+        ]
+      },
+      "kind": "storefront",
+      "address": "14112 Bradford Green Sq",
+      "city": "Cary",
+      "state": "NC",
+      "zip": "27513",
+      "coordinates": {
+        "lat": 35.794292717483,
+        "lng": -78.84504259673,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/geographies/onelineaddress?address=14112+Bradford+Green+Sq%2C+Cary%2C+NC+27513&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+        "checked_at": "2026-12-01"
+      }
+    },
+    {
+      "id": "loc_dec26_062",
+      "provider_slug": "brixx",
+      "program_id": "prog_590047",
+      "name": "Brixx Wood Fired Pizza + Craft Bar — Cary Parkside",
+      "participation": "location-dependent",
+      "sources": [
+        {
+          "url": "https://brixxpizza.com/locations/",
+          "title": "Brixx official locations",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "identity",
+            "booking",
+            "terms"
+          ]
+        },
+        {
+          "url": "https://brixxpizza.com/our-community/",
+          "title": "Brixx Buxx fundraising",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "booking",
+            "terms"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-12-01",
+      "booking_url": "https://brixxpizza.com/our-community/",
+      "notes": "Brand explicitly advertises network-wide program, but exact local participation/terms approval not captured. December research dec26_062. County is a desk-reviewed research market; exact event/location approval remains required. Census address match; county 37183.",
+      "local_terms_override": {
+        "economics": {
+          "status": "researched-unknown",
+          "arrangements": [],
+          "notes": []
+        },
+        "notes": [
+          "Do not inherit brand economics as verified store-specific terms."
+        ]
+      },
+      "kind": "storefront",
+      "address": "1111 Parkside Main Street",
+      "city": "Cary",
+      "state": "NC",
+      "zip": "27519",
+      "coordinates": {
+        "lat": 35.847837141249,
+        "lng": -78.889901546388,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/geographies/onelineaddress?address=1111+Parkside+Main+Street%2C+Cary%2C+NC+27519&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+        "checked_at": "2026-12-01"
+      }
+    },
+    {
+      "id": "loc_dec26_063",
+      "provider_slug": "brixx",
+      "program_id": "prog_590047",
+      "name": "Brixx Wood Fired Pizza + Craft Bar — Raleigh Bedford",
+      "participation": "location-dependent",
+      "sources": [
+        {
+          "url": "https://brixxpizza.com/locations/",
+          "title": "Brixx official locations",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "identity",
+            "booking",
+            "terms"
+          ]
+        },
+        {
+          "url": "https://brixxpizza.com/our-community/",
+          "title": "Brixx Buxx fundraising",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "booking",
+            "terms"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-12-01",
+      "booking_url": "https://brixxpizza.com/our-community/",
+      "notes": "Brand explicitly advertises network-wide program, but exact local participation/terms approval not captured. December research dec26_063. County is a desk-reviewed research market; exact event/location approval remains required. Census address match; county 37183.",
+      "local_terms_override": {
+        "economics": {
+          "status": "researched-unknown",
+          "arrangements": [],
+          "notes": []
+        },
+        "notes": [
+          "Do not inherit brand economics as verified store-specific terms."
+        ]
+      },
+      "kind": "storefront",
+      "address": "1540 Dunn Rd",
+      "city": "Raleigh",
+      "state": "NC",
+      "zip": "27614",
+      "coordinates": {
+        "lat": 35.925847518632,
+        "lng": -78.58641975493,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/geographies/onelineaddress?address=1540+Dunn+Rd%2C+Raleigh%2C+NC+27614&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+        "checked_at": "2026-12-01"
+      }
+    },
+    {
+      "id": "loc_dec26_064",
+      "provider_slug": "brixx",
+      "program_id": "prog_590047",
+      "name": "Brixx Wood Fired Pizza + Craft Bar — Raleigh Brier Creek",
+      "participation": "location-dependent",
+      "sources": [
+        {
+          "url": "https://brixxpizza.com/locations/",
+          "title": "Brixx official locations",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "identity",
+            "booking",
+            "terms"
+          ]
+        },
+        {
+          "url": "https://brixxpizza.com/our-community/",
+          "title": "Brixx Buxx fundraising",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "booking",
+            "terms"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-12-01",
+      "booking_url": "https://brixxpizza.com/our-community/",
+      "notes": "Brand explicitly advertises network-wide program, but exact local participation/terms approval not captured. December research dec26_064. County is a desk-reviewed research market; exact event/location approval remains required. Census address match; county 37183.",
+      "local_terms_override": {
+        "economics": {
+          "status": "researched-unknown",
+          "arrangements": [],
+          "notes": []
+        },
+        "notes": [
+          "Do not inherit brand economics as verified store-specific terms."
+        ]
+      },
+      "kind": "storefront",
+      "address": "8511 Brier Creek Parkway",
+      "city": "Raleigh",
+      "state": "NC",
+      "zip": "27617",
+      "coordinates": {
+        "lat": 35.906268013664,
+        "lng": -78.785873954717,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/geographies/onelineaddress?address=8511+Brier+Creek+Parkway%2C+Raleigh%2C+NC+27617&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+        "checked_at": "2026-12-01"
+      }
+    }
+  ]
+}

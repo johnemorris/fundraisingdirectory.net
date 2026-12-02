@@ -1,0 +1,4038 @@
+{
+  "schema_version": "1.0.0",
+  "research_date": "2026-12-01",
+  "baseline_commit": "4798765e667e79284cb183b29ffd64c051575d0e",
+  "scope": "Research only. No approval or publication authorization included.",
+  "candidate_unit": "A distinct provider-program-location/operator research lead absent from baseline location records; not a new business count. Businesses and programs are normalized once.",
+  "verification_policy": "Confirmed requires location-specific official program/booking evidence, or explicit operator program tied to its local venues. Locator-only and brand-program-only combinations remain held. checked_at is desk-review date; verified_at is null for unconfirmed leads. No outreach was sent.",
+  "counties": [
+    {
+      "fips": "37183",
+      "name": "Wake",
+      "market": "wake-county-nc",
+      "land_area_sq_mi": null,
+      "area_vintage": "Census profile displayed December 1, 2026; rounded to 0.1 square mile",
+      "area_source_url": null
+    },
+    {
+      "fips": "37101",
+      "name": "Johnston",
+      "market": "johnston-county-nc",
+      "land_area_sq_mi": 792,
+      "area_vintage": "Census profile displayed December 1, 2026; rounded to 0.1 square mile",
+      "area_source_url": "https://data.census.gov/profile/Johnston_County,_North_Carolina?g=050XX00US37101"
+    },
+    {
+      "fips": "37069",
+      "name": "Franklin",
+      "market": "franklin-county-nc",
+      "land_area_sq_mi": 491.9,
+      "area_vintage": "Census profile displayed December 1, 2026; rounded to 0.1 square mile",
+      "area_source_url": "https://data.census.gov/profile/Franklin_County,_North_Carolina?g=050XX00US37069"
+    },
+    {
+      "fips": "37063",
+      "name": "Durham",
+      "market": "durham-county-nc",
+      "land_area_sq_mi": 287.6,
+      "area_vintage": "Census profile displayed December 1, 2026; rounded to 0.1 square mile",
+      "area_source_url": "https://data.census.gov/profile/Durham_County,_North_Carolina?g=050XX00US37063"
+    },
+    {
+      "fips": "37135",
+      "name": "Orange",
+      "market": "orange-county-nc",
+      "land_area_sq_mi": 397.6,
+      "area_vintage": "Census profile displayed December 1, 2026; rounded to 0.1 square mile",
+      "area_source_url": "https://data.census.gov/profile/Orange_County,_North_Carolina?g=050XX00US37135"
+    }
+  ],
+  "businesses": [
+    {
+      "key": "panera",
+      "name": "Panera Bread",
+      "category": "restaurants",
+      "website": "https://www.panerabread.com/",
+      "canonical_provider_slug": "panera-bread-fundraising",
+      "canonical_brand_id": "brand-panera-bread-fundraising",
+      "identity_action": "reuse-existing",
+      "proposed_slug": null
+    },
+    {
+      "key": "alpaca-chicken",
+      "name": "Alpaca Chicken",
+      "category": "restaurants",
+      "website": "https://www.alpacachicken.com/",
+      "canonical_provider_slug": null,
+      "canonical_brand_id": null,
+      "identity_action": "review-new-canonical-provider",
+      "proposed_slug": "alpaca-chicken"
+    },
+    {
+      "key": "city-barbeque",
+      "name": "City Barbeque",
+      "category": "restaurants",
+      "website": "https://www.citybbq.com/",
+      "canonical_provider_slug": null,
+      "canonical_brand_id": null,
+      "identity_action": "review-new-canonical-provider",
+      "proposed_slug": "city-barbeque"
+    },
+    {
+      "key": "jenis",
+      "name": "Jeni’s Splendid Ice Creams",
+      "category": "restaurants",
+      "website": "https://jenis.com/",
+      "canonical_provider_slug": null,
+      "canonical_brand_id": null,
+      "identity_action": "review-new-canonical-provider",
+      "proposed_slug": "jenis"
+    },
+    {
+      "key": "quickies-car-wash",
+      "name": "Quickies Car Wash",
+      "category": "car-washes",
+      "website": "https://carwashquickies.com/",
+      "canonical_provider_slug": null,
+      "canonical_brand_id": null,
+      "identity_action": "review-new-canonical-provider",
+      "proposed_slug": "quickies-car-wash"
+    },
+    {
+      "key": "hangry-joes",
+      "name": "Hangry Joe’s Hot Chicken & Wings",
+      "category": "restaurants",
+      "website": "https://hangryjoesdurham.com/",
+      "canonical_provider_slug": null,
+      "canonical_brand_id": null,
+      "identity_action": "review-new-canonical-provider",
+      "proposed_slug": "hangry-joes"
+    },
+    {
+      "key": "carolina-car-wash",
+      "name": "Carolina Car Wash and Detail",
+      "category": "car-washes",
+      "website": "https://www.carolinacarwashanddetail.com/",
+      "canonical_provider_slug": null,
+      "canonical_brand_id": null,
+      "identity_action": "review-new-canonical-provider",
+      "proposed_slug": "carolina-car-wash"
+    },
+    {
+      "key": "galaxy-fun-park",
+      "name": "Galaxy Fun Park",
+      "category": "entertainment",
+      "website": "https://galaxyfunpark.com/",
+      "canonical_provider_slug": null,
+      "canonical_brand_id": null,
+      "identity_action": "review-new-canonical-provider",
+      "proposed_slug": "galaxy-fun-park"
+    },
+    {
+      "key": "big-air",
+      "name": "Big Air Trampoline Park",
+      "category": "entertainment",
+      "website": "https://www.bigairusa.com/",
+      "canonical_provider_slug": null,
+      "canonical_brand_id": null,
+      "identity_action": "review-new-canonical-provider",
+      "proposed_slug": "big-air"
+    },
+    {
+      "key": "bumble-brews",
+      "name": "Bumble Brews Play Cafe",
+      "category": "entertainment",
+      "website": "https://www.bumblebrewsplaycafe.com/",
+      "canonical_provider_slug": null,
+      "canonical_brand_id": null,
+      "identity_action": "review-new-canonical-provider",
+      "proposed_slug": "bumble-brews"
+    },
+    {
+      "key": "nc-fun-services",
+      "name": "North Carolina Fun Services",
+      "category": "service-businesses",
+      "website": "https://funservicesnc.com/",
+      "canonical_provider_slug": null,
+      "canonical_brand_id": null,
+      "identity_action": "review-new-canonical-provider",
+      "proposed_slug": "nc-fun-services"
+    },
+    {
+      "key": "durham-bulls",
+      "name": "Durham Bulls / Bull City Hospitality",
+      "category": "entertainment",
+      "website": "https://www.milb.com/durham",
+      "canonical_provider_slug": null,
+      "canonical_brand_id": null,
+      "identity_action": "review-new-canonical-provider",
+      "proposed_slug": "durham-bulls"
+    },
+    {
+      "key": "buds-tavern",
+      "name": "Bud’s Tavern",
+      "category": "independent-restaurants",
+      "website": "https://www.budstavernnc.com/",
+      "canonical_provider_slug": null,
+      "canonical_brand_id": null,
+      "identity_action": "review-new-canonical-provider",
+      "proposed_slug": "buds-tavern"
+    },
+    {
+      "key": "homeslice-tavern",
+      "name": "HomeSlice Tavern",
+      "category": "independent-restaurants",
+      "website": "https://homeslicetavern.com/",
+      "canonical_provider_slug": null,
+      "canonical_brand_id": null,
+      "identity_action": "review-new-canonical-provider",
+      "proposed_slug": "homeslice-tavern"
+    },
+    {
+      "key": "maple-view",
+      "name": "Maple View Farm Ice Cream",
+      "category": "independent-restaurants",
+      "website": "https://mapleviewfarm.com/",
+      "canonical_provider_slug": null,
+      "canonical_brand_id": null,
+      "identity_action": "review-new-canonical-provider",
+      "proposed_slug": "maple-view"
+    },
+    {
+      "key": "quail-ridge",
+      "name": "Quail Ridge Books",
+      "category": "retailers",
+      "website": "https://quailridgebooks.com/",
+      "canonical_provider_slug": null,
+      "canonical_brand_id": null,
+      "identity_action": "review-new-canonical-provider",
+      "proposed_slug": "quail-ridge"
+    },
+    {
+      "key": "page-158",
+      "name": "Page 158 Books",
+      "category": "retailers",
+      "website": "https://page158books.com/",
+      "canonical_provider_slug": null,
+      "canonical_brand_id": null,
+      "identity_action": "review-new-canonical-provider",
+      "proposed_slug": "page-158"
+    },
+    {
+      "key": "bojangles",
+      "name": "Bojangles",
+      "category": "restaurants",
+      "website": "https://www.bojangles.com/",
+      "canonical_provider_slug": "bojangles",
+      "canonical_brand_id": "brand-bojangles",
+      "identity_action": "reuse-existing",
+      "proposed_slug": null
+    },
+    {
+      "key": "zaxbys",
+      "name": "Zaxbys",
+      "category": "restaurants",
+      "website": "https://www.zaxbys.com/",
+      "canonical_provider_slug": "zaxby-s",
+      "canonical_brand_id": "brand-zaxby-s",
+      "identity_action": "reuse-existing",
+      "proposed_slug": null
+    },
+    {
+      "key": "smithfields",
+      "name": "Smithfield’s Chicken ’N Bar-B-Q",
+      "category": "restaurants",
+      "website": "https://www.scnbnc.com/",
+      "canonical_provider_slug": "smithfield-s-chicken-n-bar-b-q",
+      "canonical_brand_id": "brand-smithfield-s-chicken-n-bar-b-q",
+      "identity_action": "reuse-existing",
+      "proposed_slug": null
+    },
+    {
+      "key": "culvers",
+      "name": "Culver’s",
+      "category": "restaurants",
+      "website": "https://www.culvers.com/",
+      "canonical_provider_slug": "culver-s",
+      "canonical_brand_id": "brand-culver-s",
+      "identity_action": "reuse-existing",
+      "proposed_slug": null
+    },
+    {
+      "key": "barnes-noble",
+      "name": "Barnes & Noble",
+      "category": "retailers",
+      "website": "https://www.barnesandnoble.com/",
+      "canonical_provider_slug": "barnes-and-noble",
+      "canonical_brand_id": "brand-barnes-and-noble",
+      "identity_action": "reuse-existing",
+      "proposed_slug": null
+    },
+    {
+      "key": "chipotle",
+      "name": "Chipotle",
+      "category": "restaurants",
+      "website": "https://www.chipotle.com/",
+      "canonical_provider_slug": "chipotle-community-fundraising",
+      "canonical_brand_id": "brand-chipotle-community-fundraising",
+      "identity_action": "reuse-existing",
+      "proposed_slug": null
+    },
+    {
+      "key": "panda",
+      "name": "Panda Express",
+      "category": "restaurants",
+      "website": "https://www.pandaexpress.com/",
+      "canonical_provider_slug": "panda-express",
+      "canonical_brand_id": "brand-panda-express",
+      "identity_action": "reuse-existing",
+      "proposed_slug": null
+    },
+    {
+      "key": "lowes-foods",
+      "name": "Lowes Foods",
+      "category": "retailers",
+      "website": "https://www.lowesfoods.com/",
+      "canonical_provider_slug": "lowes-foods",
+      "canonical_brand_id": "brand-lowes-foods",
+      "identity_action": "reuse-existing",
+      "proposed_slug": null
+    },
+    {
+      "key": "publix",
+      "name": "Publix",
+      "category": "retailers",
+      "website": "https://www.publix.com/",
+      "canonical_provider_slug": "publix",
+      "canonical_brand_id": "brand-publix",
+      "identity_action": "reuse-existing",
+      "proposed_slug": null
+    },
+    {
+      "key": "chick-fil-a",
+      "name": "Chick-fil-A",
+      "category": "restaurants",
+      "website": "https://www.chick-fil-a.com/",
+      "canonical_provider_slug": "chick-fil-a",
+      "canonical_brand_id": "brand-chick-fil-a",
+      "identity_action": "reuse-existing",
+      "proposed_slug": null
+    },
+    {
+      "key": "piada",
+      "name": "Piada Italian Street Food",
+      "category": "restaurants",
+      "website": "https://mypiada.com/",
+      "canonical_provider_slug": null,
+      "canonical_brand_id": null,
+      "identity_action": "review-new-canonical-provider",
+      "proposed_slug": "piada"
+    },
+    {
+      "key": "shake-shack",
+      "name": "Shake Shack",
+      "category": "restaurants",
+      "website": "https://shakeshack.com/",
+      "canonical_provider_slug": null,
+      "canonical_brand_id": null,
+      "identity_action": "review-new-canonical-provider",
+      "proposed_slug": "shake-shack"
+    },
+    {
+      "key": "brixx",
+      "name": "Brixx Wood Fired Pizza + Craft Bar",
+      "category": "restaurants",
+      "website": "https://brixxpizza.com/",
+      "canonical_provider_slug": null,
+      "canonical_brand_id": null,
+      "identity_action": "review-new-canonical-provider",
+      "proposed_slug": "brixx"
+    },
+    {
+      "key": "autobell",
+      "name": "Autobell Car Wash",
+      "category": "car-washes",
+      "website": "https://www.autobell.com/",
+      "canonical_provider_slug": "autobell-car-wash",
+      "canonical_brand_id": "brand-autobell-car-wash",
+      "identity_action": "reuse-existing",
+      "proposed_slug": null
+    },
+    {
+      "key": "locopops",
+      "name": "LocoPops",
+      "category": "independent-restaurants",
+      "website": "https://ilovelocopops.com/",
+      "canonical_provider_slug": null,
+      "canonical_brand_id": null,
+      "identity_action": "review-new-canonical-provider",
+      "proposed_slug": "locopops"
+    },
+    {
+      "key": "kona-ice",
+      "name": "Kona Ice",
+      "category": "service-businesses",
+      "website": "https://www.kona-ice.com/",
+      "canonical_provider_slug": "kona-ice",
+      "canonical_brand_id": "brand-kona-ice",
+      "identity_action": "reuse-existing",
+      "proposed_slug": null
+    }
+  ],
+  "programs": [
+    {
+      "key": "panera:fundraising",
+      "business_key": "panera",
+      "name": "Fundraiser Night",
+      "canonical_program_id": "prog_000071",
+      "status": "confirmed",
+      "benefit": {
+        "kind": "variable",
+        "description": "20% or 25% of qualifying net sales, $100–$150 minimum, location-specific; see candidate local_terms."
+      },
+      "eligibility": [
+        "Nonprofits; school, scouting, sports and church groups; cafe pages request 501(c)(3) or W-9."
+      ],
+      "application_url": "https://fundraising.panerabread.com/locations",
+      "application_instructions": "Select the exact cafe, available format and date; obtain acceptance email.",
+      "terms": [
+        "One event per 30 days; no flyer distribution near cafe.",
+        "At cafes with displayed standard terms: in-cafe 4–8 pm; pickup online code FUND4U on event day.",
+        "No current December date availability was established; stale calendar months are not live inventory."
+      ],
+      "source_ids": [
+        "panera-overview"
+      ],
+      "checked_at": "2026-12-01"
+    },
+    {
+      "key": "alpaca-chicken:fundraising",
+      "business_key": "alpaca-chicken",
+      "name": "In-store fundraising",
+      "canonical_program_id": null,
+      "status": "confirmed",
+      "benefit": {
+        "kind": "percentage",
+        "percent": 20,
+        "basis": "eligible product sales",
+        "minimum_sales_usd": 150
+      },
+      "eligibility": [
+        "Tax-deductible organizations, schools, youth teams, college groups and nonprofits; federal tax ID except public schools/districts."
+      ],
+      "application_url": "https://alpacachicken.force4good.com/apply",
+      "application_instructions": "Select restaurant/date, submit organization details, obtain email approval and execute donation agreement.",
+      "terms": [
+        "Tax, shipping, gift cards, alcohol and delivery excluded.",
+        "Participation selector did not render in accessible page; no store upgraded from the locator alone."
+      ],
+      "source_ids": [
+        "alpaca-program",
+        "alpaca-apply"
+      ],
+      "checked_at": "2026-12-01"
+    },
+    {
+      "key": "city-barbeque:fundraising",
+      "business_key": "city-barbeque",
+      "name": "Community fundraising",
+      "canonical_program_id": null,
+      "status": "confirmed",
+      "benefit": {
+        "kind": "percentage",
+        "percent": 20,
+        "basis": "associated sales; exclusions/minimum not established"
+      },
+      "eligibility": [
+        "Nonprofits and community groups; exact approval criteria require application."
+      ],
+      "application_url": "https://citybbq.force4good.com/",
+      "application_instructions": "Apply through the official linked portal for the chosen restaurant and request written requirements.",
+      "terms": [
+        "Portal did not render a participating-store selector; rates are program-level only."
+      ],
+      "source_ids": [
+        "city-program"
+      ],
+      "checked_at": "2026-12-01"
+    },
+    {
+      "key": "jenis:fundraising",
+      "business_key": "jenis",
+      "name": "Ice Cream Social",
+      "canonical_program_id": null,
+      "status": "confirmed",
+      "benefit": {
+        "kind": "percentage",
+        "percent": 25,
+        "basis": "all in-store sales during approved event, not just supporter purchases"
+      },
+      "eligibility": [
+        "501(c)(3) nonprofits; religious, political, individual and for-profit causes excluded."
+      ],
+      "application_url": "https://fundraising.jenis.com/",
+      "application_instructions": "Choose local shop and format, apply at least four weeks ahead.",
+      "terms": [
+        "Monday–Thursday, end before 7 pm, maximum three hours.",
+        "One location per event and one event per 30 days. Delivery, website, tips and gift cards excluded.",
+        "Some midday slots are June–September only; do not offer those in December."
+      ],
+      "source_ids": [
+        "jenis-program"
+      ],
+      "checked_at": "2026-12-01"
+    },
+    {
+      "key": "quickies-car-wash:fundraising",
+      "business_key": "quickies-car-wash",
+      "name": "Digital car wash fundraising",
+      "canonical_program_id": null,
+      "status": "confirmed",
+      "benefit": {
+        "kind": "percentage",
+        "percent": 50,
+        "basis": "wash purchases through assigned fundraising link"
+      },
+      "eligibility": [
+        "Schools, teams and nonprofits."
+      ],
+      "application_url": "https://carwashquickies.com/fundraising/",
+      "application_instructions": "Complete page application; share assigned link, QR or keyword; supporters receive wash coupon by text.",
+      "terms": [
+        "Minimums, payout timing and coupon restrictions not published in reviewed page."
+      ],
+      "source_ids": [
+        "quickies"
+      ],
+      "checked_at": "2026-12-01"
+    },
+    {
+      "key": "hangry-joes:fundraising",
+      "business_key": "hangry-joes",
+      "name": "Durham fundraising nights",
+      "canonical_program_id": null,
+      "status": "confirmed",
+      "benefit": {
+        "kind": "percentage",
+        "percent": 20,
+        "basis": "event sales"
+      },
+      "eligibility": [
+        "Organization approval required; tax status, minimum and exclusions not specified."
+      ],
+      "application_url": "https://hangryjoesdurham.com/fundraising",
+      "application_instructions": "Use local scheduling page or call (984) 367-6753 for availability.",
+      "terms": [
+        "Recommended Mon–Wed 5–8 pm. Show flyer or mention organization before payment.",
+        "No usable current calendar availability confirmed."
+      ],
+      "source_ids": [
+        "hangry"
+      ],
+      "checked_at": "2026-12-01"
+    },
+    {
+      "key": "carolina-car-wash:fundraising",
+      "business_key": "carolina-car-wash",
+      "name": "Car wash events and wash passes",
+      "canonical_program_id": null,
+      "status": "confirmed",
+      "benefit": {
+        "kind": "unknown",
+        "description": "Portion of proceeds retained; percentage and minimum not public."
+      },
+      "eligibility": [
+        "Schools, teams, nonprofits and community projects."
+      ],
+      "application_url": "https://www.carolinacarwashanddetail.com/fundraising",
+      "application_instructions": "Submit contact, location and event date; request program and payout quote.",
+      "terms": [
+        "No public minimum, payout schedule or fixed percentage. Confirm Carrboro fulfillment and selected format."
+      ],
+      "source_ids": [
+        "carolina-wash-program"
+      ],
+      "checked_at": "2026-12-01"
+    },
+    {
+      "key": "galaxy-fun-park:fundraising",
+      "business_key": "galaxy-fun-park",
+      "name": "Fundraising events",
+      "canonical_program_id": null,
+      "status": "confirmed",
+      "benefit": {
+        "kind": "percentage",
+        "percent": 15,
+        "basis": "packages and cafe sales"
+      },
+      "eligibility": [
+        "Organizations and schools; formal tax-status requirements not published."
+      ],
+      "application_url": "mailto:parties@galaxyfunpark.com",
+      "application_instructions": "Call or email event specialist to reserve a Wednesday–Friday fundraiser.",
+      "terms": [
+        "Two-hour unlimited package; general group conditions require confirmation for this format.",
+        "Limited dates; weather deposit rescheduling within 90 days."
+      ],
+      "source_ids": [
+        "galaxy-program",
+        "galaxy-groups"
+      ],
+      "checked_at": "2026-12-01"
+    },
+    {
+      "key": "big-air:fundraising",
+      "business_key": "big-air",
+      "name": "Big Care fundraising",
+      "canonical_program_id": null,
+      "status": "confirmed",
+      "benefit": {
+        "kind": "unknown",
+        "description": "Percentage of ticket sales; rate not public."
+      },
+      "eligibility": [
+        "Schools, teams, youth sports, charities and nonprofits."
+      ],
+      "application_url": "mailto:events@bigairraleigh.com",
+      "application_instructions": "Contact Raleigh events team for written offer and operating status.",
+      "terms": [
+        "Local program is explicit; chain location status conflict is unresolved."
+      ],
+      "source_ids": [
+        "bigair-program"
+      ],
+      "checked_at": "2026-12-01"
+    },
+    {
+      "key": "bumble-brews:fundraising",
+      "business_key": "bumble-brews",
+      "name": "Spirit Nights",
+      "canonical_program_id": null,
+      "status": "confirmed",
+      "benefit": {
+        "kind": "unknown",
+        "description": "Share of proceeds from attendees; percentage not public."
+      },
+      "eligibility": [
+        "Schools, daycares and organizations."
+      ],
+      "application_url": "mailto:info@bumblebrewsplaycafe.com",
+      "application_instructions": "Email the operator for a Spirit Night date, local rate and written agreement.",
+      "terms": [
+        "Do not confuse paid sponsored Open Play packages with fundraiser economics."
+      ],
+      "source_ids": [
+        "bumble"
+      ],
+      "checked_at": "2026-12-01"
+    },
+    {
+      "key": "nc-fun-services:fundraising",
+      "business_key": "nc-fun-services",
+      "name": "Wooden rose fundraising",
+      "canonical_program_id": null,
+      "status": "confirmed",
+      "benefit": {
+        "kind": "unknown",
+        "description": "Resale margin, wholesale pricing and minimum order not public."
+      },
+      "eligibility": [
+        "Groups and schools; confirm account eligibility."
+      ],
+      "application_url": "https://funservicesnc.com/",
+      "application_instructions": "Call/text 919-556-4030 for wooden rose pricing, minimums and fulfillment.",
+      "terms": [
+        "Valentine’s Day, Mother’s Day and school dances suggested; holiday gift shop is a separate format.",
+        "Headquarters does not establish exclusive county coverage."
+      ],
+      "source_ids": [
+        "funservices"
+      ],
+      "checked_at": "2026-12-01"
+    },
+    {
+      "key": "durham-bulls:fundraising",
+      "business_key": "durham-bulls",
+      "name": "Nonprofit concessions fundraising",
+      "canonical_program_id": null,
+      "status": "confirmed",
+      "benefit": {
+        "kind": "unknown",
+        "description": "Concessions profit sharing; rate, guaranteed earnings and next season openings not published."
+      },
+      "eligibility": [
+        "501(c)(3) organizations with liability insurance; four volunteers per game, ten-game commitment; volunteers 18+."
+      ],
+      "application_url": "https://www.milb.com/durham/ballpark/non-profit-fundraising",
+      "application_instructions": "Use Andrew Houston contact on official page; join availability list.",
+      "terms": [
+        "Season contract; four–five hours per volunteer, five–six for leader.",
+        "Alcohol service training required; no organization capital investment required."
+      ],
+      "source_ids": [
+        "bulls-program"
+      ],
+      "checked_at": "2026-12-01"
+    },
+    {
+      "key": "buds-tavern:fundraising",
+      "business_key": "buds-tavern",
+      "name": "Custom fundraiser events",
+      "canonical_program_id": null,
+      "status": "confirmed",
+      "benefit": {
+        "kind": "unknown",
+        "description": "Custom arrangement; no standard benefit or fee schedule published."
+      },
+      "eligibility": [
+        "Local causes; operator review; legal/tax-status criteria not specified."
+      ],
+      "application_url": "https://www.budstavernnc.com/contact",
+      "application_instructions": "Submit desired date/time and cause; request written net proceeds, costs, exclusions and payout.",
+      "terms": [
+        "Historical charity events are not a standing 100% offer for new groups."
+      ],
+      "source_ids": [
+        "buds-program"
+      ],
+      "checked_at": "2026-12-01"
+    },
+    {
+      "key": "homeslice-tavern:fundraising",
+      "business_key": "homeslice-tavern",
+      "name": "Historical BBQ benefit / prospective partner",
+      "canonical_program_id": null,
+      "status": "unverified",
+      "benefit": {
+        "kind": "unknown",
+        "description": "No official open fundraising offer or financial terms verified."
+      },
+      "eligibility": [
+        "Unknown."
+      ],
+      "application_url": "mailto:info@homeslicetavern.com",
+      "application_instructions": "Ask whether outside organizations can book fundraisers; confirm terms before creating a program.",
+      "terms": [
+        "Discovery only; September event is past."
+      ],
+      "source_ids": [
+        "homeslice-address",
+        "homeslice-event"
+      ],
+      "checked_at": "2026-12-01"
+    },
+    {
+      "key": "maple-view:fundraising",
+      "business_key": "maple-view",
+      "name": "Fundraising event donations",
+      "canonical_program_id": null,
+      "status": "in-kind-only",
+      "benefit": {
+        "kind": "in-kind",
+        "description": "Potential prize certificates; no cash revenue share established."
+      },
+      "eligibility": [
+        "Local fundraising organizations; operator review."
+      ],
+      "application_url": "https://mapleviewfarm.com/home/sample-page-2/ice-cream/",
+      "application_instructions": "Mail organizational letterhead request to Promotions Department at listed address 3–4 weeks ahead.",
+      "terms": [
+        "Late requests not reviewed; in-kind support is discretionary."
+      ],
+      "source_ids": [
+        "mapleview"
+      ],
+      "checked_at": "2026-12-01"
+    },
+    {
+      "key": "quail-ridge:fundraising",
+      "business_key": "quail-ridge",
+      "name": "Literacy-focused donation requests",
+      "canonical_program_id": null,
+      "status": "in-kind-only",
+      "benefit": {
+        "kind": "in-kind",
+        "description": "Discretionary donation; no amount or recurring fundraising margin public."
+      },
+      "eligibility": [
+        "Literacy-based or literacy-driven organizations prioritized."
+      ],
+      "application_url": "https://quailridgebooks.com/donations",
+      "application_instructions": "Complete online donation form; allow stated ten-business-day response.",
+      "terms": [
+        "Cannot fulfill all requests; no guaranteed cash fundraiser."
+      ],
+      "source_ids": [
+        "quail-program"
+      ],
+      "checked_at": "2026-12-01"
+    },
+    {
+      "key": "page-158:fundraising",
+      "business_key": "page-158",
+      "name": "Used book fundraiser for named literacy charity",
+      "canonical_program_id": null,
+      "status": "restricted-beneficiary",
+      "benefit": {
+        "kind": "restricted-beneficiary",
+        "description": "All proceeds to New Kids on the Books; no benefit to arbitrary applicant groups."
+      },
+      "eligibility": [
+        "Named beneficiary only; outside applications not established."
+      ],
+      "application_url": "https://page158books.com/",
+      "application_instructions": "Contact store only to ask whether other partnership formats exist.",
+      "terms": [
+        "October 2026 event is historical; recurring cadence does not imply outside eligibility."
+      ],
+      "source_ids": [
+        "page158"
+      ],
+      "checked_at": "2026-12-01"
+    },
+    {
+      "key": "bojangles:fundraising",
+      "business_key": "bojangles",
+      "name": "Share Nights — franchise inquiry",
+      "canonical_program_id": "prog_510170",
+      "status": "unverified",
+      "benefit": {
+        "kind": "unknown",
+        "description": "Pilot has operator-dependent programs; no current Louisburg financial terms established."
+      },
+      "eligibility": [
+        "Local operator approval; current eligibility unknown."
+      ],
+      "application_url": "https://www.bojanglesrdu.com/locations/louisburg/",
+      "application_instructions": "Call Louisburg at 919-496-6879; confirm operator offers program and supply written terms.",
+      "terms": [
+        "Do not transfer another franchise’s rate or coupon terms."
+      ],
+      "source_ids": [
+        "bojangles-louisburg"
+      ],
+      "checked_at": "2026-12-01"
+    },
+    {
+      "key": "zaxbys:fundraising",
+      "business_key": "zaxbys",
+      "name": "Spirit Nights — operator inquiry",
+      "canonical_program_id": "prog_500038",
+      "status": "unverified",
+      "benefit": {
+        "kind": "unknown",
+        "description": "Louisburg rate not established; do not inherit unrelated licensee terms."
+      },
+      "eligibility": [
+        "Exact operator criteria unknown."
+      ],
+      "application_url": "https://www.zaxbys.com/locations/nc/louisburg/790-retail-way/catering",
+      "application_instructions": "Call location to identify operator and request fundraising contact.",
+      "terms": [
+        "AMG program cannot be attributed to Louisburg without ownership evidence."
+      ],
+      "source_ids": [
+        "zax-amg"
+      ],
+      "checked_at": "2026-12-01"
+    },
+    {
+      "key": "smithfields:fundraising",
+      "business_key": "smithfields",
+      "name": "Spirit Nights",
+      "canonical_program_id": "prog_500030",
+      "status": "confirmed",
+      "benefit": {
+        "kind": "percentage",
+        "percent": 30,
+        "basis": "qualified declared fundraiser sales"
+      },
+      "eligibility": [
+        "Churches, schools, teams and local organizations; W-9 required."
+      ],
+      "application_url": "https://www.scnbnc.com/fundraising/",
+      "application_instructions": "Provide organization, turnout, preferred store and three Mon–Wed dates; await approval.",
+      "terms": [
+        "Check within 14 business days; customers must declare cause at cashier.",
+        "Exact selected-store participation was not readable."
+      ],
+      "source_ids": [
+        "smithfields-program"
+      ],
+      "checked_at": "2026-12-01"
+    },
+    {
+      "key": "culvers:fundraising",
+      "business_key": "culvers",
+      "name": "Share Nights — Clayton inquiry",
+      "canonical_program_id": "prog_500040",
+      "status": "unverified",
+      "benefit": {
+        "kind": "unknown",
+        "description": "No Clayton percentage or minimum verified."
+      },
+      "eligibility": [
+        "Operator approval; local terms unknown."
+      ],
+      "application_url": "https://www.culvers.com/restaurants/clayton-nc-us-hwy-70",
+      "application_instructions": "Contact owner/store; request Share Night eligibility and signed economics.",
+      "terms": [
+        "Wake Forest evidence must not be applied to Clayton."
+      ],
+      "source_ids": [
+        "culvers-clayton"
+      ],
+      "checked_at": "2026-12-01"
+    },
+    {
+      "key": "barnes-noble:fundraising",
+      "business_key": "barnes-noble",
+      "name": "Bookfairs",
+      "canonical_program_id": "prog_500056",
+      "status": "confirmed",
+      "benefit": {
+        "kind": "unknown",
+        "description": "Benefit schedule and local sales thresholds require store quote."
+      },
+      "eligibility": [
+        "PreK–12 schools and nonprofit arts, literacy, humane and service organizations."
+      ],
+      "application_url": "https://stores.barnesandnoble.com/?searchText=Durham",
+      "application_instructions": "Contact chosen store’s bookfair coordinator; request current schedule and agreement.",
+      "terms": [
+        "Do not copy pilot percentage or eight-week lead without current local confirmation."
+      ],
+      "source_ids": [
+        "bn-program"
+      ],
+      "checked_at": "2026-12-01"
+    },
+    {
+      "key": "chipotle:fundraising",
+      "business_key": "chipotle",
+      "name": "Restaurant Fundraiser",
+      "canonical_program_id": "prog_000027",
+      "status": "confirmed",
+      "benefit": {
+        "kind": "percentage",
+        "percent": 25,
+        "basis": "pre-tax supporter sales",
+        "minimum_sales_usd": 150
+      },
+      "eligibility": [
+        "Eligible approved organizations; public school/university payee alternatives to separate W-9 available."
+      ],
+      "application_url": "https://marketing.chipotle.com/partner/fundraiser-request/",
+      "application_instructions": "Select exact store/date and verify organization; obtain written event acceptance.",
+      "terms": [
+        "Pickup with code or cashier declaration counts; delivery does not.",
+        "Current Smithfield selector acceptance not established."
+      ],
+      "source_ids": [
+        "chipotle-program"
+      ],
+      "checked_at": "2026-12-01"
+    },
+    {
+      "key": "panda:fundraising",
+      "business_key": "panda",
+      "name": "Neighborhood Fundraiser — NCCU inquiry",
+      "canonical_program_id": "prog_500006",
+      "status": "confirmed",
+      "benefit": {
+        "kind": "percentage",
+        "percent": 20,
+        "basis": "qualifying neighborhood event sales; not guaranteed at campus store"
+      },
+      "eligibility": [
+        "Organization approval required; campus host eligibility unresolved."
+      ],
+      "application_url": "https://community.pandaexpress.com/fundraisers",
+      "application_instructions": "Check exact campus store availability in official event application.",
+      "terms": [
+        "28% virtual program is separate and does not establish neighborhood participation at NCCU."
+      ],
+      "source_ids": [
+        "panda-program"
+      ],
+      "checked_at": "2026-12-01"
+    },
+    {
+      "key": "lowes-foods:fundraising",
+      "business_key": "lowes-foods",
+      "name": "Club Cash gift-card fundraising",
+      "canonical_program_id": "prog_590031",
+      "status": "confirmed",
+      "benefit": {
+        "kind": "discount",
+        "percent": 6,
+        "basis": "gift card face value purchased",
+        "minimum_order_usd": 500
+      },
+      "eligibility": [
+        "Schools, clubs, churches and nonprofit groups; account approval."
+      ],
+      "application_url": "https://support.lowesfoods.com/hc/en-us/articles/21967981102605-How-do-I-get-started",
+      "application_instructions": "Apply for Club Cash account; confirm fulfillment and gift-card redemption rules.",
+      "terms": [
+        "A store locator alone does not confirm local account fulfillment; this is a card program, not a dine-in event."
+      ],
+      "source_ids": [
+        "lowes-program"
+      ],
+      "checked_at": "2026-12-01"
+    },
+    {
+      "key": "publix:fundraising",
+      "business_key": "publix",
+      "name": "Publix Partners — recheck",
+      "canonical_program_id": "prog_500060",
+      "status": "unverified",
+      "benefit": {
+        "kind": "unknown",
+        "description": "No current December financial benefit verified; do not repeat legacy formula."
+      },
+      "eligibility": [
+        "School participation must be rechecked with community relations."
+      ],
+      "application_url": "https://corporate.publix.com/community/requests/community-relations-contacts",
+      "application_instructions": "Request current school-program documentation and county/location eligibility.",
+      "terms": [
+        "Legacy URL failed; no participation inferred from Clayton store."
+      ],
+      "source_ids": [
+        "publix-program"
+      ],
+      "checked_at": "2026-12-01"
+    },
+    {
+      "key": "chick-fil-a:fundraising",
+      "business_key": "chick-fil-a",
+      "name": "Operator-managed spirit nights — inquiry",
+      "canonical_program_id": "prog_500028",
+      "status": "unverified",
+      "benefit": {
+        "kind": "unknown",
+        "description": "No Smithfield-Selma return, minimum or mobile-order terms established."
+      },
+      "eligibility": [
+        "Local operator approval; eligible groups not verified here."
+      ],
+      "application_url": "https://www.chick-fil-a.com/locations/browse/nc",
+      "application_instructions": "Call Smithfield-Selma operator at 919-938-0058 for current spirit-night policy.",
+      "terms": [
+        "Canonical pilot program is a lead only; do not transfer rates from another store."
+      ],
+      "source_ids": [
+        "cfa-id"
+      ],
+      "checked_at": "2026-12-01"
+    },
+    {
+      "key": "piada:fundraising",
+      "business_key": "piada",
+      "name": "Fundraising day",
+      "canonical_program_id": null,
+      "status": "confirmed",
+      "benefit": {
+        "kind": "percentage",
+        "percent": 20,
+        "basis": "attendee sales including catering",
+        "minimum_sales_usd": 150
+      },
+      "eligibility": [
+        "501(c)(3); able to bring 50 supporters living within five miles, with promotional plan."
+      ],
+      "application_url": "https://mypiada.com/fundraisers",
+      "application_instructions": "Request chosen store/date using official page; agree to requirements.",
+      "terms": [
+        "Check 30 days after event; local acceptance not established."
+      ],
+      "source_ids": [
+        "piada-program"
+      ],
+      "checked_at": "2026-12-01"
+    },
+    {
+      "key": "shake-shack:fundraising",
+      "business_key": "shake-shack",
+      "name": "Donation Days",
+      "canonical_program_id": null,
+      "status": "confirmed",
+      "benefit": {
+        "kind": "percentage",
+        "percent": 25,
+        "basis": "qualifying orders; delivery eligibility conflict unresolved"
+      },
+      "eligibility": [
+        "501(c)(3); personal, for-profit, political, and religious-purpose requests excluded."
+      ],
+      "application_url": "https://shakeshack.com/fundraising",
+      "application_instructions": "Apply at least two weeks ahead; supply EIN and accurate legal name; ask about threshold/payment form.",
+      "terms": [
+        "$100 donation threshold; card rather than check below threshold.",
+        "Page conflicts on app delivery; obtain written terms, do not promise delivery credit."
+      ],
+      "source_ids": [
+        "shake-program"
+      ],
+      "checked_at": "2026-12-01"
+    },
+    {
+      "key": "brixx:fundraising",
+      "business_key": "brixx",
+      "name": "Brixx Buxx",
+      "canonical_program_id": null,
+      "status": "confirmed",
+      "benefit": {
+        "kind": "per-item",
+        "adult_pizza_usd": 4,
+        "kids_pizza_usd": 1,
+        "basis": "qualifying pizza purchases with event flyer"
+      },
+      "eligibility": [
+        "Schools, churches, nonprofits and charitable organizations."
+      ],
+      "application_url": "https://brixxpizza.com/our-community/",
+      "application_instructions": "Speak to chosen store general manager to conceive, schedule and promote event.",
+      "terms": [
+        "Brand explicitly says each location; obtain store-level agreement before confirming local terms."
+      ],
+      "source_ids": [
+        "brixx-program"
+      ],
+      "checked_at": "2026-12-01"
+    },
+    {
+      "key": "autobell:fundraising",
+      "business_key": "autobell",
+      "name": "Card fundraising",
+      "canonical_program_id": "prog_500076",
+      "status": "confirmed",
+      "benefit": {
+        "kind": "unknown",
+        "description": "Program confirmed locally; current margin and card denomination not reverified. Baseline 50% is not asserted as current."
+      },
+      "eligibility": [
+        "Local nonprofits, schools and sports teams; approval required."
+      ],
+      "application_url": "https://www.autobell.com/fundraising/",
+      "application_instructions": "Use official program contact or Durham location for current card agreement.",
+      "terms": [
+        "Do not quote pilot economics without current agreement."
+      ],
+      "source_ids": [
+        "autobell-durham",
+        "autobell-program"
+      ],
+      "checked_at": "2026-12-01"
+    },
+    {
+      "key": "locopops:fundraising",
+      "business_key": "locopops",
+      "name": "School spirit nights — merchant verification pending",
+      "canonical_program_id": null,
+      "status": "unverified",
+      "benefit": {
+        "kind": "unknown",
+        "description": "No merchant-published current percentage, minimum or payout verified."
+      },
+      "eligibility": [
+        "School event observed; open eligibility unknown."
+      ],
+      "application_url": "https://ilovelocopops.com/",
+      "application_instructions": "Request merchant’s current fundraising policy and application instructions.",
+      "terms": [
+        "Current beneficiary event is corroboration only and does not establish an open recurring program."
+      ],
+      "source_ids": [
+        "locopops-event"
+      ],
+      "checked_at": "2026-12-01"
+    },
+    {
+      "key": "kona-ice:fundraising",
+      "business_key": "kona-ice",
+      "name": "Event-day giveback",
+      "canonical_program_id": "prog_510420",
+      "status": "confirmed",
+      "benefit": {
+        "kind": "unknown",
+        "description": "Operator fundraising confirmed; percentage and event minimum require quote."
+      },
+      "eligibility": [
+        "Schools, youth sports and community event groups; operator approval."
+      ],
+      "application_url": "https://www.kona-ice.com/local-site/kona-ice-of-clayton/",
+      "application_instructions": "Submit event date, address and ZIP through operator booking request or call 919-262-8605; obtain territory acceptance and written giveback.",
+      "terms": [
+        "Mobile operator; do not geocode as storefront or assign exclusive county coverage from name.",
+        "Exact event ZIP must be approved; weather/season and minimum charges require agreement."
+      ],
+      "source_ids": [
+        "kona-clayton"
+      ],
+      "checked_at": "2026-12-01"
+    }
+  ],
+  "sources": [
+    {
+      "id": "panera-directory",
+      "url": "https://fundraising.panerabread.com/locations/near/north-carolina/durham",
+      "title": "Panera Durham participating fundraising directory",
+      "checked_at": "2026-12-01",
+      "access": "page-text",
+      "authority": "official",
+      "finding": "Explicitly lists five Durham participating cafes and street addresses. Individual Gateway page failed to fetch; directory supports participation but not its rate."
+    },
+    {
+      "id": "panera-overview",
+      "url": "https://fundraising.panerabread.com/",
+      "title": "Panera program overview",
+      "checked_at": "2026-12-01",
+      "access": "page-text",
+      "authority": "official",
+      "finding": "20% or 25% and $100–$150 minimum vary by cafe. Gift cards, catering and third-party delivery excluded."
+    },
+    {
+      "id": "panera-clayton-hwy-42-ne-flowers-pkwy",
+      "url": "https://fundraising.panerabread.com/locations/clayton-hwy-42-ne-flowers-pkwy",
+      "title": "Panera Clayton – Highway 42",
+      "checked_at": "2026-12-01",
+      "access": "page-text",
+      "authority": "official",
+      "finding": "25% qualifying net sales; $150 minimum."
+    },
+    {
+      "id": "panera-smithfield-e-market-st-west-of-i-95",
+      "url": "https://fundraising.panerabread.com/locations/smithfield-e-market-st-west-of-i-95",
+      "title": "Panera Smithfield – E Market",
+      "checked_at": "2026-12-01",
+      "access": "page-text",
+      "authority": "official",
+      "finding": "Store-specific fundraiser request page supplies address but no readable rate/format terms."
+    },
+    {
+      "id": "panera-duke-university-the-broadhead-center-west-union-building-main-floor",
+      "url": "https://fundraising.panerabread.com/locations/duke-university-the-broadhead-center-west-union-building-main-floor",
+      "title": "Panera Duke University – Broadhead Center",
+      "checked_at": "2026-12-01",
+      "access": "page-text",
+      "authority": "official",
+      "finding": "25% qualifying net sales; $150 minimum. Campus access/hours require confirmation."
+    },
+    {
+      "id": "panera-durham-gateway-terrace-off-watkins-rd",
+      "url": "https://fundraising.panerabread.com/locations/durham-gateway-terrace-off-watkins-rd",
+      "title": "Panera Durham – Gateway Terrace",
+      "checked_at": "2026-12-01",
+      "access": "fetch-failed",
+      "authority": "official",
+      "finding": "Individual page fetch failed; use participating directory for identity/participation."
+    },
+    {
+      "id": "panera-durham-shoppes-at-independence",
+      "url": "https://fundraising.panerabread.com/locations/durham-shoppes-at-independence",
+      "title": "Panera Durham – Shoppes at Independence",
+      "checked_at": "2026-12-01",
+      "access": "page-text",
+      "authority": "official",
+      "finding": "25% qualifying net sales; $150 minimum."
+    },
+    {
+      "id": "panera-durham-shops-at-erwin-mill",
+      "url": "https://fundraising.panerabread.com/locations/durham-shops-at-erwin-mill",
+      "title": "Panera Durham – Shops at Erwin Mill",
+      "checked_at": "2026-12-01",
+      "access": "page-text",
+      "authority": "official",
+      "finding": "Page lists a standard 25% format and a July 1–31 2026 30% promotion; displayed description is the expired July offer. Recheck standard terms before quoting."
+    },
+    {
+      "id": "panera-durham-the-streets-at-southpoint-level-1",
+      "url": "https://fundraising.panerabread.com/locations/durham-the-streets-at-southpoint-level-1",
+      "title": "Panera Durham – Streets at Southpoint",
+      "checked_at": "2026-12-01",
+      "access": "page-text",
+      "authority": "official",
+      "finding": "Store-specific fundraiser request page supplies address but no readable rate/format terms."
+    },
+    {
+      "id": "panera-chapel-hill-w-franklin-st-west-of-columbia-st",
+      "url": "https://fundraising.panerabread.com/locations/chapel-hill-w-franklin-st-west-of-columbia-st",
+      "title": "Panera Chapel Hill – W Franklin",
+      "checked_at": "2026-12-01",
+      "access": "page-text",
+      "authority": "official",
+      "finding": "25% qualifying net sales; $150 minimum."
+    },
+    {
+      "id": "alpaca-program",
+      "url": "https://www.alpacachicken.com/donations/",
+      "title": "Alpaca gives back",
+      "checked_at": "2026-12-01",
+      "access": "page-text",
+      "authority": "official",
+      "finding": "Official brand page links to its Force4Good application."
+    },
+    {
+      "id": "alpaca-apply",
+      "url": "https://alpacachicken.force4good.com/apply",
+      "title": "Alpaca application terms",
+      "checked_at": "2026-12-01",
+      "access": "search-indexed-official",
+      "authority": "official",
+      "finding": "20% eligible sales if $150 minimum met; tax, shipping, gift cards, alcohol and delivery excluded. Federal tax ID generally required except public schools; execute agreement; no onsite solicitation."
+    },
+    {
+      "id": "alpaca-locations",
+      "url": "https://www.alpacachicken.com/locations/",
+      "title": "Alpaca locations",
+      "checked_at": "2026-12-01",
+      "access": "page-text",
+      "authority": "official",
+      "finding": "Official operating-store addresses. Miami Blvd is coming soon and excluded. Location presence does not certify fundraiser participation."
+    },
+    {
+      "id": "city-program",
+      "url": "https://www.citybbq.com/community",
+      "title": "City Barbeque community",
+      "checked_at": "2026-12-01",
+      "access": "page-text",
+      "authority": "official",
+      "finding": "Official program offers 20% of associated sales and links to Force4Good."
+    },
+    {
+      "id": "city-locations",
+      "url": "https://catering.citybbq.com/online/viewAllLocations",
+      "title": "City Barbeque official catering locations",
+      "checked_at": "2026-12-01",
+      "access": "page-text",
+      "authority": "official",
+      "finding": "Six relevant Triangle store addresses; catering ordering directory is identity evidence, not fundraising participation."
+    },
+    {
+      "id": "jenis-program",
+      "url": "https://fundraising.jenis.com/",
+      "title": "Jeni’s ice cream socials",
+      "checked_at": "2026-12-01",
+      "access": "page-text",
+      "authority": "official",
+      "finding": "25% of all in-store sales; 501(c)(3) only; Mon–Thu before 7 pm, at most 3 hours; apply 4 weeks ahead. Excludes religious/political/personal/for-profit causes. Check expected within 4 weeks."
+    },
+    {
+      "id": "jenis-village-district",
+      "url": "https://fundraising.jenis.com/locations/village-district",
+      "title": "Jeni’s Village District",
+      "checked_at": "2026-12-01",
+      "access": "page-text",
+      "authority": "official",
+      "finding": "Specific shop fundraiser booking page confirms identity, participation and 25% in-store benefit."
+    },
+    {
+      "id": "jenis-brightleaf",
+      "url": "https://fundraising.jenis.com/locations/brightleaf",
+      "title": "Jeni’s Brightleaf",
+      "checked_at": "2026-12-01",
+      "access": "page-text",
+      "authority": "official",
+      "finding": "Specific shop fundraiser booking page confirms identity, participation and 25% in-store benefit."
+    },
+    {
+      "id": "jenis-university-place",
+      "url": "https://fundraising.jenis.com/locations/university-place",
+      "title": "Jeni’s University Place",
+      "checked_at": "2026-12-01",
+      "access": "page-text",
+      "authority": "official",
+      "finding": "Specific shop fundraiser booking page confirms identity, participation and 25% in-store benefit."
+    },
+    {
+      "id": "quickies",
+      "url": "https://carwashquickies.com/fundraising/",
+      "title": "Quickies Cary fundraising",
+      "checked_at": "2026-12-01",
+      "access": "page-text",
+      "authority": "official",
+      "finding": "102 Baines Court, Cary NC 27511. Digital link/QR/keyword wash sales return 50% to school, team or nonprofit. Application form on page."
+    },
+    {
+      "id": "hangry",
+      "url": "https://hangryjoesdurham.com/fundraising",
+      "title": "Hangry Joe’s Durham fundraising",
+      "checked_at": "2026-12-01",
+      "access": "page-text",
+      "authority": "official",
+      "finding": "1125 NC-54 #201, Durham NC 27707. 20% event sales; recommended Mon/Tue/Wed 5–8 pm; flyer or mention before payment; scheduling widget shows no slots in displayed month."
+    },
+    {
+      "id": "carolina-wash-program",
+      "url": "https://www.carolinacarwashanddetail.com/fundraising",
+      "title": "Carolina Car Wash fundraising",
+      "checked_at": "2026-12-01",
+      "access": "page-text",
+      "authority": "official",
+      "finding": "Offers car wash events and wash passes to schools, teams, nonprofits and community projects; rate not specified; form requests location and event date."
+    },
+    {
+      "id": "carolina-wash-address",
+      "url": "https://www.carolinacarwashanddetail.com/",
+      "title": "Carolina Car Wash Carrboro address",
+      "checked_at": "2026-12-01",
+      "access": "page-text",
+      "authority": "official",
+      "finding": "414 East Main Street, Carrboro NC 27510. Site title/marketing mentions Chapel Hill and Durham but does not establish a Durham storefront."
+    },
+    {
+      "id": "galaxy-program",
+      "url": "https://galaxyfunpark.com/group-outings/fundraising-events/",
+      "title": "Galaxy Fun Park fundraising",
+      "checked_at": "2026-12-01",
+      "access": "page-text",
+      "authority": "official",
+      "finding": "Wednesday–Friday year-round; two-hour attractions/trampoline event, socks included. Organization receives 15% of package and cafe sales. Contact 919-584-4000 or parties@galaxyfunpark.com."
+    },
+    {
+      "id": "galaxy-address",
+      "url": "https://galaxyfunpark.com/",
+      "title": "Galaxy Fun Park address",
+      "checked_at": "2026-12-01",
+      "access": "page-text",
+      "authority": "official",
+      "finding": "14460 Falls of Neuse Rd, Raleigh NC 27614."
+    },
+    {
+      "id": "galaxy-groups",
+      "url": "https://galaxyfunpark.com/group-outings/",
+      "title": "Galaxy general group rules",
+      "checked_at": "2026-12-01",
+      "access": "page-text",
+      "authority": "official",
+      "finding": "General groups: minimum 15, recommend week advance, $200 nonrefundable deposit, one balance payment; ask whether fundraiser-specific rules differ."
+    },
+    {
+      "id": "bigair-program",
+      "url": "https://www.bigairusa.com/big-care/raleigh",
+      "title": "Big Air Raleigh Big Care",
+      "checked_at": "2026-12-01",
+      "access": "page-text",
+      "authority": "official",
+      "finding": "Raleigh page offers ticket programs returning an unspecified percentage; schools, teams, charities and nonprofits; events@bigairraleigh.com."
+    },
+    {
+      "id": "bigair-address",
+      "url": "https://www.bigairusa.com/hours-and-information/raleigh",
+      "title": "Big Air Raleigh local hours and address",
+      "checked_at": "2026-12-01",
+      "access": "page-text",
+      "authority": "official",
+      "finding": "6421 Hilburn Dr, Raleigh NC 27613. Local page has hours, but chain locator contains Coming Soon labels; resolve operating-status inconsistency before publication."
+    },
+    {
+      "id": "bumble",
+      "url": "https://www.bumblebrewsplaycafe.com/uploads/b/77c2a9e0-685d-11ee-8a80-59368a75ef5b/NewCorporate%20Events%202.pdf",
+      "title": "Bumble Brews official partnership brochure",
+      "checked_at": "2026-12-01",
+      "access": "official-pdf-text",
+      "authority": "official",
+      "finding": "Brochure pp.1–2 lists Raleigh/Cary addresses and Spirit Nights: schools, daycares and organizations receive part of attendee proceeds; rate not published. Paid sponsored play tiers are separate, not fundraising returns."
+    },
+    {
+      "id": "funservices",
+      "url": "https://funservicesnc.com/",
+      "title": "North Carolina Fun Services",
+      "checked_at": "2026-12-01",
+      "access": "page-text",
+      "authority": "official",
+      "finding": "Family-owned Youngsville supplier at 20-A Winash Way NC 27596. Wooden rose sales explicitly offered for group fundraising. Holiday gift shops also offered; no current profit schedule on homepage."
+    },
+    {
+      "id": "bulls-program",
+      "url": "https://www.milb.com/durham/ballpark/non-profit-fundraising",
+      "title": "Durham Bulls nonprofit fundraising",
+      "checked_at": "2026-12-01",
+      "access": "page-text",
+      "authority": "official",
+      "finding": "Season concessions program: four volunteers per game, minimum ten games, age 18+, 501(c)(3), liability insurance, alcohol training; join coordinator waitlist. Commission rate not public."
+    },
+    {
+      "id": "buds-program",
+      "url": "https://www.budstavernnc.com/services-6",
+      "title": "Bud’s Tavern fundraiser requests",
+      "checked_at": "2026-12-01",
+      "access": "page-text",
+      "authority": "official",
+      "finding": "Explicit invitation to host fundraisers; no standard revenue share, fees or eligibility terms published."
+    },
+    {
+      "id": "buds-address",
+      "url": "https://www.budstavernnc.com/contact",
+      "title": "Bud’s Tavern contact",
+      "checked_at": "2026-12-01",
+      "access": "page-text",
+      "authority": "official",
+      "finding": "823 Youngsville Blvd S, Youngsville NC 27596; 919-566-2727; BudsTavernNC@gmail.com; inquiry form includes date/time."
+    },
+    {
+      "id": "homeslice-address",
+      "url": "https://homeslicetavern.com/reservations",
+      "title": "HomeSlice Tavern contact",
+      "checked_at": "2026-12-01",
+      "access": "page-text",
+      "authority": "official",
+      "finding": "111 East Persimmon Street, Youngsville NC 27596; info@homeslicetavern.com. No standing fundraiser terms in reviewed official page."
+    },
+    {
+      "id": "homeslice-event",
+      "url": "https://happeningnext.com/event/youngsvilles-4th-annual-bbq-cook-off-fundraiser-eid1ef0l57ctjcr",
+      "title": "HomeSlice historical event lead",
+      "checked_at": "2026-12-01",
+      "access": "third-party-discovery",
+      "authority": "secondary",
+      "finding": "Third-party September 26 2026 BBQ fundraiser listing; not evidence of an open fundraiser program."
+    },
+    {
+      "id": "mapleview",
+      "url": "https://mapleviewfarm.com/home/sample-page-2/ice-cream/",
+      "title": "Maple View Farm donation requests",
+      "checked_at": "2026-12-01",
+      "access": "page-text",
+      "authority": "official",
+      "finding": "Request on organizational letterhead, mail to Promotions Department, 6900 Rocky Ridge Road, Hillsborough NC 27278, 3–4 weeks ahead; include attendance/contact details. Prize certificates when possible."
+    },
+    {
+      "id": "quail-program",
+      "url": "https://quailridgebooks.com/donations",
+      "title": "Quail Ridge Books donation requests",
+      "checked_at": "2026-12-01",
+      "access": "page-text",
+      "authority": "official",
+      "finding": "Independent store prioritizes literacy causes; use online request form; response within ten business days stated during high demand. No open sales-share rate."
+    },
+    {
+      "id": "quail-address",
+      "url": "https://quailridgebooks.com/aboutus",
+      "title": "Quail Ridge Books address",
+      "checked_at": "2026-12-01",
+      "access": "page-text",
+      "authority": "official",
+      "finding": "4209-100 Lassiter Mill Road, Raleigh NC 27609."
+    },
+    {
+      "id": "page158",
+      "url": "https://page158books.com/event/2026-10-05/first-day-used-book-fundraiser",
+      "title": "Page 158 used book charity fundraiser",
+      "checked_at": "2026-12-01",
+      "access": "page-text",
+      "authority": "official",
+      "finding": "415 Brooks Street Suite B, Wake Forest NC 27587. Quarterly used book sale benefits its own New Kids on the Books literacy charity; not an open outside-beneficiary fundraiser."
+    },
+    {
+      "id": "bojangles-louisburg",
+      "url": "https://www.bojanglesrdu.com/locations/louisburg/",
+      "title": "Tri-Arc Bojangles Louisburg",
+      "checked_at": "2026-12-01",
+      "access": "page-text",
+      "authority": "official",
+      "finding": "12 Golden Leaf Dr, Louisburg NC 27549; franchise operator identity only."
+    },
+    {
+      "id": "zax-louisburg",
+      "url": "https://www.zaxbys.com/locations/nc/louisburg/790-retail-way/catering",
+      "title": "Zaxbys Louisburg",
+      "checked_at": "2026-12-01",
+      "access": "page-text",
+      "authority": "official",
+      "finding": "790 Retail Way, Louisburg NC 27549; 919-340-2445. Identity/catering source, not fundraiser evidence."
+    },
+    {
+      "id": "zax-amg",
+      "url": "https://www.zaxbysamg.com/fundraising",
+      "title": "Zaxbys AMG franchise fundraising",
+      "checked_at": "2026-12-01",
+      "access": "page-text",
+      "authority": "official",
+      "finding": "Specific licensee accepts school/church/team/social-club requests. No evidence Louisburg belongs to that licensee."
+    },
+    {
+      "id": "smithfields-program",
+      "url": "https://www.scnbnc.com/fundraising/",
+      "title": "Smithfield’s fundraising",
+      "checked_at": "2026-12-01",
+      "access": "page-text",
+      "authority": "official",
+      "finding": "30% rebate at participating locations, Mon–Wed, W-9 required, customers declare cause to cashier, check within 14 business days; store/date approval required. Selector store options not readable."
+    },
+    {
+      "id": "smithfields-clayton",
+      "url": "https://www.scnbnc.com/door-dash/",
+      "title": "Smithfield’s official selected-store list",
+      "checked_at": "2026-12-01",
+      "access": "page-text",
+      "authority": "official",
+      "finding": "Lists 10414 Highway 70 West, Clayton NC 27520, and 7911 Fayetteville Rd, Raleigh NC 27603; ordering eligibility is not fundraiser participation."
+    },
+    {
+      "id": "smithfields-smithfield",
+      "url": "https://www.scnbnc.com/employment/edit-stores/",
+      "title": "Smithfield’s public store identity list",
+      "checked_at": "2026-12-01",
+      "access": "page-text",
+      "authority": "official",
+      "finding": "Lists Smithfield at 924 Brightleaf Blvd, Smithfield NC 27577. Public historical store table needs address currency check before ingestion; no private fields retained."
+    },
+    {
+      "id": "culvers-clayton",
+      "url": "https://www.culvers.com/restaurants/clayton-nc-us-hwy-70",
+      "title": "Culver’s Clayton",
+      "checked_at": "2026-12-01",
+      "access": "page-text",
+      "authority": "official",
+      "finding": "11959 Clayton Blvd, Clayton NC; owner Erik Neudecker; 919-243-8448. No current Share Night terms in reviewed page."
+    },
+    {
+      "id": "bn-program",
+      "url": "https://www.barnesandnobleinc.com/our-stores-communities/bookfairs/",
+      "title": "Barnes & Noble Bookfairs",
+      "checked_at": "2026-12-01",
+      "access": "page-text",
+      "authority": "official",
+      "finding": "Supports preK–12 schools and nonprofit arts/literacy/humane/service organizations. Contact local store. Current page does not publish a fixed percentage."
+    },
+    {
+      "id": "bn-locations",
+      "url": "https://stores.barnesandnoble.com/?searchText=Durham",
+      "title": "Barnes & Noble store locator",
+      "checked_at": "2026-12-01",
+      "access": "page-text",
+      "authority": "official",
+      "finding": "Lists Southpoint, New Hope Commons and University Place Chapel Hill addresses. Locator is not a list of approved bookfair locations."
+    },
+    {
+      "id": "chipotle-id",
+      "url": "https://locations.chipotle.com/nc/smithfield/120-s-equity-dr",
+      "title": "Chipotle Smithfield",
+      "checked_at": "2026-12-01",
+      "access": "page-text",
+      "authority": "official",
+      "finding": "120 S Equity Dr, Smithfield NC 27577. Identity only."
+    },
+    {
+      "id": "chipotle-program",
+      "url": "https://marketing.chipotle.com/fundraisers/faq",
+      "title": "Chipotle official FAQ",
+      "checked_at": "2026-12-01",
+      "access": "page-text",
+      "authority": "official",
+      "finding": "25% pre-tax supporter sales, $150 minimum, pickup online code or cashier declaration; delivery excluded; payment typically 30–45 days; legal payee/tax requirements apply."
+    },
+    {
+      "id": "panda-id",
+      "url": "https://www.pandaexpress.com/locations/nc/durham/3591",
+      "title": "Panda Express NCCU",
+      "checked_at": "2026-12-01",
+      "access": "page-text",
+      "authority": "official",
+      "finding": "500 Nelson St, Durham NC 27707; university location. No campus-store fundraiser participation established."
+    },
+    {
+      "id": "panda-program",
+      "url": "https://community.pandaexpress.com/fundraisers",
+      "title": "Panda Express fundraising",
+      "checked_at": "2026-12-01",
+      "access": "page-text",
+      "authority": "official",
+      "finding": "Neighborhood 20%; virtual 28%. Exact participating location and channel must be selected; campus licensing can differ."
+    },
+    {
+      "id": "lowes-id",
+      "url": "https://www.lowesfoods.com/Store-Locator/Store-169",
+      "title": "Lowes Foods Clayton",
+      "checked_at": "2026-12-01",
+      "access": "page-text",
+      "authority": "official",
+      "finding": "Store 169 at 11711 Clayton Boulevard, Clayton NC 27520."
+    },
+    {
+      "id": "lowes-program",
+      "url": "https://support.lowesfoods.com/hc/en-us/articles/21967916722189-What-is-Club-Cash",
+      "title": "Lowes Foods Club Cash",
+      "checked_at": "2026-12-01",
+      "access": "page-text",
+      "authority": "official",
+      "finding": "Gift card purchases $500+ receive 6% discount; nonprofit organizations resell at face value; account application required."
+    },
+    {
+      "id": "publix-id",
+      "url": "https://www.publix.com/locations/1727-marketplace-at-flowers-crossroads",
+      "title": "Publix Flowers Crossroads",
+      "checked_at": "2026-12-01",
+      "access": "page-text",
+      "authority": "official",
+      "finding": "24 Publix Dr, Clayton NC 27527, store 1727."
+    },
+    {
+      "id": "publix-program",
+      "url": "https://www.publix.com/partners",
+      "title": "Publix Partners former program URL",
+      "checked_at": "2026-12-01",
+      "access": "fetch-failed",
+      "authority": "official",
+      "finding": "Official legacy URL returned 404 on this run. Baseline existing program is not freshly reverified."
+    },
+    {
+      "id": "cfa-id",
+      "url": "https://www.chick-fil-a.com/locations/browse/nc",
+      "title": "Chick-fil-A NC store list",
+      "checked_at": "2026-12-01",
+      "access": "page-text",
+      "authority": "official",
+      "finding": "Smithfield-Selma at 201 S Endurance Way, Selma NC 27576, 919-938-0058. Store name is not postal city."
+    },
+    {
+      "id": "piada-id",
+      "url": "https://mypiada.com/locations?l=all",
+      "title": "Piada official locations",
+      "checked_at": "2026-12-01",
+      "access": "page-text",
+      "authority": "official",
+      "finding": "Morrisville at 2016 Market Center Drive NC 27560."
+    },
+    {
+      "id": "piada-program",
+      "url": "https://mypiada.com/fundraisers",
+      "title": "Piada official fundraisers",
+      "checked_at": "2026-12-01",
+      "access": "page-text",
+      "authority": "official",
+      "finding": "20% associated sales, catering included; $150 minimum; check 30 days post-event. 501(c)(3), 50 supporters, supporters within five miles and promotion plan requested."
+    },
+    {
+      "id": "shake-id",
+      "url": "https://shakeshack.com/location/morrisville",
+      "title": "Shake Shack Morrisville",
+      "checked_at": "2026-12-01",
+      "access": "page-text",
+      "authority": "official",
+      "finding": "1600 Village Market Place, Morrisville NC 27560."
+    },
+    {
+      "id": "shake-program",
+      "url": "https://shakeshack.com/fundraising",
+      "title": "Shake Shack Donation Days",
+      "checked_at": "2026-12-01",
+      "access": "page-text",
+      "authority": "official",
+      "finding": "25% Donation Days; apply two weeks ahead, 501(c)(3) required; $100 donation threshold, donation card instead below threshold. FAQ excludes delivery despite earlier page delivery language."
+    },
+    {
+      "id": "brixx-id",
+      "url": "https://brixxpizza.com/locations/",
+      "title": "Brixx official locations",
+      "checked_at": "2026-12-01",
+      "access": "page-text",
+      "authority": "official",
+      "finding": "Lists four Wake stores and 501 Meadowmont Village Circle, Chapel Hill. Meadowmont county must be resolved; current list does not establish a Durham-city Brixx."
+    },
+    {
+      "id": "brixx-program",
+      "url": "https://brixxpizza.com/our-community/",
+      "title": "Brixx Buxx fundraising",
+      "checked_at": "2026-12-01",
+      "access": "page-text",
+      "authority": "official",
+      "finding": "Corporate page explicitly describes Brixx Buxx at each location: $4 per adult pizza and $1 per kids pizza with special flyer; schools/churches/nonprofits; contact local general manager."
+    },
+    {
+      "id": "autobell-durham",
+      "url": "https://www.autobell.com/location/north-carolina/durham/5206-nc-55/",
+      "title": "Autobell Durham fundraising",
+      "checked_at": "2026-12-01",
+      "access": "page-text",
+      "authority": "official",
+      "finding": "5206 NC-55, Durham NC 27713; local page explicitly offers fundraising to nonprofits, schools and teams."
+    },
+    {
+      "id": "autobell-program",
+      "url": "https://www.autobell.com/fundraising/",
+      "title": "Autobell fundraising landing",
+      "checked_at": "2026-12-01",
+      "access": "partial-page",
+      "authority": "official",
+      "finding": "Retrieved page rendered only navigation; current card price/margin not independently reverified."
+    },
+    {
+      "id": "locopops-event",
+      "url": "https://www.dpsnc.net/o/moreheadmontessori/",
+      "title": "Morehead Montessori official fundraiser calendar",
+      "checked_at": "2026-12-01",
+      "access": "beneficiary-calendar",
+      "authority": "beneficiary-primary",
+      "finding": "School calendar lists LocoPops Spirit Nights December 1–2 2026 at 2618 Hillsborough Rd Durham NC 27705. Beneficiary evidence, not merchant terms or open booking policy."
+    },
+    {
+      "id": "kona-clayton",
+      "url": "https://www.kona-ice.com/local-site/kona-ice-of-clayton/",
+      "title": "Kona Ice of Clayton operator fundraising",
+      "checked_at": "2026-12-01",
+      "access": "page-text",
+      "authority": "official",
+      "finding": "Local operator explicitly specializes in fundraising; event ZIP/address requested; 919-262-8605. No rate, street office address or exclusive territory boundary published."
+    }
+  ],
+  "candidates": [
+    {
+      "id": "dec26_001",
+      "business_key": "panera",
+      "program_key": "panera:fundraising",
+      "kind": "storefront",
+      "name": "Clayton – Highway 42",
+      "county_fips": "37101",
+      "market": "johnston-county-nc",
+      "address": "81 District Way",
+      "city": "Clayton",
+      "state": "NC",
+      "zip": "27527",
+      "county_assignment": {
+        "method": "address-desk-review",
+        "status": "provisional",
+        "notes": "County is a research assignment, not a ZIP-to-county inference or a completed point-in-polygon match. Validate exact point before production ingestion."
+      },
+      "participation": "confirmed",
+      "identity_source_ids": [
+        "panera-clayton-hwy-42-ne-flowers-pkwy"
+      ],
+      "participation_source_ids": [
+        "panera-clayton-hwy-42-ne-flowers-pkwy"
+      ],
+      "checked_at": "2026-12-01",
+      "verified_at": "2026-12-01",
+      "disposition": "review-for-ingestion",
+      "notes": "Official fundraising listing confirms participation, not an approved event or current date inventory.",
+      "unresolved_fields": [
+        "current-booking-calendar"
+      ],
+      "participation_basis": "booking-directory",
+      "booking_url": "https://fundraising.panerabread.com/locations/clayton-hwy-42-ne-flowers-pkwy",
+      "local_terms": "25% qualifying net sales; $150 minimum."
+    },
+    {
+      "id": "dec26_002",
+      "business_key": "panera",
+      "program_key": "panera:fundraising",
+      "kind": "storefront",
+      "name": "Smithfield – E Market",
+      "county_fips": "37101",
+      "market": "johnston-county-nc",
+      "address": "1716 E Market St",
+      "city": "Smithfield",
+      "state": "NC",
+      "zip": "27577",
+      "county_assignment": {
+        "method": "address-desk-review",
+        "status": "provisional",
+        "notes": "County is a research assignment, not a ZIP-to-county inference or a completed point-in-polygon match. Validate exact point before production ingestion."
+      },
+      "participation": "confirmed",
+      "identity_source_ids": [
+        "panera-smithfield-e-market-st-west-of-i-95"
+      ],
+      "participation_source_ids": [
+        "panera-smithfield-e-market-st-west-of-i-95"
+      ],
+      "checked_at": "2026-12-01",
+      "verified_at": "2026-12-01",
+      "disposition": "review-for-ingestion",
+      "notes": "Official fundraising listing confirms participation, not an approved event or current date inventory.",
+      "unresolved_fields": [
+        "current-booking-calendar",
+        "current-local-rate",
+        "current-local-minimum"
+      ],
+      "participation_basis": "booking-directory",
+      "booking_url": "https://fundraising.panerabread.com/locations/smithfield-e-market-st-west-of-i-95",
+      "local_terms": null
+    },
+    {
+      "id": "dec26_003",
+      "business_key": "panera",
+      "program_key": "panera:fundraising",
+      "kind": "storefront",
+      "name": "Duke University – Broadhead Center",
+      "county_fips": "37063",
+      "market": "durham-county-nc",
+      "address": "416 Chapel Drive",
+      "city": "Durham",
+      "state": "NC",
+      "zip": "27708",
+      "county_assignment": {
+        "method": "address-desk-review",
+        "status": "provisional",
+        "notes": "County is a research assignment, not a ZIP-to-county inference or a completed point-in-polygon match. Validate exact point before production ingestion."
+      },
+      "participation": "confirmed",
+      "identity_source_ids": [
+        "panera-duke-university-the-broadhead-center-west-union-building-main-floor"
+      ],
+      "participation_source_ids": [
+        "panera-duke-university-the-broadhead-center-west-union-building-main-floor"
+      ],
+      "checked_at": "2026-12-01",
+      "verified_at": "2026-12-01",
+      "disposition": "review-for-ingestion",
+      "notes": "Official fundraising listing confirms participation, not an approved event or current date inventory.",
+      "unresolved_fields": [
+        "current-booking-calendar"
+      ],
+      "participation_basis": "booking-directory",
+      "booking_url": "https://fundraising.panerabread.com/locations/duke-university-the-broadhead-center-west-union-building-main-floor",
+      "local_terms": "25% qualifying net sales; $150 minimum. Campus access/hours require confirmation."
+    },
+    {
+      "id": "dec26_004",
+      "business_key": "panera",
+      "program_key": "panera:fundraising",
+      "kind": "storefront",
+      "name": "Durham – Gateway Terrace",
+      "county_fips": "37063",
+      "market": "durham-county-nc",
+      "address": "3301 Watkins Rd",
+      "city": "Durham",
+      "state": "NC",
+      "zip": "27707",
+      "county_assignment": {
+        "method": "address-desk-review",
+        "status": "provisional",
+        "notes": "County is a research assignment, not a ZIP-to-county inference or a completed point-in-polygon match. Validate exact point before production ingestion."
+      },
+      "participation": "confirmed",
+      "identity_source_ids": [
+        "panera-directory"
+      ],
+      "participation_source_ids": [
+        "panera-directory"
+      ],
+      "checked_at": "2026-12-01",
+      "verified_at": "2026-12-01",
+      "disposition": "review-for-ingestion",
+      "notes": "Official fundraising listing confirms participation, not an approved event or current date inventory.",
+      "unresolved_fields": [
+        "current-booking-calendar",
+        "current-local-rate",
+        "current-local-minimum"
+      ],
+      "participation_basis": "booking-directory",
+      "booking_url": "https://fundraising.panerabread.com/locations/durham-gateway-terrace-off-watkins-rd",
+      "local_terms": null
+    },
+    {
+      "id": "dec26_005",
+      "business_key": "panera",
+      "program_key": "panera:fundraising",
+      "kind": "storefront",
+      "name": "Durham – Shoppes at Independence",
+      "county_fips": "37063",
+      "market": "durham-county-nc",
+      "address": "3800 N Roxboro St",
+      "city": "Durham",
+      "state": "NC",
+      "zip": "27704",
+      "county_assignment": {
+        "method": "address-desk-review",
+        "status": "provisional",
+        "notes": "County is a research assignment, not a ZIP-to-county inference or a completed point-in-polygon match. Validate exact point before production ingestion."
+      },
+      "participation": "confirmed",
+      "identity_source_ids": [
+        "panera-durham-shoppes-at-independence"
+      ],
+      "participation_source_ids": [
+        "panera-durham-shoppes-at-independence"
+      ],
+      "checked_at": "2026-12-01",
+      "verified_at": "2026-12-01",
+      "disposition": "review-for-ingestion",
+      "notes": "Official fundraising listing confirms participation, not an approved event or current date inventory.",
+      "unresolved_fields": [
+        "current-booking-calendar"
+      ],
+      "participation_basis": "booking-directory",
+      "booking_url": "https://fundraising.panerabread.com/locations/durham-shoppes-at-independence",
+      "local_terms": "25% qualifying net sales; $150 minimum."
+    },
+    {
+      "id": "dec26_006",
+      "business_key": "panera",
+      "program_key": "panera:fundraising",
+      "kind": "storefront",
+      "name": "Durham – Shops at Erwin Mill",
+      "county_fips": "37063",
+      "market": "durham-county-nc",
+      "address": "737 Ninth St",
+      "city": "Durham",
+      "state": "NC",
+      "zip": "27705",
+      "county_assignment": {
+        "method": "address-desk-review",
+        "status": "provisional",
+        "notes": "County is a research assignment, not a ZIP-to-county inference or a completed point-in-polygon match. Validate exact point before production ingestion."
+      },
+      "participation": "confirmed",
+      "identity_source_ids": [
+        "panera-durham-shops-at-erwin-mill"
+      ],
+      "participation_source_ids": [
+        "panera-durham-shops-at-erwin-mill"
+      ],
+      "checked_at": "2026-12-01",
+      "verified_at": "2026-12-01",
+      "disposition": "review-for-ingestion",
+      "notes": "Official fundraising listing confirms participation, not an approved event or current date inventory.",
+      "unresolved_fields": [
+        "current-booking-calendar",
+        "current-local-rate",
+        "current-local-minimum"
+      ],
+      "participation_basis": "booking-directory",
+      "booking_url": "https://fundraising.panerabread.com/locations/durham-shops-at-erwin-mill",
+      "local_terms": null
+    },
+    {
+      "id": "dec26_007",
+      "business_key": "panera",
+      "program_key": "panera:fundraising",
+      "kind": "storefront",
+      "name": "Durham – Streets at Southpoint",
+      "county_fips": "37063",
+      "market": "durham-county-nc",
+      "address": "6702 Fayetteville Road",
+      "city": "Durham",
+      "state": "NC",
+      "zip": "27713",
+      "county_assignment": {
+        "method": "address-desk-review",
+        "status": "provisional",
+        "notes": "County is a research assignment, not a ZIP-to-county inference or a completed point-in-polygon match. Validate exact point before production ingestion."
+      },
+      "participation": "confirmed",
+      "identity_source_ids": [
+        "panera-durham-the-streets-at-southpoint-level-1"
+      ],
+      "participation_source_ids": [
+        "panera-durham-the-streets-at-southpoint-level-1"
+      ],
+      "checked_at": "2026-12-01",
+      "verified_at": "2026-12-01",
+      "disposition": "review-for-ingestion",
+      "notes": "Official fundraising listing confirms participation, not an approved event or current date inventory.",
+      "unresolved_fields": [
+        "current-booking-calendar",
+        "current-local-rate",
+        "current-local-minimum"
+      ],
+      "participation_basis": "booking-directory",
+      "booking_url": "https://fundraising.panerabread.com/locations/durham-the-streets-at-southpoint-level-1",
+      "local_terms": null
+    },
+    {
+      "id": "dec26_008",
+      "business_key": "panera",
+      "program_key": "panera:fundraising",
+      "kind": "storefront",
+      "name": "Chapel Hill – W Franklin",
+      "county_fips": "37135",
+      "market": "orange-county-nc",
+      "address": "213 W Franklin St",
+      "city": "Chapel Hill",
+      "state": "NC",
+      "zip": "27516",
+      "county_assignment": {
+        "method": "address-desk-review",
+        "status": "provisional",
+        "notes": "County is a research assignment, not a ZIP-to-county inference or a completed point-in-polygon match. Validate exact point before production ingestion."
+      },
+      "participation": "confirmed",
+      "identity_source_ids": [
+        "panera-chapel-hill-w-franklin-st-west-of-columbia-st"
+      ],
+      "participation_source_ids": [
+        "panera-chapel-hill-w-franklin-st-west-of-columbia-st"
+      ],
+      "checked_at": "2026-12-01",
+      "verified_at": "2026-12-01",
+      "disposition": "review-for-ingestion",
+      "notes": "Official fundraising listing confirms participation, not an approved event or current date inventory.",
+      "unresolved_fields": [
+        "current-booking-calendar"
+      ],
+      "participation_basis": "booking-directory",
+      "booking_url": "https://fundraising.panerabread.com/locations/chapel-hill-w-franklin-st-west-of-columbia-st",
+      "local_terms": "25% qualifying net sales; $150 minimum."
+    },
+    {
+      "id": "dec26_009",
+      "business_key": "alpaca-chicken",
+      "program_key": "alpaca-chicken:fundraising",
+      "kind": "storefront",
+      "name": "Apex",
+      "county_fips": "37183",
+      "market": "wake-county-nc",
+      "address": "1107 Pine Plaza Dr",
+      "city": "Apex",
+      "state": "NC",
+      "zip": "27523",
+      "county_assignment": {
+        "method": "address-desk-review",
+        "status": "provisional",
+        "notes": "County is a research assignment, not a ZIP-to-county inference or a completed point-in-polygon match. Validate exact point before production ingestion."
+      },
+      "participation": "location-dependent",
+      "identity_source_ids": [
+        "alpaca-locations"
+      ],
+      "participation_source_ids": [],
+      "checked_at": "2026-12-01",
+      "verified_at": null,
+      "disposition": "hold",
+      "notes": "Program exists; this exact location has not been established as a participant. Obtain store approval and written terms.",
+      "unresolved_fields": [
+        "local-participation",
+        "current-written-terms",
+        "application-approval"
+      ]
+    },
+    {
+      "id": "dec26_010",
+      "business_key": "alpaca-chicken",
+      "program_key": "alpaca-chicken:fundraising",
+      "kind": "storefront",
+      "name": "Garner White Oak",
+      "county_fips": "37183",
+      "market": "wake-county-nc",
+      "address": "57 Cabela Drive",
+      "city": "Garner",
+      "state": "NC",
+      "zip": "27529",
+      "county_assignment": {
+        "method": "address-desk-review",
+        "status": "provisional",
+        "notes": "County is a research assignment, not a ZIP-to-county inference or a completed point-in-polygon match. Validate exact point before production ingestion."
+      },
+      "participation": "location-dependent",
+      "identity_source_ids": [
+        "alpaca-locations"
+      ],
+      "participation_source_ids": [],
+      "checked_at": "2026-12-01",
+      "verified_at": null,
+      "disposition": "hold",
+      "notes": "Program exists; this exact location has not been established as a participant. Obtain store approval and written terms.",
+      "unresolved_fields": [
+        "local-participation",
+        "current-written-terms",
+        "application-approval"
+      ]
+    },
+    {
+      "id": "dec26_011",
+      "business_key": "alpaca-chicken",
+      "program_key": "alpaca-chicken:fundraising",
+      "kind": "storefront",
+      "name": "Holly Springs",
+      "county_fips": "37183",
+      "market": "wake-county-nc",
+      "address": "109 Collins Crossing Rd",
+      "city": "Holly Springs",
+      "state": "NC",
+      "zip": "27540",
+      "county_assignment": {
+        "method": "address-desk-review",
+        "status": "provisional",
+        "notes": "County is a research assignment, not a ZIP-to-county inference or a completed point-in-polygon match. Validate exact point before production ingestion."
+      },
+      "participation": "location-dependent",
+      "identity_source_ids": [
+        "alpaca-locations"
+      ],
+      "participation_source_ids": [],
+      "checked_at": "2026-12-01",
+      "verified_at": null,
+      "disposition": "hold",
+      "notes": "Program exists; this exact location has not been established as a participant. Obtain store approval and written terms.",
+      "unresolved_fields": [
+        "local-participation",
+        "current-written-terms",
+        "application-approval"
+      ]
+    },
+    {
+      "id": "dec26_012",
+      "business_key": "alpaca-chicken",
+      "program_key": "alpaca-chicken:fundraising",
+      "kind": "storefront",
+      "name": "Knightdale",
+      "county_fips": "37183",
+      "market": "wake-county-nc",
+      "address": "6000 Village Park Dr Ste 120",
+      "city": "Knightdale",
+      "state": "NC",
+      "zip": "27545",
+      "county_assignment": {
+        "method": "address-desk-review",
+        "status": "provisional",
+        "notes": "County is a research assignment, not a ZIP-to-county inference or a completed point-in-polygon match. Validate exact point before production ingestion."
+      },
+      "participation": "location-dependent",
+      "identity_source_ids": [
+        "alpaca-locations"
+      ],
+      "participation_source_ids": [],
+      "checked_at": "2026-12-01",
+      "verified_at": null,
+      "disposition": "hold",
+      "notes": "Program exists; this exact location has not been established as a participant. Obtain store approval and written terms.",
+      "unresolved_fields": [
+        "local-participation",
+        "current-written-terms",
+        "application-approval"
+      ]
+    },
+    {
+      "id": "dec26_013",
+      "business_key": "alpaca-chicken",
+      "program_key": "alpaca-chicken:fundraising",
+      "kind": "storefront",
+      "name": "Morrisville",
+      "county_fips": "37183",
+      "market": "wake-county-nc",
+      "address": "9575 Chapel Hill Rd",
+      "city": "Morrisville",
+      "state": "NC",
+      "zip": "27560",
+      "county_assignment": {
+        "method": "address-desk-review",
+        "status": "provisional",
+        "notes": "County is a research assignment, not a ZIP-to-county inference or a completed point-in-polygon match. Validate exact point before production ingestion."
+      },
+      "participation": "location-dependent",
+      "identity_source_ids": [
+        "alpaca-locations"
+      ],
+      "participation_source_ids": [],
+      "checked_at": "2026-12-01",
+      "verified_at": null,
+      "disposition": "hold",
+      "notes": "Program exists; this exact location has not been established as a participant. Obtain store approval and written terms.",
+      "unresolved_fields": [
+        "local-participation",
+        "current-written-terms",
+        "application-approval"
+      ]
+    },
+    {
+      "id": "dec26_014",
+      "business_key": "alpaca-chicken",
+      "program_key": "alpaca-chicken:fundraising",
+      "kind": "storefront",
+      "name": "Brier Creek",
+      "county_fips": "37183",
+      "market": "wake-county-nc",
+      "address": "8211 Brier Creek Pkwy #107",
+      "city": "Raleigh",
+      "state": "NC",
+      "zip": "27617",
+      "county_assignment": {
+        "method": "address-desk-review",
+        "status": "provisional",
+        "notes": "County is a research assignment, not a ZIP-to-county inference or a completed point-in-polygon match. Validate exact point before production ingestion."
+      },
+      "participation": "location-dependent",
+      "identity_source_ids": [
+        "alpaca-locations"
+      ],
+      "participation_source_ids": [],
+      "checked_at": "2026-12-01",
+      "verified_at": null,
+      "disposition": "hold",
+      "notes": "Program exists; this exact location has not been established as a participant. Obtain store approval and written terms.",
+      "unresolved_fields": [
+        "local-participation",
+        "current-written-terms",
+        "application-approval"
+      ]
+    },
+    {
+      "id": "dec26_015",
+      "business_key": "alpaca-chicken",
+      "program_key": "alpaca-chicken:fundraising",
+      "kind": "storefront",
+      "name": "Capital Boulevard",
+      "county_fips": "37183",
+      "market": "wake-county-nc",
+      "address": "4614 Capital Blvd",
+      "city": "Raleigh",
+      "state": "NC",
+      "zip": "27604",
+      "county_assignment": {
+        "method": "address-desk-review",
+        "status": "provisional",
+        "notes": "County is a research assignment, not a ZIP-to-county inference or a completed point-in-polygon match. Validate exact point before production ingestion."
+      },
+      "participation": "location-dependent",
+      "identity_source_ids": [
+        "alpaca-locations"
+      ],
+      "participation_source_ids": [],
+      "checked_at": "2026-12-01",
+      "verified_at": null,
+      "disposition": "hold",
+      "notes": "Program exists; this exact location has not been established as a participant. Obtain store approval and written terms.",
+      "unresolved_fields": [
+        "local-participation",
+        "current-written-terms",
+        "application-approval"
+      ]
+    },
+    {
+      "id": "dec26_016",
+      "business_key": "alpaca-chicken",
+      "program_key": "alpaca-chicken:fundraising",
+      "kind": "storefront",
+      "name": "Hillsborough Street",
+      "county_fips": "37183",
+      "market": "wake-county-nc",
+      "address": "1313 Hillsborough St",
+      "city": "Raleigh",
+      "state": "NC",
+      "zip": "27603",
+      "county_assignment": {
+        "method": "address-desk-review",
+        "status": "provisional",
+        "notes": "County is a research assignment, not a ZIP-to-county inference or a completed point-in-polygon match. Validate exact point before production ingestion."
+      },
+      "participation": "location-dependent",
+      "identity_source_ids": [
+        "alpaca-locations"
+      ],
+      "participation_source_ids": [],
+      "checked_at": "2026-12-01",
+      "verified_at": null,
+      "disposition": "hold",
+      "notes": "Program exists; this exact location has not been established as a participant. Obtain store approval and written terms.",
+      "unresolved_fields": [
+        "local-participation",
+        "current-written-terms",
+        "application-approval"
+      ]
+    },
+    {
+      "id": "dec26_017",
+      "business_key": "alpaca-chicken",
+      "program_key": "alpaca-chicken:fundraising",
+      "kind": "storefront",
+      "name": "Wake Forest",
+      "county_fips": "37183",
+      "market": "wake-county-nc",
+      "address": "1608 Mangum Ave",
+      "city": "Wake Forest",
+      "state": "NC",
+      "zip": "27587",
+      "county_assignment": {
+        "method": "address-desk-review",
+        "status": "provisional",
+        "notes": "County is a research assignment, not a ZIP-to-county inference or a completed point-in-polygon match. Validate exact point before production ingestion."
+      },
+      "participation": "location-dependent",
+      "identity_source_ids": [
+        "alpaca-locations"
+      ],
+      "participation_source_ids": [],
+      "checked_at": "2026-12-01",
+      "verified_at": null,
+      "disposition": "hold",
+      "notes": "Program exists; this exact location has not been established as a participant. Obtain store approval and written terms.",
+      "unresolved_fields": [
+        "local-participation",
+        "current-written-terms",
+        "application-approval"
+      ]
+    },
+    {
+      "id": "dec26_018",
+      "business_key": "alpaca-chicken",
+      "program_key": "alpaca-chicken:fundraising",
+      "kind": "storefront",
+      "name": "Durham Ninth Street",
+      "county_fips": "37063",
+      "market": "durham-county-nc",
+      "address": "703A 9th St",
+      "city": "Durham",
+      "state": "NC",
+      "zip": "27705",
+      "county_assignment": {
+        "method": "address-desk-review",
+        "status": "provisional",
+        "notes": "County is a research assignment, not a ZIP-to-county inference or a completed point-in-polygon match. Validate exact point before production ingestion."
+      },
+      "participation": "location-dependent",
+      "identity_source_ids": [
+        "alpaca-locations"
+      ],
+      "participation_source_ids": [],
+      "checked_at": "2026-12-01",
+      "verified_at": null,
+      "disposition": "hold",
+      "notes": "Program exists; this exact location has not been established as a participant. Obtain store approval and written terms.",
+      "unresolved_fields": [
+        "local-participation",
+        "current-written-terms",
+        "application-approval"
+      ]
+    },
+    {
+      "id": "dec26_019",
+      "business_key": "alpaca-chicken",
+      "program_key": "alpaca-chicken:fundraising",
+      "kind": "storefront",
+      "name": "Durham Davidson",
+      "county_fips": "37063",
+      "market": "durham-county-nc",
+      "address": "302 Davidson Ave",
+      "city": "Durham",
+      "state": "NC",
+      "zip": "27704",
+      "county_assignment": {
+        "method": "address-desk-review",
+        "status": "provisional",
+        "notes": "County is a research assignment, not a ZIP-to-county inference or a completed point-in-polygon match. Validate exact point before production ingestion."
+      },
+      "participation": "location-dependent",
+      "identity_source_ids": [
+        "alpaca-locations"
+      ],
+      "participation_source_ids": [],
+      "checked_at": "2026-12-01",
+      "verified_at": null,
+      "disposition": "hold",
+      "notes": "Program exists; this exact location has not been established as a participant. Obtain store approval and written terms.",
+      "unresolved_fields": [
+        "local-participation",
+        "current-written-terms",
+        "application-approval"
+      ]
+    },
+    {
+      "id": "dec26_020",
+      "business_key": "alpaca-chicken",
+      "program_key": "alpaca-chicken:fundraising",
+      "kind": "storefront",
+      "name": "Durham South Square",
+      "county_fips": "37063",
+      "market": "durham-county-nc",
+      "address": "3726 Mayfair St",
+      "city": "Durham",
+      "state": "NC",
+      "zip": "27707",
+      "county_assignment": {
+        "method": "address-desk-review",
+        "status": "provisional",
+        "notes": "County is a research assignment, not a ZIP-to-county inference or a completed point-in-polygon match. Validate exact point before production ingestion."
+      },
+      "participation": "location-dependent",
+      "identity_source_ids": [
+        "alpaca-locations"
+      ],
+      "participation_source_ids": [],
+      "checked_at": "2026-12-01",
+      "verified_at": null,
+      "disposition": "hold",
+      "notes": "Program exists; this exact location has not been established as a participant. Obtain store approval and written terms.",
+      "unresolved_fields": [
+        "local-participation",
+        "current-written-terms",
+        "application-approval"
+      ]
+    },
+    {
+      "id": "dec26_021",
+      "business_key": "alpaca-chicken",
+      "program_key": "alpaca-chicken:fundraising",
+      "kind": "storefront",
+      "name": "Chapel Hill",
+      "county_fips": "37135",
+      "market": "orange-county-nc",
+      "address": "237 S Elliot Rd",
+      "city": "Chapel Hill",
+      "state": "NC",
+      "zip": "27514",
+      "county_assignment": {
+        "method": "address-desk-review",
+        "status": "provisional",
+        "notes": "County is a research assignment, not a ZIP-to-county inference or a completed point-in-polygon match. Validate exact point before production ingestion."
+      },
+      "participation": "location-dependent",
+      "identity_source_ids": [
+        "alpaca-locations"
+      ],
+      "participation_source_ids": [],
+      "checked_at": "2026-12-01",
+      "verified_at": null,
+      "disposition": "hold",
+      "notes": "Program exists; this exact location has not been established as a participant. Obtain store approval and written terms.",
+      "unresolved_fields": [
+        "local-participation",
+        "current-written-terms",
+        "application-approval"
+      ]
+    },
+    {
+      "id": "dec26_022",
+      "business_key": "city-barbeque",
+      "program_key": "city-barbeque:fundraising",
+      "kind": "storefront",
+      "name": "Cary",
+      "county_fips": "37183",
+      "market": "wake-county-nc",
+      "address": "1305 Kildaire Farm Road",
+      "city": "Cary",
+      "state": "NC",
+      "zip": "27511",
+      "county_assignment": {
+        "method": "address-desk-review",
+        "status": "provisional",
+        "notes": "County is a research assignment, not a ZIP-to-county inference or a completed point-in-polygon match. Validate exact point before production ingestion."
+      },
+      "participation": "location-dependent",
+      "identity_source_ids": [
+        "city-locations"
+      ],
+      "participation_source_ids": [],
+      "checked_at": "2026-12-01",
+      "verified_at": null,
+      "disposition": "hold",
+      "notes": "Program exists; this exact location has not been established as a participant. Obtain store approval and written terms.",
+      "unresolved_fields": [
+        "local-participation",
+        "current-written-terms",
+        "application-approval"
+      ]
+    },
+    {
+      "id": "dec26_023",
+      "business_key": "city-barbeque",
+      "program_key": "city-barbeque:fundraising",
+      "kind": "storefront",
+      "name": "Durham",
+      "county_fips": "37063",
+      "market": "durham-county-nc",
+      "address": "208 N Carolina 54",
+      "city": "Durham",
+      "state": "NC",
+      "zip": "27713",
+      "county_assignment": {
+        "method": "address-desk-review",
+        "status": "provisional",
+        "notes": "County is a research assignment, not a ZIP-to-county inference or a completed point-in-polygon match. Validate exact point before production ingestion."
+      },
+      "participation": "location-dependent",
+      "identity_source_ids": [
+        "city-locations"
+      ],
+      "participation_source_ids": [],
+      "checked_at": "2026-12-01",
+      "verified_at": null,
+      "disposition": "hold",
+      "notes": "Program exists; this exact location has not been established as a participant. Obtain store approval and written terms.",
+      "unresolved_fields": [
+        "local-participation",
+        "current-written-terms",
+        "application-approval"
+      ]
+    },
+    {
+      "id": "dec26_024",
+      "business_key": "city-barbeque",
+      "program_key": "city-barbeque:fundraising",
+      "kind": "storefront",
+      "name": "Garner",
+      "county_fips": "37183",
+      "market": "wake-county-nc",
+      "address": "110 Cabela Dr",
+      "city": "Garner",
+      "state": "NC",
+      "zip": "27529",
+      "county_assignment": {
+        "method": "address-desk-review",
+        "status": "provisional",
+        "notes": "County is a research assignment, not a ZIP-to-county inference or a completed point-in-polygon match. Validate exact point before production ingestion."
+      },
+      "participation": "location-dependent",
+      "identity_source_ids": [
+        "city-locations"
+      ],
+      "participation_source_ids": [],
+      "checked_at": "2026-12-01",
+      "verified_at": null,
+      "disposition": "hold",
+      "notes": "Program exists; this exact location has not been established as a participant. Obtain store approval and written terms.",
+      "unresolved_fields": [
+        "local-participation",
+        "current-written-terms",
+        "application-approval"
+      ]
+    },
+    {
+      "id": "dec26_025",
+      "business_key": "city-barbeque",
+      "program_key": "city-barbeque:fundraising",
+      "kind": "storefront",
+      "name": "Lake Boone Trail",
+      "county_fips": "37183",
+      "market": "wake-county-nc",
+      "address": "4122 Lake Boone Trail",
+      "city": "Raleigh",
+      "state": "NC",
+      "zip": "27607",
+      "county_assignment": {
+        "method": "address-desk-review",
+        "status": "provisional",
+        "notes": "County is a research assignment, not a ZIP-to-county inference or a completed point-in-polygon match. Validate exact point before production ingestion."
+      },
+      "participation": "location-dependent",
+      "identity_source_ids": [
+        "city-locations"
+      ],
+      "participation_source_ids": [],
+      "checked_at": "2026-12-01",
+      "verified_at": null,
+      "disposition": "hold",
+      "notes": "Program exists; this exact location has not been established as a participant. Obtain store approval and written terms.",
+      "unresolved_fields": [
+        "local-participation",
+        "current-written-terms",
+        "application-approval"
+      ]
+    },
+    {
+      "id": "dec26_026",
+      "business_key": "city-barbeque",
+      "program_key": "city-barbeque:fundraising",
+      "kind": "storefront",
+      "name": "Falls of Neuse",
+      "county_fips": "37183",
+      "market": "wake-county-nc",
+      "address": "9424 Falls of Neuse Rd Suite 108",
+      "city": "Raleigh",
+      "state": "NC",
+      "zip": "27615",
+      "county_assignment": {
+        "method": "address-desk-review",
+        "status": "provisional",
+        "notes": "County is a research assignment, not a ZIP-to-county inference or a completed point-in-polygon match. Validate exact point before production ingestion."
+      },
+      "participation": "location-dependent",
+      "identity_source_ids": [
+        "city-locations"
+      ],
+      "participation_source_ids": [],
+      "checked_at": "2026-12-01",
+      "verified_at": null,
+      "disposition": "hold",
+      "notes": "Program exists; this exact location has not been established as a participant. Obtain store approval and written terms.",
+      "unresolved_fields": [
+        "local-participation",
+        "current-written-terms",
+        "application-approval"
+      ]
+    },
+    {
+      "id": "dec26_027",
+      "business_key": "city-barbeque",
+      "program_key": "city-barbeque:fundraising",
+      "kind": "storefront",
+      "name": "Wendell Falls",
+      "county_fips": "37183",
+      "market": "wake-county-nc",
+      "address": "2140 Treelight Way",
+      "city": "Wendell",
+      "state": "NC",
+      "zip": "27591",
+      "county_assignment": {
+        "method": "address-desk-review",
+        "status": "provisional",
+        "notes": "County is a research assignment, not a ZIP-to-county inference or a completed point-in-polygon match. Validate exact point before production ingestion."
+      },
+      "participation": "location-dependent",
+      "identity_source_ids": [
+        "city-locations"
+      ],
+      "participation_source_ids": [],
+      "checked_at": "2026-12-01",
+      "verified_at": null,
+      "disposition": "hold",
+      "notes": "Program exists; this exact location has not been established as a participant. Obtain store approval and written terms.",
+      "unresolved_fields": [
+        "local-participation",
+        "current-written-terms",
+        "application-approval"
+      ]
+    },
+    {
+      "id": "dec26_028",
+      "business_key": "jenis",
+      "program_key": "jenis:fundraising",
+      "kind": "storefront",
+      "name": "Village District",
+      "county_fips": "37183",
+      "market": "wake-county-nc",
+      "address": "2014 Cameron Street",
+      "city": "Raleigh",
+      "state": "NC",
+      "zip": "27605",
+      "county_assignment": {
+        "method": "address-desk-review",
+        "status": "provisional",
+        "notes": "County is a research assignment, not a ZIP-to-county inference or a completed point-in-polygon match. Validate exact point before production ingestion."
+      },
+      "participation": "confirmed",
+      "identity_source_ids": [
+        "jenis-village-district"
+      ],
+      "participation_source_ids": [
+        "jenis-village-district"
+      ],
+      "checked_at": "2026-12-01",
+      "verified_at": "2026-12-01",
+      "disposition": "review-for-ingestion",
+      "notes": "Shop-specific fundraising page. Approval and available date remain required.",
+      "unresolved_fields": [
+        "available-date",
+        "written-event-agreement"
+      ],
+      "participation_basis": "booking-directory"
+    },
+    {
+      "id": "dec26_029",
+      "business_key": "jenis",
+      "program_key": "jenis:fundraising",
+      "kind": "storefront",
+      "name": "Brightleaf",
+      "county_fips": "37063",
+      "market": "durham-county-nc",
+      "address": "908 W Main St",
+      "city": "Durham",
+      "state": "NC",
+      "zip": "27701",
+      "county_assignment": {
+        "method": "address-desk-review",
+        "status": "provisional",
+        "notes": "County is a research assignment, not a ZIP-to-county inference or a completed point-in-polygon match. Validate exact point before production ingestion."
+      },
+      "participation": "confirmed",
+      "identity_source_ids": [
+        "jenis-brightleaf"
+      ],
+      "participation_source_ids": [
+        "jenis-brightleaf"
+      ],
+      "checked_at": "2026-12-01",
+      "verified_at": "2026-12-01",
+      "disposition": "review-for-ingestion",
+      "notes": "Shop-specific fundraising page. Approval and available date remain required.",
+      "unresolved_fields": [
+        "available-date",
+        "written-event-agreement"
+      ],
+      "participation_basis": "booking-directory"
+    },
+    {
+      "id": "dec26_030",
+      "business_key": "jenis",
+      "program_key": "jenis:fundraising",
+      "kind": "storefront",
+      "name": "University Place",
+      "county_fips": "37135",
+      "market": "orange-county-nc",
+      "address": "223 S Estes Drive Space #223se",
+      "city": "Chapel Hill",
+      "state": "NC",
+      "zip": "27514",
+      "county_assignment": {
+        "method": "address-desk-review",
+        "status": "provisional",
+        "notes": "County is a research assignment, not a ZIP-to-county inference or a completed point-in-polygon match. Validate exact point before production ingestion."
+      },
+      "participation": "confirmed",
+      "identity_source_ids": [
+        "jenis-university-place"
+      ],
+      "participation_source_ids": [
+        "jenis-university-place"
+      ],
+      "checked_at": "2026-12-01",
+      "verified_at": "2026-12-01",
+      "disposition": "review-for-ingestion",
+      "notes": "Shop-specific fundraising page. Approval and available date remain required.",
+      "unresolved_fields": [
+        "available-date",
+        "written-event-agreement"
+      ],
+      "participation_basis": "booking-directory"
+    },
+    {
+      "id": "dec26_031",
+      "business_key": "quickies-car-wash",
+      "program_key": "quickies-car-wash:fundraising",
+      "kind": "storefront",
+      "name": "Quickies Cary",
+      "county_fips": "37183",
+      "market": "wake-county-nc",
+      "address": "102 Baines Court",
+      "city": "Cary",
+      "state": "NC",
+      "zip": "27511",
+      "county_assignment": {
+        "method": "address-desk-review",
+        "status": "provisional",
+        "notes": "County is a research assignment, not a ZIP-to-county inference or a completed point-in-polygon match. Validate exact point before production ingestion."
+      },
+      "participation": "confirmed",
+      "identity_source_ids": [
+        "quickies"
+      ],
+      "participation_source_ids": [
+        "quickies"
+      ],
+      "checked_at": "2026-12-01",
+      "verified_at": "2026-12-01",
+      "disposition": "review-for-ingestion",
+      "notes": "Single local business explicitly offers fundraiser.",
+      "unresolved_fields": [
+        "available-date",
+        "written-event-agreement"
+      ],
+      "participation_basis": "location-program-page"
+    },
+    {
+      "id": "dec26_032",
+      "business_key": "hangry-joes",
+      "program_key": "hangry-joes:fundraising",
+      "kind": "storefront",
+      "name": "Durham NC-54",
+      "county_fips": "37063",
+      "market": "durham-county-nc",
+      "address": "1125 NC-54 #201",
+      "city": "Durham",
+      "state": "NC",
+      "zip": "27707",
+      "county_assignment": {
+        "method": "address-desk-review",
+        "status": "provisional",
+        "notes": "County is a research assignment, not a ZIP-to-county inference or a completed point-in-polygon match. Validate exact point before production ingestion."
+      },
+      "participation": "confirmed",
+      "identity_source_ids": [
+        "hangry"
+      ],
+      "participation_source_ids": [
+        "hangry"
+      ],
+      "checked_at": "2026-12-01",
+      "verified_at": "2026-12-01",
+      "disposition": "review-for-ingestion",
+      "notes": "Local operator publishes explicit program.",
+      "unresolved_fields": [
+        "available-date",
+        "written-event-agreement"
+      ],
+      "participation_basis": "location-program-page"
+    },
+    {
+      "id": "dec26_033",
+      "business_key": "carolina-car-wash",
+      "program_key": "carolina-car-wash:fundraising",
+      "kind": "storefront",
+      "name": "Carrboro",
+      "county_fips": "37135",
+      "market": "orange-county-nc",
+      "address": "414 East Main Street",
+      "city": "Carrboro",
+      "state": "NC",
+      "zip": "27510",
+      "county_assignment": {
+        "method": "address-desk-review",
+        "status": "provisional",
+        "notes": "County is a research assignment, not a ZIP-to-county inference or a completed point-in-polygon match. Validate exact point before production ingestion."
+      },
+      "participation": "confirmed",
+      "identity_source_ids": [
+        "carolina-wash-address"
+      ],
+      "participation_source_ids": [
+        "carolina-wash-program"
+      ],
+      "checked_at": "2026-12-01",
+      "verified_at": "2026-12-01",
+      "disposition": "review-for-ingestion",
+      "notes": "Operator program plus sole address reviewed; no Durham branch inferred.",
+      "unresolved_fields": [
+        "available-date",
+        "written-event-agreement",
+        "financial-benefit"
+      ],
+      "participation_basis": "location-program-page"
+    },
+    {
+      "id": "dec26_034",
+      "business_key": "galaxy-fun-park",
+      "program_key": "galaxy-fun-park:fundraising",
+      "kind": "storefront",
+      "name": "Raleigh",
+      "county_fips": "37183",
+      "market": "wake-county-nc",
+      "address": "14460 Falls of Neuse Rd",
+      "city": "Raleigh",
+      "state": "NC",
+      "zip": "27614",
+      "county_assignment": {
+        "method": "address-desk-review",
+        "status": "provisional",
+        "notes": "County is a research assignment, not a ZIP-to-county inference or a completed point-in-polygon match. Validate exact point before production ingestion."
+      },
+      "participation": "confirmed",
+      "identity_source_ids": [
+        "galaxy-address"
+      ],
+      "participation_source_ids": [
+        "galaxy-program"
+      ],
+      "checked_at": "2026-12-01",
+      "verified_at": "2026-12-01",
+      "disposition": "review-for-ingestion",
+      "notes": "Local venue has a specific fundraiser package.",
+      "unresolved_fields": [
+        "available-date",
+        "written-event-agreement"
+      ],
+      "participation_basis": "location-program-page"
+    },
+    {
+      "id": "dec26_035",
+      "business_key": "big-air",
+      "program_key": "big-air:fundraising",
+      "kind": "storefront",
+      "name": "Raleigh",
+      "county_fips": "37183",
+      "market": "wake-county-nc",
+      "address": "6421 Hilburn Dr",
+      "city": "Raleigh",
+      "state": "NC",
+      "zip": "27613",
+      "county_assignment": {
+        "method": "address-desk-review",
+        "status": "provisional",
+        "notes": "County is a research assignment, not a ZIP-to-county inference or a completed point-in-polygon match. Validate exact point before production ingestion."
+      },
+      "participation": "unverified",
+      "identity_source_ids": [
+        "bigair-address"
+      ],
+      "participation_source_ids": [
+        "bigair-program"
+      ],
+      "checked_at": "2026-12-01",
+      "verified_at": null,
+      "disposition": "hold",
+      "notes": "Local program exists but chain locator has Coming Soon ambiguity.",
+      "unresolved_fields": [
+        "operating-status",
+        "rate",
+        "minimum",
+        "payout",
+        "financial-benefit"
+      ]
+    },
+    {
+      "id": "dec26_036",
+      "business_key": "bumble-brews",
+      "program_key": "bumble-brews:fundraising",
+      "kind": "storefront",
+      "name": "Raleigh",
+      "county_fips": "37183",
+      "market": "wake-county-nc",
+      "address": "1028 Oberlin Rd Suite 242",
+      "city": "Raleigh",
+      "state": "NC",
+      "zip": "27605",
+      "county_assignment": {
+        "method": "address-desk-review",
+        "status": "provisional",
+        "notes": "County is a research assignment, not a ZIP-to-county inference or a completed point-in-polygon match. Validate exact point before production ingestion."
+      },
+      "participation": "confirmed",
+      "identity_source_ids": [
+        "bumble"
+      ],
+      "participation_source_ids": [
+        "bumble"
+      ],
+      "checked_at": "2026-12-01",
+      "verified_at": "2026-12-01",
+      "disposition": "review-for-ingestion",
+      "notes": "Both venues are named in operator’s fundraiser brochure.",
+      "unresolved_fields": [
+        "available-date",
+        "written-event-agreement",
+        "financial-benefit"
+      ],
+      "participation_basis": "location-program-page"
+    },
+    {
+      "id": "dec26_037",
+      "business_key": "bumble-brews",
+      "program_key": "bumble-brews:fundraising",
+      "kind": "storefront",
+      "name": "Cary",
+      "county_fips": "37183",
+      "market": "wake-county-nc",
+      "address": "2464 SW Cary Pkwy",
+      "city": "Cary",
+      "state": "NC",
+      "zip": "27513",
+      "county_assignment": {
+        "method": "address-desk-review",
+        "status": "provisional",
+        "notes": "County is a research assignment, not a ZIP-to-county inference or a completed point-in-polygon match. Validate exact point before production ingestion."
+      },
+      "participation": "confirmed",
+      "identity_source_ids": [
+        "bumble"
+      ],
+      "participation_source_ids": [
+        "bumble"
+      ],
+      "checked_at": "2026-12-01",
+      "verified_at": "2026-12-01",
+      "disposition": "review-for-ingestion",
+      "notes": "Both venues are named in operator’s fundraiser brochure.",
+      "unresolved_fields": [
+        "available-date",
+        "written-event-agreement",
+        "financial-benefit"
+      ],
+      "participation_basis": "location-program-page"
+    },
+    {
+      "id": "dec26_038",
+      "business_key": "nc-fun-services",
+      "program_key": "nc-fun-services:fundraising",
+      "kind": "territory",
+      "name": "Youngsville supplier headquarters",
+      "county_fips": "37069",
+      "market": "franklin-county-nc",
+      "address": "20-A Winash Way",
+      "city": "Youngsville",
+      "state": "NC",
+      "zip": "27596",
+      "county_assignment": {
+        "method": "address-desk-review",
+        "status": "provisional",
+        "notes": "County is a research assignment, not a ZIP-to-county inference or a completed point-in-polygon match. Validate exact point before production ingestion."
+      },
+      "participation": "confirmed",
+      "identity_source_ids": [
+        "funservices"
+      ],
+      "participation_source_ids": [
+        "funservices"
+      ],
+      "checked_at": "2026-12-01",
+      "verified_at": "2026-12-01",
+      "disposition": "review-for-ingestion",
+      "notes": "Confirmed supplier program; headquarters is not a host venue or exclusive service area.",
+      "unresolved_fields": [
+        "available-date",
+        "written-event-agreement",
+        "financial-benefit"
+      ],
+      "area": {
+        "type": "unresolved",
+        "zips": [],
+        "counties": [],
+        "notes": "Statewide school-service language; exact coverage not independently established."
+      },
+      "density_eligible": false,
+      "participation_basis": "operator-program-page"
+    },
+    {
+      "id": "dec26_039",
+      "business_key": "durham-bulls",
+      "program_key": "durham-bulls:fundraising",
+      "kind": "storefront",
+      "name": "Durham Bulls Athletic Park",
+      "county_fips": "37063",
+      "market": "durham-county-nc",
+      "address": null,
+      "city": "Durham",
+      "state": "NC",
+      "zip": null,
+      "county_assignment": {
+        "method": "address-desk-review",
+        "status": "provisional",
+        "notes": "County is a research assignment, not a ZIP-to-county inference or a completed point-in-polygon match. Validate exact point before production ingestion."
+      },
+      "participation": "confirmed",
+      "identity_source_ids": [
+        "bulls-program"
+      ],
+      "participation_source_ids": [
+        "bulls-program"
+      ],
+      "checked_at": "2026-12-01",
+      "verified_at": "2026-12-01",
+      "disposition": "review-for-ingestion",
+      "notes": "Venue/program confirmed; address and postal code not independently captured.",
+      "unresolved_fields": [
+        "street-address",
+        "postal-code",
+        "next-season-openings",
+        "financial-benefit"
+      ],
+      "participation_basis": "location-program-page"
+    },
+    {
+      "id": "dec26_040",
+      "business_key": "buds-tavern",
+      "program_key": "buds-tavern:fundraising",
+      "kind": "storefront",
+      "name": "Youngsville",
+      "county_fips": "37069",
+      "market": "franklin-county-nc",
+      "address": "823 Youngsville Blvd S",
+      "city": "Youngsville",
+      "state": "NC",
+      "zip": "27596",
+      "county_assignment": {
+        "method": "address-desk-review",
+        "status": "provisional",
+        "notes": "County is a research assignment, not a ZIP-to-county inference or a completed point-in-polygon match. Validate exact point before production ingestion."
+      },
+      "participation": "confirmed",
+      "identity_source_ids": [
+        "buds-address"
+      ],
+      "participation_source_ids": [
+        "buds-program"
+      ],
+      "checked_at": "2026-12-01",
+      "verified_at": "2026-12-01",
+      "disposition": "review-for-ingestion",
+      "notes": "Independent operator explicitly solicits fundraiser requests.",
+      "unresolved_fields": [
+        "available-date",
+        "written-event-agreement",
+        "financial-benefit"
+      ],
+      "participation_basis": "location-program-page"
+    },
+    {
+      "id": "dec26_041",
+      "business_key": "homeslice-tavern",
+      "program_key": "homeslice-tavern:fundraising",
+      "kind": "storefront",
+      "name": "Youngsville",
+      "county_fips": "37069",
+      "market": "franklin-county-nc",
+      "address": "111 East Persimmon Street",
+      "city": "Youngsville",
+      "state": "NC",
+      "zip": "27596",
+      "county_assignment": {
+        "method": "address-desk-review",
+        "status": "provisional",
+        "notes": "County is a research assignment, not a ZIP-to-county inference or a completed point-in-polygon match. Validate exact point before production ingestion."
+      },
+      "participation": "unverified",
+      "identity_source_ids": [
+        "homeslice-address"
+      ],
+      "participation_source_ids": [],
+      "checked_at": "2026-12-01",
+      "verified_at": null,
+      "disposition": "hold",
+      "notes": "Historical secondary lead only; no open program verified.",
+      "unresolved_fields": [
+        "local-participation",
+        "current-written-terms",
+        "application-approval",
+        "financial-benefit"
+      ]
+    },
+    {
+      "id": "dec26_042",
+      "business_key": "maple-view",
+      "program_key": "maple-view:fundraising",
+      "kind": "storefront",
+      "name": "Promotions mailing address",
+      "county_fips": "37135",
+      "market": "orange-county-nc",
+      "address": "6900 Rocky Ridge Road",
+      "city": "Hillsborough",
+      "state": "NC",
+      "zip": "27278",
+      "county_assignment": {
+        "method": "address-desk-review",
+        "status": "provisional",
+        "notes": "County is a research assignment, not a ZIP-to-county inference or a completed point-in-polygon match. Validate exact point before production ingestion."
+      },
+      "participation": "in-kind-only",
+      "identity_source_ids": [
+        "mapleview"
+      ],
+      "participation_source_ids": [
+        "mapleview"
+      ],
+      "checked_at": "2026-12-01",
+      "verified_at": null,
+      "disposition": "in-kind-review",
+      "notes": "Mailing contact, not a verified retail host address.",
+      "unresolved_fields": [
+        "local-participation",
+        "current-written-terms",
+        "application-approval"
+      ],
+      "address_role": "mailing-only",
+      "density_eligible": false
+    },
+    {
+      "id": "dec26_043",
+      "business_key": "quail-ridge",
+      "program_key": "quail-ridge:fundraising",
+      "kind": "storefront",
+      "name": "North Hills",
+      "county_fips": "37183",
+      "market": "wake-county-nc",
+      "address": "4209-100 Lassiter Mill Road",
+      "city": "Raleigh",
+      "state": "NC",
+      "zip": "27609",
+      "county_assignment": {
+        "method": "address-desk-review",
+        "status": "provisional",
+        "notes": "County is a research assignment, not a ZIP-to-county inference or a completed point-in-polygon match. Validate exact point before production ingestion."
+      },
+      "participation": "in-kind-only",
+      "identity_source_ids": [
+        "quail-address"
+      ],
+      "participation_source_ids": [
+        "quail-program"
+      ],
+      "checked_at": "2026-12-01",
+      "verified_at": null,
+      "disposition": "in-kind-review",
+      "notes": "Treat as donation support, not verified cash revenue share.",
+      "unresolved_fields": [
+        "local-participation",
+        "current-written-terms",
+        "application-approval"
+      ],
+      "density_eligible": false
+    },
+    {
+      "id": "dec26_044",
+      "business_key": "page-158",
+      "program_key": "page-158:fundraising",
+      "kind": "storefront",
+      "name": "Wake Forest",
+      "county_fips": "37183",
+      "market": "wake-county-nc",
+      "address": "415 Brooks Street Suite B",
+      "city": "Wake Forest",
+      "state": "NC",
+      "zip": "27587",
+      "county_assignment": {
+        "method": "address-desk-review",
+        "status": "provisional",
+        "notes": "County is a research assignment, not a ZIP-to-county inference or a completed point-in-polygon match. Validate exact point before production ingestion."
+      },
+      "participation": "restricted-beneficiary",
+      "identity_source_ids": [
+        "page158"
+      ],
+      "participation_source_ids": [
+        "page158"
+      ],
+      "checked_at": "2026-12-01",
+      "verified_at": null,
+      "disposition": "exclude-from-open-fundraisers",
+      "notes": "Exclude from open fundraiser publication.",
+      "unresolved_fields": [
+        "local-participation",
+        "current-written-terms",
+        "application-approval"
+      ],
+      "density_eligible": false
+    },
+    {
+      "id": "dec26_045",
+      "business_key": "bojangles",
+      "program_key": "bojangles:fundraising",
+      "kind": "storefront",
+      "name": "Louisburg",
+      "county_fips": "37069",
+      "market": "franklin-county-nc",
+      "address": "12 Golden Leaf Dr",
+      "city": "Louisburg",
+      "state": "NC",
+      "zip": "27549",
+      "county_assignment": {
+        "method": "address-desk-review",
+        "status": "provisional",
+        "notes": "County is a research assignment, not a ZIP-to-county inference or a completed point-in-polygon match. Validate exact point before production ingestion."
+      },
+      "participation": "location-dependent",
+      "identity_source_ids": [
+        "bojangles-louisburg"
+      ],
+      "participation_source_ids": [],
+      "checked_at": "2026-12-01",
+      "verified_at": null,
+      "disposition": "hold",
+      "notes": "Existing canonical Share Nights program reused for inquiry; Louisburg participation unverified.",
+      "unresolved_fields": [
+        "local-participation",
+        "current-written-terms",
+        "application-approval",
+        "financial-benefit"
+      ]
+    },
+    {
+      "id": "dec26_046",
+      "business_key": "zaxbys",
+      "program_key": "zaxbys:fundraising",
+      "kind": "storefront",
+      "name": "Louisburg",
+      "county_fips": "37069",
+      "market": "franklin-county-nc",
+      "address": "790 Retail Way",
+      "city": "Louisburg",
+      "state": "NC",
+      "zip": "27549",
+      "county_assignment": {
+        "method": "address-desk-review",
+        "status": "provisional",
+        "notes": "County is a research assignment, not a ZIP-to-county inference or a completed point-in-polygon match. Validate exact point before production ingestion."
+      },
+      "participation": "location-dependent",
+      "identity_source_ids": [
+        "zax-louisburg"
+      ],
+      "participation_source_ids": [],
+      "checked_at": "2026-12-01",
+      "verified_at": null,
+      "disposition": "hold",
+      "notes": "Program exists; this exact location has not been established as a participant. Obtain store approval and written terms.",
+      "unresolved_fields": [
+        "local-participation",
+        "current-written-terms",
+        "application-approval",
+        "financial-benefit"
+      ]
+    },
+    {
+      "id": "dec26_047",
+      "business_key": "smithfields",
+      "program_key": "smithfields:fundraising",
+      "kind": "storefront",
+      "name": "Clayton Highway 70",
+      "county_fips": "37101",
+      "market": "johnston-county-nc",
+      "address": "10414 Highway 70 West",
+      "city": "Clayton",
+      "state": "NC",
+      "zip": "27520",
+      "county_assignment": {
+        "method": "address-desk-review",
+        "status": "provisional",
+        "notes": "County is a research assignment, not a ZIP-to-county inference or a completed point-in-polygon match. Validate exact point before production ingestion."
+      },
+      "participation": "location-dependent",
+      "identity_source_ids": [
+        "smithfields-clayton"
+      ],
+      "participation_source_ids": [],
+      "checked_at": "2026-12-01",
+      "verified_at": null,
+      "disposition": "hold",
+      "notes": "Program exists; this exact location has not been established as a participant. Obtain store approval and written terms.",
+      "unresolved_fields": [
+        "local-participation",
+        "current-written-terms",
+        "application-approval"
+      ]
+    },
+    {
+      "id": "dec26_048",
+      "business_key": "smithfields",
+      "program_key": "smithfields:fundraising",
+      "kind": "storefront",
+      "name": "Smithfield",
+      "county_fips": "37101",
+      "market": "johnston-county-nc",
+      "address": "924 Brightleaf Blvd",
+      "city": "Smithfield",
+      "state": "NC",
+      "zip": "27577",
+      "county_assignment": {
+        "method": "address-desk-review",
+        "status": "provisional",
+        "notes": "County is a research assignment, not a ZIP-to-county inference or a completed point-in-polygon match. Validate exact point before production ingestion."
+      },
+      "participation": "location-dependent",
+      "identity_source_ids": [
+        "smithfields-smithfield"
+      ],
+      "participation_source_ids": [],
+      "checked_at": "2026-12-01",
+      "verified_at": null,
+      "disposition": "hold",
+      "notes": "Identity from public historical store table; verify address currency and local participation.",
+      "unresolved_fields": [
+        "local-participation",
+        "current-written-terms",
+        "application-approval"
+      ]
+    },
+    {
+      "id": "dec26_049",
+      "business_key": "smithfields",
+      "program_key": "smithfields:fundraising",
+      "kind": "storefront",
+      "name": "McCullers",
+      "county_fips": "37183",
+      "market": "wake-county-nc",
+      "address": "7911 Fayetteville Rd",
+      "city": "Raleigh",
+      "state": "NC",
+      "zip": "27603",
+      "county_assignment": {
+        "method": "address-desk-review",
+        "status": "provisional",
+        "notes": "County is a research assignment, not a ZIP-to-county inference or a completed point-in-polygon match. Validate exact point before production ingestion."
+      },
+      "participation": "location-dependent",
+      "identity_source_ids": [
+        "smithfields-clayton"
+      ],
+      "participation_source_ids": [],
+      "checked_at": "2026-12-01",
+      "verified_at": null,
+      "disposition": "hold",
+      "notes": "Program exists; this exact location has not been established as a participant. Obtain store approval and written terms.",
+      "unresolved_fields": [
+        "local-participation",
+        "current-written-terms",
+        "application-approval"
+      ]
+    },
+    {
+      "id": "dec26_050",
+      "business_key": "culvers",
+      "program_key": "culvers:fundraising",
+      "kind": "storefront",
+      "name": "Clayton",
+      "county_fips": "37101",
+      "market": "johnston-county-nc",
+      "address": "11959 Clayton Blvd",
+      "city": "Clayton",
+      "state": "NC",
+      "zip": null,
+      "county_assignment": {
+        "method": "address-desk-review",
+        "status": "provisional",
+        "notes": "County is a research assignment, not a ZIP-to-county inference or a completed point-in-polygon match. Validate exact point before production ingestion."
+      },
+      "participation": "location-dependent",
+      "identity_source_ids": [
+        "culvers-clayton"
+      ],
+      "participation_source_ids": [],
+      "checked_at": "2026-12-01",
+      "verified_at": null,
+      "disposition": "hold",
+      "notes": "Local store identity only; ZIP not captured from current page.",
+      "unresolved_fields": [
+        "postal-code",
+        "local-participation",
+        "local-terms",
+        "financial-benefit"
+      ]
+    },
+    {
+      "id": "dec26_051",
+      "business_key": "barnes-noble",
+      "program_key": "barnes-noble:fundraising",
+      "kind": "storefront",
+      "name": "Southpoint",
+      "county_fips": "37063",
+      "market": "durham-county-nc",
+      "address": "8030 Renaissance Parkway Suite 855",
+      "city": "Durham",
+      "state": "NC",
+      "zip": "27713",
+      "county_assignment": {
+        "method": "address-desk-review",
+        "status": "provisional",
+        "notes": "County is a research assignment, not a ZIP-to-county inference or a completed point-in-polygon match. Validate exact point before production ingestion."
+      },
+      "participation": "location-dependent",
+      "identity_source_ids": [
+        "bn-locations"
+      ],
+      "participation_source_ids": [],
+      "checked_at": "2026-12-01",
+      "verified_at": null,
+      "disposition": "hold",
+      "notes": "Program exists; this exact location has not been established as a participant. Obtain store approval and written terms.",
+      "unresolved_fields": [
+        "local-participation",
+        "current-written-terms",
+        "application-approval",
+        "financial-benefit"
+      ]
+    },
+    {
+      "id": "dec26_052",
+      "business_key": "barnes-noble",
+      "program_key": "barnes-noble:fundraising",
+      "kind": "storefront",
+      "name": "New Hope Commons",
+      "county_fips": "37063",
+      "market": "durham-county-nc",
+      "address": "5400 New Hope Commons",
+      "city": "Durham",
+      "state": "NC",
+      "zip": "27707",
+      "county_assignment": {
+        "method": "address-desk-review",
+        "status": "provisional",
+        "notes": "County is a research assignment, not a ZIP-to-county inference or a completed point-in-polygon match. Validate exact point before production ingestion."
+      },
+      "participation": "location-dependent",
+      "identity_source_ids": [
+        "bn-locations"
+      ],
+      "participation_source_ids": [],
+      "checked_at": "2026-12-01",
+      "verified_at": null,
+      "disposition": "hold",
+      "notes": "Program exists; this exact location has not been established as a participant. Obtain store approval and written terms.",
+      "unresolved_fields": [
+        "local-participation",
+        "current-written-terms",
+        "application-approval",
+        "financial-benefit"
+      ]
+    },
+    {
+      "id": "dec26_053",
+      "business_key": "barnes-noble",
+      "program_key": "barnes-noble:fundraising",
+      "kind": "storefront",
+      "name": "Chapel Hill",
+      "county_fips": "37135",
+      "market": "orange-county-nc",
+      "address": "201 S Estes Dr #200A",
+      "city": "Chapel Hill",
+      "state": "NC",
+      "zip": "27514",
+      "county_assignment": {
+        "method": "address-desk-review",
+        "status": "provisional",
+        "notes": "County is a research assignment, not a ZIP-to-county inference or a completed point-in-polygon match. Validate exact point before production ingestion."
+      },
+      "participation": "location-dependent",
+      "identity_source_ids": [
+        "bn-locations"
+      ],
+      "participation_source_ids": [],
+      "checked_at": "2026-12-01",
+      "verified_at": null,
+      "disposition": "hold",
+      "notes": "Program exists; this exact location has not been established as a participant. Obtain store approval and written terms.",
+      "unresolved_fields": [
+        "local-participation",
+        "current-written-terms",
+        "application-approval",
+        "financial-benefit"
+      ]
+    },
+    {
+      "id": "dec26_054",
+      "business_key": "chipotle",
+      "program_key": "chipotle:fundraising",
+      "kind": "storefront",
+      "name": "Smithfield",
+      "county_fips": "37101",
+      "market": "johnston-county-nc",
+      "address": "120 S Equity Dr",
+      "city": "Smithfield",
+      "state": "NC",
+      "zip": "27577",
+      "county_assignment": {
+        "method": "address-desk-review",
+        "status": "provisional",
+        "notes": "County is a research assignment, not a ZIP-to-county inference or a completed point-in-polygon match. Validate exact point before production ingestion."
+      },
+      "participation": "location-dependent",
+      "identity_source_ids": [
+        "chipotle-id"
+      ],
+      "participation_source_ids": [],
+      "checked_at": "2026-12-01",
+      "verified_at": null,
+      "disposition": "hold",
+      "notes": "Program exists; this exact location has not been established as a participant. Obtain store approval and written terms.",
+      "unresolved_fields": [
+        "local-participation",
+        "current-written-terms",
+        "application-approval"
+      ]
+    },
+    {
+      "id": "dec26_055",
+      "business_key": "panda",
+      "program_key": "panda:fundraising",
+      "kind": "storefront",
+      "name": "NCCU campus",
+      "county_fips": "37063",
+      "market": "durham-county-nc",
+      "address": "500 Nelson St",
+      "city": "Durham",
+      "state": "NC",
+      "zip": "27707",
+      "county_assignment": {
+        "method": "address-desk-review",
+        "status": "provisional",
+        "notes": "County is a research assignment, not a ZIP-to-county inference or a completed point-in-polygon match. Validate exact point before production ingestion."
+      },
+      "participation": "unverified",
+      "identity_source_ids": [
+        "panda-id"
+      ],
+      "participation_source_ids": [],
+      "checked_at": "2026-12-01",
+      "verified_at": null,
+      "disposition": "hold",
+      "notes": "Campus concession identity is insufficient for participation; no retail-campus equivalence inferred.",
+      "unresolved_fields": [
+        "local-participation",
+        "current-written-terms",
+        "application-approval"
+      ]
+    },
+    {
+      "id": "dec26_056",
+      "business_key": "lowes-foods",
+      "program_key": "lowes-foods:fundraising",
+      "kind": "storefront",
+      "name": "Clayton",
+      "county_fips": "37101",
+      "market": "johnston-county-nc",
+      "address": "11711 Clayton Boulevard",
+      "city": "Clayton",
+      "state": "NC",
+      "zip": "27520",
+      "county_assignment": {
+        "method": "address-desk-review",
+        "status": "provisional",
+        "notes": "County is a research assignment, not a ZIP-to-county inference or a completed point-in-polygon match. Validate exact point before production ingestion."
+      },
+      "participation": "location-dependent",
+      "identity_source_ids": [
+        "lowes-id"
+      ],
+      "participation_source_ids": [],
+      "checked_at": "2026-12-01",
+      "verified_at": null,
+      "disposition": "hold",
+      "notes": "Corporate card program confirmed; local fulfillment and school eligibility must be checked.",
+      "unresolved_fields": [
+        "local-participation",
+        "current-written-terms",
+        "application-approval"
+      ]
+    },
+    {
+      "id": "dec26_057",
+      "business_key": "publix",
+      "program_key": "publix:fundraising",
+      "kind": "storefront",
+      "name": "Flowers Crossroads",
+      "county_fips": "37101",
+      "market": "johnston-county-nc",
+      "address": "24 Publix Dr",
+      "city": "Clayton",
+      "state": "NC",
+      "zip": "27527",
+      "county_assignment": {
+        "method": "address-desk-review",
+        "status": "provisional",
+        "notes": "County is a research assignment, not a ZIP-to-county inference or a completed point-in-polygon match. Validate exact point before production ingestion."
+      },
+      "participation": "unverified",
+      "identity_source_ids": [
+        "publix-id"
+      ],
+      "participation_source_ids": [],
+      "checked_at": "2026-12-01",
+      "verified_at": null,
+      "disposition": "hold",
+      "notes": "Hold for program currency and location applicability.",
+      "unresolved_fields": [
+        "local-participation",
+        "current-written-terms",
+        "application-approval",
+        "financial-benefit"
+      ]
+    },
+    {
+      "id": "dec26_058",
+      "business_key": "chick-fil-a",
+      "program_key": "chick-fil-a:fundraising",
+      "kind": "storefront",
+      "name": "Smithfield-Selma",
+      "county_fips": "37101",
+      "market": "johnston-county-nc",
+      "address": "201 S Endurance Way",
+      "city": "Selma",
+      "state": "NC",
+      "zip": "27576",
+      "county_assignment": {
+        "method": "address-desk-review",
+        "status": "provisional",
+        "notes": "County is a research assignment, not a ZIP-to-county inference or a completed point-in-polygon match. Validate exact point before production ingestion."
+      },
+      "participation": "location-dependent",
+      "identity_source_ids": [
+        "cfa-id"
+      ],
+      "participation_source_ids": [],
+      "checked_at": "2026-12-01",
+      "verified_at": null,
+      "disposition": "hold",
+      "notes": "Program exists; this exact location has not been established as a participant. Obtain store approval and written terms.",
+      "unresolved_fields": [
+        "local-participation",
+        "current-written-terms",
+        "application-approval",
+        "financial-benefit"
+      ]
+    },
+    {
+      "id": "dec26_059",
+      "business_key": "piada",
+      "program_key": "piada:fundraising",
+      "kind": "storefront",
+      "name": "Morrisville",
+      "county_fips": "37183",
+      "market": "wake-county-nc",
+      "address": "2016 Market Center Drive",
+      "city": "Morrisville",
+      "state": "NC",
+      "zip": "27560",
+      "county_assignment": {
+        "method": "address-desk-review",
+        "status": "provisional",
+        "notes": "County is a research assignment, not a ZIP-to-county inference or a completed point-in-polygon match. Validate exact point before production ingestion."
+      },
+      "participation": "location-dependent",
+      "identity_source_ids": [
+        "piada-id"
+      ],
+      "participation_source_ids": [],
+      "checked_at": "2026-12-01",
+      "verified_at": null,
+      "disposition": "hold",
+      "notes": "Program exists; this exact location has not been established as a participant. Obtain store approval and written terms.",
+      "unresolved_fields": [
+        "local-participation",
+        "current-written-terms",
+        "application-approval"
+      ]
+    },
+    {
+      "id": "dec26_060",
+      "business_key": "shake-shack",
+      "program_key": "shake-shack:fundraising",
+      "kind": "storefront",
+      "name": "Morrisville",
+      "county_fips": "37183",
+      "market": "wake-county-nc",
+      "address": "1600 Village Market Place",
+      "city": "Morrisville",
+      "state": "NC",
+      "zip": "27560",
+      "county_assignment": {
+        "method": "address-desk-review",
+        "status": "provisional",
+        "notes": "County is a research assignment, not a ZIP-to-county inference or a completed point-in-polygon match. Validate exact point before production ingestion."
+      },
+      "participation": "location-dependent",
+      "identity_source_ids": [
+        "shake-id"
+      ],
+      "participation_source_ids": [],
+      "checked_at": "2026-12-01",
+      "verified_at": null,
+      "disposition": "hold",
+      "notes": "Program exists; this exact location has not been established as a participant. Obtain store approval and written terms.",
+      "unresolved_fields": [
+        "local-participation",
+        "current-written-terms",
+        "application-approval"
+      ]
+    },
+    {
+      "id": "dec26_061",
+      "business_key": "brixx",
+      "program_key": "brixx:fundraising",
+      "kind": "storefront",
+      "name": "Cary Bradford",
+      "county_fips": "37183",
+      "market": "wake-county-nc",
+      "address": "14112 Bradford Green Sq",
+      "city": "Cary",
+      "state": "NC",
+      "zip": "27513",
+      "county_assignment": {
+        "method": "address-desk-review",
+        "status": "provisional",
+        "notes": "County is a research assignment, not a ZIP-to-county inference or a completed point-in-polygon match. Validate exact point before production ingestion."
+      },
+      "participation": "location-dependent",
+      "identity_source_ids": [
+        "brixx-id"
+      ],
+      "participation_source_ids": [],
+      "checked_at": "2026-12-01",
+      "verified_at": null,
+      "disposition": "hold",
+      "notes": "Brand explicitly advertises network-wide program, but exact local participation/terms approval not captured.",
+      "unresolved_fields": [
+        "local-participation",
+        "current-written-terms",
+        "application-approval"
+      ]
+    },
+    {
+      "id": "dec26_062",
+      "business_key": "brixx",
+      "program_key": "brixx:fundraising",
+      "kind": "storefront",
+      "name": "Cary Parkside",
+      "county_fips": "37183",
+      "market": "wake-county-nc",
+      "address": "1111 Parkside Main Street",
+      "city": "Cary",
+      "state": "NC",
+      "zip": "27519",
+      "county_assignment": {
+        "method": "address-desk-review",
+        "status": "provisional",
+        "notes": "County is a research assignment, not a ZIP-to-county inference or a completed point-in-polygon match. Validate exact point before production ingestion."
+      },
+      "participation": "location-dependent",
+      "identity_source_ids": [
+        "brixx-id"
+      ],
+      "participation_source_ids": [],
+      "checked_at": "2026-12-01",
+      "verified_at": null,
+      "disposition": "hold",
+      "notes": "Brand explicitly advertises network-wide program, but exact local participation/terms approval not captured.",
+      "unresolved_fields": [
+        "local-participation",
+        "current-written-terms",
+        "application-approval"
+      ]
+    },
+    {
+      "id": "dec26_063",
+      "business_key": "brixx",
+      "program_key": "brixx:fundraising",
+      "kind": "storefront",
+      "name": "Raleigh Bedford",
+      "county_fips": "37183",
+      "market": "wake-county-nc",
+      "address": "1540 Dunn Rd",
+      "city": "Raleigh",
+      "state": "NC",
+      "zip": "27614",
+      "county_assignment": {
+        "method": "address-desk-review",
+        "status": "provisional",
+        "notes": "County is a research assignment, not a ZIP-to-county inference or a completed point-in-polygon match. Validate exact point before production ingestion."
+      },
+      "participation": "location-dependent",
+      "identity_source_ids": [
+        "brixx-id"
+      ],
+      "participation_source_ids": [],
+      "checked_at": "2026-12-01",
+      "verified_at": null,
+      "disposition": "hold",
+      "notes": "Brand explicitly advertises network-wide program, but exact local participation/terms approval not captured.",
+      "unresolved_fields": [
+        "local-participation",
+        "current-written-terms",
+        "application-approval"
+      ]
+    },
+    {
+      "id": "dec26_064",
+      "business_key": "brixx",
+      "program_key": "brixx:fundraising",
+      "kind": "storefront",
+      "name": "Raleigh Brier Creek",
+      "county_fips": "37183",
+      "market": "wake-county-nc",
+      "address": "8511 Brier Creek Parkway",
+      "city": "Raleigh",
+      "state": "NC",
+      "zip": "27617",
+      "county_assignment": {
+        "method": "address-desk-review",
+        "status": "provisional",
+        "notes": "County is a research assignment, not a ZIP-to-county inference or a completed point-in-polygon match. Validate exact point before production ingestion."
+      },
+      "participation": "location-dependent",
+      "identity_source_ids": [
+        "brixx-id"
+      ],
+      "participation_source_ids": [],
+      "checked_at": "2026-12-01",
+      "verified_at": null,
+      "disposition": "hold",
+      "notes": "Brand explicitly advertises network-wide program, but exact local participation/terms approval not captured.",
+      "unresolved_fields": [
+        "local-participation",
+        "current-written-terms",
+        "application-approval"
+      ]
+    },
+    {
+      "id": "dec26_065",
+      "business_key": "autobell",
+      "program_key": "autobell:fundraising",
+      "kind": "storefront",
+      "name": "Durham NC-55",
+      "county_fips": "37063",
+      "market": "durham-county-nc",
+      "address": "5206 NC-55",
+      "city": "Durham",
+      "state": "NC",
+      "zip": "27713",
+      "county_assignment": {
+        "method": "address-desk-review",
+        "status": "provisional",
+        "notes": "County is a research assignment, not a ZIP-to-county inference or a completed point-in-polygon match. Validate exact point before production ingestion."
+      },
+      "participation": "confirmed",
+      "identity_source_ids": [
+        "autobell-durham"
+      ],
+      "participation_source_ids": [
+        "autobell-durham"
+      ],
+      "checked_at": "2026-12-01",
+      "verified_at": "2026-12-01",
+      "disposition": "review-for-ingestion",
+      "notes": "Store-specific fundraising statement confirms participation; economics pending.",
+      "unresolved_fields": [
+        "available-date",
+        "written-event-agreement",
+        "financial-benefit"
+      ],
+      "participation_basis": "location-program-page"
+    },
+    {
+      "id": "dec26_066",
+      "business_key": "locopops",
+      "program_key": "locopops:fundraising",
+      "kind": "storefront",
+      "name": "Hillsborough Road",
+      "county_fips": "37063",
+      "market": "durham-county-nc",
+      "address": "2618 Hillsborough Rd",
+      "city": "Durham",
+      "state": "NC",
+      "zip": "27705",
+      "county_assignment": {
+        "method": "address-desk-review",
+        "status": "provisional",
+        "notes": "County is a research assignment, not a ZIP-to-county inference or a completed point-in-polygon match. Validate exact point before production ingestion."
+      },
+      "participation": "unverified",
+      "identity_source_ids": [
+        "locopops-event"
+      ],
+      "participation_source_ids": [],
+      "checked_at": "2026-12-01",
+      "verified_at": null,
+      "disposition": "hold",
+      "notes": "School calendar is a concrete local lead; official merchant verification still required.",
+      "unresolved_fields": [
+        "local-participation",
+        "current-written-terms",
+        "application-approval",
+        "financial-benefit"
+      ]
+    },
+    {
+      "id": "dec26_067",
+      "business_key": "kona-ice",
+      "program_key": "kona-ice:fundraising",
+      "kind": "territory",
+      "name": "Kona Ice of Clayton",
+      "county_fips": "37101",
+      "market": "johnston-county-nc",
+      "address": null,
+      "city": "Clayton",
+      "state": "NC",
+      "zip": null,
+      "county_assignment": {
+        "method": "operator-target-review",
+        "status": "unresolved",
+        "notes": "Johnston is the research target, not a confirmed headquarters or defined territory. No county boundary inferred from operator name."
+      },
+      "area": {
+        "type": "unresolved",
+        "zips": [],
+        "counties": [],
+        "notes": "Operator booking requires event ZIP. No exclusive coverage published."
+      },
+      "participation": "confirmed",
+      "participation_basis": "operator-program-page",
+      "identity_source_ids": [
+        "kona-clayton"
+      ],
+      "participation_source_ids": [
+        "kona-clayton"
+      ],
+      "checked_at": "2026-12-01",
+      "verified_at": "2026-12-01",
+      "disposition": "review-for-ingestion",
+      "density_eligible": false,
+      "notes": "Confirmed fundraising operator; match to a customer county requires event-ZIP acceptance. Reuse canonical Kona Ice program and brand.",
+      "unresolved_fields": [
+        "territory-boundaries",
+        "event-ZIP-acceptance",
+        "financial-benefit",
+        "minimum",
+        "postal-office-address"
+      ]
+    }
+  ]
+}

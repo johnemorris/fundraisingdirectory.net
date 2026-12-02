@@ -1,0 +1,169 @@
+meta:
+  id: prov_500047
+  schema_version: 2
+  created_at: '2026-12-01'
+  created_by: user_000001
+  modified_at: '2026-12-01'
+  modified_by: user_000001
+  deleted: false
+  deleted_at: null
+  deleted_by: null
+  deletion_reason: null
+identity:
+  brand_id: brand-quickies-car-wash
+  name: Quickies Car Wash
+  slug: quickies-car-wash
+  legal_name: null
+  aliases: []
+  website: https://carwashquickies.com/
+  fundraising_url: https://carwashquickies.com/fundraising/
+  logo: null
+classification:
+  methods:
+    - product-sales
+  products_services: []
+  organizations:
+    - schools
+    - pto-pta
+    - nonprofits-charities
+programs:
+  - id: prog_590035
+    name: Digital car wash fundraising
+    slug: digital-car-wash-fundraising
+    url: https://carwashquickies.com/fundraising/
+    method: product-sales
+    products_services: []
+    channels:
+      - in-person
+    online_ordering: null
+    fulfillment:
+      - varies
+    inventory_model: unknown
+    upfront_cost: unknown
+    ease_to_raise: null
+    summary: Groups sell car washes through an assigned digital fundraising link; confirm campaign terms and participating locations.
+    local_discovery:
+      participation_model: regional-store-network
+      program_status: confirmed
+      reach: regional-network
+      markets:
+        - wake-county-nc
+      booking_url: https://carwashquickies.com/fundraising/
+      scheduling:
+        booking: required
+        days: []
+        time_blocks: []
+        notes: Complete page application; share assigned link, QR or keyword; supporters receive wash coupon by text.
+      seasonal_notes: Confirm available dates, seasonal slots and lead times with the operator.
+      participation_notes: Corporate program verification does not establish participation at every storefront. Minimums, payout timing and coupon restrictions not published in reviewed page.
+      source_ids:
+        - src_591134
+      research_id: december-2026:quickies-car-wash
+    economics_mode: program-specific
+    economics:
+      status: known
+      arrangements:
+        - type: other
+          value:
+            kind: variable
+            description: 50% of wash purchases through assigned fundraising link.
+          basis: Organization fundraising benefit; not publisher compensation
+          conditions:
+            - Minimums, payout timing and coupon restrictions not published in reviewed page.
+          caveats:
+            - Obtain written terms and exact location approval.
+      notes: []
+    requirements:
+      status: known
+      legal_status: []
+      age_range: null
+      grade_range: null
+      participation_requirements:
+        - Schools, teams and nonprofits.
+      minimum_group_size: null
+      minimum_order: null
+      minimum_sales: null
+      other_restrictions:
+        - Minimums, payout timing and coupon restrictions not published in reviewed page.
+      editorial_summary: Schools, teams and nonprofits.
+    timing:
+      status: known
+      notes:
+        - Complete page application; share assigned link, QR or keyword; supporters receive wash coupon by text.
+      setup_lead_time: null
+      campaign_duration: null
+      fulfillment_time: null
+      funds_available_time: null
+      payout_time: null
+      payout_schedules: []
+    logistics:
+      status: known
+      notes:
+        - Minimums, payout timing and coupon restrictions not published in reviewed page.
+    outcomes:
+      - cash
+geography:
+  scope:
+    - us-regional
+  countries:
+    - US
+  states:
+    - NC
+  regions: []
+  notes: Researched North Carolina program coverage only; store and territory availability require confirmation.
+content:
+  summary: Groups sell car washes through an assigned digital fundraising link; confirm campaign terms and participating locations.
+  how_it_works: Complete page application; share assigned link, QR or keyword; supporters receive wash coupon by text.
+  best_for: []
+  considerations:
+    - Minimums, payout timing and coupon restrictions not published in reviewed page.
+status:
+  lifecycle: active
+  first_verified_at: '2026-12-01'
+  last_verified_at: '2026-12-01'
+  next_review_at: null
+  inactive_since: null
+  inactive_reason: null
+verification:
+  level: partially-verified
+  review_status: current
+  completeness: standard
+  first_researched_at: '2026-12-01'
+  reviewed_by: December official-source research
+  verified_by: null
+  sources:
+    - id: src_591134
+      type: official-program-page
+      url: https://carwashquickies.com/fundraising/
+      title: Quickies Cary fundraising
+      checked_at: '2026-12-01'
+      status: current
+      supports:
+        - path: programs
+          status: current
+          notes: 102 Baines Court, Cary NC 27511. Digital link/QR/keyword wash sales return 50% to school, team or nonprofit. Application form on page.
+      notes: 102 Baines Court, Cary NC 27511. Digital link/QR/keyword wash sales return 50% to school, team or nonprofit. Application form on page.
+provenance:
+  discovered_via:
+    - editorial-research
+  intake_origins:
+    - internal-research
+  legacy:
+    listed: false
+    name: null
+    url: null
+commercial_research:
+  affiliate_status: unknown
+  affiliate_program_url: null
+  affiliate_network: null
+  commission_structure: null
+  cookie_duration_days: null
+  eligibility_requirements: null
+  checked_at: null
+  approved_destination_url: null
+  internal_notes: No referral eligibility or commercial relationship established by this import.
+affiliation:
+  type: none
+  disclosure_required: false
+editorial:
+  featured: false

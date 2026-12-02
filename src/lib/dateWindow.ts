@@ -5,9 +5,11 @@ export function dateWindowStatus(
   today: string,
 ): DateWindowStatus | null {
   if (!window) return null;
-  const ref = today.slice(0, 10);
-  if (window.start_date && ref < window.start_date.slice(0, 10)) return "upcoming";
-  if (window.end_date && ref > window.end_date.slice(0, 10)) return "expired";
+  const compare = (boundary: string) => boundary.includes('T')
+    ? Date.parse(today) - Date.parse(boundary)
+    : today.slice(0, 10).localeCompare(boundary.slice(0, 10));
+  if (window.start_date && compare(window.start_date) < 0) return "upcoming";
+  if (window.end_date && compare(window.end_date) > 0) return "expired";
   return "active";
 }
 
@@ -24,7 +26,7 @@ export function dateWindowState(
 
 export function initializeDatedTerms(
   root: ParentNode = document,
-  today = new Date().toISOString().slice(0, 10),
+  today = new Date().toISOString(),
 ) {
   root.querySelectorAll<HTMLElement>("[data-dated-terms]").forEach((row) => {
     const window = { start_date: row.dataset.startDate, end_date: row.dataset.endDate };

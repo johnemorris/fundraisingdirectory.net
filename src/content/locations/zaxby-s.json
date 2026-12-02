@@ -1,0 +1,52 @@
+{
+  "provider_slug": "zaxby-s",
+  "locations": [
+    {
+      "id": "loc_dec26_046",
+      "provider_slug": "zaxby-s",
+      "program_id": "prog_500038",
+      "name": "Zaxbys — Louisburg",
+      "participation": "location-dependent",
+      "sources": [
+        {
+          "url": "https://www.zaxbys.com/locations/nc/louisburg/790-retail-way/catering",
+          "title": "Zaxbys Louisburg",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "identity",
+            "booking",
+            "terms"
+          ]
+        },
+        {
+          "url": "https://www.zaxbysamg.com/fundraising",
+          "title": "Zaxbys AMG franchise fundraising",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "booking",
+            "terms"
+          ]
+        }
+      ],
+      "market": "franklin-county-nc",
+      "verified_at": "2026-12-01",
+      "booking_url": "https://www.zaxbys.com/locations/nc/louisburg/790-retail-way/catering",
+      "notes": "Program exists; this exact location has not been established as a participant. Obtain store approval and written terms. December research dec26_046. County is a desk-reviewed research market; exact event/location approval remains required.",
+      "local_terms_override": {
+        "economics": {
+          "status": "researched-unknown",
+          "arrangements": [],
+          "notes": []
+        },
+        "notes": [
+          "Do not inherit brand economics as verified store-specific terms."
+        ]
+      },
+      "kind": "storefront",
+      "address": "790 Retail Way",
+      "city": "Louisburg",
+      "state": "NC",
+      "zip": "27549"
+    }
+  ]
+}

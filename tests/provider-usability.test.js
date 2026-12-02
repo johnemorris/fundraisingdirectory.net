@@ -46,7 +46,7 @@ test("bottom provider CTA uses canonical official destinations for every active 
     readFile("src/pages/providers/[slug].astro", "utf8"),
     readFile("src/components/ProviderBottomCta.astro", "utf8"),
   ]);
-  assert.match(profilePage, /const outboundUrl = identity\.fundraising_url \?\? identity\.website/);
+  assert.match(profilePage, /const outboundUrl = providerOutboundDestination\(provider.data\)/);
   assert.match(profilePage, /<ProviderBottomCta[\s\S]*href=\{outboundUrl\}/);
   assert.match(bottomCta, /data-placement="profile_bottom"/);
   assert.match(bottomCta, /\{href && \(/);

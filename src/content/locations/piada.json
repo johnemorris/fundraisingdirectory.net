@@ -1,0 +1,59 @@
+{
+  "provider_slug": "piada",
+  "locations": [
+    {
+      "id": "loc_dec26_059",
+      "provider_slug": "piada",
+      "program_id": "prog_590045",
+      "name": "Piada Italian Street Food — Morrisville",
+      "participation": "location-dependent",
+      "sources": [
+        {
+          "url": "https://mypiada.com/locations?l=all",
+          "title": "Piada official locations",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "identity",
+            "booking",
+            "terms"
+          ]
+        },
+        {
+          "url": "https://mypiada.com/fundraisers",
+          "title": "Piada official fundraisers",
+          "checked_at": "2026-12-01",
+          "supports": [
+            "booking",
+            "terms"
+          ]
+        }
+      ],
+      "market": "wake-county-nc",
+      "verified_at": "2026-12-01",
+      "booking_url": "https://mypiada.com/fundraisers",
+      "notes": "Program exists; this exact location has not been established as a participant. Obtain store approval and written terms. December research dec26_059. County is a desk-reviewed research market; exact event/location approval remains required. Census address match; county 37183.",
+      "local_terms_override": {
+        "economics": {
+          "status": "researched-unknown",
+          "arrangements": [],
+          "notes": []
+        },
+        "notes": [
+          "Do not inherit brand economics as verified store-specific terms."
+        ]
+      },
+      "kind": "storefront",
+      "address": "2016 Market Center Drive",
+      "city": "Morrisville",
+      "state": "NC",
+      "zip": "27560",
+      "coordinates": {
+        "lat": 35.807590496288,
+        "lng": -78.815191798602,
+        "precision": "census-address-match",
+        "source_url": "https://geocoding.geo.census.gov/geocoder/geographies/onelineaddress?address=2016+Market+Center+Drive%2C+Morrisville%2C+NC+27560&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+        "checked_at": "2026-12-01"
+      }
+    }
+  ]
+}

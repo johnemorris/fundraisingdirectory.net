@@ -1,0 +1,624 @@
+[
+  {
+    "business": "panera",
+    "provider_slug": "panera-bread-fundraising",
+    "disposition": "reuse-or-import",
+    "reason": "Official program evidence; preserve local participation distinctions.",
+    "identity_decision": "reused"
+  },
+  {
+    "candidate_id": "dec26_001",
+    "disposition": "import",
+    "participation": "confirmed",
+    "provider_slug": "panera-bread-fundraising"
+  },
+  {
+    "candidate_id": "dec26_002",
+    "disposition": "import",
+    "participation": "confirmed",
+    "provider_slug": "panera-bread-fundraising"
+  },
+  {
+    "candidate_id": "dec26_003",
+    "disposition": "import",
+    "participation": "confirmed",
+    "provider_slug": "panera-bread-fundraising"
+  },
+  {
+    "candidate_id": "dec26_004",
+    "disposition": "import",
+    "participation": "confirmed",
+    "provider_slug": "panera-bread-fundraising"
+  },
+  {
+    "candidate_id": "dec26_005",
+    "disposition": "import",
+    "participation": "confirmed",
+    "provider_slug": "panera-bread-fundraising"
+  },
+  {
+    "candidate_id": "dec26_006",
+    "disposition": "import",
+    "participation": "confirmed",
+    "provider_slug": "panera-bread-fundraising"
+  },
+  {
+    "candidate_id": "dec26_007",
+    "disposition": "import",
+    "participation": "confirmed",
+    "provider_slug": "panera-bread-fundraising"
+  },
+  {
+    "candidate_id": "dec26_008",
+    "disposition": "import",
+    "participation": "confirmed",
+    "provider_slug": "panera-bread-fundraising"
+  },
+  {
+    "business": "alpaca-chicken",
+    "provider_slug": "alpaca-chicken",
+    "disposition": "reuse-or-import",
+    "reason": "Official program evidence; preserve local participation distinctions.",
+    "identity_decision": "created"
+  },
+  {
+    "candidate_id": "dec26_009",
+    "disposition": "import",
+    "participation": "location-dependent",
+    "provider_slug": "alpaca-chicken"
+  },
+  {
+    "candidate_id": "dec26_010",
+    "disposition": "import",
+    "participation": "location-dependent",
+    "provider_slug": "alpaca-chicken"
+  },
+  {
+    "candidate_id": "dec26_011",
+    "disposition": "import",
+    "participation": "location-dependent",
+    "provider_slug": "alpaca-chicken"
+  },
+  {
+    "candidate_id": "dec26_012",
+    "disposition": "import",
+    "participation": "location-dependent",
+    "provider_slug": "alpaca-chicken"
+  },
+  {
+    "candidate_id": "dec26_013",
+    "disposition": "import",
+    "participation": "location-dependent",
+    "provider_slug": "alpaca-chicken"
+  },
+  {
+    "candidate_id": "dec26_014",
+    "disposition": "import",
+    "participation": "location-dependent",
+    "provider_slug": "alpaca-chicken"
+  },
+  {
+    "candidate_id": "dec26_015",
+    "disposition": "import",
+    "participation": "location-dependent",
+    "provider_slug": "alpaca-chicken"
+  },
+  {
+    "candidate_id": "dec26_016",
+    "disposition": "import",
+    "participation": "location-dependent",
+    "provider_slug": "alpaca-chicken"
+  },
+  {
+    "candidate_id": "dec26_017",
+    "disposition": "import",
+    "participation": "location-dependent",
+    "provider_slug": "alpaca-chicken"
+  },
+  {
+    "candidate_id": "dec26_018",
+    "disposition": "import",
+    "participation": "location-dependent",
+    "provider_slug": "alpaca-chicken"
+  },
+  {
+    "candidate_id": "dec26_019",
+    "disposition": "import",
+    "participation": "location-dependent",
+    "provider_slug": "alpaca-chicken"
+  },
+  {
+    "candidate_id": "dec26_020",
+    "disposition": "import",
+    "participation": "location-dependent",
+    "provider_slug": "alpaca-chicken"
+  },
+  {
+    "candidate_id": "dec26_021",
+    "disposition": "import",
+    "participation": "location-dependent",
+    "provider_slug": "alpaca-chicken"
+  },
+  {
+    "business": "city-barbeque",
+    "provider_slug": "city-barbeque",
+    "disposition": "reuse-or-import",
+    "reason": "Official program evidence; preserve local participation distinctions.",
+    "identity_decision": "created"
+  },
+  {
+    "candidate_id": "dec26_022",
+    "disposition": "import",
+    "participation": "location-dependent",
+    "provider_slug": "city-barbeque"
+  },
+  {
+    "candidate_id": "dec26_023",
+    "disposition": "import",
+    "participation": "location-dependent",
+    "provider_slug": "city-barbeque"
+  },
+  {
+    "candidate_id": "dec26_024",
+    "disposition": "import",
+    "participation": "location-dependent",
+    "provider_slug": "city-barbeque"
+  },
+  {
+    "candidate_id": "dec26_025",
+    "disposition": "import",
+    "participation": "location-dependent",
+    "provider_slug": "city-barbeque"
+  },
+  {
+    "candidate_id": "dec26_026",
+    "disposition": "import",
+    "participation": "location-dependent",
+    "provider_slug": "city-barbeque"
+  },
+  {
+    "candidate_id": "dec26_027",
+    "disposition": "import",
+    "participation": "location-dependent",
+    "provider_slug": "city-barbeque"
+  },
+  {
+    "business": "jenis",
+    "provider_slug": "jenis",
+    "disposition": "reuse-or-import",
+    "reason": "Official program evidence; preserve local participation distinctions.",
+    "identity_decision": "created"
+  },
+  {
+    "candidate_id": "dec26_028",
+    "disposition": "import",
+    "participation": "confirmed",
+    "provider_slug": "jenis"
+  },
+  {
+    "candidate_id": "dec26_029",
+    "disposition": "import",
+    "participation": "confirmed",
+    "provider_slug": "jenis"
+  },
+  {
+    "candidate_id": "dec26_030",
+    "disposition": "import",
+    "participation": "confirmed",
+    "provider_slug": "jenis"
+  },
+  {
+    "business": "quickies-car-wash",
+    "provider_slug": "quickies-car-wash",
+    "disposition": "reuse-or-import",
+    "reason": "Official program evidence; preserve local participation distinctions.",
+    "identity_decision": "created"
+  },
+  {
+    "candidate_id": "dec26_031",
+    "disposition": "import",
+    "participation": "confirmed",
+    "provider_slug": "quickies-car-wash"
+  },
+  {
+    "business": "hangry-joes",
+    "provider_slug": "hangry-joes",
+    "disposition": "reuse-or-import",
+    "reason": "Official program evidence; preserve local participation distinctions.",
+    "identity_decision": "created"
+  },
+  {
+    "candidate_id": "dec26_032",
+    "disposition": "import",
+    "participation": "confirmed",
+    "provider_slug": "hangry-joes"
+  },
+  {
+    "business": "carolina-car-wash",
+    "provider_slug": "carolina-car-wash",
+    "disposition": "reuse-or-import",
+    "reason": "Official program evidence; preserve local participation distinctions.",
+    "identity_decision": "created"
+  },
+  {
+    "candidate_id": "dec26_033",
+    "disposition": "import",
+    "participation": "confirmed",
+    "provider_slug": "carolina-car-wash"
+  },
+  {
+    "business": "galaxy-fun-park",
+    "provider_slug": "galaxy-fun-park",
+    "disposition": "reuse-or-import",
+    "reason": "Official program evidence; preserve local participation distinctions.",
+    "identity_decision": "created"
+  },
+  {
+    "candidate_id": "dec26_034",
+    "disposition": "import",
+    "participation": "confirmed",
+    "provider_slug": "galaxy-fun-park"
+  },
+  {
+    "business": "big-air",
+    "provider_slug": null,
+    "disposition": "deferred",
+    "reason": "Official fundraising page conflicts with operating/closure information; current venue status must be resolved.",
+    "identity_decision": "deferred"
+  },
+  {
+    "business": "bumble-brews",
+    "provider_slug": "bumble-brews",
+    "disposition": "reuse-or-import",
+    "reason": "Official program evidence; preserve local participation distinctions.",
+    "identity_decision": "created"
+  },
+  {
+    "candidate_id": "dec26_036",
+    "disposition": "import",
+    "participation": "confirmed",
+    "provider_slug": "bumble-brews"
+  },
+  {
+    "candidate_id": "dec26_037",
+    "disposition": "import",
+    "participation": "confirmed",
+    "provider_slug": "bumble-brews"
+  },
+  {
+    "business": "nc-fun-services",
+    "provider_slug": "nc-fun-services",
+    "disposition": "reuse-or-import",
+    "reason": "Official program evidence; preserve local participation distinctions.",
+    "identity_decision": "created"
+  },
+  {
+    "candidate_id": "dec26_038",
+    "disposition": "import",
+    "participation": "confirmed",
+    "provider_slug": "nc-fun-services"
+  },
+  {
+    "business": "durham-bulls",
+    "provider_slug": "durham-bulls",
+    "disposition": "reuse-or-import",
+    "reason": "Official program evidence; preserve local participation distinctions.",
+    "identity_decision": "created"
+  },
+  {
+    "candidate_id": "dec26_039",
+    "disposition": "deferred",
+    "reason": "Incomplete street address or postal code."
+  },
+  {
+    "business": "buds-tavern",
+    "provider_slug": "buds-tavern",
+    "disposition": "reuse-or-import",
+    "reason": "Official program evidence; preserve local participation distinctions.",
+    "identity_decision": "created"
+  },
+  {
+    "candidate_id": "dec26_040",
+    "disposition": "import",
+    "participation": "confirmed",
+    "provider_slug": "buds-tavern"
+  },
+  {
+    "business": "homeslice-tavern",
+    "provider_slug": null,
+    "disposition": "deferred",
+    "reason": "Only historical event evidence; current open fundraising program not established.",
+    "identity_decision": "deferred"
+  },
+  {
+    "business": "maple-view",
+    "provider_slug": "maple-view",
+    "disposition": "reuse-or-import",
+    "reason": "Official program evidence; preserve local participation distinctions.",
+    "identity_decision": "created"
+  },
+  {
+    "candidate_id": "dec26_042",
+    "disposition": "deferred",
+    "reason": "Not a confirmed cash storefront; keep in research queue."
+  },
+  {
+    "business": "quail-ridge",
+    "provider_slug": "quail-ridge",
+    "disposition": "reuse-or-import",
+    "reason": "Official program evidence; preserve local participation distinctions.",
+    "identity_decision": "created"
+  },
+  {
+    "candidate_id": "dec26_043",
+    "disposition": "deferred",
+    "reason": "Not a confirmed cash storefront; keep in research queue."
+  },
+  {
+    "business": "page-158",
+    "provider_slug": null,
+    "disposition": "deferred",
+    "reason": "Named-school beneficiary program does not establish open applicant eligibility.",
+    "identity_decision": "deferred"
+  },
+  {
+    "business": "bojangles",
+    "provider_slug": "bojangles",
+    "disposition": "reuse-or-import",
+    "reason": "Official program evidence; preserve local participation distinctions.",
+    "identity_decision": "reused"
+  },
+  {
+    "candidate_id": "dec26_045",
+    "disposition": "import",
+    "participation": "location-dependent",
+    "provider_slug": "bojangles"
+  },
+  {
+    "business": "zaxbys",
+    "provider_slug": "zaxby-s",
+    "disposition": "reuse-or-import",
+    "reason": "Official program evidence; preserve local participation distinctions.",
+    "identity_decision": "reused"
+  },
+  {
+    "candidate_id": "dec26_046",
+    "disposition": "import",
+    "participation": "location-dependent",
+    "provider_slug": "zaxby-s"
+  },
+  {
+    "business": "smithfields",
+    "provider_slug": "smithfield-s-chicken-n-bar-b-q",
+    "disposition": "reuse-or-import",
+    "reason": "Official program evidence; preserve local participation distinctions.",
+    "identity_decision": "reused"
+  },
+  {
+    "candidate_id": "dec26_047",
+    "disposition": "import",
+    "participation": "location-dependent",
+    "provider_slug": "smithfield-s-chicken-n-bar-b-q"
+  },
+  {
+    "candidate_id": "dec26_048",
+    "disposition": "deferred",
+    "reason": "Historical public address table needs current identity evidence."
+  },
+  {
+    "candidate_id": "dec26_049",
+    "disposition": "import",
+    "participation": "location-dependent",
+    "provider_slug": "smithfield-s-chicken-n-bar-b-q"
+  },
+  {
+    "business": "culvers",
+    "provider_slug": "culver-s",
+    "disposition": "reuse-or-import",
+    "reason": "Official program evidence; preserve local participation distinctions.",
+    "identity_decision": "reused"
+  },
+  {
+    "candidate_id": "dec26_050",
+    "disposition": "deferred",
+    "reason": "Incomplete street address or postal code."
+  },
+  {
+    "business": "barnes-noble",
+    "provider_slug": "barnes-and-noble",
+    "disposition": "reuse-or-import",
+    "reason": "Official program evidence; preserve local participation distinctions.",
+    "identity_decision": "reused"
+  },
+  {
+    "candidate_id": "dec26_051",
+    "disposition": "import",
+    "participation": "location-dependent",
+    "provider_slug": "barnes-and-noble"
+  },
+  {
+    "candidate_id": "dec26_052",
+    "disposition": "import",
+    "participation": "location-dependent",
+    "provider_slug": "barnes-and-noble"
+  },
+  {
+    "candidate_id": "dec26_053",
+    "disposition": "import",
+    "participation": "location-dependent",
+    "provider_slug": "barnes-and-noble"
+  },
+  {
+    "business": "chipotle",
+    "provider_slug": "chipotle-community-fundraising",
+    "disposition": "reuse-or-import",
+    "reason": "Official program evidence; preserve local participation distinctions.",
+    "identity_decision": "reused"
+  },
+  {
+    "candidate_id": "dec26_054",
+    "disposition": "import",
+    "participation": "location-dependent",
+    "provider_slug": "chipotle-community-fundraising"
+  },
+  {
+    "business": "panda",
+    "provider_slug": "panda-express",
+    "disposition": "reuse-or-import",
+    "reason": "Official program evidence; preserve local participation distinctions.",
+    "identity_decision": "reused"
+  },
+  {
+    "candidate_id": "dec26_055",
+    "disposition": "deferred",
+    "reason": "Not a confirmed cash storefront; keep in research queue."
+  },
+  {
+    "business": "lowes-foods",
+    "provider_slug": "lowes-foods",
+    "disposition": "reuse-or-import",
+    "reason": "Official program evidence; preserve local participation distinctions.",
+    "identity_decision": "reused"
+  },
+  {
+    "candidate_id": "dec26_056",
+    "disposition": "import",
+    "participation": "location-dependent",
+    "provider_slug": "lowes-foods"
+  },
+  {
+    "business": "publix",
+    "provider_slug": "publix",
+    "disposition": "reuse-or-import",
+    "reason": "Official program evidence; preserve local participation distinctions.",
+    "identity_decision": "reused"
+  },
+  {
+    "candidate_id": "dec26_057",
+    "disposition": "deferred",
+    "reason": "Not a confirmed cash storefront; keep in research queue."
+  },
+  {
+    "business": "chick-fil-a",
+    "provider_slug": "chick-fil-a",
+    "disposition": "reuse-or-import",
+    "reason": "Official program evidence; preserve local participation distinctions.",
+    "identity_decision": "reused"
+  },
+  {
+    "candidate_id": "dec26_058",
+    "disposition": "import",
+    "participation": "location-dependent",
+    "provider_slug": "chick-fil-a"
+  },
+  {
+    "business": "piada",
+    "provider_slug": "piada",
+    "disposition": "reuse-or-import",
+    "reason": "Official program evidence; preserve local participation distinctions.",
+    "identity_decision": "created"
+  },
+  {
+    "candidate_id": "dec26_059",
+    "disposition": "import",
+    "participation": "location-dependent",
+    "provider_slug": "piada"
+  },
+  {
+    "business": "shake-shack",
+    "provider_slug": "shake-shack",
+    "disposition": "reuse-or-import",
+    "reason": "Official program evidence; preserve local participation distinctions.",
+    "identity_decision": "created"
+  },
+  {
+    "candidate_id": "dec26_060",
+    "disposition": "import",
+    "participation": "location-dependent",
+    "provider_slug": "shake-shack"
+  },
+  {
+    "business": "brixx",
+    "provider_slug": "brixx",
+    "disposition": "reuse-or-import",
+    "reason": "Official program evidence; preserve local participation distinctions.",
+    "identity_decision": "created"
+  },
+  {
+    "candidate_id": "dec26_061",
+    "disposition": "import",
+    "participation": "location-dependent",
+    "provider_slug": "brixx"
+  },
+  {
+    "candidate_id": "dec26_062",
+    "disposition": "import",
+    "participation": "location-dependent",
+    "provider_slug": "brixx"
+  },
+  {
+    "candidate_id": "dec26_063",
+    "disposition": "import",
+    "participation": "location-dependent",
+    "provider_slug": "brixx"
+  },
+  {
+    "candidate_id": "dec26_064",
+    "disposition": "import",
+    "participation": "location-dependent",
+    "provider_slug": "brixx"
+  },
+  {
+    "business": "autobell",
+    "provider_slug": "autobell-car-wash",
+    "disposition": "reuse-or-import",
+    "reason": "Official program evidence; preserve local participation distinctions.",
+    "identity_decision": "reused"
+  },
+  {
+    "candidate_id": "dec26_065",
+    "disposition": "import",
+    "participation": "confirmed",
+    "provider_slug": "autobell-car-wash"
+  },
+  {
+    "business": "locopops",
+    "provider_slug": null,
+    "disposition": "deferred",
+    "reason": "School-calendar reference without current official merchant terms or public intake.",
+    "identity_decision": "deferred"
+  },
+  {
+    "business": "kona-ice",
+    "provider_slug": "kona-ice",
+    "disposition": "reuse-or-import",
+    "reason": "Official program evidence; preserve local participation distinctions.",
+    "identity_decision": "reused"
+  },
+  {
+    "candidate_id": "dec26_067",
+    "disposition": "import",
+    "participation": "confirmed",
+    "provider_slug": "kona-ice"
+  },
+  {
+    "candidate_id": "dec26_035",
+    "disposition": "deferred",
+    "reason": "Identity held: insufficient open program / current merchant verification."
+  },
+  {
+    "candidate_id": "dec26_041",
+    "disposition": "deferred",
+    "reason": "Identity held: insufficient open program / current merchant verification."
+  },
+  {
+    "candidate_id": "dec26_044",
+    "disposition": "deferred",
+    "reason": "Identity held: insufficient open program / current merchant verification."
+  },
+  {
+    "candidate_id": "dec26_066",
+    "disposition": "deferred",
+    "reason": "Identity held: insufficient open program / current merchant verification."
+  }
+]

@@ -1,0 +1,21 @@
+---
+import { LOCAL_MARKETS } from '../data/localMarkets';
+import { PILOT_CITIES } from '../data/localCities';
+interface Props { id: string }
+const {id} = Astro.props;
+---
+<div class="pilot-city-selector" data-pilot-city-control hidden>
+  <label for={id}>Pilot city (optional)</label>
+  <select id={id} data-pilot-city aria-describedby={`${id}-help`}>
+    <option value="">Choose a city</option>
+    {LOCAL_MARKETS.map(county=><optgroup label={county.name}>{PILOT_CITIES.filter(city=>city.countyFips===county.fips).map(city=><option value={city.zip}>{city.name} ({city.zip})</option>)}</optgroup>)}
+  </select>
+  <p id={`${id}-help`}>Choose a city to fill a central ZIP, or enter any US ZIP below. ZIP areas can cross city and county lines.</p>
+</div>
+<style lang="scss">
+  @use '../styles/selection-control' as selection;
+  .pilot-city-selector { display:grid; gap:.5rem; min-width:0; flex-basis:100%; grid-column:1/-1; @include selection.control; }
+  .pilot-city-selector[hidden] { display:none; }
+  label { font-weight:600; }
+  p { margin:0; font-size:.875rem; line-height:1.5; color:var(--text-muted); }
+</style>

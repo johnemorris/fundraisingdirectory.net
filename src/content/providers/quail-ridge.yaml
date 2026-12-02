@@ -1,0 +1,171 @@
+meta:
+  id: prov_500056
+  schema_version: 2
+  created_at: '2026-12-01'
+  created_by: user_000001
+  modified_at: '2026-12-01'
+  modified_by: user_000001
+  deleted: false
+  deleted_at: null
+  deleted_by: null
+  deletion_reason: null
+identity:
+  brand_id: brand-quail-ridge
+  name: Quail Ridge Books
+  slug: quail-ridge
+  legal_name: null
+  aliases: []
+  website: https://quailridgebooks.com/
+  fundraising_url: https://quailridgebooks.com/donations
+  logo: null
+classification:
+  methods:
+    - in-kind-resource-fundraising
+  products_services: []
+  organizations:
+    - schools
+    - pto-pta
+    - nonprofits-charities
+  outcomes:
+    - supplies
+programs:
+  - id: prog_590044
+    name: Literacy-focused donation requests
+    slug: literacy-focused-donation-requests
+    url: https://quailridgebooks.com/donations
+    method: in-kind-resource-fundraising
+    products_services: []
+    channels:
+      - in-person
+    online_ordering: null
+    fulfillment:
+      - varies
+    inventory_model: unknown
+    upfront_cost: unknown
+    ease_to_raise: null
+    summary: Literacy-focused organizations may request discretionary in-kind donations; no recurring cash fundraising margin is established.
+    local_discovery:
+      participation_model: in-kind-or-corporate-only
+      program_status: in-kind-only
+      reach: regional-network
+      markets:
+        - wake-county-nc
+      booking_url: https://quailridgebooks.com/donations
+      scheduling:
+        booking: required
+        days: []
+        time_blocks: []
+        notes: Complete online donation form; allow stated ten-business-day response.
+      seasonal_notes: Confirm available dates, seasonal slots and lead times with the operator.
+      participation_notes: Corporate program verification does not establish participation at every storefront. Cannot fulfill all requests; no guaranteed cash fundraiser.
+      source_ids:
+        - src_591144
+      research_id: december-2026:quail-ridge
+    economics_mode: program-specific
+    economics:
+      status: known
+      arrangements:
+        - type: other
+          value:
+            kind: variable
+            description: Discretionary donation; no amount or recurring fundraising margin public.
+          basis: Organization fundraising benefit; not publisher compensation
+          conditions:
+            - Cannot fulfill all requests; no guaranteed cash fundraiser.
+          caveats:
+            - Obtain written terms and exact location approval.
+      notes: []
+    requirements:
+      status: known
+      legal_status: []
+      age_range: null
+      grade_range: null
+      participation_requirements:
+        - Literacy-based or literacy-driven organizations prioritized.
+      minimum_group_size: null
+      minimum_order: null
+      minimum_sales: null
+      other_restrictions:
+        - Cannot fulfill all requests; no guaranteed cash fundraiser.
+      editorial_summary: Literacy-based or literacy-driven organizations prioritized.
+    timing:
+      status: known
+      notes:
+        - Complete online donation form; allow stated ten-business-day response.
+      setup_lead_time: null
+      campaign_duration: null
+      fulfillment_time: null
+      funds_available_time: null
+      payout_time: null
+      payout_schedules: []
+    logistics:
+      status: known
+      notes:
+        - Cannot fulfill all requests; no guaranteed cash fundraiser.
+    outcomes:
+      - supplies
+geography:
+  scope:
+    - us-regional
+  countries:
+    - US
+  states:
+    - NC
+  regions: []
+  notes: Researched North Carolina program coverage only; store and territory availability require confirmation.
+content:
+  summary: Literacy-focused organizations may request discretionary in-kind donations; no recurring cash fundraising margin is established.
+  how_it_works: Complete online donation form; allow stated ten-business-day response.
+  best_for: []
+  considerations:
+    - Cannot fulfill all requests; no guaranteed cash fundraiser.
+status:
+  lifecycle: active
+  first_verified_at: '2026-12-01'
+  last_verified_at: '2026-12-01'
+  next_review_at: null
+  inactive_since: null
+  inactive_reason: null
+verification:
+  level: partially-verified
+  review_status: current
+  completeness: standard
+  first_researched_at: '2026-12-01'
+  reviewed_by: December official-source research
+  verified_by: null
+  sources:
+    - id: src_591144
+      type: official-program-page
+      url: https://quailridgebooks.com/donations
+      title: Quail Ridge Books donation requests
+      checked_at: '2026-12-01'
+      status: current
+      supports:
+        - path: programs
+          status: current
+          notes: Independent store prioritizes literacy causes; use online request form; response within ten business days stated during high demand. No open sales-share rate.
+      notes: Independent store prioritizes literacy causes; use online request form; response within ten business days stated during high demand. No open sales-share rate.
+provenance:
+  discovered_via:
+    - editorial-research
+  intake_origins:
+    - internal-research
+  legacy:
+    listed: false
+    name: null
+    url: null
+commercial_research:
+  affiliate_status: unknown
+  affiliate_program_url: null
+  affiliate_network: null
+  commission_structure: null
+  cookie_duration_days: null
+  eligibility_requirements: null
+  checked_at: null
+  approved_destination_url: null
+  internal_notes: No referral eligibility or commercial relationship established by this import.
+affiliation:
+  type: none
+  disclosure_required: false
+editorial:
+  featured: false

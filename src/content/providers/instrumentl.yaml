@@ -1,10 +1,10 @@
 meta:
-  id: "prov_000023"
+  id: prov_000023
   schema_version: 2
-  created_at: "2026-09-20"
-  created_by: "user_000001"
-  modified_at: "2026-09-20"
-  modified_by: "user_000001"
+  created_at: '2026-09-20'
+  created_by: user_000001
+  modified_at: '2026-12-01'
+  modified_by: user_000001
   deleted: false
   deleted_at: null
   deleted_by: null
@@ -200,15 +200,15 @@ provenance:
     name: null
     url: null
 commercial_research:
-  affiliate_status: "unknown"
-  affiliate_program_url: null
+  affiliate_status: available
+  affiliate_program_url: https://www.instrumentl.com/partners
   affiliate_network: null
-  commission_structure: null
+  commission_structure: Referral rewards documented; amount and duration undisclosed.
   cookie_duration_days: null
-  eligibility_requirements: null
-  checked_at: null
+  eligibility_requirements: Content creators considered; onboarding and approval required.
+  checked_at: '2026-12-01'
   approved_destination_url: null
-  internal_notes: null
+  internal_notes: December research only. No application or approval; no tracking URL issued.
 affiliation:
   type: "none"
   disclosure_required: false

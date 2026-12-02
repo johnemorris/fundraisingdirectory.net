@@ -1,0 +1,1701 @@
+{
+  "baseline_commit": "4798765e667e79284cb183b29ffd64c051575d0e",
+  "working_head": "33963720f8cbbc1bd460e81a5c9386c9a8e46d9a",
+  "branch": "codex/local-fundraising-release-closeout",
+  "providers": [
+    {
+      "slug": "99pledges",
+      "name": "99Pledges",
+      "brand_id": "brand-99pledges",
+      "programs": [
+        {
+          "id": "prog_000022",
+          "name": "Pledge and A-Thon Fundraising"
+        }
+      ]
+    },
+    {
+      "slug": "american-pride-xpress-carwash",
+      "name": "American Pride Xpress Carwash",
+      "brand_id": "brand-american-pride-xpress-carwash",
+      "programs": [
+        {
+          "id": "prog_500080",
+          "name": "Local Nonprofit & Charity Carwash Fundraising"
+        }
+      ]
+    },
+    {
+      "slug": "autobell-car-wash",
+      "name": "Autobell Car Wash",
+      "brand_id": "brand-autobell-car-wash",
+      "programs": [
+        {
+          "id": "prog_500076",
+          "name": "Autobell Car Wash Fundraising Program"
+        }
+      ]
+    },
+    {
+      "slug": "barnes-and-noble",
+      "name": "Barnes & Noble",
+      "brand_id": "brand-barnes-and-noble",
+      "programs": [
+        {
+          "id": "prog_500056",
+          "name": "Barnes & Noble Bookfairs"
+        }
+      ]
+    },
+    {
+      "slug": "betterworld",
+      "name": "BetterWorld",
+      "brand_id": "brand-betterworld",
+      "programs": [
+        {
+          "id": "prog_000031",
+          "name": "BetterWorld Fundraising Platform"
+        }
+      ]
+    },
+    {
+      "slug": "biscuitville",
+      "name": "Biscuitville",
+      "brand_id": "brand-biscuitville",
+      "programs": [
+        {
+          "id": "prog_500036",
+          "name": "Biscuitville Community Food Donation Program"
+        }
+      ]
+    },
+    {
+      "slug": "blaze-pizza",
+      "name": "Blaze Pizza",
+      "brand_id": "brand-blaze-pizza",
+      "programs": [
+        {
+          "id": "prog_500008",
+          "name": "Blaze Pizza Fundraising"
+        }
+      ]
+    },
+    {
+      "slug": "bojangles",
+      "name": "Bojangles",
+      "brand_id": "brand-bojangles",
+      "programs": [
+        {
+          "id": "prog_510170",
+          "name": "Share Nights"
+        },
+        {
+          "id": "prog_510171",
+          "name": "Bo Flavor Coupon Book Resale"
+        }
+      ]
+    },
+    {
+      "slug": "bonfire",
+      "name": "Bonfire",
+      "brand_id": "brand-bonfire",
+      "programs": [
+        {
+          "id": "prog_000023",
+          "name": "Merch Fundraising Campaigns"
+        }
+      ]
+    },
+    {
+      "slug": "booster",
+      "name": "Booster",
+      "brand_id": "brand-booster",
+      "programs": [
+        {
+          "id": "prog_000009",
+          "name": "Boosterthon Fitness Fundraiser"
+        }
+      ]
+    },
+    {
+      "slug": "box-tops-for-education",
+      "name": "Box Tops for Education",
+      "brand_id": "brand-box-tops-for-education",
+      "programs": [
+        {
+          "id": "prog_000048",
+          "name": "Box Tops for Education Program"
+        }
+      ]
+    },
+    {
+      "slug": "buffalo-wild-wings",
+      "name": "Buffalo Wild Wings",
+      "brand_id": "brand-buffalo-wild-wings",
+      "programs": [
+        {
+          "id": "prog_500024",
+          "name": "Eat Wings, Raise Funds (EWRF)"
+        }
+      ]
+    },
+    {
+      "slug": "california-pizza-kitchen",
+      "name": "California Pizza Kitchen",
+      "brand_id": "brand-california-pizza-kitchen",
+      "programs": [
+        {
+          "id": "prog_500018",
+          "name": "Pizza with a Purpose"
+        }
+      ]
+    },
+    {
+      "slug": "cars-vehicle-donation",
+      "name": "CARS",
+      "brand_id": "brand-cars-vehicle-donation",
+      "programs": [
+        {
+          "id": "prog_000050",
+          "name": "Nonprofit Vehicle Donation Program"
+        }
+      ]
+    },
+    {
+      "slug": "charleston-wrap",
+      "name": "Charleston Wrap",
+      "brand_id": "brand-charleston-wrap",
+      "programs": [
+        {
+          "id": "prog_000010",
+          "name": "Online and Catalog Fundraiser"
+        }
+      ]
+    },
+    {
+      "slug": "chick-fil-a",
+      "name": "Chick-fil-A",
+      "brand_id": "brand-chick-fil-a",
+      "programs": [
+        {
+          "id": "prog_500028",
+          "name": "Operator-Managed Spirit Nights & Mobile Spirit Nights"
+        }
+      ]
+    },
+    {
+      "slug": "chipotle-community-fundraising",
+      "name": "Chipotle Community Fundraising",
+      "brand_id": "brand-chipotle-community-fundraising",
+      "programs": [
+        {
+          "id": "prog_000027",
+          "name": "Chipotle Restaurant Fundraiser"
+        }
+      ]
+    },
+    {
+      "slug": "chuck-e-cheese",
+      "name": "Chuck E. Cheese",
+      "brand_id": "brand-chuck-e-cheese",
+      "programs": [
+        {
+          "id": "prog_500066",
+          "name": "Chuck E. Cheese FUNdraising Nights"
+        }
+      ]
+    },
+    {
+      "slug": "culver-s",
+      "name": "Culver's",
+      "brand_id": "brand-culver-s",
+      "programs": [
+        {
+          "id": "prog_500040",
+          "name": "Culver's Share Nights"
+        }
+      ]
+    },
+    {
+      "slug": "custom-ink-fundraising",
+      "name": "Custom Ink Fundraising",
+      "brand_id": "brand-custom-ink-fundraising",
+      "programs": [
+        {
+          "id": "prog_000062",
+          "name": "Custom Apparel Fundraising Campaign"
+        }
+      ]
+    },
+    {
+      "slug": "dave-and-buster-s",
+      "name": "Dave & Buster's",
+      "brand_id": "brand-dave-and-buster-s",
+      "programs": [
+        {
+          "id": "prog_510340",
+          "name": "Power Card Fundraising"
+        },
+        {
+          "id": "prog_510341",
+          "name": "Spirit Nights"
+        }
+      ]
+    },
+    {
+      "slug": "dick-s-sporting-goods",
+      "name": "Dick's Sporting Goods",
+      "brand_id": "brand-dick-s-sporting-goods",
+      "programs": [
+        {
+          "id": "prog_500064",
+          "name": "Community Youth Sports Sponsorships & Shop Days (Versaic Portal)"
+        }
+      ]
+    },
+    {
+      "slug": "donorbox",
+      "name": "Donorbox",
+      "brand_id": "brand-donorbox",
+      "programs": [
+        {
+          "id": "prog_000020",
+          "name": "Donorbox Fundraising Platform"
+        }
+      ]
+    },
+    {
+      "slug": "donorschoose",
+      "name": "DonorsChoose",
+      "brand_id": "brand-donorschoose",
+      "programs": [
+        {
+          "id": "prog_000006",
+          "name": "Classroom Project Funding"
+        },
+        {
+          "id": "prog_000013",
+          "name": "Classroom Essentials"
+        }
+      ]
+    },
+    {
+      "slug": "double-good",
+      "name": "Double Good",
+      "brand_id": "brand-double-good",
+      "programs": [
+        {
+          "id": "prog_000007",
+          "name": "Virtual Popcorn Fundraiser"
+        }
+      ]
+    },
+    {
+      "slug": "double-the-donation",
+      "name": "Double the Donation",
+      "brand_id": "brand-double-the-donation",
+      "programs": [
+        {
+          "id": "prog_000032",
+          "name": "Double the Donation Matching and Workplace Giving"
+        }
+      ]
+    },
+    {
+      "slug": "dutch-mill-bulbs",
+      "name": "Dutch Mill Bulbs",
+      "brand_id": "brand-dutch-mill-bulbs",
+      "programs": [
+        {
+          "id": "prog_000038",
+          "name": "Brochure Flower Bulb Fundraiser"
+        },
+        {
+          "id": "prog_000039",
+          "name": "Online Flower Bulb Fundraiser"
+        }
+      ]
+    },
+    {
+      "slug": "eteamsponsor",
+      "name": "eTeamSponsor",
+      "brand_id": "brand-eteamsponsor",
+      "programs": [
+        {
+          "id": "prog_000046",
+          "name": "TeamFunder"
+        },
+        {
+          "id": "prog_000047",
+          "name": "FundRaker"
+        }
+      ]
+    },
+    {
+      "slug": "every-org",
+      "name": "Every.org",
+      "brand_id": "brand-every-org",
+      "programs": [
+        {
+          "id": "prog_000064",
+          "name": "Nonprofit Giving Platform"
+        },
+        {
+          "id": "prog_000065",
+          "name": "Peer-to-Peer and Matching Campaigns"
+        },
+        {
+          "id": "prog_000066",
+          "name": "Employee Giving and Employer Matching"
+        }
+      ]
+    },
+    {
+      "slug": "freddy-s-frozen-custard-and-steakburgers",
+      "name": "Freddy's Frozen Custard & Steakburgers",
+      "brand_id": "brand-freddy-s-frozen-custard-and-steakburgers",
+      "programs": [
+        {
+          "id": "prog_500016",
+          "name": "Freddy's Giveback Fundraisers"
+        }
+      ]
+    },
+    {
+      "slug": "fundingfactory",
+      "name": "FundingFactory",
+      "brand_id": "brand-fundingfactory",
+      "programs": [
+        {
+          "id": "prog_000049",
+          "name": "Cartridge Recycling Fundraiser"
+        }
+      ]
+    },
+    {
+      "slug": "fundraise-up",
+      "name": "Fundraise Up",
+      "brand_id": "brand-fundraise-up",
+      "programs": [
+        {
+          "id": "prog_000068",
+          "name": "Online Giving Checkout, Campaign Pages, and Gift Cart"
+        },
+        {
+          "id": "prog_000069",
+          "name": "DIY Peer-to-Peer Fundraising"
+        },
+        {
+          "id": "prog_000070",
+          "name": "In-Person Giving (Tap to Donate & Giving Station)"
+        }
+      ]
+    },
+    {
+      "slug": "fundraising-com",
+      "name": "Fundraising.com",
+      "brand_id": "brand-fundraising-com",
+      "programs": [
+        {
+          "id": "prog_000001",
+          "name": "Direct Sale Fundraising"
+        },
+        {
+          "id": "prog_000002",
+          "name": "Order-Taker Fundraising"
+        },
+        {
+          "id": "prog_000003",
+          "name": "Online Fundraiser Store"
+        },
+        {
+          "id": "prog_000004",
+          "name": "Online Donation Campaign"
+        }
+      ]
+    },
+    {
+      "slug": "funds2orgs",
+      "name": "Funds2Orgs",
+      "brand_id": "brand-funds2orgs",
+      "programs": [
+        {
+          "id": "prog_000024",
+          "name": "Shoe Drive Fundraiser"
+        }
+      ]
+    },
+    {
+      "slug": "give-inkind",
+      "name": "Give InKind",
+      "brand_id": "brand-give-inkind",
+      "programs": [
+        {
+          "id": "prog_000054",
+          "name": "InKind Support Page"
+        }
+      ]
+    },
+    {
+      "slug": "givebutter",
+      "name": "Givebutter",
+      "brand_id": "brand-givebutter",
+      "programs": [
+        {
+          "id": "prog_000005",
+          "name": "Online Fundraising Platform"
+        }
+      ]
+    },
+    {
+      "slug": "giving-bean",
+      "name": "Giving Bean",
+      "brand_id": "brand-giving-bean",
+      "programs": [
+        {
+          "id": "prog_000036",
+          "name": "Order Form Coffee Fundraiser"
+        },
+        {
+          "id": "prog_000037",
+          "name": "Online Coffee Fundraising Store"
+        }
+      ]
+    },
+    {
+      "slug": "globalgiving",
+      "name": "GlobalGiving",
+      "brand_id": "brand-globalgiving",
+      "programs": [
+        {
+          "id": "prog_000058",
+          "name": "GlobalGiving Nonprofit Partnership"
+        }
+      ]
+    },
+    {
+      "slug": "gofundme",
+      "name": "GoFundMe",
+      "brand_id": "brand-gofundme",
+      "programs": [
+        {
+          "id": "prog_000012",
+          "name": "Online Crowdfunding"
+        }
+      ]
+    },
+    {
+      "slug": "goodberry-s-frozen-custard",
+      "name": "Goodberry's Frozen Custard",
+      "brand_id": "brand-goodberry-s-frozen-custard",
+      "programs": [
+        {
+          "id": "prog_500032",
+          "name": "Goodberry's Spirit Nights"
+        }
+      ]
+    },
+    {
+      "slug": "graham-pelton",
+      "name": "Graham-Pelton",
+      "brand_id": "brand-graham-pelton",
+      "programs": [
+        {
+          "id": "prog_000055",
+          "name": "Fundraising Consulting Services"
+        }
+      ]
+    },
+    {
+      "slug": "grantstation",
+      "name": "GrantStation",
+      "brand_id": "brand-grantstation",
+      "programs": [
+        {
+          "id": "prog_000052",
+          "name": "GrantStation Membership"
+        }
+      ]
+    },
+    {
+      "slug": "groupraise",
+      "name": "GroupRaise",
+      "brand_id": "brand-groupraise",
+      "programs": [
+        {
+          "id": "prog_000014",
+          "name": "Restaurant Fundraising Meal"
+        }
+      ]
+    },
+    {
+      "slug": "harris-teeter",
+      "name": "Harris Teeter",
+      "brand_id": "brand-harris-teeter",
+      "programs": [
+        {
+          "id": "prog_500058",
+          "name": "Together in Education — legacy school-linking model needs recheck"
+        }
+      ]
+    },
+    {
+      "slug": "help-hope-live",
+      "name": "Help Hope Live",
+      "brand_id": "brand-help-hope-live",
+      "programs": [
+        {
+          "id": "prog_000051",
+          "name": "Medical Fundraising Campaign"
+        }
+      ]
+    },
+    {
+      "slug": "instrumentl",
+      "name": "Instrumentl",
+      "brand_id": "brand-instrumentl",
+      "programs": [
+        {
+          "id": "prog_000033",
+          "name": "Grant Discovery and Management Platform"
+        }
+      ]
+    },
+    {
+      "slug": "jason-s-deli",
+      "name": "Jason's Deli",
+      "brand_id": "brand-jason-s-deli",
+      "programs": [
+        {
+          "id": "prog_500022",
+          "name": "Jason's Deli Spirit Nights & Fundraisers"
+        }
+      ]
+    },
+    {
+      "slug": "jeremiah-s-italian-ice",
+      "name": "Jeremiah's Italian Ice",
+      "brand_id": "brand-jeremiah-s-italian-ice",
+      "programs": [
+        {
+          "id": "prog_500086",
+          "name": "Ice Nights & Partial-Proceeds Off-Site Catering"
+        }
+      ]
+    },
+    {
+      "slug": "kendra-scott",
+      "name": "Kendra Scott",
+      "brand_id": "brand-kendra-scott",
+      "programs": [
+        {
+          "id": "prog_500054",
+          "name": "Kendra Gives Back"
+        }
+      ]
+    },
+    {
+      "slug": "kona-ice",
+      "name": "Kona Ice",
+      "brand_id": "brand-kona-ice",
+      "programs": [
+        {
+          "id": "prog_510420",
+          "name": "Event-Day Giveback"
+        },
+        {
+          "id": "prog_510421",
+          "name": "Pre-Paid Kona Cards"
+        }
+      ]
+    },
+    {
+      "slug": "krispy-kreme-fundraising",
+      "name": "Krispy Kreme Fundraising",
+      "brand_id": "brand-krispy-kreme-fundraising",
+      "programs": [
+        {
+          "id": "prog_000042",
+          "name": "Classic Pre-Sell Fundraiser"
+        },
+        {
+          "id": "prog_000043",
+          "name": "Classic One-Day Sale Fundraiser"
+        },
+        {
+          "id": "prog_000044",
+          "name": "Digital Dozens Fundraiser"
+        }
+      ]
+    },
+    {
+      "slug": "little-caesars-fundraising",
+      "name": "Little Caesars Fundraising",
+      "brand_id": "brand-little-caesars-fundraising",
+      "programs": [
+        {
+          "id": "prog_000028",
+          "name": "Brochure Pizza Kit Fundraiser"
+        },
+        {
+          "id": "prog_000029",
+          "name": "Online Pizza Kit Fundraiser"
+        },
+        {
+          "id": "prog_000030",
+          "name": "Meal Deal Fundraiser"
+        }
+      ]
+    },
+    {
+      "slug": "lowes-foods",
+      "name": "Lowes Foods",
+      "brand_id": "brand-lowes-foods",
+      "programs": [
+        {
+          "id": "prog_500062",
+          "name": "Cart to Class"
+        },
+        {
+          "id": "prog_590031",
+          "name": "Club Cash gift-card fundraising"
+        }
+      ]
+    },
+    {
+      "slug": "mod-pizza",
+      "name": "MOD Pizza",
+      "brand_id": "brand-mod-pizza",
+      "programs": [
+        {
+          "id": "prog_500020",
+          "name": "MOD Pizza Community Fundraisers"
+        }
+      ]
+    },
+    {
+      "slug": "noodles-and-company",
+      "name": "Noodles & Company",
+      "brand_id": "brand-noodles-and-company",
+      "programs": [
+        {
+          "id": "prog_510060",
+          "name": "Fundraiser Nights"
+        },
+        {
+          "id": "prog_510061",
+          "name": "Previously imported voucher format — unverified"
+        }
+      ]
+    },
+    {
+      "slug": "nothing-bundt-cakes",
+      "name": "Nothing Bundt Cakes",
+      "brand_id": "brand-nothing-bundt-cakes",
+      "programs": [
+        {
+          "id": "prog_500082",
+          "name": "Nothing Bundt Cakes Bundtlet Pre-Sale Fundraising"
+        }
+      ]
+    },
+    {
+      "slug": "onecause",
+      "name": "OneCause",
+      "brand_id": "brand-onecause",
+      "programs": [
+        {
+          "id": "prog_000021",
+          "name": "OneCause Fundraising Platform"
+        }
+      ]
+    },
+    {
+      "slug": "panda-express",
+      "name": "Panda Express",
+      "brand_id": "brand-panda-express",
+      "programs": [
+        {
+          "id": "prog_500006",
+          "name": "Neighborhood Fundraiser"
+        },
+        {
+          "id": "prog_500007",
+          "name": "Virtual Community Fundraiser"
+        }
+      ]
+    },
+    {
+      "slug": "panera-bread-fundraising",
+      "name": "Panera Bread Fundraising",
+      "brand_id": "brand-panera-bread-fundraising",
+      "programs": [
+        {
+          "id": "prog_000071",
+          "name": "Panera Bread Bakery-Cafe Fundraiser Night"
+        }
+      ]
+    },
+    {
+      "slug": "patronicity",
+      "name": "Patronicity",
+      "brand_id": "brand-patronicity",
+      "programs": [
+        {
+          "id": "prog_000056",
+          "name": "Civic Crowdfunding"
+        },
+        {
+          "id": "prog_000057",
+          "name": "Crowdgranting Matching Grants"
+        }
+      ]
+    },
+    {
+      "slug": "pledge-it",
+      "name": "Pledge It",
+      "brand_id": "brand-pledge-it",
+      "programs": [
+        {
+          "id": "prog_000045",
+          "name": "Pledge It Fundraising Suite"
+        }
+      ]
+    },
+    {
+      "slug": "publix",
+      "name": "Publix",
+      "brand_id": "brand-publix",
+      "programs": [
+        {
+          "id": "prog_500060",
+          "name": "Publix Partners"
+        }
+      ]
+    },
+    {
+      "slug": "raiseright",
+      "name": "RaiseRight",
+      "brand_id": "brand-raiseright",
+      "programs": [
+        {
+          "id": "prog_000015",
+          "name": "Gift Card Fundraising"
+        },
+        {
+          "id": "prog_000016",
+          "name": "Shop Online Earnings"
+        },
+        {
+          "id": "prog_000017",
+          "name": "Local Dining Earnings"
+        },
+        {
+          "id": "prog_000018",
+          "name": "Travel Booking Earnings"
+        }
+      ]
+    },
+    {
+      "slug": "raising-cane-s",
+      "name": "Raising Cane's",
+      "brand_id": "brand-raising-cane-s",
+      "programs": [
+        {
+          "id": "prog_500014",
+          "name": "Raising Cane's Spirit Night Fundraisers & Community Requests"
+        }
+      ]
+    },
+    {
+      "slug": "read-a-thon",
+      "name": "Read-A-Thon",
+      "brand_id": "brand-read-a-thon",
+      "programs": [
+        {
+          "id": "prog_000053",
+          "name": "School Read-A-Thon"
+        }
+      ]
+    },
+    {
+      "slug": "red-robin",
+      "name": "Red Robin",
+      "brand_id": "brand-red-robin",
+      "programs": [
+        {
+          "id": "prog_510050",
+          "name": "Give-Back Fundraising"
+        },
+        {
+          "id": "prog_510051",
+          "name": "Bulk Gift Card Program"
+        }
+      ]
+    },
+    {
+      "slug": "savearound",
+      "name": "SaveAround",
+      "brand_id": "brand-savearound",
+      "programs": [
+        {
+          "id": "prog_000040",
+          "name": "SaveAround Coupon Book Fundraiser"
+        },
+        {
+          "id": "prog_000041",
+          "name": "SaveAround Digital Pass Fundraiser"
+        }
+      ]
+    },
+    {
+      "slug": "savers-fundrive",
+      "name": "Savers FUNDrive",
+      "brand_id": "brand-savers-fundrive",
+      "programs": [
+        {
+          "id": "prog_000059",
+          "name": "Clothing and Household Goods FUNDrive"
+        }
+      ]
+    },
+    {
+      "slug": "shopraise",
+      "name": "ShopRaise",
+      "brand_id": "brand-shopraise",
+      "programs": [
+        {
+          "id": "prog_000025",
+          "name": "Online Shopping Rewards"
+        },
+        {
+          "id": "prog_000026",
+          "name": "Digital Gift Card Rewards"
+        }
+      ]
+    },
+    {
+      "slug": "sky-zone",
+      "name": "Sky Zone",
+      "brand_id": "brand-sky-zone",
+      "programs": [
+        {
+          "id": "prog_500070",
+          "name": "Spirit nights (participation varies by park)"
+        }
+      ]
+    },
+    {
+      "slug": "smithfield-s-chicken-n-bar-b-q",
+      "name": "Smithfield's Chicken 'N Bar-B-Q",
+      "brand_id": "brand-smithfield-s-chicken-n-bar-b-q",
+      "programs": [
+        {
+          "id": "prog_500030",
+          "name": "Smithfield's Fundraising / Spirit Nights"
+        }
+      ]
+    },
+    {
+      "slug": "snap-raise",
+      "name": "Snap! Raise",
+      "brand_id": "brand-snap-raise",
+      "programs": [
+        {
+          "id": "prog_000008",
+          "name": "Team and Club Fundraising"
+        }
+      ]
+    },
+    {
+      "slug": "stars-and-strikes",
+      "name": "Stars and Strikes",
+      "brand_id": "brand-stars-and-strikes",
+      "programs": [
+        {
+          "id": "prog_510370",
+          "name": "Spirit Nights"
+        },
+        {
+          "id": "prog_510371",
+          "name": "Arcade Game Card Fundraising"
+        },
+        {
+          "id": "prog_510372",
+          "name": "Bowling Package Fundraising"
+        }
+      ]
+    },
+    {
+      "slug": "streamlabs-charity",
+      "name": "Streamlabs Charity",
+      "brand_id": "brand-streamlabs-charity",
+      "programs": [
+        {
+          "id": "prog_000063",
+          "name": "Charity Livestream Fundraising"
+        }
+      ]
+    },
+    {
+      "slug": "supportnow",
+      "name": "SupportNow",
+      "brand_id": "brand-supportnow",
+      "programs": [
+        {
+          "id": "prog_000067",
+          "name": "Family Support Registry"
+        }
+      ]
+    },
+    {
+      "slug": "texas-roadhouse",
+      "name": "Texas Roadhouse",
+      "brand_id": "brand-texas-roadhouse",
+      "programs": [
+        {
+          "id": "prog_510130",
+          "name": "Gift Card Fundraising"
+        },
+        {
+          "id": "prog_510131",
+          "name": "Dine to Donate"
+        }
+      ]
+    },
+    {
+      "slug": "tidal-wave-auto-spa",
+      "name": "Tidal Wave Auto Spa",
+      "brand_id": "brand-tidal-wave-auto-spa",
+      "programs": [
+        {
+          "id": "prog_500078",
+          "name": "Tidal Wave Car Wash Fundraising Program"
+        }
+      ]
+    },
+    {
+      "slug": "tiltify",
+      "name": "Tiltify",
+      "brand_id": "brand-tiltify",
+      "programs": [
+        {
+          "id": "prog_000034",
+          "name": "Charity Digital and Livestream Fundraising"
+        },
+        {
+          "id": "prog_000035",
+          "name": "Tiltify Personal Fundraising"
+        }
+      ]
+    },
+    {
+      "slug": "urban-air-adventure-park",
+      "name": "Urban Air Adventure Park",
+      "brand_id": "brand-urban-air-adventure-park",
+      "programs": [
+        {
+          "id": "prog_510360",
+          "name": "Spirit Nights"
+        },
+        {
+          "id": "prog_510361",
+          "name": "Charitable Pass Donations"
+        }
+      ]
+    },
+    {
+      "slug": "waggle",
+      "name": "Waggle",
+      "brand_id": "brand-waggle",
+      "programs": [
+        {
+          "id": "prog_000061",
+          "name": "Pet Medical Crowdfunding"
+        }
+      ]
+    },
+    {
+      "slug": "worlds-finest-chocolate",
+      "name": "World's Finest Chocolate",
+      "brand_id": "brand-worlds-finest-chocolate",
+      "programs": [
+        {
+          "id": "prog_000011",
+          "name": "Chocolate Fundraiser"
+        }
+      ]
+    },
+    {
+      "slug": "yougivegoods",
+      "name": "YouGiveGoods",
+      "brand_id": "brand-yougivegoods",
+      "programs": [
+        {
+          "id": "prog_000060",
+          "name": "Online GoodsDrive"
+        }
+      ]
+    },
+    {
+      "slug": "zaxby-s",
+      "name": "Zaxby's",
+      "brand_id": "brand-zaxby-s",
+      "programs": [
+        {
+          "id": "prog_500038",
+          "name": "Zaxby's Spirit Nights"
+        }
+      ]
+    },
+    {
+      "slug": "zeffy",
+      "name": "Zeffy",
+      "brand_id": "brand-zeffy",
+      "programs": [
+        {
+          "id": "prog_000019",
+          "name": "All-in-One Fundraising Platform"
+        }
+      ]
+    }
+  ],
+  "brand_ids": [
+    "brand-99pledges",
+    "brand-american-pride-xpress-carwash",
+    "brand-autobell-car-wash",
+    "brand-barnes-and-noble",
+    "brand-betterworld",
+    "brand-biscuitville",
+    "brand-blaze-pizza",
+    "brand-bojangles",
+    "brand-bonfire",
+    "brand-booster",
+    "brand-box-tops-for-education",
+    "brand-buffalo-wild-wings",
+    "brand-california-pizza-kitchen",
+    "brand-cars-vehicle-donation",
+    "brand-charleston-wrap",
+    "brand-chick-fil-a",
+    "brand-chipotle-community-fundraising",
+    "brand-chuck-e-cheese",
+    "brand-culver-s",
+    "brand-custom-ink-fundraising",
+    "brand-dave-and-buster-s",
+    "brand-dick-s-sporting-goods",
+    "brand-donorbox",
+    "brand-donorschoose",
+    "brand-double-good",
+    "brand-double-the-donation",
+    "brand-dutch-mill-bulbs",
+    "brand-eteamsponsor",
+    "brand-every-org",
+    "brand-freddy-s-frozen-custard-and-steakburgers",
+    "brand-fundingfactory",
+    "brand-fundraise-up",
+    "brand-fundraising-com",
+    "brand-funds2orgs",
+    "brand-give-inkind",
+    "brand-givebutter",
+    "brand-giving-bean",
+    "brand-globalgiving",
+    "brand-gofundme",
+    "brand-goodberry-s-frozen-custard",
+    "brand-graham-pelton",
+    "brand-grantstation",
+    "brand-groupraise",
+    "brand-harris-teeter",
+    "brand-help-hope-live",
+    "brand-instrumentl",
+    "brand-jason-s-deli",
+    "brand-jeremiah-s-italian-ice",
+    "brand-kendra-scott",
+    "brand-kona-ice",
+    "brand-krispy-kreme-fundraising",
+    "brand-little-caesars-fundraising",
+    "brand-lowes-foods",
+    "brand-mod-pizza",
+    "brand-noodles-and-company",
+    "brand-nothing-bundt-cakes",
+    "brand-onecause",
+    "brand-panda-express",
+    "brand-panera-bread-fundraising",
+    "brand-patronicity",
+    "brand-pledge-it",
+    "brand-publix",
+    "brand-raiseright",
+    "brand-raising-cane-s",
+    "brand-read-a-thon",
+    "brand-red-robin",
+    "brand-savearound",
+    "brand-savers-fundrive",
+    "brand-shopraise",
+    "brand-sky-zone",
+    "brand-smithfield-s-chicken-n-bar-b-q",
+    "brand-snap-raise",
+    "brand-stars-and-strikes",
+    "brand-streamlabs-charity",
+    "brand-supportnow",
+    "brand-texas-roadhouse",
+    "brand-tidal-wave-auto-spa",
+    "brand-tiltify",
+    "brand-urban-air-adventure-park",
+    "brand-waggle",
+    "brand-worlds-finest-chocolate",
+    "brand-yougivegoods",
+    "brand-zaxby-s",
+    "brand-zeffy"
+  ],
+  "locations": [
+    {
+      "id": "loc_american_glenwood",
+      "provider_slug": "american-pride-xpress-carwash",
+      "program_id": "prog_500080",
+      "kind": "storefront",
+      "address": "6450 Glenwood Ave",
+      "city": "Raleigh",
+      "market": "wake-county-nc",
+      "participation": "location-dependent"
+    },
+    {
+      "id": "loc_american_new_bern",
+      "provider_slug": "american-pride-xpress-carwash",
+      "program_id": "prog_500080",
+      "kind": "storefront",
+      "address": "3810 New Bern Ave",
+      "city": "Raleigh",
+      "market": "wake-county-nc",
+      "participation": "location-dependent"
+    },
+    {
+      "id": "loc_american_six_forks",
+      "provider_slug": "american-pride-xpress-carwash",
+      "program_id": "prog_500080",
+      "kind": "storefront",
+      "address": "8909 Six Forks Rd",
+      "city": "Raleigh",
+      "market": "wake-county-nc",
+      "participation": "location-dependent"
+    },
+    {
+      "id": "loc_american_garner",
+      "provider_slug": "american-pride-xpress-carwash",
+      "program_id": "prog_500080",
+      "kind": "storefront",
+      "address": "1421 US-70",
+      "city": "Garner",
+      "market": "wake-county-nc",
+      "participation": "location-dependent"
+    },
+    {
+      "id": "loc_autobell_wake_forest",
+      "provider_slug": "autobell-car-wash",
+      "program_id": "prog_500076",
+      "kind": "storefront",
+      "address": "939 Gateway Commons Circle",
+      "city": "Wake Forest",
+      "market": "wake-county-nc",
+      "participation": "confirmed"
+    },
+    {
+      "id": "loc_autobell_capital",
+      "provider_slug": "autobell-car-wash",
+      "program_id": "prog_500076",
+      "kind": "storefront",
+      "address": "8500 Capital Blvd",
+      "city": "Raleigh",
+      "market": "wake-county-nc",
+      "participation": "confirmed"
+    },
+    {
+      "id": "loc_autobell_millbrook",
+      "provider_slug": "autobell-car-wash",
+      "program_id": "prog_500076",
+      "kind": "storefront",
+      "address": "2108 E Millbrook Rd",
+      "city": "Raleigh",
+      "market": "wake-county-nc",
+      "participation": "confirmed"
+    },
+    {
+      "id": "loc_autobell_falls",
+      "provider_slug": "autobell-car-wash",
+      "program_id": "prog_500076",
+      "kind": "storefront",
+      "address": "8309 Falls Of Neuse Rd",
+      "city": "Raleigh",
+      "market": "wake-county-nc",
+      "participation": "confirmed"
+    },
+    {
+      "id": "loc_chuck_raleigh",
+      "provider_slug": "chuck-e-cheese",
+      "program_id": "prog_500066",
+      "kind": "storefront",
+      "address": "3501-131 Capitol Blvd.",
+      "city": "Raleigh",
+      "market": "wake-county-nc",
+      "participation": "confirmed"
+    },
+    {
+      "id": "loc_culvers_apex",
+      "provider_slug": "culver-s",
+      "program_id": "prog_500040",
+      "kind": "storefront",
+      "address": "1401 Kelly Rd",
+      "city": "Apex",
+      "market": "wake-county-nc",
+      "participation": "location-dependent"
+    },
+    {
+      "id": "loc_culvers_wake_forest",
+      "provider_slug": "culver-s",
+      "program_id": "prog_500040",
+      "kind": "storefront",
+      "address": "2819 Rogers Rd",
+      "city": "Wake Forest",
+      "market": "wake-county-nc",
+      "participation": "confirmed"
+    },
+    {
+      "id": "loc_goodberrys_1146_kildaire_farm_rd",
+      "provider_slug": "goodberry-s-frozen-custard",
+      "program_id": "prog_500032",
+      "kind": "storefront",
+      "address": "1146 Kildaire Farm Rd",
+      "city": "Cary",
+      "market": "wake-county-nc",
+      "participation": "confirmed"
+    },
+    {
+      "id": "loc_goodberrys_2325_davis_dr",
+      "provider_slug": "goodberry-s-frozen-custard",
+      "program_id": "prog_500032",
+      "kind": "storefront",
+      "address": "2325 Davis Dr",
+      "city": "Cary",
+      "market": "wake-county-nc",
+      "participation": "confirmed"
+    },
+    {
+      "id": "loc_goodberrys_1407_garner_station_blvd",
+      "provider_slug": "goodberry-s-frozen-custard",
+      "program_id": "prog_500032",
+      "kind": "storefront",
+      "address": "1407 Garner Station Blvd",
+      "city": "Garner",
+      "market": "wake-county-nc",
+      "participation": "confirmed"
+    },
+    {
+      "id": "loc_goodberrys_13260_strickland_rd",
+      "provider_slug": "goodberry-s-frozen-custard",
+      "program_id": "prog_500032",
+      "kind": "storefront",
+      "address": "13260 Strickland Rd",
+      "city": "Raleigh",
+      "market": "wake-county-nc",
+      "participation": "confirmed"
+    },
+    {
+      "id": "loc_goodberrys_2042_clark_ave",
+      "provider_slug": "goodberry-s-frozen-custard",
+      "program_id": "prog_500032",
+      "kind": "storefront",
+      "address": "2042 Clark Ave",
+      "city": "Raleigh",
+      "market": "wake-county-nc",
+      "participation": "confirmed"
+    },
+    {
+      "id": "loc_goodberrys_2421_spring_forest_rd",
+      "provider_slug": "goodberry-s-frozen-custard",
+      "program_id": "prog_500032",
+      "kind": "storefront",
+      "address": "2421 Spring Forest Rd",
+      "city": "Raleigh",
+      "market": "wake-county-nc",
+      "participation": "confirmed"
+    },
+    {
+      "id": "loc_goodberrys_9700_strickland_rd",
+      "provider_slug": "goodberry-s-frozen-custard",
+      "program_id": "prog_500032",
+      "kind": "storefront",
+      "address": "9700 Strickland Rd",
+      "city": "Raleigh",
+      "market": "wake-county-nc",
+      "participation": "confirmed"
+    },
+    {
+      "id": "loc_goodberrys_11736_retail_dr",
+      "provider_slug": "goodberry-s-frozen-custard",
+      "program_id": "prog_500032",
+      "kind": "storefront",
+      "address": "11736 Retail Dr",
+      "city": "Wake Forest",
+      "market": "wake-county-nc",
+      "participation": "confirmed"
+    },
+    {
+      "id": "loc_jasons_raleigh_brier_creek",
+      "provider_slug": "jason-s-deli",
+      "program_id": "prog_500022",
+      "kind": "storefront",
+      "address": "8421 Brier Creek Pkwy",
+      "city": "Raleigh",
+      "market": "wake-county-nc",
+      "participation": "confirmed"
+    },
+    {
+      "id": "loc_jasons_raleigh_spring_forest",
+      "provider_slug": "jason-s-deli",
+      "program_id": "prog_500022",
+      "kind": "storefront",
+      "address": "909 Spring Forest Rd",
+      "city": "Raleigh",
+      "market": "wake-county-nc",
+      "participation": "confirmed"
+    },
+    {
+      "id": "loc_jeremiahs_wake_forest",
+      "provider_slug": "jeremiah-s-italian-ice",
+      "program_id": "prog_500086",
+      "kind": "storefront",
+      "address": "3600 Rogers Branch Rd",
+      "city": "Wake Forest",
+      "market": "wake-county-nc",
+      "participation": "confirmed"
+    },
+    {
+      "id": "loc_jeremiahs_wendell_falls",
+      "provider_slug": "jeremiah-s-italian-ice",
+      "program_id": "prog_500086",
+      "kind": "storefront",
+      "address": "2251 Treelight Way Suite 104",
+      "city": "Wendell",
+      "market": "wake-county-nc",
+      "participation": "confirmed"
+    },
+    {
+      "id": "loc_kendra_north_hills",
+      "provider_slug": "kendra-scott",
+      "program_id": "prog_500054",
+      "kind": "storefront",
+      "address": "4321 Lassiter at North Hills Ave Suite F100",
+      "city": "Raleigh",
+      "market": "wake-county-nc",
+      "participation": "location-dependent"
+    },
+    {
+      "id": "loc_kona_raleigh",
+      "provider_slug": "kona-ice",
+      "program_id": "prog_510420",
+      "kind": "territory",
+      "address": null,
+      "city": null,
+      "market": "wake-county-nc",
+      "participation": "confirmed"
+    },
+    {
+      "id": "loc_kona_western_wake",
+      "provider_slug": "kona-ice",
+      "program_id": "prog_510420",
+      "kind": "territory",
+      "address": null,
+      "city": null,
+      "market": "wake-county-nc",
+      "participation": "confirmed"
+    },
+    {
+      "id": "loc_kona_wendell",
+      "provider_slug": "kona-ice",
+      "program_id": "prog_510420",
+      "kind": "territory",
+      "address": null,
+      "city": null,
+      "market": "wake-county-nc",
+      "participation": "confirmed"
+    },
+    {
+      "id": "loc_lowes_rolesville",
+      "provider_slug": "lowes-foods",
+      "program_id": "prog_500062",
+      "kind": "storefront",
+      "address": "8440 Louisburg Rd Suite 110",
+      "city": "Raleigh",
+      "market": "wake-county-nc",
+      "participation": "confirmed"
+    },
+    {
+      "id": "loc_panera_apex_beaver_creek_commons",
+      "provider_slug": "panera-bread-fundraising",
+      "program_id": "prog_000071",
+      "kind": "storefront",
+      "address": "1001 Beaver Creek Commons Dr",
+      "city": "Apex",
+      "market": "wake-county-nc",
+      "participation": "confirmed"
+    },
+    {
+      "id": "loc_panera_cary_kildare_farms_road_off_tryon_road",
+      "provider_slug": "panera-bread-fundraising",
+      "program_id": "prog_000071",
+      "kind": "storefront",
+      "address": "2002 Kildaire Farm Rd",
+      "city": "Cary",
+      "market": "wake-county-nc",
+      "participation": "confirmed"
+    },
+    {
+      "id": "loc_panera_cary_parkside_town_commons",
+      "provider_slug": "panera-bread-fundraising",
+      "program_id": "prog_000071",
+      "kind": "storefront",
+      "address": "1004 Parkside Main Street",
+      "city": "Cary",
+      "market": "wake-county-nc",
+      "participation": "confirmed"
+    },
+    {
+      "id": "loc_panera_cary_walnut_st_dillard_dr",
+      "provider_slug": "panera-bread-fundraising",
+      "program_id": "prog_000071",
+      "kind": "storefront",
+      "address": "2234 Walnut St",
+      "city": "Cary",
+      "market": "wake-county-nc",
+      "participation": "confirmed"
+    },
+    {
+      "id": "loc_panera_fuquay_varina_n_main_st_judd_pkwy",
+      "provider_slug": "panera-bread-fundraising",
+      "program_id": "prog_000071",
+      "kind": "storefront",
+      "address": "1330 N Main St",
+      "city": "Fuquay Varina",
+      "market": "wake-county-nc",
+      "participation": "confirmed"
+    },
+    {
+      "id": "loc_panera_garner_nc_hwy_42_east_of_i_40",
+      "provider_slug": "panera-bread-fundraising",
+      "program_id": "prog_000071",
+      "kind": "storefront",
+      "address": "5158 Nc Hwy 42",
+      "city": "Garner",
+      "market": "wake-county-nc",
+      "participation": "confirmed"
+    },
+    {
+      "id": "loc_panera_garner_white_oak",
+      "provider_slug": "panera-bread-fundraising",
+      "program_id": "prog_000071",
+      "kind": "storefront",
+      "address": "15 Cabela Drive",
+      "city": "Garner",
+      "market": "wake-county-nc",
+      "participation": "confirmed"
+    },
+    {
+      "id": "loc_panera_holly_springs_holly_springs_towne_center",
+      "provider_slug": "panera-bread-fundraising",
+      "program_id": "prog_000071",
+      "kind": "storefront",
+      "address": "231 Grand Hill Place",
+      "city": "Holly Springs",
+      "market": "wake-county-nc",
+      "participation": "confirmed"
+    },
+    {
+      "id": "loc_panera_knightdale_knightdale_blvd_parkstone_towne_blvd",
+      "provider_slug": "panera-bread-fundraising",
+      "program_id": "prog_000071",
+      "kind": "storefront",
+      "address": "6800 Knightdale Blvd",
+      "city": "Knightdale",
+      "market": "wake-county-nc",
+      "participation": "confirmed"
+    },
+    {
+      "id": "loc_panera_morrisville_park_west_village",
+      "provider_slug": "panera-bread-fundraising",
+      "program_id": "prog_000071",
+      "kind": "storefront",
+      "address": "1100 Village Market Place",
+      "city": "Morrisville",
+      "market": "wake-county-nc",
+      "participation": "confirmed"
+    },
+    {
+      "id": "loc_panera_raleigh_alexander_promenade_pl_near_brier_creek_pkwy",
+      "provider_slug": "panera-bread-fundraising",
+      "program_id": "prog_000071",
+      "kind": "storefront",
+      "address": "7840 Alexander Promenade Place",
+      "city": "Raleigh",
+      "market": "wake-county-nc",
+      "participation": "confirmed"
+    },
+    {
+      "id": "loc_panera_raleigh_capital_blvd_near_old_wake_forest_rd",
+      "provider_slug": "panera-bread-fundraising",
+      "program_id": "prog_000071",
+      "kind": "storefront",
+      "address": "6123 Capital Blvd",
+      "city": "Raleigh",
+      "market": "wake-county-nc",
+      "participation": "confirmed"
+    },
+    {
+      "id": "loc_panera_raleigh_landmark_at_lake_boone_trail",
+      "provider_slug": "panera-bread-fundraising",
+      "program_id": "prog_000071",
+      "kind": "storefront",
+      "address": "2410 Landmark Drive",
+      "city": "Raleigh",
+      "market": "wake-county-nc",
+      "participation": "confirmed"
+    },
+    {
+      "id": "loc_panera_raleigh_market_at_colonnade",
+      "provider_slug": "panera-bread-fundraising",
+      "program_id": "prog_000071",
+      "kind": "storefront",
+      "address": "8511 Colonnade Center Dr",
+      "city": "Raleigh",
+      "market": "wake-county-nc",
+      "participation": "confirmed"
+    },
+    {
+      "id": "loc_panera_wake_forest_northpark_dr_dr_calvin_jones_hwy_route_98",
+      "provider_slug": "panera-bread-fundraising",
+      "program_id": "prog_000071",
+      "kind": "storefront",
+      "address": "11665 Northpark Drive",
+      "city": "Wake Forest",
+      "market": "wake-county-nc",
+      "participation": "confirmed"
+    },
+    {
+      "id": "loc_skyzone_raleigh",
+      "provider_slug": "sky-zone",
+      "program_id": "prog_500070",
+      "kind": "storefront",
+      "address": "2101 Westinghouse Blvd Suite 111",
+      "city": "Raleigh",
+      "market": "wake-county-nc",
+      "participation": "confirmed"
+    },
+    {
+      "id": "loc_skyzone_apex",
+      "provider_slug": "sky-zone",
+      "program_id": "prog_500070",
+      "kind": "storefront",
+      "address": "1275 Haddon Hall Dr",
+      "city": "Apex",
+      "market": "wake-county-nc",
+      "participation": "location-dependent"
+    },
+    {
+      "id": "loc_smithfields_wake_forest",
+      "provider_slug": "smithfield-s-chicken-n-bar-b-q",
+      "program_id": "prog_500030",
+      "kind": "storefront",
+      "address": "12504 Capital Blvd",
+      "city": "Wake Forest",
+      "market": "wake-county-nc",
+      "participation": "confirmed"
+    },
+    {
+      "id": "loc_smithfields_knightdale",
+      "provider_slug": "smithfield-s-chicken-n-bar-b-q",
+      "program_id": "prog_500030",
+      "kind": "storefront",
+      "address": "7304 Knightdale Blvd",
+      "city": "Knightdale",
+      "market": "wake-county-nc",
+      "participation": "confirmed"
+    },
+    {
+      "id": "loc_smithfields_morrisville",
+      "provider_slug": "smithfield-s-chicken-n-bar-b-q",
+      "program_id": "prog_500030",
+      "kind": "storefront",
+      "address": "3578 Davis Dr",
+      "city": "Morrisville",
+      "market": "wake-county-nc",
+      "participation": "confirmed"
+    },
+    {
+      "id": "loc_smithfields_zebulon",
+      "provider_slug": "smithfield-s-chicken-n-bar-b-q",
+      "program_id": "prog_500030",
+      "kind": "storefront",
+      "address": "121 Wakelon St",
+      "city": "Zebulon",
+      "market": "wake-county-nc",
+      "participation": "confirmed"
+    },
+    {
+      "id": "loc_smithfields_garner_jones_sausage",
+      "provider_slug": "smithfield-s-chicken-n-bar-b-q",
+      "program_id": "prog_500030",
+      "kind": "storefront",
+      "address": "4000 Jones Sausage Rd",
+      "city": "Garner",
+      "market": "wake-county-nc",
+      "participation": "confirmed"
+    },
+    {
+      "id": "loc_smithfields_garner_veterans",
+      "provider_slug": "smithfield-s-chicken-n-bar-b-q",
+      "program_id": "prog_500030",
+      "kind": "storefront",
+      "address": "5180 Veterans Pkwy",
+      "city": "Garner",
+      "market": "wake-county-nc",
+      "participation": "confirmed"
+    },
+    {
+      "id": "loc_smithfields_fuquay_varina",
+      "provider_slug": "smithfield-s-chicken-n-bar-b-q",
+      "program_id": "prog_500030",
+      "kind": "storefront",
+      "address": "1440 E Broad St",
+      "city": "Fuquay Varina",
+      "market": "wake-county-nc",
+      "participation": "confirmed"
+    },
+    {
+      "id": "loc_stars_raleigh",
+      "provider_slug": "stars-and-strikes",
+      "program_id": "prog_510370",
+      "kind": "storefront",
+      "address": "4020 Capital Blvd",
+      "city": "Raleigh",
+      "market": "wake-county-nc",
+      "participation": "confirmed"
+    },
+    {
+      "id": "loc_tidal_apex",
+      "provider_slug": "tidal-wave-auto-spa",
+      "program_id": "prog_500078",
+      "kind": "storefront",
+      "address": "1950 Lake Pine Dr",
+      "city": "Apex",
+      "market": "wake-county-nc",
+      "participation": "confirmed"
+    },
+    {
+      "id": "loc_urban_morrisville",
+      "provider_slug": "urban-air-adventure-park",
+      "program_id": "prog_510360",
+      "kind": "storefront",
+      "address": "1020 WCC Lane",
+      "city": "Morrisville",
+      "market": "wake-county-nc",
+      "participation": "location-dependent"
+    }
+  ]
+}

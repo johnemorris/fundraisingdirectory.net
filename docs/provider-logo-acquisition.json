@@ -1,6 +1,6 @@
 {
   "completed_at": "2026-11-29",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-12-01",
   "brands": [
     {
       "brand_id": "brand-99pledges",
@@ -3390,6 +3390,538 @@
           "method": "SVG sanitized; CSS inlined; structural optimization at five-decimal precision",
           "original_bytes": 5016,
           "output_bytes": 3699
+        }
+      }
+    },
+    {
+      "brand_id": "brand-alpaca-chicken",
+      "name": "Alpaca Chicken",
+      "official_page": "https://www.alpacachicken.com/",
+      "source_url": "https://www.alpacachicken.com/",
+      "acquired_at": "2026-12-01",
+      "status": "integrated",
+      "notes": "Official website logo visually reviewed December 1; original proportions and colors preserved for independent editorial identification. No affiliation or permission asserted.",
+      "restrictions": [],
+      "attempts": [],
+      "asset": {
+        "path": "/brands/brand-alpaca-chicken/primary.svg",
+        "width": 647,
+        "height": 152,
+        "sha256": "f05bbbadabd801185a5b5eb4a6f64ba736239e6abcddc19f2483227524051887",
+        "surface": "light",
+        "source": {
+          "url": "https://www.alpacachicken.com/",
+          "checked_at": "2026-12-01",
+          "notes": "Official website logo visually reviewed December 1; original proportions and colors preserved for independent editorial identification. No affiliation or permission asserted."
+        },
+        "acquired_at": "2026-12-01",
+        "original_sha256": "c4247fa961ad1ba9d164dcd98c4c3aa5caeb9a5540fdc6829a9cdbb3914edea7",
+        "optimization": {
+          "method": "SVG sanitized; CSS inlined; structural optimization at five-decimal precision",
+          "original_bytes": 8067,
+          "output_bytes": 4817
+        }
+      }
+    },
+    {
+      "brand_id": "brand-city-barbeque",
+      "name": "City Barbeque",
+      "official_page": "https://www.citybbq.com/",
+      "source_url": "https://www.citybbq.com/sites/default/files/styles/fallback_style/public/side-images/blue-center-side-bar.png?itok=FnCtgdGy",
+      "acquired_at": "2026-12-01",
+      "status": "integrated",
+      "notes": "White City Barbeque monogram linked from official homepage, visually reviewed; retain original art.",
+      "restrictions": [],
+      "attempts": [],
+      "asset": {
+        "path": "/brands/brand-city-barbeque/primary.webp",
+        "width": 40,
+        "height": 132,
+        "sha256": "8993b48ed82a34a19e8e89795259aeb0f0e81f8b49dbd8ae2e3126973201e8ab",
+        "surface": "dark",
+        "source": {
+          "url": "https://www.citybbq.com/sites/default/files/styles/fallback_style/public/side-images/blue-center-side-bar.png?itok=FnCtgdGy",
+          "checked_at": "2026-12-01",
+          "notes": "White City Barbeque monogram linked from official homepage, visually reviewed; retain original art."
+        },
+        "acquired_at": "2026-12-01",
+        "original_sha256": "6c5d81254ae74fcd3d7ce4e8c2112f27fba82a076984e0e96d1bd7c965cbcf96",
+        "optimization": {
+          "method": "WEBP lossless encoding; metadata removed",
+          "original_bytes": 1242,
+          "output_bytes": 512
+        }
+      }
+    },
+    {
+      "brand_id": "brand-jenis",
+      "name": "Jeni’s Splendid Ice Creams",
+      "official_page": "https://jenis.com/#hang_open",
+      "source_url": "https://jenis.com/cdn/shop/files/Jenis_Ice_Cream_Logo_300x.png?v=1694546149",
+      "acquired_at": "2026-12-01",
+      "status": "integrated",
+      "notes": "Official website logo visually reviewed December 1; original proportions and colors preserved for independent editorial identification. No affiliation or permission asserted.",
+      "restrictions": [],
+      "attempts": [],
+      "asset": {
+        "path": "/brands/brand-jenis/primary.webp",
+        "width": 300,
+        "height": 116,
+        "sha256": "b4f87e5d8775ede6e9b7290bfe7b2b51878398dcfb4afb6ca677ef9bd8dad541",
+        "surface": "light",
+        "source": {
+          "url": "https://jenis.com/cdn/shop/files/Jenis_Ice_Cream_Logo_300x.png?v=1694546149",
+          "checked_at": "2026-12-01",
+          "notes": "Official website logo visually reviewed December 1; original proportions and colors preserved for independent editorial identification. No affiliation or permission asserted."
+        },
+        "acquired_at": "2026-12-01",
+        "original_sha256": "d732fc101688a737e38ff56a27f37bdbb96e83b884bea2c3a24e54c79ce0a58c",
+        "optimization": {
+          "method": "WEBP lossless encoding; metadata removed",
+          "original_bytes": 25932,
+          "output_bytes": 12660
+        }
+      }
+    },
+    {
+      "brand_id": "brand-quickies-car-wash",
+      "name": "Quickies Car Wash",
+      "official_page": "https://carwashquickies.com/",
+      "source_url": "https://carwashquickies.com/wp-content/uploads/2026/11/quickies-car-wash-logo-260.webp",
+      "acquired_at": "2026-12-01",
+      "status": "integrated",
+      "notes": "Official website logo visually reviewed December 1; original proportions and colors preserved for independent editorial identification. No affiliation or permission asserted.",
+      "restrictions": [],
+      "attempts": [],
+      "asset": {
+        "path": "/brands/brand-quickies-car-wash/primary.webp",
+        "width": 260,
+        "height": 92,
+        "sha256": "fba2f961dd0707150fa0c4edb86bb079d7c7c238f1d6113327dd1abfb5a0fa49",
+        "surface": "light",
+        "source": {
+          "url": "https://carwashquickies.com/wp-content/uploads/2026/11/quickies-car-wash-logo-260.webp",
+          "checked_at": "2026-12-01",
+          "notes": "Official website logo visually reviewed December 1; original proportions and colors preserved for independent editorial identification. No affiliation or permission asserted."
+        },
+        "acquired_at": "2026-12-01",
+        "original_sha256": "024d5a5518ca0b2f72a33b8432ef5c3b60a631f7175108185611022985ae5080",
+        "optimization": {
+          "method": "WEBP lossless encoding; metadata removed",
+          "original_bytes": 12734,
+          "output_bytes": 27902
+        }
+      }
+    },
+    {
+      "brand_id": "brand-hangry-joes",
+      "name": "Hangry Joe’s Hot Chicken & Wings",
+      "official_page": "https://hangryjoes.com/",
+      "source_url": "https://vibe.filesafe.space/1791295108223231057/attachments/73b6e21e-3f52-467f-84a2-d2b35b098c71.png",
+      "acquired_at": "2026-12-01",
+      "status": "integrated",
+      "notes": "Official website logo visually reviewed December 1; original proportions and colors preserved for independent editorial identification. No affiliation or permission asserted.",
+      "restrictions": [],
+      "attempts": [],
+      "asset": {
+        "path": "/brands/brand-hangry-joes/primary.webp",
+        "width": 800,
+        "height": 800,
+        "sha256": "00982372d8c1df2bddb47b2a3d64e90015518b10fd4b127d2fdce5b2387d2d63",
+        "surface": "light",
+        "source": {
+          "url": "https://vibe.filesafe.space/1791295108223231057/attachments/73b6e21e-3f52-467f-84a2-d2b35b098c71.png",
+          "checked_at": "2026-12-01",
+          "notes": "Official website logo visually reviewed December 1; original proportions and colors preserved for independent editorial identification. No affiliation or permission asserted."
+        },
+        "acquired_at": "2026-12-01",
+        "original_sha256": "19ab2ed2323d135b4f2496b2e15e0960cfd85a6d440243c8d7559f60d9f48f96",
+        "optimization": {
+          "method": "WEBP lossless encoding; proportional high-quality resize to 800 × 800; metadata removed",
+          "original_bytes": 723559,
+          "output_bytes": 220602
+        }
+      }
+    },
+    {
+      "brand_id": "brand-carolina-car-wash",
+      "name": "Carolina Car Wash and Detail",
+      "official_page": "https://www.carolinacarwashanddetail.com/",
+      "source_url": "https://irp.cdn-website.com/2936a12c/dms3rep/multi/opt/CarolinaCW_Detail_Logo_Resized-removebg-preview-309w.png",
+      "acquired_at": "2026-12-01",
+      "status": "integrated",
+      "notes": "Official website logo visually reviewed December 1; original proportions and colors preserved for independent editorial identification. No affiliation or permission asserted.",
+      "restrictions": [],
+      "attempts": [],
+      "asset": {
+        "path": "/brands/brand-carolina-car-wash/primary.webp",
+        "width": 310,
+        "height": 175,
+        "sha256": "8eb4f84683daa6bff364bccbae924dbbf72e3ddcd7bd9186bfaddb5bde007b2d",
+        "surface": "light",
+        "source": {
+          "url": "https://irp.cdn-website.com/2936a12c/dms3rep/multi/opt/CarolinaCW_Detail_Logo_Resized-removebg-preview-309w.png",
+          "checked_at": "2026-12-01",
+          "notes": "Official website logo visually reviewed December 1; original proportions and colors preserved for independent editorial identification. No affiliation or permission asserted."
+        },
+        "acquired_at": "2026-12-01",
+        "original_sha256": "8755b109385eb5d20d896ad8e539beccb3cd64d15d50889ad8a62b3314c21263",
+        "optimization": {
+          "method": "WEBP lossless encoding; metadata removed",
+          "original_bytes": 92919,
+          "output_bytes": 60564
+        }
+      }
+    },
+    {
+      "brand_id": "brand-galaxy-fun-park",
+      "name": "Galaxy Fun Park",
+      "official_page": "https://galaxyfunpark.com/",
+      "source_url": "https://galaxyfunpark.com/wp-content/uploads/2016/05/galaxy-fun-park_transparent.png",
+      "acquired_at": "2026-12-01",
+      "status": "integrated",
+      "notes": "Official website logo visually reviewed December 1; original proportions and colors preserved for independent editorial identification. No affiliation or permission asserted.",
+      "restrictions": [],
+      "attempts": [],
+      "asset": {
+        "path": "/brands/brand-galaxy-fun-park/primary.webp",
+        "width": 250,
+        "height": 123,
+        "sha256": "3c1ea1ce5bd9deae65110d06da799687f1a3674bbe2419c30d30baea58db8602",
+        "surface": "light",
+        "source": {
+          "url": "https://galaxyfunpark.com/wp-content/uploads/2016/05/galaxy-fun-park_transparent.png",
+          "checked_at": "2026-12-01",
+          "notes": "Official website logo visually reviewed December 1; original proportions and colors preserved for independent editorial identification. No affiliation or permission asserted."
+        },
+        "acquired_at": "2026-12-01",
+        "original_sha256": "7a985c9cc9b7e75fb1852b05277487a118a480c58938e2bf1ffd5b7ad3923033",
+        "optimization": {
+          "method": "WEBP lossless encoding; metadata removed",
+          "original_bytes": 11165,
+          "output_bytes": 10752
+        }
+      }
+    },
+    {
+      "brand_id": "brand-bumble-brews",
+      "name": "Bumble Brews Play Cafe",
+      "official_page": "https://www.bumblebrewsplaycafe.com/parties",
+      "source_url": "https://5553b17c47602ffb9b38.cdn6.editmysite.com/uploads/b/5553b17c47602ffb9b38818b4a939341686dc0810778f26267e7b89355fccf80/Primary%20Logo-2_1777481587.png?width=2400&optimize=medium",
+      "acquired_at": "2026-12-01",
+      "status": "integrated",
+      "notes": "Official website logo visually reviewed December 1; original proportions and colors preserved for independent editorial identification. No affiliation or permission asserted.",
+      "restrictions": [],
+      "attempts": [],
+      "asset": {
+        "path": "/brands/brand-bumble-brews/primary.webp",
+        "width": 1800,
+        "height": 1032,
+        "sha256": "d6bad2b69173b8f89e2f7fb08bb880430a9a32699848b5ac1caabb1db3706c2c",
+        "surface": "light",
+        "source": {
+          "url": "https://5553b17c47602ffb9b38.cdn6.editmysite.com/uploads/b/5553b17c47602ffb9b38818b4a939341686dc0810778f26267e7b89355fccf80/Primary%20Logo-2_1777481587.png?width=2400&optimize=medium",
+          "checked_at": "2026-12-01",
+          "notes": "Official website logo visually reviewed December 1; original proportions and colors preserved for independent editorial identification. No affiliation or permission asserted."
+        },
+        "acquired_at": "2026-12-01",
+        "original_sha256": "9b393c8631d3b00c997bc81a499235a7512ccb17f147e8bb3897c71b47c30e57",
+        "optimization": {
+          "method": "WEBP lossless encoding; proportional high-quality resize to 1800 × 1032; metadata removed",
+          "original_bytes": 321446,
+          "output_bytes": 186504
+        }
+      }
+    },
+    {
+      "brand_id": "brand-nc-fun-services",
+      "name": "North Carolina Fun Services",
+      "official_page": "https://funservicesnc.com/",
+      "source_url": "https://funservicesnc.com/wp-content/uploads/2020/03/NCFS-LOGO-email-266x106.png",
+      "acquired_at": "2026-12-01",
+      "status": "integrated",
+      "notes": "Official website logo visually reviewed December 1; original proportions and colors preserved for independent editorial identification. No affiliation or permission asserted.",
+      "restrictions": [],
+      "attempts": [],
+      "asset": {
+        "path": "/brands/brand-nc-fun-services/primary.webp",
+        "width": 266,
+        "height": 106,
+        "sha256": "2ad475cae6916b6a688e07beea47037170d876ea8af44743d2f0a9a80ee09766",
+        "surface": "light",
+        "source": {
+          "url": "https://funservicesnc.com/wp-content/uploads/2020/03/NCFS-LOGO-email-266x106.png",
+          "checked_at": "2026-12-01",
+          "notes": "Official website logo visually reviewed December 1; original proportions and colors preserved for independent editorial identification. No affiliation or permission asserted."
+        },
+        "acquired_at": "2026-12-01",
+        "original_sha256": "b4ffdfbc6a236f9b0f051f6f6819e685f0a25ce7750fc042e2dd5b64d5d1c865",
+        "optimization": {
+          "method": "WEBP lossless encoding; metadata removed",
+          "original_bytes": 22288,
+          "output_bytes": 15054
+        }
+      }
+    },
+    {
+      "brand_id": "brand-durham-bulls",
+      "name": "Durham Bulls / Bull City Hospitality",
+      "official_page": "https://www.mlb.com/milb/durham",
+      "source_url": "https://images.ctfassets.net/iiozhi00a8lc/5TkXqAlPJLNFMuWOZpZveo/85082d45bc9e9e77eb731b03815242e9/t234-durham.svg",
+      "acquired_at": "2026-12-01",
+      "status": "integrated",
+      "notes": "Official website logo visually reviewed December 1; original proportions and colors preserved for independent editorial identification. No affiliation or permission asserted.",
+      "restrictions": [],
+      "attempts": [],
+      "asset": {
+        "path": "/brands/brand-durham-bulls/primary.svg",
+        "width": 157.768,
+        "height": 143.998,
+        "sha256": "6dc22eaaa289ffaa7f837359e6eb43e843921c81f2ffb2447c1b4a3b82c9ef26",
+        "surface": "light",
+        "source": {
+          "url": "https://images.ctfassets.net/iiozhi00a8lc/5TkXqAlPJLNFMuWOZpZveo/85082d45bc9e9e77eb731b03815242e9/t234-durham.svg",
+          "checked_at": "2026-12-01",
+          "notes": "Official website logo visually reviewed December 1; original proportions and colors preserved for independent editorial identification. No affiliation or permission asserted."
+        },
+        "acquired_at": "2026-12-01",
+        "original_sha256": "e24b6a6af9baf15725669f7f4a2eb39db1fc98f27eea7a65e1ecf8c7906c501c",
+        "optimization": {
+          "method": "SVG sanitized; CSS inlined; structural optimization at five-decimal precision",
+          "original_bytes": 23218,
+          "output_bytes": 23331
+        }
+      }
+    },
+    {
+      "brand_id": "brand-buds-tavern",
+      "name": "Bud’s Tavern",
+      "official_page": "https://www.budstavernnc.com/",
+      "source_url": "https://static.wixstatic.com/media/cac206_3e833a1ea6ba41f1b9709cf7fb0da724~mv2.png",
+      "acquired_at": "2026-12-01",
+      "status": "integrated",
+      "notes": "Authentic Bud’s Tavern & Grill, Youngsville mark visually reviewed from the business’s own calendar; separate Taste Buds Catering artwork rejected. Source colors, proportions and white background preserved. Independent editorial identification; no affiliation asserted.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://www.budstavernnc.com/",
+          "status": 200
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-buds-tavern/primary.webp",
+        "width": 488,
+        "height": 465,
+        "sha256": "d02bd448353eb2edc72e09ba92059b8b4c969495db3b1fb006110f7076b0ca30",
+        "surface": "light",
+        "source": {
+          "url": "https://static.wixstatic.com/media/cac206_3e833a1ea6ba41f1b9709cf7fb0da724~mv2.png",
+          "checked_at": "2026-12-01",
+          "notes": "Authentic Bud’s Tavern & Grill, Youngsville mark visually reviewed from the business’s own calendar; separate Taste Buds Catering artwork rejected. Source colors, proportions and white background preserved. Independent editorial identification; no affiliation asserted."
+        },
+        "acquired_at": "2026-12-01",
+        "original_sha256": "703ef634014e0567aeecfcfeff2da0977e396c0e9aee763756633507206e5d44",
+        "optimization": {
+          "method": "WEBP lossless encoding; metadata removed",
+          "original_bytes": 127563,
+          "output_bytes": 85968
+        }
+      },
+      "source_selector": "Official homepage November 2026 Music & Events Calendar; top-left logo panel. Same mark appears on current December calendar and premises sign.",
+      "extraction": {
+        "raw_sha256": "50a46697a034d7ed5bb02fd70257af3e8d14c416ca4f1848654f8b65ede51205",
+        "raw_bytes": 827715,
+        "crop": {
+          "source_dimensions": [
+            3456,
+            4608
+          ],
+          "left": 0,
+          "top": 0,
+          "width": 488,
+          "height": 465,
+          "method": "Exact rectangle extraction of the complete official mark on its original white panel; no redraw, recolor, retouch or calendar text included."
+        },
+        "presentation_styles_materialized": false
+      }
+    },
+    {
+      "brand_id": "brand-maple-view",
+      "name": "Maple View Farm Ice Cream",
+      "official_page": "https://mapleviewfarm.com/",
+      "source_url": "https://mapleviewfarm.com/wp-content/uploads/2014/01/logo80.png",
+      "acquired_at": "2026-12-01",
+      "status": "integrated",
+      "notes": "Official website logo visually reviewed December 1; original proportions and colors preserved for independent editorial identification. No affiliation or permission asserted.",
+      "restrictions": [],
+      "attempts": [],
+      "asset": {
+        "path": "/brands/brand-maple-view/primary.webp",
+        "width": 120,
+        "height": 80,
+        "sha256": "0242f6eab2150841fbad6659d5140b5b43d9129461d8cecabb6366684f237168",
+        "surface": "light",
+        "source": {
+          "url": "https://mapleviewfarm.com/wp-content/uploads/2014/01/logo80.png",
+          "checked_at": "2026-12-01",
+          "notes": "Official website logo visually reviewed December 1; original proportions and colors preserved for independent editorial identification. No affiliation or permission asserted."
+        },
+        "acquired_at": "2026-12-01",
+        "original_sha256": "47e06d69c4ea55808478bac0a16139a1d5f01d7c25c4b6367c01702d2a0f51c1",
+        "optimization": {
+          "method": "WEBP lossless encoding; metadata removed",
+          "original_bytes": 7015,
+          "output_bytes": 3148
+        }
+      }
+    },
+    {
+      "brand_id": "brand-quail-ridge",
+      "name": "Quail Ridge Books",
+      "official_page": "https://quailridgebooks.wordpress.com/",
+      "source_url": "https://quailridgebooks.wordpress.com/wp-content/uploads/2019/02/cropped-new-store-logo-7-16-2-copy-2_0-7.png",
+      "acquired_at": "2026-12-01",
+      "status": "integrated",
+      "notes": "Authentic red quail/book and black Quail Ridge Books wordmark visually reviewed on the bookstore’s own public blog, which links to its canonical store. Main site returned 403; original header PNG retained without redrawing or recoloring. Asset URL dates from 2019; acquisition date is not a rebrand or program-verification date.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://quailridgebooks.com/",
+          "status": 403
+        },
+        {
+          "url": "https://quailridgebooks.wordpress.com/",
+          "status": 200
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-quail-ridge/primary.webp",
+        "width": 688,
+        "height": 204,
+        "sha256": "c5080b75c74769394c222e3a50dbf8122a7e4fab86a108a334ee9a0283d2291c",
+        "surface": "light",
+        "source": {
+          "url": "https://quailridgebooks.wordpress.com/wp-content/uploads/2019/02/cropped-new-store-logo-7-16-2-copy-2_0-7.png",
+          "checked_at": "2026-12-01",
+          "notes": "Authentic red quail/book and black Quail Ridge Books wordmark visually reviewed on the bookstore’s own public blog, which links to its canonical store. Main site returned 403; original header PNG retained without redrawing or recoloring. Asset URL dates from 2019; acquisition date is not a rebrand or program-verification date."
+        },
+        "acquired_at": "2026-12-01",
+        "original_sha256": "2ab1194f85bf1209ff946a2a6601ae5ad3f8b29221294b9bd9e7d71d0840c6f5",
+        "optimization": {
+          "method": "WEBP lossless encoding; metadata removed",
+          "original_bytes": 43830,
+          "output_bytes": 21184
+        }
+      },
+      "source_selector": "img.custom-logo inside a.custom-logo-link in the bookstore’s own blog header"
+    },
+    {
+      "brand_id": "brand-piada",
+      "name": "Piada Italian Street Food",
+      "official_page": "https://mypiada.com/",
+      "source_url": "https://mypiada.com/assets/logo-black-8eca9e441a11651a9823379ac629f12fbe2c2e3a8a463f4e53270ecd487a0210.png",
+      "acquired_at": "2026-12-01",
+      "status": "integrated",
+      "notes": "Official website logo visually reviewed December 1; original proportions and colors preserved for independent editorial identification. No affiliation or permission asserted.",
+      "restrictions": [],
+      "attempts": [],
+      "asset": {
+        "path": "/brands/brand-piada/primary.webp",
+        "width": 723,
+        "height": 216,
+        "sha256": "7a77974cf310e9842968c328b8e0329238396f5efc7618d9a5cd65b221c6f80c",
+        "surface": "light",
+        "source": {
+          "url": "https://mypiada.com/assets/logo-black-8eca9e441a11651a9823379ac629f12fbe2c2e3a8a463f4e53270ecd487a0210.png",
+          "checked_at": "2026-12-01",
+          "notes": "Official website logo visually reviewed December 1; original proportions and colors preserved for independent editorial identification. No affiliation or permission asserted."
+        },
+        "acquired_at": "2026-12-01",
+        "original_sha256": "b007582fc7ef0091036b75d4dc4c37e824c1df7474056bfaf9d62818f205ce5e",
+        "optimization": {
+          "method": "WEBP lossless encoding; metadata removed",
+          "original_bytes": 9189,
+          "output_bytes": 8464
+        }
+      }
+    },
+    {
+      "brand_id": "brand-shake-shack",
+      "name": "Shake Shack",
+      "official_page": "https://shackstore.shakeshack.com/",
+      "source_url": "https://shackstore.shakeshack.com/cdn/shop/files/logo-burger-2_copy.svg?v=1699369068&width=50",
+      "acquired_at": "2026-12-01",
+      "status": "integrated",
+      "notes": "Authentic official green burger mark from Shake Shack’s own merchandise storefront header, visually reviewed. Original SVG geometry and supplied color preserved. Main and investor sites returned 403; no third-party logo service used.",
+      "restrictions": [
+        {
+          "url": "https://shakeshack.com/terms-conditions",
+          "notes": "Official terms restrict third-party intellectual property use without prior permission. Restriction retained for owner review; editorial integration does not assert permission or affiliation."
+        }
+      ],
+      "attempts": [
+        {
+          "url": "https://shakeshack.com/",
+          "status": 403
+        },
+        {
+          "url": "https://shackstore.shakeshack.com/",
+          "status": 200
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-shake-shack/primary.svg",
+        "width": 36,
+        "height": 38,
+        "sha256": "35ccd1bec811d97b4920232a688dd71fa301b2cfe93ba1561a62d98d7f48a269",
+        "surface": "light",
+        "source": {
+          "url": "https://shackstore.shakeshack.com/cdn/shop/files/logo-burger-2_copy.svg?v=1699369068&width=50",
+          "checked_at": "2026-12-01",
+          "notes": "Authentic official green burger mark from Shake Shack’s own merchandise storefront header, visually reviewed. Original SVG geometry and supplied color preserved. Main and investor sites returned 403; no third-party logo service used."
+        },
+        "acquired_at": "2026-12-01",
+        "original_sha256": "84fb2f069b27543fd1c04464d8488c99edcaa3c87993a2c32a0755289a119d08",
+        "optimization": {
+          "method": "SVG sanitized; CSS inlined; structural optimization at five-decimal precision",
+          "original_bytes": 2193,
+          "output_bytes": 1475
+        }
+      },
+      "publication_decision": {
+        "basis": "owner-directed-editorial-identification",
+        "decided_at": "2026-12-01",
+        "notes": "Owner task FDIR-20261201-ANTI-01 explicitly requests acquisition of the three outstanding authentic business logos and deployment of the changes to staging. Integrated solely for independent editorial identification under that direction; usage restriction remains recorded, with no license, permission, affiliation or endorsement claimed."
+      },
+      "source_selector": "img.header__heading-logo[alt=\"Shake Shack Burger Logo\"]"
+    },
+    {
+      "brand_id": "brand-brixx",
+      "name": "Brixx Wood Fired Pizza + Craft Bar",
+      "official_page": "https://brixxpizza.com/",
+      "source_url": "https://brixxpizza.com/wp-content/uploads/elementor/thumbs/brixx-logo-simple-r9fkol23x3i1yxiep5b4z958dwpzohtybulyqlgirk.png",
+      "acquired_at": "2026-12-01",
+      "status": "integrated",
+      "notes": "Official website logo visually reviewed December 1; original proportions and colors preserved for independent editorial identification. No affiliation or permission asserted.",
+      "restrictions": [],
+      "attempts": [],
+      "asset": {
+        "path": "/brands/brand-brixx/primary.webp",
+        "width": 83,
+        "height": 40,
+        "sha256": "efbc12bfb0b498b9ce0243ea47bde9ddefcfa6ff5f4d06780a28a304627ba03a",
+        "surface": "dark",
+        "source": {
+          "url": "https://brixxpizza.com/wp-content/uploads/elementor/thumbs/brixx-logo-simple-r9fkol23x3i1yxiep5b4z958dwpzohtybulyqlgirk.png",
+          "checked_at": "2026-12-01",
+          "notes": "Official website logo visually reviewed December 1; original proportions and colors preserved for independent editorial identification. No affiliation or permission asserted."
+        },
+        "acquired_at": "2026-12-01",
+        "original_sha256": "619c414ec9a12b0a1da50141ef2b2a94552cecf061cd697310e1e234997ee1a6",
+        "optimization": {
+          "method": "WEBP lossless encoding; metadata removed",
+          "original_bytes": 943,
+          "output_bytes": 880
         }
       }
     }

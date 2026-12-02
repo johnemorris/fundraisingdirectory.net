@@ -1,4 +1,5 @@
 import { z } from "astro/zod";
+import { dateWindowStatus } from "../lib/dateWindow.ts";
 import { localDiscoverySchema } from "./localMetadata.ts";
 import { GEOGRAPHY_SCOPES } from "./taxonomies/geography.ts";
 import { ORGANIZATION_TYPES } from "./taxonomies/organizations.ts";
@@ -48,7 +49,7 @@ export const dateWindowSchema = z.object({
   message: "Provide a start_date or end_date for a dated promotion window",
 }).refine((window) => {
   if (!window.start_date || !window.end_date) return true;
-  return window.start_date.slice(0, 10) <= window.end_date.slice(0, 10);
+  return Date.parse(window.start_date) <= Date.parse(window.end_date);
 }, {
   message: "Promotion start_date cannot be after end_date",
 });
@@ -70,13 +71,10 @@ export const featureAvailabilityItemSchema = z.object({
 
 export function isDateWindowActive(
   window: z.infer<typeof dateWindowSchema> | undefined,
-  referenceDate: string = new Date().toISOString().slice(0, 10),
+  referenceDate: string = new Date().toISOString(),
 ): boolean {
-  if (!window) return true;
-  const ref = referenceDate.slice(0, 10);
-  if (window.start_date && ref < window.start_date.slice(0, 10)) return false;
-  if (window.end_date && ref > window.end_date.slice(0, 10)) return false;
-  return true;
+  const status = dateWindowStatus(window, referenceDate);
+  return status === null || status === "active";
 }
 
 export const researchStateSchema = z.enum(RESEARCH_STATES);
@@ -570,7 +568,7 @@ export function resolveProgramEconomics(
 ) {
   const economics = program.economics_mode === "inherit-provider" ? provider.economics : program.economics;
   if (!economics || economics.status !== "known" || options.includeExpired) return economics;
-  const referenceDate = options.referenceDate ?? new Date().toISOString().slice(0, 10);
+  const referenceDate = options.referenceDate ?? new Date().toISOString();
   const filtered = economics.arrangements.filter((arrangement) => isDateWindowActive(arrangement.effective_window, referenceDate));
   if (filtered.length === economics.arrangements.length) return economics;
   return {

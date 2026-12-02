@@ -1,0 +1,452 @@
+{
+  "result": "PASS",
+  "checked_at": "2026-12-01T02:57:37.651Z",
+  "origin": "https://fundraisingdirectory.net",
+  "expected_sha": "4798765e667e79284cb183b29ffd64c051575d0e",
+  "status": {
+    "service": "FundraisingDirectory.net",
+    "version": "4798765e",
+    "buildTime": "2026-12-01T02:56:15.495Z",
+    "statusCode": 200,
+    "status": "OK",
+    "location": "production"
+  },
+  "footer_matches": true,
+  "analytics_environment_correct": true,
+  "gallery_status": 404,
+  "brands": 84,
+  "brand_files": 85,
+  "asset_bytes": 1787751,
+  "profiles": 84,
+  "local_payload_matches": true,
+  "locations": 55,
+  "programs": 63,
+  "sitemap_urls": 112,
+  "checks": [
+    {
+      "path": "/brands/brand-99pledges/primary.svg",
+      "bytes": 9166,
+      "sha256": "d1d96c884d74c9e9d33aa83b037228ff47ef7e483cbf9c7f41e6a09daf20d0ff"
+    },
+    {
+      "path": "/brands/brand-american-pride-xpress-carwash/primary.webp",
+      "bytes": 48654,
+      "sha256": "838b449f9c70e49bd43e66a1127e9ede05d9f396d6fdb15b1ef0edde1203c870"
+    },
+    {
+      "path": "/brands/brand-autobell-car-wash/primary.webp",
+      "bytes": 37942,
+      "sha256": "351d0f4c5f9158391197255a01d061935a74cb51ba8e31e77a0477b4478ababf"
+    },
+    {
+      "path": "/brands/brand-barnes-and-noble/primary.svg",
+      "bytes": 3416,
+      "sha256": "e1a986d98a7c7894645dc35dd5fe625b7da3df3d2a578438a9689d31ce0694d7"
+    },
+    {
+      "path": "/brands/brand-betterworld/primary.svg",
+      "bytes": 3569,
+      "sha256": "3d947d4caf49f7ab052be431077557665ca73346c64099bddad69b77143c749f"
+    },
+    {
+      "path": "/brands/brand-biscuitville/primary.svg",
+      "bytes": 10183,
+      "sha256": "c4ae9c5ad261644e860d4bbdfc31ab4abd3c6677ff6b7711f791941df409c32c"
+    },
+    {
+      "path": "/brands/brand-blaze-pizza/primary.svg",
+      "bytes": 6980,
+      "sha256": "3f3bf979f4e629891ab202fd951bd4c8072e8293e596483445519bba6a6f99b7"
+    },
+    {
+      "path": "/brands/brand-bojangles/primary.webp",
+      "bytes": 5636,
+      "sha256": "962ded907a6196164559e72819fab559ffb948e456823b047cd1fac481a7cb1e"
+    },
+    {
+      "path": "/brands/brand-bonfire/primary.svg",
+      "bytes": 2763,
+      "sha256": "06dfbe739efad7b03d9ea4a20d5faf9d550be99807bc26fe5615e6eef246a5a6"
+    },
+    {
+      "path": "/brands/brand-booster/primary.webp",
+      "bytes": 33092,
+      "sha256": "c6b3b57a6ea111210d92d8c7816af430fe6e4fcf0ca2dc6365367916c8b06210"
+    },
+    {
+      "path": "/brands/brand-box-tops-for-education/primary.svg",
+      "bytes": 11544,
+      "sha256": "b9b45cb70de82ceaddcb54387dd847bf8ab5ac1a8d6610e9d5a7f188b136abd0"
+    },
+    {
+      "path": "/brands/brand-buffalo-wild-wings/primary.svg",
+      "bytes": 6075,
+      "sha256": "0d01db0938e15589cfbf3532f532090c6d2df7b03be2ca957cf94eb168798455"
+    },
+    {
+      "path": "/brands/brand-california-pizza-kitchen/primary.svg",
+      "bytes": 8136,
+      "sha256": "c5329c12e27644d49d86a225cdbb85bc0944af1c8ae60486106036224f998733"
+    },
+    {
+      "path": "/brands/brand-cars-vehicle-donation/primary.svg",
+      "bytes": 12968,
+      "sha256": "af3b0d0c981633da7946f087107fe8e8e89c5edeb1271dc3693807dd4b1337f2"
+    },
+    {
+      "path": "/brands/brand-charleston-wrap/primary.webp",
+      "bytes": 4338,
+      "sha256": "e42b230bfb2f59eeb8c4793532c1eddd2e571cba9d003106c6b4f3c500ada626"
+    },
+    {
+      "path": "/brands/brand-chick-fil-a/primary.svg",
+      "bytes": 3748,
+      "sha256": "76882ad2210c2900469a8cac662b3e15fc6936502c8f9ce28c7683b5d2337ff3"
+    },
+    {
+      "path": "/brands/brand-chipotle-community-fundraising/primary.webp",
+      "bytes": 9824,
+      "sha256": "105dc9d4dd3815fac68c6d010d1b871ed4a047ff36e12cde4faabca6a59b6a6f"
+    },
+    {
+      "path": "/brands/brand-chuck-e-cheese/primary.svg",
+      "bytes": 14916,
+      "sha256": "4e053f053001105c45405a6402eed22f488e10619650314ba6f705ed5f279f9a"
+    },
+    {
+      "path": "/brands/brand-culver-s/primary.webp",
+      "bytes": 12786,
+      "sha256": "cfb5f5c7a67969a4ce6a8a386de319e8225bee1480f63c83f8faf9bb9be124dd"
+    },
+    {
+      "path": "/brands/brand-culver-s/dark.png",
+      "bytes": 35258,
+      "sha256": "0214ecb920f7e4050b813ab524f17cd2e37f66e5335447beaf36c055e9c1ccd3"
+    },
+    {
+      "path": "/brands/brand-custom-ink-fundraising/primary.svg",
+      "bytes": 10365,
+      "sha256": "28cf69d7c76c9b86b8d62ec374d6845acaad5ea3effeba674f009c49d7ca3d01"
+    },
+    {
+      "path": "/brands/brand-dave-and-buster-s/primary.webp",
+      "bytes": 98016,
+      "sha256": "634004a639e55f68f2a74e7f4177b0227115f3925925f3fb273a46f8d35e034e"
+    },
+    {
+      "path": "/brands/brand-dick-s-sporting-goods/primary.webp",
+      "bytes": 11084,
+      "sha256": "ac18ec9fd08b65eba8705ca56b60112f62fe8c11892ae07b8a12b822359cfca8"
+    },
+    {
+      "path": "/brands/brand-donorbox/primary.svg",
+      "bytes": 4486,
+      "sha256": "3fcc135325d3b8ec31629b3bf1965bf73d4156b8b627da84da96fa7c52119150"
+    },
+    {
+      "path": "/brands/brand-donorschoose/primary.webp",
+      "bytes": 60364,
+      "sha256": "b8e30c6d1e8376e02cab44458cae9de5a1153c6353c409f585f6274c09872819"
+    },
+    {
+      "path": "/brands/brand-double-good/primary.svg",
+      "bytes": 5366,
+      "sha256": "b5acca8930def8b8cbd8bd420f39c029101e5b2c45086a4df581d2d03cde358f"
+    },
+    {
+      "path": "/brands/brand-double-the-donation/primary.webp",
+      "bytes": 3030,
+      "sha256": "4d01aa8974e7f61373776f08d0dd1e2e3ae00283c50daad2701117938e4587fc"
+    },
+    {
+      "path": "/brands/brand-dutch-mill-bulbs/primary.webp",
+      "bytes": 15282,
+      "sha256": "0c8be4fa02265c8964f5ce6ae744680c1a28a4cbd8b88f3b5eae9411c547962b"
+    },
+    {
+      "path": "/brands/brand-eteamsponsor/primary.webp",
+      "bytes": 19372,
+      "sha256": "8cb01380b56cfb2a9a156d6884e9a489a4396f3104e04ad18302f2d089af8fd7"
+    },
+    {
+      "path": "/brands/brand-every-org/primary.webp",
+      "bytes": 5806,
+      "sha256": "6311fe9fef675b3cf5d18c22252482953b56b64e5a7bd810f0ce59e3d9ea865b"
+    },
+    {
+      "path": "/brands/brand-freddy-s-frozen-custard-and-steakburgers/primary.svg",
+      "bytes": 11126,
+      "sha256": "ac3328b601d437ccdf2ad5c4cbc9e198b4ad4ea9d0e2b6339f0c0f82545cc90d"
+    },
+    {
+      "path": "/brands/brand-fundingfactory/primary.webp",
+      "bytes": 2274,
+      "sha256": "296f3e257dd4f29883552093a33c2e3cee8f74352d9073f0abed2dfcc27306cf"
+    },
+    {
+      "path": "/brands/brand-fundraise-up/primary.svg",
+      "bytes": 7240,
+      "sha256": "935bf21af9c57b0b538e5178855eedb572f2dbf1c07c6a72b6cab481e0c7897b"
+    },
+    {
+      "path": "/brands/brand-fundraising-com/primary.webp",
+      "bytes": 4246,
+      "sha256": "334dd495999af01b290964352c3daed66710c59f5640563f78ef300e7edf1f50"
+    },
+    {
+      "path": "/brands/brand-funds2orgs/primary.webp",
+      "bytes": 3192,
+      "sha256": "c0bc8d196cd59c442b2e9198a022757881b47fd6c5e87f4c65a8317517257ba4"
+    },
+    {
+      "path": "/brands/brand-give-inkind/primary.webp",
+      "bytes": 5550,
+      "sha256": "64d8a2f036cd4230cb0b14bf846d90c40d089e0d043375867ad0346d172c07ca"
+    },
+    {
+      "path": "/brands/brand-givebutter/primary.svg",
+      "bytes": 5040,
+      "sha256": "be764f0f6b647516de0aed14cdf2deffc5d002cdf58a85f89aa97d89e3c2430d"
+    },
+    {
+      "path": "/brands/brand-giving-bean/primary.webp",
+      "bytes": 60048,
+      "sha256": "019d5799e88e21b8908dc3a2049024e69101904c1328680478c9eb691d0dfdb1"
+    },
+    {
+      "path": "/brands/brand-globalgiving/primary.webp",
+      "bytes": 46254,
+      "sha256": "d6854f5643fe050554cb3cfa336c1283cf0d2cfe81173ff743e9c8218e820604"
+    },
+    {
+      "path": "/brands/brand-gofundme/primary.svg",
+      "bytes": 5128,
+      "sha256": "4e2f660c21a41e7c9b04ad443b9f9bc3fca25a79579abb851abd3372aeca497f"
+    },
+    {
+      "path": "/brands/brand-goodberry-s-frozen-custard/primary.webp",
+      "bytes": 171028,
+      "sha256": "2bebc8397dcddf551d54e9a85fd75adf087f0ef33d9e703bc59a246ba4d6aeae"
+    },
+    {
+      "path": "/brands/brand-graham-pelton/primary.svg",
+      "bytes": 6051,
+      "sha256": "7f687182dfd4a513441cd7f6118af4af9645aa6bdf60a01595ff2e798239e09e"
+    },
+    {
+      "path": "/brands/brand-grantstation/primary.webp",
+      "bytes": 7364,
+      "sha256": "c0195268870034a117387ca8825a7f50251b1d364c13a399ded57e8456190c06"
+    },
+    {
+      "path": "/brands/brand-groupraise/primary.webp",
+      "bytes": 2244,
+      "sha256": "2b74e135201ef56035c4b872f238f1b4ddb59fce89aab20ac084cda8e71e3546"
+    },
+    {
+      "path": "/brands/brand-harris-teeter/primary.svg",
+      "bytes": 11029,
+      "sha256": "49385d059bf713bf062518e9fe7994eec79f058356dd920c58c8ac5264cee323"
+    },
+    {
+      "path": "/brands/brand-help-hope-live/primary.svg",
+      "bytes": 14819,
+      "sha256": "fbbca4c2b0ef915745a610cd43c6eceb96e2f1f06e062dc1cac59193de2246eb"
+    },
+    {
+      "path": "/brands/brand-instrumentl/primary.svg",
+      "bytes": 7567,
+      "sha256": "5e2b9bf646c37c2f3657f035e2d68158d164d4495f50be55a074a11146b02240"
+    },
+    {
+      "path": "/brands/brand-jason-s-deli/primary.webp",
+      "bytes": 16168,
+      "sha256": "5dcc7957fd8a7902b46fccad403e28b751fe91a4d933e41c8b41c0cc17ffc655"
+    },
+    {
+      "path": "/brands/brand-jeremiah-s-italian-ice/primary.svg",
+      "bytes": 9586,
+      "sha256": "bfdeff1133b48aed2ce83837990524d2ed9be8f76735636f1b8f51609717b2fd"
+    },
+    {
+      "path": "/brands/brand-kendra-scott/primary.svg",
+      "bytes": 6837,
+      "sha256": "61a798b09ffdba1a565da561d10cc48e86e8c4a29ef159ba54694aa144ce1988"
+    },
+    {
+      "path": "/brands/brand-kona-ice/primary.webp",
+      "bytes": 2662,
+      "sha256": "6f8700d86a169fa69406ba8dd3d2e5811dd311e2c0a0f37d79727cf2538377a1"
+    },
+    {
+      "path": "/brands/brand-krispy-kreme-fundraising/primary.svg",
+      "bytes": 15287,
+      "sha256": "7ee934b1e694c4efe8b8083a03cd42fbcd178839fd2f114850b15acbf03095a9"
+    },
+    {
+      "path": "/brands/brand-little-caesars-fundraising/primary.svg",
+      "bytes": 12841,
+      "sha256": "fbfc7f844ce86a2cdec24f2c053cd083f23d69f676dd040f291c6adddc8e86c3"
+    },
+    {
+      "path": "/brands/brand-lowes-foods/primary.svg",
+      "bytes": 3995,
+      "sha256": "ab5c71cec8e484adcd44cba7d848fd8b4c6f863dd27ef42aec381e8a89c3a6b6"
+    },
+    {
+      "path": "/brands/brand-mod-pizza/primary.svg",
+      "bytes": 1161,
+      "sha256": "02a0d43db72cdf9256ef0096f1814d238cfdb2d5b8286e5c8e228a143341a5b0"
+    },
+    {
+      "path": "/brands/brand-noodles-and-company/primary.svg",
+      "bytes": 5859,
+      "sha256": "f0a12ba28a5baddab36aec131127854dd775c630006b1ec5ace30551e2ca9c36"
+    },
+    {
+      "path": "/brands/brand-nothing-bundt-cakes/primary.webp",
+      "bytes": 38132,
+      "sha256": "18270d51680aa981b8a98e67c9956ef1216cd34e465a49eebf6d425b0f94683b"
+    },
+    {
+      "path": "/brands/brand-onecause/primary.svg",
+      "bytes": 7734,
+      "sha256": "b244ace8a706881e488a6c9c8ef2400f10bdca0c4ee638d4d196b3e9de33155a"
+    },
+    {
+      "path": "/brands/brand-panda-express/primary.webp",
+      "bytes": 169258,
+      "sha256": "614ae83c44b4262aed53cff7194fee059f9c59df6139c2f804a1016ba317f615"
+    },
+    {
+      "path": "/brands/brand-panera-bread-fundraising/primary.svg",
+      "bytes": 2963,
+      "sha256": "9ea9e6a6e65ab359b81f4a7827fba466177eab64353c9f9c5caacc9ddc7cd8f1"
+    },
+    {
+      "path": "/brands/brand-patronicity/primary.svg",
+      "bytes": 2220,
+      "sha256": "e7e13ed45133f94096ae8cf08939cb2b61323f0086fdba945c844a1d59611676"
+    },
+    {
+      "path": "/brands/brand-pledge-it/primary.svg",
+      "bytes": 6743,
+      "sha256": "4166283af82a9bf4cbfa90130e562b0f79a58138a9be0fa0ddddb51d96587322"
+    },
+    {
+      "path": "/brands/brand-publix/primary.svg",
+      "bytes": 1080,
+      "sha256": "d3a023a83cc6b65988463c7f225634288aaef55c7784ba13f314810b3ca2bbab"
+    },
+    {
+      "path": "/brands/brand-raiseright/primary.svg",
+      "bytes": 7557,
+      "sha256": "67f91771cb55ee2617a64e23316f791987f836bf883c890fd9e9304cf7fe3ef2"
+    },
+    {
+      "path": "/brands/brand-raising-cane-s/primary.webp",
+      "bytes": 40372,
+      "sha256": "8b4a05a6a1c4a4d76998df244cbcde1b4e5c8d695434bb41f2818618acb12156"
+    },
+    {
+      "path": "/brands/brand-read-a-thon/primary.webp",
+      "bytes": 10526,
+      "sha256": "2275aa786807e50922dd160b431d9edcda1d41dea6b99c8b621dbe6ed03dc419"
+    },
+    {
+      "path": "/brands/brand-red-robin/primary.svg",
+      "bytes": 5231,
+      "sha256": "bf2e5c20926357eb2e7fbc48b55dbeb29b8da5a030d309f51152f216a3bd194a"
+    },
+    {
+      "path": "/brands/brand-savearound/primary.svg",
+      "bytes": 3993,
+      "sha256": "144816dde4d8847e53d20b13a16db909b6a1acf1ea58feb8c175c9bd1bc30611"
+    },
+    {
+      "path": "/brands/brand-savers-fundrive/primary.webp",
+      "bytes": 1900,
+      "sha256": "6c292aedbf8762c8f4a3f6d9a1581897ce64d57c576dc45cbfd416abfe206cf1"
+    },
+    {
+      "path": "/brands/brand-shopraise/primary.svg",
+      "bytes": 5202,
+      "sha256": "baca47c1decf74b408b7ae8078b9816700590411ab607003420f699430e24b69"
+    },
+    {
+      "path": "/brands/brand-sky-zone/primary.webp",
+      "bytes": 20924,
+      "sha256": "d305e0629d7ad05a9cf18ff68e0dafab3a95707442533ed1b81c4cf7f6ca8fc7"
+    },
+    {
+      "path": "/brands/brand-smithfield-s-chicken-n-bar-b-q/primary.webp",
+      "bytes": 10340,
+      "sha256": "4869aee5363d0fa238938f38d7a0526930a573b244b08a2a63c6084016898b73"
+    },
+    {
+      "path": "/brands/brand-snap-raise/primary.svg",
+      "bytes": 3439,
+      "sha256": "c7da4e36c54aea1d910cbf44af4e95e53bacb53ebf5f00a112ad6e7f97ef5c7f"
+    },
+    {
+      "path": "/brands/brand-stars-and-strikes/primary.svg",
+      "bytes": 7490,
+      "sha256": "04dec2dbe935ed28d2e10a489865a7eddac7cf0df8cadef699839e42a11ed39f"
+    },
+    {
+      "path": "/brands/brand-streamlabs-charity/primary.svg",
+      "bytes": 11079,
+      "sha256": "6d29263c73046e6922e1f09688885e49ef0a2cedeef6c1ad1b2e0195b6a205c1"
+    },
+    {
+      "path": "/brands/brand-supportnow/primary.webp",
+      "bytes": 42898,
+      "sha256": "8f7155fa45a2a4cd0ca597fe955825018e333c9dc5bceb8c9b684f7e5930f55a"
+    },
+    {
+      "path": "/brands/brand-texas-roadhouse/primary.webp",
+      "bytes": 158266,
+      "sha256": "2858405b3ac9353e9d44b8eeae3cf1264344b70ed7ef9b1ae2302b89f58afaee"
+    },
+    {
+      "path": "/brands/brand-tidal-wave-auto-spa/primary.webp",
+      "bytes": 9954,
+      "sha256": "14613f0d729ca55c4e200c5bbbfb3a3b9439f517897266d4218adc26096c6cc0"
+    },
+    {
+      "path": "/brands/brand-tiltify/primary.svg",
+      "bytes": 3919,
+      "sha256": "b63a727eff07c8436079caf727858bf5c04501b0a0978a7acc7c56541a567420"
+    },
+    {
+      "path": "/brands/brand-urban-air-adventure-park/primary.webp",
+      "bytes": 6452,
+      "sha256": "dcf0dbf4ee013686abed9f948ea2fd7d60732b8a31151de68e0cd15b4c4a5c09"
+    },
+    {
+      "path": "/brands/brand-waggle/primary.webp",
+      "bytes": 9792,
+      "sha256": "00286080f18686557eac698a4854e875638bb4b6bff1389cba834d4dd5a79e15"
+    },
+    {
+      "path": "/brands/brand-worlds-finest-chocolate/primary.svg",
+      "bytes": 11028,
+      "sha256": "2ce5d90c007525710cce494cdb20642480bdc64ca6d6c0fb4d066954f5eceaba"
+    },
+    {
+      "path": "/brands/brand-yougivegoods/primary.svg",
+      "bytes": 3913,
+      "sha256": "1968ae77a739b692f2f28aa15e220ef3168f50030cfdda59b95cbac700b725d9"
+    },
+    {
+      "path": "/brands/brand-zaxby-s/primary.webp",
+      "bytes": 222886,
+      "sha256": "74c5f8618868fb5c9c83409dbe5e10f331b59579d4130a63702622d31397d2f2"
+    },
+    {
+      "path": "/brands/brand-zeffy/primary.svg",
+      "bytes": 3699,
+      "sha256": "52b3ec64db44b6f8fec598755dfd06dcb76796a115a719086552add6a8d49d5b"
+    }
+  ]
+}

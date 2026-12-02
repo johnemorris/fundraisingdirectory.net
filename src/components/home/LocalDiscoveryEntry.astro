@@ -1,10 +1,11 @@
 ---
+import PilotCitySelector from "../PilotCitySelector.astro";
 import { RADIUS_OPTIONS } from "../../lib/localMatching";
 import { LOCAL_PILOT } from "../../data/localPilot";
 ---
 <section class="local-entry" aria-labelledby="local-entry-title"><div class="shell-wide">
-  <div><p class="eyebrow">Local fundraising</p><h2 id="local-entry-title">Local Fundraising Discovery</h2><p>Explore local restaurants, shops and venues with a ZIP and radius search. Limited pilot: Wake County, NC. Coverage is incomplete; we plan to expand as research is verified. National alternatives are available elsewhere.</p><a href="/local/wake-county-nc/">Read the Wake County guide</a><p>Know a business we should research? <a href="/for-providers/">Suggest a fundraising program</a>.</p></div>
-  <form action="/providers/local/#local-results" method="get" data-home-local-form><label for="home-local-zip">US ZIP code<input id="home-local-zip" name="zip" pattern="[0-9]{5}" maxlength="5" inputmode="numeric" autocomplete="postal-code" value={LOCAL_PILOT.zip} required /></label><label for="home-local-radius">Radius<select id="home-local-radius" name="radius">{RADIUS_OPTIONS.map(radius=><option value={radius} selected={radius===LOCAL_PILOT.radius}>{radius} miles</option>)}</select></label><button class="button button-primary">Find local opportunities</button></form>
+  <div><p class="eyebrow">Local fundraising</p><h2 id="local-entry-title">Local Fundraising Discovery</h2><p>Explore local restaurants, shops and venues with a ZIP and radius search. Researched coverage includes Wake, Durham, Orange, Johnston and Franklin counties. Coverage is incomplete; location participation and terms vary.</p><a href="/local/wake-county-nc/">Read the Wake County guide</a><p>Know a business we should research? <a href="/for-providers/">Suggest a fundraising program</a>.</p></div>
+  <form action="/providers/local/#local-results" method="get" data-home-local-form><PilotCitySelector id="home-local-city" /><label for="home-local-zip">US ZIP code<input id="home-local-zip" name="zip" pattern="[0-9]{5}" maxlength="5" inputmode="numeric" autocomplete="postal-code" value={LOCAL_PILOT.zip} required /></label><label for="home-local-radius">Radius<select id="home-local-radius" name="radius">{RADIUS_OPTIONS.map(radius=><option value={radius} selected={radius===LOCAL_PILOT.radius}>{radius} miles</option>)}</select></label><button class="button button-primary">Find local opportunities</button></form>
 </div></section>
 <style lang="scss">
  .local-entry { padding-block:3rem; background:var(--surface-alternate); }
@@ -17,6 +18,12 @@ import { LOCAL_PILOT } from "../../data/localPilot";
 </style>
 
 <script>
- const form=document.querySelector<HTMLFormElement>('[data-home-local-form]');
- form?.addEventListener('submit',event=>{event.preventDefault();const url=new URL(form.action);url.search=location.search;for(const [key,value]of new FormData(form))url.searchParams.set(key,String(value));url.hash='local-results';location.assign(url);});
+ import {initializePilotCitySelector} from '../../lib/pilotCitySelector';
+ import {localSearchParams} from '../../data/localPilot';
+ const form=document.querySelector<HTMLFormElement>('[data-home-local-form]')!;
+ const params=localSearchParams(new URLSearchParams(location.search));
+ form.querySelector<HTMLInputElement>('[name=zip]')!.value=params.get('zip')!;
+ form.querySelector<HTMLSelectElement>('[name=radius]')!.value=params.get('radius')!;
+ initializePilotCitySelector(form);
+ form.addEventListener('submit',event=>{event.preventDefault();const url=new URL(form.action);url.search=location.search;for(const [key,value]of new FormData(form))url.searchParams.set(key,String(value));url.hash='local-results';location.assign(url);});
 </script>

@@ -1,0 +1,187 @@
+meta:
+  id: prov_500044
+  schema_version: 2
+  created_at: '2026-12-01'
+  created_by: user_000001
+  modified_at: '2026-12-01'
+  modified_by: user_000001
+  deleted: false
+  deleted_at: null
+  deleted_by: null
+  deletion_reason: null
+identity:
+  brand_id: brand-alpaca-chicken
+  name: Alpaca Chicken
+  slug: alpaca-chicken
+  legal_name: null
+  aliases: []
+  website: https://www.alpacachicken.com/
+  fundraising_url: https://alpacachicken.force4good.com/apply
+  logo: null
+classification:
+  methods:
+    - restaurant-business-partnerships
+  products_services: []
+  organizations:
+    - schools
+    - pto-pta
+    - nonprofits-charities
+programs:
+  - id: prog_590032
+    name: In-store fundraising
+    slug: in-store-fundraising
+    url: https://alpacachicken.force4good.com/apply
+    method: restaurant-business-partnerships
+    products_services: []
+    channels:
+      - in-person
+    online_ordering: null
+    fulfillment:
+      - varies
+    inventory_model: unknown
+    upfront_cost: unknown
+    ease_to_raise: null
+    summary: Groups can request an in-store fundraiser for an eligible organization; confirm the participating restaurant and qualifying sales.
+    local_discovery:
+      participation_model: regional-store-network
+      program_status: confirmed
+      reach: regional-network
+      markets:
+        - wake-county-nc
+        - durham-county-nc
+        - orange-county-nc
+      booking_url: https://alpacachicken.force4good.com/apply
+      scheduling:
+        booking: required
+        days: []
+        time_blocks: []
+        notes: Select restaurant/date, submit organization details, obtain email approval and execute donation agreement.
+      seasonal_notes: Confirm available dates, seasonal slots and lead times with the operator.
+      participation_notes: Corporate program verification does not establish participation at every storefront. Tax, shipping, gift cards, alcohol and delivery excluded. Participation selector did not render in accessible page; no store upgraded from the locator alone.
+      source_ids:
+        - src_591130
+        - src_591131
+      research_id: december-2026:alpaca-chicken
+    economics_mode: program-specific
+    economics:
+      status: known
+      arrangements:
+        - type: other
+          value:
+            kind: variable
+            description: 20% of eligible product sales. Minimum $150 qualifying sales.
+          basis: Organization fundraising benefit; not publisher compensation
+          conditions:
+            - Tax, shipping, gift cards, alcohol and delivery excluded.
+            - Participation selector did not render in accessible page; no store upgraded from the locator alone.
+          caveats:
+            - Obtain written terms and exact location approval.
+      notes: []
+    requirements:
+      status: known
+      legal_status: []
+      age_range: null
+      grade_range: null
+      participation_requirements:
+        - Tax-deductible organizations, schools, youth teams, college groups and nonprofits; federal tax ID except public schools/districts.
+      minimum_group_size: null
+      minimum_order: null
+      minimum_sales: null
+      other_restrictions:
+        - Tax, shipping, gift cards, alcohol and delivery excluded.
+        - Participation selector did not render in accessible page; no store upgraded from the locator alone.
+      editorial_summary: Tax-deductible organizations, schools, youth teams, college groups and nonprofits; federal tax ID except public schools/districts.
+    timing:
+      status: known
+      notes:
+        - Select restaurant/date, submit organization details, obtain email approval and execute donation agreement.
+      setup_lead_time: null
+      campaign_duration: null
+      fulfillment_time: null
+      funds_available_time: null
+      payout_time: null
+      payout_schedules: []
+    logistics:
+      status: known
+      notes:
+        - Tax, shipping, gift cards, alcohol and delivery excluded.
+        - Participation selector did not render in accessible page; no store upgraded from the locator alone.
+    outcomes:
+      - cash
+geography:
+  scope:
+    - us-regional
+  countries:
+    - US
+  states:
+    - NC
+  regions: []
+  notes: Researched North Carolina program coverage only; store and territory availability require confirmation.
+content:
+  summary: Groups can request an in-store fundraiser for an eligible organization; confirm the participating restaurant and qualifying sales.
+  how_it_works: Select restaurant/date, submit organization details, obtain email approval and execute donation agreement.
+  best_for: []
+  considerations:
+    - Tax, shipping, gift cards, alcohol and delivery excluded.
+    - Participation selector did not render in accessible page; no store upgraded from the locator alone.
+status:
+  lifecycle: active
+  first_verified_at: '2026-12-01'
+  last_verified_at: '2026-12-01'
+  next_review_at: null
+  inactive_since: null
+  inactive_reason: null
+verification:
+  level: partially-verified
+  review_status: current
+  completeness: standard
+  first_researched_at: '2026-12-01'
+  reviewed_by: December official-source research
+  verified_by: null
+  sources:
+    - id: src_591130
+      type: official-program-page
+      url: https://www.alpacachicken.com/donations/
+      title: Alpaca gives back
+      checked_at: '2026-12-01'
+      status: current
+      supports:
+        - path: programs
+          status: current
+          notes: Official brand page links to its Force4Good application.
+      notes: Official brand page links to its Force4Good application.
+    - id: src_591131
+      type: official-program-page
+      url: https://alpacachicken.force4good.com/apply
+      title: Alpaca application terms
+      checked_at: '2026-12-01'
+      status: current
+      supports:
+        - path: programs
+          status: current
+          notes: 20% eligible sales if $150 minimum met; tax, shipping, gift cards, alcohol and delivery excluded. Federal tax ID generally required except public schools; execute agreement; no onsite solicitation.
+      notes: 20% eligible sales if $150 minimum met; tax, shipping, gift cards, alcohol and delivery excluded. Federal tax ID generally required except public schools; execute agreement; no onsite solicitation.
+provenance:
+  discovered_via:
+    - editorial-research
+  intake_origins:
+    - internal-research
+  legacy:
+    listed: false
+    name: null
+    url: null
+commercial_research:
+  affiliate_status: unknown
+  affiliate_program_url: null
+  affiliate_network: null
+  commission_structure: null
+  cookie_duration_days: null
+  eligibility_requirements: null
+  checked_at: null
+  approved_destination_url: null
+  internal_notes: No referral eligibility or commercial relationship established by this import.
+affiliation:
+  type: none
+  disclosure_required: false
+editorial:
+  featured: false
