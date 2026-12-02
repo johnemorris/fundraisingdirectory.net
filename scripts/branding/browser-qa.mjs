@@ -3,9 +3,10 @@ import assert from 'node:assert/strict';
 import {mkdir,readFile,writeFile} from 'node:fs/promises';
 import {resolve} from 'node:path';
 import {pathToFileURL} from 'node:url';
+import {assertQaOrigin} from '../qa-origin.mjs';
 const {chromium}=await import(process.env.PLAYWRIGHT_MODULE??'playwright');
 const origin=process.env.WORKER_PREVIEW_ORIGIN??'http://127.0.0.1:8789';
-assert.ok(['localhost','127.0.0.1'].includes(new URL(origin).hostname)||/^https:\/\/fundraisingdirectory-net-staging\.[a-z0-9-]+\.workers\.dev$/.test(origin));
+const {production}=assertQaOrigin(origin);
 const output=process.env.QA_OUTPUT??'reports/provider-logo-qa';await mkdir(output,{recursive:true});
 const ledger=JSON.parse(await readFile('docs/provider-logo-acquisition.json','utf8'));
 const browser=await chromium.launch({headless:true,...(process.env.BROWSER_EXECUTABLE?{executablePath:process.env.BROWSER_EXECUTABLE}:{})});
@@ -19,12 +20,16 @@ try{
   assert.equal(await page.locator('[data-brand-image]').evaluateAll(images=>images.every(image=>image.src.startsWith(location.origin+'/brands/'))),true);
   assert.doesNotMatch(await page.locator('body').innerText(),/Logo unavailable/i);
  };
+ const changed=ledger.brands.filter(record=>record.publication_decision?.basis==='owner-directed-editorial-identification');assert.equal(changed.length,8);
+ if(production){
+  assert.equal((await context.request.get(origin+'/branding-review/')).status(),404);
+  checks.push('Production branding review gallery returns 404');
+ }else{
  await page.goto(origin+'/branding-review/');await rendered();
  assert.equal(await page.locator('[data-gallery-brand]').count(),ledger.brands.length);assert.equal(await page.locator('img[data-brand-image]').count(),ledger.brands.filter(r=>r.status==='integrated').length);assert.equal(await page.locator('[data-logo-state=missing]').count(),ledger.brands.filter(r=>r.status==='unavailable').length);
  assert.match(await page.locator('meta[name=robots]').getAttribute('content'),/noindex/);
  assert.equal(await page.locator('img[data-brand-image]').evaluateAll(images=>images.every(image=>image.alt.endsWith(' logo'))),true);
  await page.screenshot({path:`${output}/desktop-gallery.png`});
- const changed=ledger.brands.filter(record=>record.publication_decision?.basis==='owner-directed-editorial-identification');assert.equal(changed.length,8);
  await page.locator('[data-gallery-brand]').evaluateAll((cards,ids)=>cards.forEach(card=>card.hidden=!ids.includes(card.dataset.galleryBrand)),changed.map(record=>record.brand_id));
  await page.locator('.brand-gallery-grid').screenshot({path:`${output}/owner-directed-logos.png`});
  assert.equal(await page.locator('[data-gallery-brand=brand-harris-teeter] [data-brand-logo]').getAttribute('data-surface'),'dark');
@@ -35,6 +40,7 @@ try{
  await page.locator('#brand-gallery-status').focus();await page.keyboard.press('Tab');assert.ok(await page.locator(':focus').count());
  await page.locator('#brand-gallery-status').selectOption('all');await page.locator('#brand-gallery-query').fill('Panera');await page.locator('#brand-gallery-query').press('Enter');assert.equal(await page.locator('[data-gallery-brand]:visible').count(),1);
  await page.setViewportSize({width:390,height:844});await page.locator('#brand-gallery-query').fill('');assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));await page.screenshot({path:`${output}/mobile-gallery.png`});checks.push(`${ledger.brands.length} gallery entries; ${ledger.brands.filter(r=>r.status==='integrated').length} decoded local logos; ${ledger.brands.filter(r=>r.status==='unavailable').length} intentional category fallbacks; accessible filters; desktop/mobile layout`);
+ }
  const paths=['/providers/local/?zip=27610&radius=50#local-results','/providers/','/providers/panda-express/','/finder/?group=schools&method=events-activities','/providers/?compare=panera-bread-fundraising&compare=culver-s','/search/?q=panera','/'];
  for(const width of [1440,390]){
   await page.setViewportSize({width,height:1000});
