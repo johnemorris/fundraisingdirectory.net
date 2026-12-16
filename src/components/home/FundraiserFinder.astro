@@ -1,89 +1,90 @@
 ---
 import { finderGroups, finderInterests } from "../../data/homepage";
 import { SITE_ROUTES } from "../../data/site";
+
+const heroImage = {
+  src: "/images/home/winter-bake-sale.webp",
+  srcset: "/images/home/winter-bake-sale-840.webp 840w, /images/home/winter-bake-sale.webp 1536w",
+  width: 1536,
+  height: 1024,
+};
 ---
 
 <section class="hero-section" id="finder" aria-labelledby="hero-title">
-  <div class="hero-orbit hero-orbit-one" aria-hidden="true"></div>
-  <div class="hero-orbit hero-orbit-two" aria-hidden="true"></div>
+  <div class="hero-copy">
+    <p class="eyebrow">Fundraising starts with options</p>
+    <h1 id="hero-title">Find a fundraiser that fits <em>your group.</em></h1>
+    <p class="hero-intro">
+      Explore fundraising ideas, programs, and providers without spending hours figuring out what is available.
+    </p>
 
-  <div class="hero-grid shell-wide">
-    <div class="hero-copy">
-      <p class="eyebrow eyebrow-light">Fundraising starts with options</p>
-      <h1 id="hero-title">Find a fundraiser that <em>fits your group.</em></h1>
-      <p class="hero-intro">
-        Explore fundraising ideas, programs, and providers without spending hours figuring out what is available.
-      </p>
-
-      <form class="finder-panel" action={SITE_ROUTES.finder} method="get">
-        <div class="finder-heading">
-          <div>
-            <span class="finder-kicker">Fundraiser Finder</span>
-            <h2>Start with two quick questions.</h2>
-          </div>
-          <span class="finder-time">About 30 seconds</span>
+    <form class="finder-panel" action={SITE_ROUTES.finder} method="get">
+      <div class="finder-heading">
+        <div>
+          <h2>Fundraiser Finder</h2>
+          <p>Start with two quick questions.</p>
         </div>
-
-        <fieldset class="finder-question">
-          <legend>Who are you fundraising for?</legend>
-          <details class="finder-multiselect" data-finder-disclosure>
-            <summary>
-              <span data-finder-summary>Any group</span>
-              <span class="finder-chevron" aria-hidden="true"></span>
-            </summary>
-            <div class="finder-method-options">
-              <label>
-                <input type="radio" name="group" value="" data-label="Any group" checked />
-                <span>Any group</span>
-              </label>
-              {finderGroups.map((group) => (
-                <label>
-                  <input type="radio" name="group" value={group.value} data-label={group.label} />
-                  <span>{group.label}</span>
-                </label>
-              ))}
-            </div>
-          </details>
-        </fieldset>
-
-        <fieldset class="finder-question">
-          <legend>What sounds interesting?</legend>
-          <details class="finder-multiselect" data-finder-disclosure>
-            <summary>
-              <span data-finder-summary>Any approach</span>
-              <span class="finder-chevron" aria-hidden="true"></span>
-            </summary>
-            <div class="finder-method-options">
-              {finderInterests.map((interest) => (
-                <label>
-                  <input type="checkbox" name="method" value={interest.value} data-label={interest.label} />
-                  <span>{interest.label}</span>
-                </label>
-              ))}
-            </div>
-          </details>
-        </fieldset>
-
-        <div class="finder-actions">
-          <button class="button button-primary button-large" type="submit">
-            Find Fundraisers <span aria-hidden="true">→</span>
-          </button>
-        </div>
-      </form>
-    </div>
-
-    <div class="hero-visual" aria-hidden="true">
-      <div class="hero-image-wrap">
-        <img
-          src="/images/home/fundraising-community-hero.jpg"
-          alt=""
-          width="1600"
-          height="727"
-          fetchpriority="high"
-        />
+        <span class="finder-time">About 30 seconds</span>
       </div>
-    </div>
+
+      <fieldset class="finder-question">
+        <legend>Who are you fundraising for?</legend>
+        <details class="finder-multiselect" data-finder-disclosure>
+          <summary>
+            <span data-finder-summary>Any group</span>
+            <span class="finder-chevron" aria-hidden="true"></span>
+          </summary>
+          <div class="finder-method-options">
+            <label>
+              <input type="radio" name="group" value="" data-label="Any group" checked />
+              <span>Any group</span>
+            </label>
+            {finderGroups.map((group) => (
+              <label>
+                <input type="radio" name="group" value={group.value} data-label={group.label} />
+                <span>{group.label}</span>
+              </label>
+            ))}
+          </div>
+        </details>
+      </fieldset>
+
+      <fieldset class="finder-question">
+        <legend>What sounds interesting?</legend>
+        <details class="finder-multiselect" data-finder-disclosure>
+          <summary>
+            <span data-finder-summary>Any approach</span>
+            <span class="finder-chevron" aria-hidden="true"></span>
+          </summary>
+          <div class="finder-method-options">
+            {finderInterests.map((interest) => (
+              <label>
+                <input type="checkbox" name="method" value={interest.value} data-label={interest.label} />
+                <span>{interest.label}</span>
+              </label>
+            ))}
+          </div>
+        </details>
+      </fieldset>
+
+      <div class="finder-actions">
+        <button class="button button-primary button-large" type="submit">
+          Find Fundraisers <span aria-hidden="true">→</span>
+        </button>
+      </div>
+    </form>
   </div>
+
+  <img
+    class="hero-visual"
+    src={heroImage.src}
+    srcset={heroImage.srcset}
+    sizes="(max-width: 60rem) 100vw, 66vw"
+    alt=""
+    width={heroImage.width}
+    height={heroImage.height}
+    fetchpriority="high"
+  />
 </section>
 
 <script>
@@ -148,11 +149,272 @@ import { SITE_ROUTES } from "../../data/site";
 </script>
 
 <style lang="scss">
-  // Keep disclosures in flow so all options and the submit control are reachable.
+  $stacked-hero: 60rem;
+
+  .hero-section {
+    --hero-ice: #d4f0fa;
+    --hero-gutter: max(clamp(1.25rem, 3.1vw, 3rem), calc((100% - 100rem) / 2));
+    --hero-copy-width: clamp(22.5rem, 33vw, 33rem);
+    position: relative;
+    display: grid;
+    align-items: center;
+    min-block-size: clamp(36rem, 48vw, 47rem);
+    padding-block: clamp(2rem, 3.1vw, 3.125rem);
+    background: var(--hero-ice);
+    color: var(--ink-deep);
+  }
+
+  .hero-copy {
+    position: relative;
+    z-index: 1;
+    inline-size: var(--hero-copy-width);
+    margin-inline-start: var(--hero-gutter);
+
+    .eyebrow {
+      margin-bottom: 1rem;
+      color: var(--teal-dark);
+      font-size: clamp(0.8rem, 1.3vw, 1.2rem);
+      letter-spacing: 0.07em;
+    }
+
+    h1 {
+      margin-bottom: 1rem;
+      font-size: clamp(2.75rem, 3.95vw, 4rem);
+      line-height: 0.99;
+      letter-spacing: -0.06em;
+
+      em {
+        color: var(--teal-dark);
+        font-style: normal;
+      }
+    }
+  }
+
+  .hero-intro {
+    margin-bottom: clamp(1.25rem, 2.4vw, 2rem);
+    font-size: clamp(1.06rem, 1.6vw, 1.4rem);
+    line-height: 1.35;
+  }
+
+  .hero-visual {
+    position: absolute;
+    inset-block: 0;
+    inset-inline-end: 0;
+    inline-size: calc(100% - var(--hero-gutter) - var(--hero-copy-width));
+    block-size: 100%;
+    object-fit: cover;
+    object-position: left center;
+    mask-image: linear-gradient(to right, transparent, #000 clamp(2.5rem, 4vw, 4.5rem));
+  }
+
+  .finder-panel {
+    padding: clamp(1.125rem, 1.75vw, 1.75rem);
+    border-radius: var(--radius-md);
+    background: var(--surface-elevated);
+    box-shadow: var(--shadow-sm);
+    color: var(--ink-deep);
+  }
+
+  .finder-heading {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: start;
+    justify-content: space-between;
+    gap: 0.375rem 0.75rem;
+    margin-bottom: 0.875rem;
+
+    h2 {
+      margin-bottom: 0.25rem;
+      font-size: clamp(1.5rem, 2.3vw, 2.125rem);
+      line-height: 1.08;
+      letter-spacing: -0.035em;
+    }
+
+    p {
+      margin-bottom: 0;
+      color: var(--text-muted);
+      font-size: 0.875rem;
+    }
+  }
+
+  .finder-time {
+    padding: 0.3125rem 0.5625rem;
+    border-radius: 999rem;
+    background: var(--surface-cool);
+    color: var(--teal-dark);
+    font-size: 0.6875rem;
+    font-weight: 600;
+  }
+
+  .finder-question {
+    min-width: 0;
+
+    margin: 0;
+    padding: 0;
+
+    border: 0;
+  }
+
+  .finder-question + .finder-question {
+    margin-top: 0.875rem;
+  }
+
+  .finder-question legend {
+    display: flex;
+    align-items: center;
+    gap: 0.5625rem;
+
+    margin-bottom: 0.625rem;
+    padding: 0;
+
+    color: var(--ink);
+
+    font-size: 0.98rem;
+    font-weight: 600;
+  }
+
+  .finder-multiselect > summary {
+    display: flex;
+    width: 100%;
+    min-height: 3rem;
+
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.875rem;
+
+    padding: 0 0.875rem;
+
+    border: 0.0625rem solid var(--border-strong);
+    border-radius: var(--radius-sm);
+
+    background-color: var(--surface-elevated);
+    color: var(--ink);
+
+    font: inherit;
+    font-size: 1rem;
+
+    cursor: pointer;
+    list-style: none;
+  }
+
+  .finder-multiselect > summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .finder-multiselect > summary:hover {
+    border-color: var(--teal-border);
+  }
+
+  .finder-multiselect > summary:focus-visible,
+  .finder-method-options input:focus-visible + span {
+    outline: 0.1875rem solid var(--focus);
+    outline-offset: 0.125rem;
+  }
+
+  .finder-multiselect [data-finder-summary] {
+    overflow: hidden;
+
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .finder-chevron {
+    flex: 0 0 auto;
+
+    width: 0.5rem;
+    height: 0.5rem;
+
+    border-right: 0.125rem solid var(--teal-dark);
+    border-bottom: 0.125rem solid var(--teal-dark);
+
+    transform: translateY(-0.125rem) rotate(45deg);
+  }
+
+  .finder-multiselect[open] .finder-chevron {
+    transform: translateY(0.125rem) rotate(225deg);
+  }
+
   .finder-method-options {
-    position: static;
-    margin-top: 0.4375rem;
+    display: grid;
+
     max-height: 18rem;
-    box-shadow: none;
+    overflow-y: auto;
+
+    margin-top: 0.4375rem;
+    padding: 0.4375rem;
+
+    border: 0.0625rem solid var(--border-strong);
+    border-radius: 0.75rem;
+
+    background: var(--surface-elevated);
+  }
+
+  .finder-method-options label {
+    display: flex;
+    min-height: 2.75rem;
+
+    align-items: center;
+    gap: 0.625rem;
+
+    padding: 0.5rem 0.625rem;
+
+    border-radius: 0.5rem;
+
+    color: var(--ink);
+
+    font-size: 0.95rem;
+    font-weight: 550;
+
+    cursor: pointer;
+  }
+
+  .finder-method-options label:hover {
+    background: var(--surface-cool);
+  }
+
+  .finder-method-options input {
+    width: 1.125rem;
+    height: 1.125rem;
+
+    accent-color: var(--teal);
+  }
+
+  .finder-actions {
+    margin-top: 1.125rem;
+
+    .button {
+      width: 100%;
+      background: var(--teal-dark);
+
+      &:hover {
+        background: var(--ink-teal);
+      }
+    }
+  }
+
+  @media (max-width: $stacked-hero) {
+    .hero-section {
+      min-block-size: auto;
+      padding-block: clamp(1.75rem, 5vw, 3rem) 0;
+      gap: 1rem;
+    }
+
+    .hero-copy {
+      inline-size: min(35rem, 100% - 2 * var(--hero-gutter));
+      margin-inline: auto;
+
+      h1 {
+        font-size: clamp(2.3rem, 8.2vw, 3.75rem);
+      }
+    }
+
+    .hero-visual {
+      position: static;
+      inline-size: 100%;
+      block-size: auto;
+      aspect-ratio: 3 / 2;
+      object-position: center top;
+      mask-image: linear-gradient(to bottom, transparent, #000 clamp(1.5rem, 6vw, 3.5rem));
+    }
   }
 </style>
