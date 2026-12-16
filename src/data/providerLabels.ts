@@ -1,5 +1,6 @@
 const LABEL_OVERRIDES: Record<string, string> = {
   "candy-chocolate": "Candy & chocolate",
+  "commemorative-keepsakes": "Commemorative & Custom Keepsakes",
   "gifts-seasonal": "Gifts & seasonal products",
   "cookie-dough-cookies": "Cookie dough & cookies",
   "coffee-beverages": "Coffee & beverages",

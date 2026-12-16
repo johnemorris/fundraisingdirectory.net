@@ -75,7 +75,7 @@ const {
     <SiteHeader />
 
     <slot />
-    {["/finder/", "/providers/", "/providers/local/", "/providers/schools/", "/providers/cookie-dough/", "/search/"].includes(Astro.url.pathname) && <BrandLogoTemplates />}
+    {["/finder/", "/providers/", "/providers/local/", "/providers/schools/", SITE_ROUTES.commemorativeKeepsakes, "/providers/cookie-dough/", "/search/"].includes(Astro.url.pathname) && <BrandLogoTemplates />}
     <SiteFooter />
     <AnalyticsConsent />
     <script>

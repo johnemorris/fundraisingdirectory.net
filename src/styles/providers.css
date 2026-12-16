@@ -952,15 +952,30 @@ button.semantic-group:disabled {
     display: grid;
     grid-row: span 5;
     grid-template-rows: subgrid;
+    row-gap: 0.75rem;
+  }
+  .provider-card[hidden] {
+    display: none;
+  }
+  .provider-card > .brand-logo {
+    align-self: center;
   }
   .provider-card-top {
     align-items: flex-start;
+    align-content: start;
+  }
+  .provider-summary {
+    margin: 0;
   }
   .provider-metadata {
-    display: contents;
+    display: grid;
+    gap: 0.75rem;
+    align-content: start;
   }
   .provider-card-footer {
     align-self: end;
+    flex-wrap: wrap;
+    gap: 0.5rem;
     margin-top: 0;
   }
 }

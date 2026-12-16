@@ -1,0 +1,1322 @@
+---
+import BrandLogo from "./BrandLogo.astro";
+import ProviderVisual from "./ProviderVisual.astro";
+import type { CanonicalProvider } from "../data/providerSchema";
+import type { FundraisingVisual } from "../data/visuals";
+import { formatProviderLabel } from "../data/providerLabels";
+import {
+  buildHybridEssentialFacts,
+  buildOperationalFacts,
+  buildRequirementFacts,
+  buildTimingFacts,
+  deriveProcessSteps,
+  formatEconomicArrangement,
+  formatPayoutSchedule,
+  formatProviderDate,
+  formatProviderList,
+  resolveProgramPresentation,
+} from "../data/providerPresentation";
+
+interface Props {
+  provider: CanonicalProvider;
+  visual: FundraisingVisual | null;
+  outboundUrl: string;
+  outboundRel: string;
+  statusLabel: string;
+  availabilitySummary: string;
+}
+
+const { provider, visual, outboundUrl, outboundRel, statusLabel, availabilitySummary } = Astro.props;
+const { identity, classification, programs, geography, content, status, verification, affiliation } = provider;
+
+const hasCompactName = identity.name.length > 26;
+const primaryMethodLabel = classification.methods[0]
+  ? formatProviderLabel(classification.methods[0])
+  : "Fundraising provider";
+const primaryProgram = programs[0];
+const primaryPresentation = primaryProgram
+  ? resolveProgramPresentation(provider, primaryProgram, { includeExpired: true })
+  : null;
+
+const essentialFacts = buildHybridEssentialFacts(provider, primaryPresentation);
+const hasMultiplePrograms = programs.length > 1;
+const summaryFacts = hasMultiplePrograms
+  ? [
+    ...essentialFacts.filter((fact) => fact.label === "Availability"),
+    { label: "Program terms", value: "Compare costs, requirements and delivery in the individual programs below." },
+  ]
+  : essentialFacts;
+const processSteps = deriveProcessSteps(content);
+
+const programBundles = programs.map((program) => {
+  const presentation = resolveProgramPresentation(provider, program, { includeExpired: true });
+  const requirementFacts = buildRequirementFacts(program);
+  const requirementDetailCount =
+    requirementFacts.length
+    + program.requirements.participation_requirements.length
+    + program.requirements.other_restrictions.length;
+  return {
+    program,
+    presentation,
+    requirementFacts,
+    requirementDetailCount,
+    timingFacts: buildTimingFacts(program),
+    operationalFacts: buildOperationalFacts(program),
+  };
+});
+
+const contactItems = [
+  identity.contact?.phone && {
+    label: "Phone",
+    text: identity.contact.phone,
+    href: `tel:${identity.contact.phone.replace(/[^\d+]/g, "")}`,
+  },
+  identity.contact?.email && {
+    label: "Email",
+    text: identity.contact.email,
+    href: `mailto:${identity.contact.email}`,
+  },
+].filter((item): item is { label: string; text: string; href: string } => Boolean(item));
+
+const hasSharedEconomics = Boolean(
+  provider.economics && programs.some((program) => program.economics_mode === "inherit-provider"),
+);
+const sharedEconomicsRows = provider.economics?.status === "known"
+  ? provider.economics.arrangements.map(formatEconomicArrangement)
+  : [];
+
+const editorialNotice = affiliation.disclosure_required
+  ? `FundraisingDirectory.net may have a commercial relationship (${formatProviderLabel(affiliation.type)}) with ${identity.name}; verified terms and directory inclusion remain independent.`
+  : "Independent informational listing. FundraisingDirectory.net does not accept payment for editorial placement and does not collect donations or orders.";
+
+const sectionSlug = identity.slug.replace(/[^a-z0-9-]/gi, "-");
+---
+
+<div class="hybrid-profile">
+  <header class:list={["hybrid-hero", { "hybrid-hero-has-visual": Boolean(visual) }]}>
+    <div class="hybrid-hero-intro">
+      <div class="hybrid-brand-row">
+        <div class="hybrid-logo-frame">
+          <BrandLogo brandId={identity.brand_id} name={identity.name} size="profile" />
+        </div>
+        <div class="hybrid-meta-stack">
+          <p class="eyebrow">{primaryMethodLabel}</p>
+          <div class="hybrid-badges">
+            <span class={`status-badge status-${status.lifecycle}`}>{statusLabel}</span>
+            <span class="hybrid-verified-pill">Verified {formatProviderDate(status.last_verified_at)}</span>
+          </div>
+        </div>
+      </div>
+
+      <h1 class:list={{ "hybrid-name-compact": hasCompactName }}>{identity.name}</h1>
+      <p class="hybrid-lead">{content.summary}</p>
+
+      {classification.methods.length > 0 && (
+        <ul class="hybrid-method-tags" aria-label="Fundraising categories">
+          {classification.methods.map((method) => (
+            <li>
+              <a href={`/providers/?method=${method}`}>{formatProviderLabel(method)}</a>
+            </li>
+          ))}
+        </ul>
+      )}
+
+      <div class="hybrid-actions">
+        <a
+          class="button button-primary"
+          href={outboundUrl}
+          target="_blank"
+          rel={outboundRel}
+          aria-label={`Visit ${identity.name} website (opens in a new tab)`}
+          data-analytics-provider-outbound
+          data-provider-id={provider.meta.id}
+          data-provider-slug={identity.slug}
+          data-placement="provider_hero"
+        >
+          Visit {identity.name} <span aria-hidden="true">↗</span>
+        </a>
+        <a class="hybrid-jump-link" href={`#${sectionSlug}-details`}>
+          Review costs &amp; sources
+        </a>
+      </div>
+    </div>
+
+    {visual ? (
+      <div class="hybrid-hero-visual">
+        <ProviderVisual providerName={identity.name} logo={null} visual={visual} />
+      </div>
+    ) : (
+      <aside class="hybrid-summary-panel" aria-label="At a glance summary">
+        <p class="eyebrow">At a glance</p>
+        <dl class="hybrid-summary-list">
+          {summaryFacts.map((fact) => (
+            <div>
+              <dt>{fact.label}</dt>
+              <dd>{fact.value}</dd>
+            </div>
+          ))}
+        </dl>
+        <p class="hybrid-summary-foot">
+          {programs.length} {programs.length === 1 ? "program" : "programs"} listed · {verification.sources.length} source{verification.sources.length === 1 ? "" : "s"} reviewed
+        </p>
+      </aside>
+    )}
+  </header>
+
+  {visual && (
+    <aside class="hybrid-essentials-strip" aria-label="Essential provider facts">
+      <dl>
+        {summaryFacts.map((fact) => (
+          <div>
+            <dt>{fact.label}</dt>
+            <dd>{fact.value}</dd>
+          </div>
+        ))}
+      </dl>
+    </aside>
+  )}
+
+  <section class="hybrid-steps" aria-labelledby={`${sectionSlug}-how-title`}>
+    <div class="hybrid-section-head">
+      <p class="eyebrow">How it works</p>
+      <h2 id={`${sectionSlug}-how-title`}>Plan your fundraiser</h2>
+    </div>
+    <ol class="hybrid-step-grid">
+      {processSteps.map((step, index) => (
+        <li class="hybrid-step">
+          <span class="hybrid-step-number" aria-hidden="true">0{index + 1}</span>
+          <h3>{step.title}</h3>
+          <p>{step.description}</p>
+        </li>
+      ))}
+    </ol>
+  </section>
+
+  <section class="hybrid-guidance" aria-labelledby={`${sectionSlug}-fit-title`}>
+    <div class="hybrid-guidance-col">
+      <p class="eyebrow">Suitability</p>
+      <h2 id={`${sectionSlug}-fit-title`}>Best for</h2>
+      {content.best_for.length > 0 ? (
+        <ul class="hybrid-bullet-list hybrid-fit-list">
+          {content.best_for.map((item) => <li>{item}</li>)}
+        </ul>
+      ) : (
+        <p class="hybrid-empty">Review eligible organizer types and program terms below before planning.</p>
+      )}
+
+      <div class="hybrid-subblock">
+        <h3>Supported organizer groups</h3>
+        <ul class="hybrid-pill-list">
+          {classification.organizations.map((org) => (
+            <li><a href={`/providers/?organization=${org}`}>{formatProviderLabel(org)}</a></li>
+          ))}
+        </ul>
+      </div>
+
+      <div class="hybrid-subblock">
+        <h3>Where it operates</h3>
+        <p class="hybrid-geo-line">{availabilitySummary}</p>
+        {geography.notes && <p class="hybrid-muted-note">{geography.notes}</p>}
+      </div>
+    </div>
+
+    <div class="hybrid-guidance-col hybrid-considerations-col">
+      <p class="eyebrow">Plan carefully</p>
+      <h2>Important considerations</h2>
+      {content.considerations.length > 0 ? (
+        <ul class="hybrid-bullet-list hybrid-caution-list">
+          {content.considerations.map((item) => <li>{item}</li>)}
+        </ul>
+      ) : (
+        <p class="hybrid-empty">Confirm pricing, minimum order terms, and fulfillment windows directly with the provider.</p>
+      )}
+
+      {(contactItems.length > 0 || identity.contact?.notes) && (
+        <div class="hybrid-subblock hybrid-contact-block">
+          <h3>Public provider contact</h3>
+          {contactItems.length > 0 && (
+            <dl class="hybrid-contact-list">
+              {contactItems.map((item) => (
+                <div>
+                  <dt>{item.label}</dt>
+                  <dd><a href={item.href}>{item.text}</a></dd>
+                </div>
+              ))}
+            </dl>
+          )}
+          {identity.contact?.notes && <p class="hybrid-muted-note">{identity.contact.notes}</p>}
+        </div>
+      )}
+    </div>
+  </section>
+
+  <section
+    class="hybrid-details"
+    id={`${sectionSlug}-details`}
+    aria-labelledby={`${sectionSlug}-details-title`}
+  >
+    <div class="hybrid-details-head">
+      <div>
+        <p class="eyebrow">Verified breakdown</p>
+        <h2 id={`${sectionSlug}-details-title`}>Costs, requirements &amp; verified details</h2>
+        <p class="hybrid-details-lead">
+          Open any section below for documented pricing conditions, eligibility rules, delivery timing, and official sources.
+        </p>
+      </div>
+      <button
+        type="button"
+        class="hybrid-toggle-all"
+        aria-expanded="false"
+        data-hybrid-toggle-all={`${sectionSlug}-details`}
+      >
+        <span class="label-expand">Expand all sections</span>
+        <span class="label-collapse">Collapse all sections</span>
+      </button>
+    </div>
+
+    {programBundles.map(({ program, presentation, requirementFacts, requirementDetailCount, timingFacts, operationalFacts }) => (
+      <div class="hybrid-program-block">
+        <div class="hybrid-program-banner">
+          <div class="hybrid-program-copy">
+            <p class="eyebrow">{formatProviderLabel(program.method)}</p>
+            <h3>{program.name}</h3>
+            <p>{program.summary}</p>
+          </div>
+          {presentation.programUrl && (
+            <a
+              class="button hybrid-program-cta"
+              href={presentation.programUrl}
+              target="_blank"
+              rel={outboundRel}
+              aria-label={`View ${program.name} on ${identity.name} (opens in a new tab)`}
+              data-analytics-provider-outbound
+              data-provider-id={provider.meta.id}
+              data-provider-slug={identity.slug}
+              data-placement="program_card"
+            >
+              View program <span aria-hidden="true">↗</span>
+            </a>
+          )}
+        </div>
+
+        <div class="hybrid-accordion">
+          <details class="hybrid-disclosure">
+            <summary>
+              <span class="hybrid-summary-title">Financial terms, fees &amp; shipping</span>
+              <span class="hybrid-summary-hint">
+                {presentation.economicsRows.length > 0
+                  ? `${presentation.economicsRows.length} documented pricing terms`
+                  : hasSharedEconomics && sharedEconomicsRows.length > 0
+                    ? "Provider-wide terms"
+                    : "Documented financial notes"}
+              </span>
+            </summary>
+            <div class="hybrid-disclosure-body">
+              {presentation.economicsRows.length > 0 ? (
+                <div class="hybrid-financial-list">
+                  {presentation.economicsRows.map((row) => (
+                    <div
+                      class="hybrid-financial-item"
+                      data-dated-terms={row.effectiveWindow ? "" : undefined}
+                      data-start-date={row.effectiveWindow?.start_date}
+                      data-end-date={row.effectiveWindow?.end_date}
+                    >
+                      {row.effectiveWindow && (
+                        <p class="hybrid-dated-offer" data-date-status>
+                          Dated offer — valid only within stated dates; confirm current terms with the provider.
+                        </p>
+                      )}
+                      <div class="hybrid-financial-row">
+                        <span>{row.label}</span>
+                        <strong>{row.value}</strong>
+                      </div>
+                      {row.basis && <p class="hybrid-detail-note"><b>Basis:</b> {row.basis}</p>}
+                      {row.conditions.length > 0 && (
+                        <p class="hybrid-detail-note"><b>Conditions:</b> {formatProviderList(row.conditions)}</p>
+                      )}
+                      {row.caveats.length > 0 && (
+                        <ul class="hybrid-compact-list">
+                          {row.caveats.map((item) => <li>{item}</li>)}
+                        </ul>
+                      )}
+                    </div>
+                  ))}
+                  {presentation.economics?.notes.map((note) => <p class="hybrid-detail-note">{note}</p>)}
+                </div>
+              ) : (
+                <p class="hybrid-empty">{presentation.economicsMissing ?? "No structured financial terms are available."}</p>
+              )}
+            </div>
+          </details>
+
+          <details class="hybrid-disclosure">
+            <summary>
+              <span class="hybrid-summary-title">Eligibility &amp; campaign requirements</span>
+              <span class="hybrid-summary-hint">
+                {requirementDetailCount > 0 ? `${requirementDetailCount} documented rules` : "Organization eligibility"}
+              </span>
+            </summary>
+            <div class="hybrid-disclosure-body">
+              {program.requirements.status === "known" ? (
+                <>
+                  {requirementFacts.length > 0 && (
+                    <dl class="hybrid-fact-dl">
+                      {requirementFacts.map((fact) => (
+                        <div>
+                          <dt>{fact.label}</dt>
+                          <dd>{fact.value}</dd>
+                        </div>
+                      ))}
+                    </dl>
+                  )}
+                  {program.requirements.editorial_summary && (
+                    <p class="hybrid-detail-note">{program.requirements.editorial_summary}</p>
+                  )}
+                  {program.requirements.participation_requirements.length > 0 && (
+                    <div class="hybrid-list-group">
+                      <strong>Participation requirements</strong>
+                      <ul class="hybrid-compact-list">
+                        {program.requirements.participation_requirements.map((item) => <li>{item}</li>)}
+                      </ul>
+                    </div>
+                  )}
+                  {program.requirements.other_restrictions.length > 0 && (
+                    <div class="hybrid-list-group">
+                      <strong>Restrictions &amp; exclusions</strong>
+                      <ul class="hybrid-compact-list">
+                        {program.requirements.other_restrictions.map((item) => <li>{item}</li>)}
+                      </ul>
+                    </div>
+                  )}
+                </>
+              ) : (
+                <p class="hybrid-empty">{presentation.requirementsMissing}</p>
+              )}
+            </div>
+          </details>
+
+          <details class="hybrid-disclosure">
+            <summary>
+              <span class="hybrid-summary-title">Timing, delivery &amp; payout schedule</span>
+              <span class="hybrid-summary-hint">
+                {timingFacts.length > 0 ? `${timingFacts.length} documented windows` : "Delivery & payout notes"}
+              </span>
+            </summary>
+            <div class="hybrid-disclosure-body">
+              {program.timing.status === "known" ? (
+                <>
+                  {timingFacts.length > 0 && (
+                    <dl class="hybrid-fact-dl">
+                      {timingFacts.map((fact) => (
+                        <div>
+                          <dt>{fact.label}</dt>
+                          <dd>{fact.value}</dd>
+                        </div>
+                      ))}
+                    </dl>
+                  )}
+                  {program.timing.payout_schedules.length > 0 && (
+                    <div class="hybrid-list-group">
+                      <strong>Payout schedule</strong>
+                      <ul class="hybrid-compact-list">
+                        {program.timing.payout_schedules.map((schedule) => (
+                          <li>
+                            <span>{formatPayoutSchedule(schedule)}</span>
+                            {schedule.conditions.length > 0 && ` — Conditions: ${formatProviderList(schedule.conditions)}`}
+                            {schedule.caveats.length > 0 && ` (${formatProviderList(schedule.caveats)})`}
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  )}
+                  {program.timing.notes.map((note) => <p class="hybrid-detail-note">{note}</p>)}
+                </>
+              ) : (
+                <p class="hybrid-empty">{presentation.timingMissing}</p>
+              )}
+            </div>
+          </details>
+
+          <details class="hybrid-disclosure">
+            <summary>
+              <span class="hybrid-summary-title">Operations, logistics &amp; campaign tools</span>
+              <span class="hybrid-summary-hint">
+                {operationalFacts.length > 0 ? `${operationalFacts.length} operational facts` : "Fulfillment details"}
+              </span>
+            </summary>
+            <div class="hybrid-disclosure-body">
+              {operationalFacts.length > 0 && (
+                <dl class="hybrid-fact-dl">
+                  {operationalFacts.map((fact) => (
+                    <div>
+                      <dt>{fact.label}</dt>
+                      <dd>{fact.value}</dd>
+                    </div>
+                  ))}
+                </dl>
+              )}
+              {program.geographic_restriction?.notes && (
+                <p class="hybrid-detail-note">
+                  <b>Geographic availability:</b> {program.geographic_restriction.notes}
+                </p>
+              )}
+              {program.products_services.length > 0 && (
+                <div class="hybrid-list-group">
+                  <strong>Products &amp; keepsake categories</strong>
+                  <ul class="hybrid-pill-list">
+                    {program.products_services.map((item) => (
+                      <li><a href={`/providers/?product=${item}`}>{formatProviderLabel(item)}</a></li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+              {program.feature_availability && program.feature_availability.length > 0 && (
+                <div class="hybrid-list-group">
+                  <strong>Feature availability</strong>
+                  <ul class="hybrid-compact-list">
+                    {program.feature_availability.map((item) => (
+                      <li>
+                        <b>{item.feature}</b> ({formatProviderLabel(item.status)})
+                        {item.notes ? ` — ${item.notes}` : ""}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+              {program.logistics.status === "known"
+                ? program.logistics.notes.map((note) => <p class="hybrid-detail-note">{note}</p>)
+                : <p class="hybrid-empty">{presentation.logisticsMissing}</p>}
+            </div>
+          </details>
+        </div>
+      </div>
+    ))}
+
+    <details class="hybrid-disclosure hybrid-sources-disclosure">
+      <summary>
+        <span class="hybrid-summary-title">Verified sources &amp; directory notice</span>
+        <span class="hybrid-summary-hint">
+          {verification.sources.length} official source{verification.sources.length === 1 ? "" : "s"} · Last reviewed {formatProviderDate(status.last_verified_at)}
+        </span>
+      </summary>
+      <div class="hybrid-disclosure-body">
+        <p class="hybrid-detail-note">
+          {editorialNotice} <a href="/how-we-research/">How we research and explain verification</a> ·{" "}
+          <a href={`/providers/?compare=${identity.slug}#comparison-title`}>Compare this provider</a>
+        </p>
+        <dl class="hybrid-fact-dl">
+          <div>
+            <dt>First verified</dt>
+            <dd>{formatProviderDate(status.first_verified_at)}</dd>
+          </div>
+          <div>
+            <dt>Last verified</dt>
+            <dd>{formatProviderDate(status.last_verified_at)}</dd>
+          </div>
+          <div>
+            <dt>Verification level</dt>
+            <dd>{formatProviderLabel(verification.level)}</dd>
+          </div>
+          <div>
+            <dt>Review status</dt>
+            <dd>{formatProviderLabel(verification.review_status)}</dd>
+          </div>
+        </dl>
+        <div class="hybrid-list-group">
+          <strong>Documented research sources</strong>
+          <ul class="hybrid-sources-list">
+            {verification.sources.map((source) => (
+              <li>
+                <a href={source.url} target="_blank" rel="noopener noreferrer">
+                  {source.title ?? formatProviderLabel(source.type)} ↗
+                </a>
+                <span class="hybrid-source-meta">
+                  {formatProviderLabel(source.type)} · Checked {formatProviderDate(source.checked_at)}
+                </span>
+                {source.notes && <p class="hybrid-detail-note">{source.notes}</p>}
+              </li>
+            ))}
+          </ul>
+        </div>
+      </div>
+    </details>
+  </section>
+</div>
+
+<script>
+  import { initializeDatedTerms } from "../lib/dateWindow";
+
+  initializeDatedTerms();
+  window.addEventListener("pageshow", () => initializeDatedTerms());
+  document.addEventListener("visibilitychange", () => {
+    if (!document.hidden) initializeDatedTerms();
+  });
+
+  for (const button of document.querySelectorAll<HTMLButtonElement>("[data-hybrid-toggle-all]")) {
+    const containerId = button.dataset.hybridToggleAll;
+    const container = containerId ? document.getElementById(containerId) : null;
+    if (!container) continue;
+
+    const getItems = () => Array.from(container.querySelectorAll<HTMLDetailsElement>("details.hybrid-disclosure"));
+    const syncState = () => {
+      const items = getItems();
+      const allOpen = items.length > 0 && items.every((item) => item.open);
+      button.setAttribute("aria-expanded", String(allOpen));
+    };
+
+    button.addEventListener("click", () => {
+      const expand = button.getAttribute("aria-expanded") !== "true";
+      for (const item of getItems()) {
+        item.open = expand;
+      }
+      syncState();
+    });
+
+    container.addEventListener(
+      "toggle",
+      (event) => {
+        const target = event.target;
+        if (target instanceof HTMLElement && target.matches("details.hybrid-disclosure")) {
+          syncState();
+        }
+      },
+      { capture: true },
+    );
+  }
+</script>
+
+<style lang="scss">
+  .hybrid-profile {
+    display: grid;
+    gap: 2.5rem;
+    padding-bottom: 1.5rem;
+  }
+
+  .hybrid-hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1.25fr) minmax(17.5rem, 0.85fr);
+    gap: clamp(1.5rem, 3.5vw, 3rem);
+    align-items: start;
+    padding: clamp(1.25rem, 2.5vw, 2rem) 0 1.75rem;
+    border-bottom: 0.0625rem solid var(--border);
+  }
+
+  .hybrid-hero-intro {
+    display: grid;
+    gap: 1rem;
+    min-width: 0;
+  }
+
+  .hybrid-brand-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1rem 1.25rem;
+  }
+
+  .hybrid-logo-frame {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.625rem 0.9375rem;
+    border: 0.0625rem solid rgba(18, 48, 74, 0.12);
+    border-radius: 0.875rem;
+    background: #ffffff;
+    box-shadow: 0 0.25rem 0.75rem rgba(10, 34, 55, 0.06);
+  }
+
+  .hybrid-meta-stack {
+    display: grid;
+    gap: 0.375rem;
+  }
+
+  .hybrid-badges {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  .hybrid-verified-pill {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.2rem 0.625rem;
+    border-radius: 999rem;
+    background: var(--surface-teal);
+    color: var(--teal-dark);
+    font-size: 0.78rem;
+    font-weight: 700;
+  }
+
+  .hybrid-hero h1 {
+    margin: 0;
+    color: var(--ink);
+    font-size: clamp(2.1rem, 4vw, 3.35rem);
+    line-height: 1.04;
+    letter-spacing: -0.045em;
+  }
+
+  .hybrid-hero h1.hybrid-name-compact {
+    font-size: clamp(1.85rem, 3.2vw, 2.75rem);
+  }
+
+  .hybrid-lead {
+    margin: 0;
+    max-width: 40rem;
+    color: var(--text);
+    font-size: clamp(1.02rem, 1.35vw, 1.15rem);
+    line-height: 1.65;
+  }
+
+  .hybrid-method-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .hybrid-method-tags a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.25rem;
+    padding: 0.25rem 0.75rem;
+    border-radius: 999rem;
+    background: var(--surface-alternate);
+    color: var(--ink);
+    font-size: 0.82rem;
+    font-weight: 650;
+    text-decoration: none;
+  }
+
+  .hybrid-method-tags a:hover {
+    background: var(--surface-teal);
+    color: var(--teal-dark);
+  }
+
+  .hybrid-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.875rem 1.375rem;
+    padding-top: 0.25rem;
+  }
+
+  .hybrid-jump-link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.75rem;
+    color: var(--teal-dark);
+    font-weight: 650;
+    text-underline-offset: 0.25rem;
+  }
+
+  .hybrid-summary-panel {
+    padding: 1.375rem 1.5rem;
+    border-radius: 1.125rem;
+    background: linear-gradient(155deg, var(--surface-elevated) 0%, var(--surface-alternate) 100%);
+    border-top: 0.25rem solid var(--teal);
+  }
+
+  .hybrid-summary-list {
+    display: grid;
+    gap: 0.875rem;
+    margin: 0.75rem 0 0;
+  }
+
+  .hybrid-summary-list > div {
+    padding-bottom: 0.75rem;
+    border-bottom: 0.0625rem solid rgba(18, 48, 74, 0.1);
+  }
+
+  .hybrid-summary-list > div:last-child {
+    padding-bottom: 0;
+    border-bottom: none;
+  }
+
+  .hybrid-summary-list dt {
+    color: var(--text-muted);
+    font-size: 0.75rem;
+    font-weight: 750;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  .hybrid-summary-list dd {
+    margin: 0.25rem 0 0;
+    color: var(--ink);
+    font-size: 0.94rem;
+    font-weight: 600;
+    line-height: 1.45;
+  }
+
+  .hybrid-summary-foot {
+    margin: 1rem 0 0;
+    color: var(--text-muted);
+    font-size: 0.8rem;
+    font-weight: 600;
+  }
+
+  .hybrid-essentials-strip {
+    padding: 1rem 0;
+    border-bottom: 0.0625rem solid var(--border);
+  }
+
+  .hybrid-essentials-strip dl {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1.25rem;
+    margin: 0;
+  }
+
+  .hybrid-essentials-strip dt {
+    color: var(--text-muted);
+    font-size: 0.74rem;
+    font-weight: 750;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  .hybrid-essentials-strip dd {
+    margin: 0.25rem 0 0;
+    color: var(--ink);
+    font-size: 0.92rem;
+    font-weight: 600;
+    line-height: 1.45;
+  }
+
+  .hybrid-section-head {
+    margin-bottom: 1.25rem;
+  }
+
+  .hybrid-section-head h2,
+  .hybrid-guidance h2,
+  .hybrid-details-head h2 {
+    margin: 0.25rem 0 0;
+    color: var(--ink);
+    font-size: clamp(1.55rem, 2.5vw, 2.15rem);
+    letter-spacing: -0.035em;
+    line-height: 1.15;
+  }
+
+  .hybrid-steps {
+    padding: 1.5rem clamp(1.125rem, 2.5vw, 2rem);
+    border-radius: 1.25rem;
+    background: var(--surface-elevated);
+  }
+
+  .hybrid-step-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .hybrid-step {
+    padding-top: 1rem;
+    border-top: 0.125rem solid rgba(13, 128, 120, 0.25);
+  }
+
+  .hybrid-step-number {
+    display: inline-block;
+    color: var(--teal-dark);
+    font-size: 0.85rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+  }
+
+  .hybrid-step h3 {
+    margin: 0.45rem 0 0.5rem;
+    color: var(--ink);
+    font-size: 1.08rem;
+    line-height: 1.3;
+  }
+
+  .hybrid-step p {
+    margin: 0;
+    color: var(--text);
+    font-size: 0.94rem;
+    line-height: 1.6;
+  }
+
+  .hybrid-guidance {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(1.5rem, 4vw, 3.25rem);
+    padding: 0.5rem 0;
+  }
+
+  .hybrid-guidance-col {
+    display: grid;
+    align-content: start;
+    gap: 1.125rem;
+  }
+
+  .hybrid-considerations-col {
+    padding-left: clamp(0rem, 2vw, 2rem);
+    border-left: 0.0625rem solid var(--border);
+  }
+
+  .hybrid-bullet-list {
+    display: grid;
+    gap: 0.75rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .hybrid-bullet-list li {
+    position: relative;
+    padding-left: 1.25rem;
+    color: var(--text);
+    line-height: 1.6;
+  }
+
+  .hybrid-fit-list li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.58rem;
+    width: 0.5rem;
+    height: 0.5rem;
+    border-radius: 50%;
+    background: var(--teal);
+  }
+
+  .hybrid-caution-list li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.55rem;
+    width: 0.45rem;
+    height: 0.45rem;
+    border-radius: 0.1rem;
+    background: var(--ink);
+  }
+
+  .hybrid-subblock {
+    padding-top: 0.875rem;
+    border-top: 0.0625rem solid var(--border);
+  }
+
+  .hybrid-subblock h3 {
+    margin: 0 0 0.625rem;
+    color: var(--ink);
+    font-size: 0.96rem;
+    font-weight: 750;
+  }
+
+  .hybrid-pill-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .hybrid-pill-list a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.25rem;
+    padding: 0.25rem 0.6875rem;
+    border-radius: 0.5rem;
+    background: var(--surface-elevated);
+    border: 0.0625rem solid var(--border);
+    color: var(--ink);
+    font-size: 0.82rem;
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  .hybrid-pill-list a:hover {
+    border-color: var(--teal);
+    color: var(--teal-dark);
+  }
+
+  .hybrid-geo-line,
+  .hybrid-muted-note {
+    margin: 0;
+    line-height: 1.55;
+  }
+
+  .hybrid-geo-line {
+    color: var(--ink);
+    font-weight: 600;
+  }
+
+  .hybrid-muted-note {
+    margin-top: 0.35rem;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+  }
+
+  .hybrid-contact-list {
+    display: grid;
+    gap: 0.5rem;
+    margin: 0;
+  }
+
+  .hybrid-contact-list > div {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.375rem 1rem;
+    align-items: baseline;
+  }
+
+  .hybrid-contact-list dt {
+    min-width: 5.5rem;
+    color: var(--text-muted);
+    font-size: 0.84rem;
+    font-weight: 650;
+  }
+
+  .hybrid-contact-list dd {
+    margin: 0;
+    font-weight: 650;
+  }
+
+  .hybrid-contact-list a {
+    color: var(--teal-dark);
+    text-underline-offset: 0.2rem;
+  }
+
+  .hybrid-details {
+    display: grid;
+    gap: 0.625rem;
+    padding-top: 1.25rem;
+    border-top: 0.0625rem solid var(--border);
+  }
+
+  .hybrid-details-head {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 1rem;
+    margin-bottom: 0.625rem;
+  }
+
+  .hybrid-details-lead {
+    margin: 0.45rem 0 0;
+    max-width: 42rem;
+    color: var(--text-muted);
+    line-height: 1.6;
+  }
+
+  .hybrid-toggle-all {
+    min-height: 2.75rem;
+    padding: 0.5rem 1rem;
+    border: 0.0625rem solid var(--border);
+    border-radius: 0.5rem;
+    background: var(--surface-elevated);
+    color: var(--ink);
+    font: inherit;
+    font-size: 0.88rem;
+    font-weight: 650;
+    cursor: pointer;
+  }
+
+  .hybrid-toggle-all:hover {
+    border-color: var(--teal);
+    color: var(--teal-dark);
+  }
+
+  .hybrid-toggle-all[aria-expanded="true"] .label-expand,
+  .hybrid-toggle-all[aria-expanded="false"] .label-collapse {
+    display: none;
+  }
+
+  .hybrid-program-block {
+    display: grid;
+    gap: 0.625rem;
+  }
+
+  .hybrid-program-banner {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem 1.5rem;
+    margin-bottom: 0.25rem;
+    padding: 1.125rem 1.25rem;
+    border-radius: 0.875rem;
+    background: var(--surface-alternate);
+  }
+
+  .hybrid-program-copy {
+    flex: 1 1 22rem;
+    min-width: 0;
+  }
+
+  .hybrid-program-cta {
+    background: #ffffff;
+    border: 0.0625rem solid var(--teal-dark);
+    color: var(--teal-dark);
+  }
+
+  .hybrid-program-cta:hover {
+    background: var(--surface-teal);
+  }
+
+  .hybrid-program-banner h3 {
+    margin: 0.2rem 0 0.35rem;
+    color: var(--ink);
+    font-size: 1.25rem;
+  }
+
+  .hybrid-program-banner p:last-child {
+    margin: 0;
+    max-width: 44rem;
+    color: var(--text);
+    line-height: 1.55;
+  }
+
+  .hybrid-accordion {
+    display: grid;
+    gap: 0.625rem;
+  }
+
+  .hybrid-disclosure {
+    border: 0.0625rem solid var(--border);
+    border-radius: 0.75rem;
+    background: #ffffff;
+  }
+
+  .hybrid-disclosure summary {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem 1rem;
+    min-height: 3.25rem;
+    padding: 0.875rem 2.75rem 0.875rem 1.125rem;
+    position: relative;
+    cursor: pointer;
+    list-style: none;
+  }
+
+  .hybrid-disclosure summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .hybrid-disclosure summary::after {
+    content: "";
+    position: absolute;
+    right: 1.125rem;
+    top: 50%;
+    width: 0.55rem;
+    height: 0.55rem;
+    border-right: 0.125rem solid var(--ink);
+    border-bottom: 0.125rem solid var(--ink);
+    transform: translateY(-65%) rotate(45deg);
+    transition: transform 160ms ease;
+  }
+
+  .hybrid-disclosure[open] summary::after {
+    transform: translateY(-35%) rotate(-135deg);
+  }
+
+  .hybrid-disclosure summary:hover {
+    background: var(--surface-elevated);
+    border-radius: 0.75rem;
+  }
+
+  .hybrid-disclosure[open] summary {
+    border-bottom: 0.0625rem solid var(--border);
+    border-radius: 0.75rem 0.75rem 0 0;
+  }
+
+  .hybrid-summary-title {
+    color: var(--ink);
+    font-size: 1rem;
+    font-weight: 700;
+  }
+
+  .hybrid-summary-hint {
+    color: var(--text-muted);
+    font-size: 0.84rem;
+    font-weight: 550;
+  }
+
+  .hybrid-disclosure-body {
+    display: grid;
+    gap: 1.25rem;
+    padding: 1.25rem;
+    line-height: 1.6;
+  }
+
+  .hybrid-financial-list {
+    display: grid;
+    gap: 1.25rem;
+  }
+
+  .hybrid-financial-item {
+    display: grid;
+    gap: 0.5rem;
+    padding-bottom: 1.25rem;
+    border-bottom: 0.0625rem solid rgba(18, 48, 74, 0.08);
+  }
+
+  .hybrid-financial-item:last-of-type {
+    padding-bottom: 0;
+    border-bottom: none;
+  }
+
+  .hybrid-financial-row {
+    display: grid;
+    grid-template-columns: minmax(10rem, 0.34fr) minmax(0, 1fr);
+    gap: 0.25rem 1.25rem;
+    align-items: baseline;
+  }
+
+  .hybrid-financial-row span {
+    color: var(--text-muted);
+    font-size: 0.84rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+  }
+
+  .hybrid-financial-row strong {
+    color: var(--ink);
+    font-weight: 700;
+    line-height: 1.55;
+  }
+
+  .hybrid-dated-offer {
+    margin: 0;
+    padding: 0.45rem 0.625rem;
+    border-left: 0.2rem solid var(--teal);
+    font-size: 0.85rem;
+    font-weight: 650;
+    line-height: 1.5;
+  }
+
+  .hybrid-fact-dl {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem 1.5rem;
+    margin: 0;
+    line-height: 1.6;
+  }
+
+  .hybrid-fact-dl dt {
+    color: var(--text-muted);
+    font-size: 0.76rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+
+  .hybrid-fact-dl dd {
+    margin: 0.2rem 0 0;
+    color: var(--ink);
+    font-size: 0.94rem;
+    font-weight: 600;
+    line-height: 1.55;
+  }
+
+  .hybrid-detail-note,
+  .hybrid-empty {
+    margin: 0;
+    color: var(--text);
+    font-size: 0.94rem;
+    line-height: 1.6;
+  }
+
+  .hybrid-empty {
+    color: var(--text-muted);
+  }
+
+  .hybrid-list-group {
+    display: grid;
+    gap: 0.625rem;
+  }
+
+  .hybrid-list-group > strong {
+    color: var(--ink);
+    font-size: 0.9rem;
+    font-weight: 700;
+  }
+
+  .hybrid-compact-list {
+    display: grid;
+    gap: 0.5rem;
+    margin: 0;
+    padding-left: 1.25rem;
+    color: var(--text);
+    font-size: 0.94rem;
+    line-height: 1.6;
+  }
+
+  .hybrid-sources-list {
+    display: grid;
+    gap: 1rem;
+    margin: 0;
+    padding-left: 1.25rem;
+    color: var(--text);
+    font-size: 0.94rem;
+    line-height: 1.6;
+  }
+
+  .hybrid-sources-list a {
+    color: var(--teal-dark);
+    font-weight: 650;
+    text-underline-offset: 0.2rem;
+  }
+
+  .hybrid-source-meta {
+    display: block;
+    color: var(--text-muted);
+    font-size: 0.82rem;
+    line-height: 1.5;
+    margin-top: 0.15rem;
+  }
+
+  .hybrid-sources-list .hybrid-detail-note {
+    margin-top: 0.25rem;
+  }
+
+  .hybrid-profile :is(a, button, summary):focus-visible {
+    outline: 0.125rem solid var(--teal-dark);
+    outline-offset: 0.125rem;
+  }
+
+  @media (max-width: 60rem) {
+    .hybrid-hero,
+    .hybrid-guidance {
+      grid-template-columns: 1fr;
+    }
+
+    .hybrid-essentials-strip dl {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .hybrid-step-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .hybrid-considerations-col {
+      padding-left: 0;
+      padding-top: 1.25rem;
+      border-left: none;
+      border-top: 0.0625rem solid var(--border);
+    }
+  }
+
+  @media (max-width: 40rem) {
+    .hybrid-essentials-strip dl,
+    .hybrid-fact-dl,
+    .hybrid-financial-row {
+      grid-template-columns: 1fr;
+    }
+
+    .hybrid-actions {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  }
+</style>

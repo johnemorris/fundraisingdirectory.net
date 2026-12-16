@@ -32,13 +32,23 @@ export interface PublicationIdAllocator {
 }
 
 export function createPublicationIdAllocator(existingRecords: ExistingProviderRecord[]): PublicationIdAllocator {
-  let provider = Math.max(0, ...existingRecords.map(({ data }) => Number(data.meta.id.slice(5))));
-  let program = Math.max(0, ...existingRecords.flatMap(({ data }) => data.programs.map((entry) => Number(entry.id.slice(5)))));
-  let source = Math.max(0, ...existingRecords.flatMap(({ data }) => data.verification.sources.map((entry) => Number(entry.id.slice(4)))));
+  const LOCAL_BATCH_MIN = 500000;
+  const usedProviders = new Set(existingRecords.map(({ data }) => Number(data.meta.id.slice(5))));
+  const usedPrograms = new Set(existingRecords.flatMap(({ data }) => data.programs.map((entry) => Number(entry.id.slice(5)))));
+  const usedSources = new Set(existingRecords.flatMap(({ data }) => data.verification.sources.map((entry) => Number(entry.id.slice(4)))));
+  const nextUnique = (start: number, used: Set<number>) => {
+    let candidate = start + 1;
+    while (used.has(candidate)) candidate++;
+    used.add(candidate);
+    return candidate;
+  };
+  let provider = Math.max(0, ...[...usedProviders].filter((n) => n < LOCAL_BATCH_MIN));
+  let program = Math.max(0, ...[...usedPrograms].filter((n) => n < LOCAL_BATCH_MIN));
+  let source = Math.max(0, ...[...usedSources].filter((n) => n < LOCAL_BATCH_MIN));
   return {
-    provider: () => padId("prov", ++provider),
-    program: () => padId("prog", ++program),
-    source: () => padId("src", ++source),
+    provider: () => padId("prov", provider = nextUnique(provider, usedProviders)),
+    program: () => padId("prog", program = nextUnique(program, usedPrograms)),
+    source: () => padId("src", source = nextUnique(source, usedSources)),
   };
 }
 

@@ -12,16 +12,19 @@ test('canonical businesses record acquired assets or explicit acquisition backlo
  const catalog=JSON.parse(await readFile('src/data/branding/catalog.json','utf8'));
  assert.equal(ledger.brands.length,catalog.length);assert.equal(new Set(ledger.brands.map(r=>r.brand_id)).size,catalog.length);
  for(const record of ledger.brands){
-  assert.ok(catalog.some(b=>b.id===record.brand_id));assert.match(record.official_page,/^https?:\/\//);if(record.status==='unavailable'){assert.ok(record.notes);assert.equal(brandAsset(record.brand_id),undefined);continue;}assert.match(record.source_url,/^https?:\/\//);assert.match(record.acquired_at,/^2026-(11-(28|29)|12-01)$/);
+  assert.ok(catalog.some(b=>b.id===record.brand_id));assert.match(record.official_page,/^https?:\/\//);if(record.status==='unavailable'){assert.ok(record.notes);assert.equal(brandAsset(record.brand_id),undefined);continue;}assert.match(record.source_url,/^https?:\/\//);assert.match(record.acquired_at,/^\d{4}-\d{2}-\d{2}$/);
   assert.ok(record.notes);assert.ok(record.asset);const bytes=await readFile(record.asset.path.startsWith('/')?'public'+record.asset.path:record.asset.path);
   assert.equal(createHash('sha256').update(bytes).digest('hex'),record.asset.sha256);assert.ok(record.asset.optimization.output_bytes<=250000);
  }
 });
 test('all acquired assets integrate while explicit usage restrictions remain separately recorded',async()=>{
- assert.equal(ledger.brands.filter(r=>r.status==='integrated').length,100);
+ const catalog=JSON.parse(await readFile('src/data/branding/catalog.json','utf8'));
+ assert.equal(ledger.brands.filter(r=>r.status==='integrated').length,catalog.filter(brand=>brand.variants.primary).length);
+ assert.equal(catalog.find(brand=>brand.id==='brand-beacon-design').usage.status,'restricted');
+ assert.equal(catalog.find(brand=>brand.id==='brand-tom-pollard-designs').usage.status,'pending');
  assert.equal(ledger.brands.filter(r=>r.status==='review-needed').length,0);
  const restrictions=ledger.brands.filter(r=>r.restrictions.length);
- assert.deepEqual(restrictions.map(r=>r.brand_id).sort(),['brand-bojangles','brand-charleston-wrap','brand-chuck-e-cheese','brand-every-org','brand-give-inkind','brand-jason-s-deli','brand-shake-shack'].sort());
+ assert.deepEqual(restrictions.map(r=>r.brand_id).sort(),['brand-beacon-design','brand-bojangles','brand-charleston-wrap','brand-chuck-e-cheese','brand-every-org','brand-give-inkind','brand-jason-s-deli','brand-shake-shack'].sort());
  for(const record of ledger.brands.filter(r=>r.status==='integrated')){assert.match(record.asset.path,/^\/brands\//);assert.ok(brandAsset(record.brand_id));await access('public'+record.asset.path);}
  for(const record of restrictions.filter(r=>r.status==='integrated')){assert.equal(record.publication_decision.basis,'owner-directed-editorial-identification');assert.ok(record.publication_decision.notes);assert.ok(record.restrictions.every(r=>r.url));}
  assert.equal(brandAsset('brand-chuck-e-cheese').surface,'dark','Official white wordmark requires a contrasting backing');

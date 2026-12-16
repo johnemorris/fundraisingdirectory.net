@@ -1,12 +1,11 @@
 ---
 import type { CanonicalProgram, CanonicalProvider } from "../data/providerSchema";
 import {
-  formatAgeRange,
-  formatDuration,
-  formatEconomicValue,
-  formatGradeRange,
-  formatLegalStatus,
+  buildOperationalFacts,
+  buildRequirementFacts,
+  buildTimingFacts,
   formatPayoutSchedule,
+  formatProviderList as formatList,
   resolveProgramPresentation,
 } from "../data/providerPresentation";
 import { formatProviderLabel } from "../data/providerLabels";
@@ -21,36 +20,9 @@ interface Props {
 const { provider, program, outboundRel, sharedEconomicsShown } = Astro.props;
 // Preserve every dated offer in HTML; runtime date labels avoid a rebuild boundary.
 const presentation = resolveProgramPresentation(provider, program, { includeExpired: true });
-const programFulfillment = program.fulfillment.filter((value) => value !== "unknown");
-const formatList = (values: string[]) => new Intl.ListFormat("en-US", { style: "long", type: "conjunction" }).format(values);
-
-const requirementFacts = [
-  program.requirements.legal_status.length > 0 && {
-    label: "Eligible organization status",
-    value: formatList(program.requirements.legal_status.map(formatLegalStatus)),
-  },
-  program.requirements.age_range && { label: "Age range", value: formatAgeRange(program.requirements.age_range) },
-  program.requirements.grade_range && { label: "Grade range", value: formatGradeRange(program.requirements.grade_range) },
-  program.requirements.minimum_group_size && { label: "Minimum group size", value: `${program.requirements.minimum_group_size} participants` },
-  program.requirements.minimum_order && { label: "Minimum order", value: formatEconomicValue(program.requirements.minimum_order) },
-  program.requirements.minimum_sales && { label: "Minimum sales", value: formatEconomicValue(program.requirements.minimum_sales) },
-].filter(Boolean) as { label: string; value: string }[];
-
-const timingFacts = [
-  { label: "Setup / lead time", value: formatDuration(program.timing.setup_lead_time) },
-  { label: "Campaign / event duration", value: formatDuration(program.timing.campaign_duration) },
-  { label: "Fulfillment timing", value: formatDuration(program.timing.fulfillment_time) },
-  { label: "Funds available", value: formatDuration(program.timing.funds_available_time) },
-  { label: "Payout timing", value: formatDuration(program.timing.payout_time) },
-].filter((fact): fact is { label: string; value: string } => Boolean(fact.value));
-
-const operationalFacts = [
-  program.availability_state && { label: "Program availability", value: formatProviderLabel(program.availability_state) },
-  program.inventory_model !== "unknown" && { label: "Inventory", value: formatProviderLabel(program.inventory_model) },
-  program.upfront_cost !== "unknown" && { label: "Upfront commitment", value: formatProviderLabel(program.upfront_cost) },
-  programFulfillment.length > 0 && { label: "Fulfillment", value: formatList(programFulfillment.map(formatProviderLabel)) },
-  program.online_ordering !== null && { label: "Online ordering", value: program.online_ordering ? "Available" : "Not available" },
-].filter(Boolean) as { label: string; value: string }[];
+const requirementFacts = buildRequirementFacts(program);
+const timingFacts = buildTimingFacts(program);
+const operationalFacts = buildOperationalFacts(program);
 ---
 
 <article class="program-card">

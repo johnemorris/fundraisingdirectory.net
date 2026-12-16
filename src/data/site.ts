@@ -23,6 +23,7 @@ export const SITE_ROUTES = {
   nonprofits: "/providers/?group=nonprofits-charities",
   community: "/providers/?group=clubs-community",
   productSales: "/providers/?method=product-sales",
+  commemorativeKeepsakes: "/fundraisers/commemorative-keepsakes/",
   onlineFundraising: "/providers/?method=crowdfunding",
 } as const;
 

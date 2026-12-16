@@ -1,0 +1,344 @@
+meta:
+  id: "prov_000050"
+  schema_version: 2
+  created_at: "2026-12-16"
+  created_by: "user_000001"
+  modified_at: "2026-12-16"
+  modified_by: "user_000001"
+  deleted: false
+  deleted_at: null
+  deleted_by: null
+  deletion_reason: null
+identity:
+  brand_id: "brand-bricks-r-us"
+  name: "Bricks R Us"
+  slug: "bricks-r-us"
+  legal_name: null
+  aliases:
+    - "BricksRUs"
+    - "Bricks-R-Us"
+  website: "https://www.bricksrus.com/"
+  fundraising_url: "https://www.bricksrus.com/fundraising/"
+  logo: null
+  contact:
+    email: "fundraising@bricksrus.com"
+    phone: "888-692-7425"
+    notes: "Toll-free support line (888-MY-BRICK) and fundraising inquiries."
+classification:
+  methods:
+    - "product-sales"
+  products_services:
+    - "commemorative-keepsakes"
+    - "gifts-seasonal"
+    - "merchandise-online-store"
+  organizations:
+    - "schools"
+    - "pto-pta"
+    - "sports-athletics"
+    - "booster-clubs"
+    - "churches-faith"
+    - "nonprofits-charities"
+  outcomes:
+    - "cash"
+  capabilities:
+    - "online-store"
+    - "fulfillment"
+  beneficiary_types:
+    - "own-organization"
+    - "own-project-or-program"
+programs:
+  - id: "prog_000072"
+    name: "Engraved Brick, Paver & Tile Fundraising"
+    slug: "engraved-brick-paver-and-tile-fundraising"
+    url: "https://www.bricksrus.com/fundraising/"
+    method: "product-sales"
+    products_services:
+      - "commemorative-keepsakes"
+      - "gifts-seasonal"
+      - "merchandise-online-store"
+    channels:
+      - "hybrid"
+    online_ordering: true
+    fulfillment:
+      - "provider-delivery"
+      - "group-distribution"
+    inventory_model: "preorder"
+    upfront_cost: "none"
+    ease_to_raise: null
+    summary: "Groups run buy-a-brick and donor recognition campaigns with engraved bricks, pavers, tiles, or memorials, set supporter pricing, collect inscriptions via order forms or a Donor Site, and receive finished engraved pieces shipped for local installation."
+    economics_mode: "program-specific"
+    economics:
+      status: "known"
+      arrangements:
+        - type: "upfront-cost"
+          value:
+            kind: "amount"
+            amount: 0
+            currency: "USD"
+          basis: "Campaign registration, free sample brick, brochures, and standard Donor Site setup"
+          conditions: []
+          caveats:
+            - "Groups are responsible for site preparation and physical installation costs"
+        - type: "product-sale-profit"
+          value:
+            kind: "variable"
+            description: "Supporter price set by the group minus Bricks R Us net unit price (published bricks and tiles range $13–$72; 16x16 granite bricks $315; benches $630–$2,600)"
+          basis: "Each engraved brick, paver, tile, souvenir brick, or bench sold"
+          conditions: []
+          caveats:
+            - "Optional add-ons: $5 per stock symbol; $50 one-time custom logo setup (if editing needed) plus $5 per logo engraving; $3–$12 proprietary fill per brick; $30 per 4-brick array"
+            - "Granite benches ($630–$2,600) and 16x16x2 granite bricks ($315) do not include free shipping"
+        - type: "minimum-order"
+          value:
+            kind: "variable"
+            description: "No minimum order quantity; $25 total fee for small orders"
+          basis: "Per order"
+          conditions:
+            - "Pricing PDF (last-modified Dec 18, 2025) states the $25 total fee applies to orders of 10 bricks or fewer; pricing and FAQ web pages state fewer than 10 bricks"
+            - "Blank and souvenir bricks do not count toward the 10-brick threshold"
+          caveats: []
+        - type: "processing-fee"
+          value:
+            kind: "variable"
+            description: "3.6% + $0.43 per credit-card transaction if using optional Bricks R Us Merchant Services"
+          basis: "Optional Donor Site card processing"
+          conditions:
+            - "Applies only if the group selects Bricks R Us Merchant Services; groups can instead collect checks directly or use their own payment flow"
+          caveats:
+            - "Monthly Merchant Services collections are transferred by the 15th of the following month minus transaction fees"
+      notes:
+        - "Published brick and tile pricing includes text engraving and shipping within the contiguous United States (with pallet lift-gate unloading for freight); granite benches and 16x16 granite bricks exclude shipping. Florida (7%) and Idaho (6%) sales tax applies unless an exemption certificate is provided."
+    requirements:
+      status: "known"
+      legal_status: []
+      age_range: null
+      grade_range: null
+      participation_requirements:
+        - "Groups choose brick or tile styles, set supporter pricing, collect inscriptions via order forms or a Donor Site, and approve proofs before engraving."
+        - "The group arranges the installation site, base preparation, and physical placement."
+      minimum_group_size: null
+      minimum_order: null
+      minimum_sales: null
+      other_restrictions:
+        - "Orders of 10 bricks or fewer (pricing PDF) / fewer than 10 bricks (pricing/FAQ pages) incur a $25 total small-order charge; blank and souvenir bricks are excluded from the threshold."
+      editorial_summary: "No minimum order quantity (orders under the 10-brick threshold carry a $25 total fee) and no published minimum participant count."
+    timing:
+      status: "known"
+      setup_lead_time:
+        minimum:
+          value: 2
+          unit: "days"
+        maximum:
+          value: 1
+          unit: "weeks"
+      campaign_duration:
+        open_ended: true
+      fulfillment_time: null
+      funds_available_time: null
+      payout_time: null
+      payout_schedules: []
+      notes:
+        - "Main FAQ states Donor Sites are completed within 48 hours while Donor Site FAQ states about 1 week; order proofs are sent within 24 hours."
+        - "Main FAQ states standard order processing is 2–3 weeks (1–2 weeks to ship after proof approval), while the Pricing page notes production starts once payment is received. Shipping damage must be reported within 7 days of delivery."
+        - "Groups collecting supporter payments directly hold funds immediately; optional Bricks R Us Merchant Services transfers monthly collections by the 15th of the following month."
+    logistics:
+      status: "known"
+      notes:
+        - "Bricks R Us engraves pieces (laser, sandblasting, or proprietary fill) and ships them to the organization; Bricks R Us does not install bricks."
+        - "Donor Sites (such as bricksrus.com/donorsite/owlsathleticbricks) offer an optional additional-donation field inside brick checkout rather than a standalone donation or crowdfunding campaign."
+    outcomes:
+      - "cash"
+    capabilities:
+      - "online-store"
+      - "fulfillment"
+    beneficiary_types:
+      - "own-organization"
+      - "own-project-or-program"
+geography:
+  scope:
+    - "us-nationwide"
+  countries:
+    - "US"
+  states: []
+  regions: []
+  notes: "Nationwide US service; published brick pricing includes shipping within the contiguous United States. Offices and warehouses are located in Miami, FL and Boise, ID."
+content:
+  summary: "Supporters sponsor engraved bricks, pavers or tiles for a school walkway, stadium plaza or memorial garden."
+  how_it_works: "Groups choose a product and set the amount supporters pay. Supporters submit a name or dedication through an order form or campaign website. Bricks R Us engraves the pieces and ships them to the group. When setting a goal, budget for site preparation and installation as well as the engraved pieces."
+  process_steps:
+    - title: "Choose a product & set pricing"
+      description: "Groups choose a brick, paver, tile, or plaque format and set what supporters pay, budgeting for both the engraved pieces and local site preparation or installation."
+    - title: "Collect dedications & orders"
+      description: "Supporters submit a name or dedication through an order form or campaign Donor Site, and organizers approve inscriptions before submitting orders."
+    - title: "Engrave, ship & install locally"
+      description: "Bricks R Us engraves the pieces and ships them to your group for local installation along a walkway, stadium plaza, wall, or memorial garden."
+  best_for:
+    - "Schools, PTOs/PTAs, sports teams, booster clubs, churches, and nonprofits planning buy-a-brick campaigns, engraved brick walkways, plazas, walls, memorials, or donor recognition gardens."
+    - "Groups wanting transparent published unit pricing, no minimum order quantity, and optional online ordering via a Donor Site."
+  considerations:
+    - "Decide who will approve inscriptions and where the bricks will go before opening orders. Ask how corrections and later additions work."
+    - "No minimum order is required. A $25 small-order fee may apply to orders of 10 or fewer bricks. Confirm the exact threshold with Bricks R Us."
+    - "Bricks R Us does not install bricks; groups should budget for site preparation and installation and note that granite benches and 16x16 granite bricks exclude free shipping."
+    - "Bricks R Us acquired Fund Raisers Sports in 2022 and operates it as a division for sports and legacy donor recognition campaigns."
+    - "Optional Donor Site add-on donations are tied to brick checkout rather than standalone direct donations or crowdfunding; optional Merchant Services card processing carries a 3.6% + $0.43 fee."
+status:
+  lifecycle: "active"
+  first_verified_at: "2026-12-15"
+  last_verified_at: "2026-12-15"
+  next_review_at: null
+  inactive_since: null
+  inactive_reason: null
+verification:
+  level: "verified"
+  review_status: "current"
+  completeness: "anchor-quality"
+  first_researched_at: "2026-12-15"
+  reviewed_by: "FRD editorial research"
+  verified_by: "FRD editorial research"
+  sources:
+    - id: "src_000206"
+      type: "official-provider"
+      url: "https://www.bricksrus.com/"
+      title: "Bricks R Us — Engraved Bricks for Fundraising"
+      checked_at: "2026-12-15"
+      status: "current"
+      supports:
+        - path: "identity"
+          status: "current"
+          notes: null
+        - path: "classification"
+          status: "current"
+          notes: null
+        - path: "content"
+          status: "current"
+          notes: null
+        - path: "geography"
+          status: "current"
+          notes: null
+      notes: "Verified brand identity, 2022 Fund Raisers Sports acquisition history, $0 upfront tools, and brick/paver/tile/keepsake offerings."
+    - id: "src_000207"
+      type: "official-provider"
+      url: "https://www.bricksrus.com/contact/"
+      title: "Contact Us — Bricks R Us"
+      checked_at: "2026-12-15"
+      status: "current"
+      supports:
+        - path: "identity.contact"
+          status: "current"
+          notes: null
+        - path: "geography"
+          status: "current"
+          notes: null
+      notes: "Verified toll-free phone 888-692-7425 (888-MY-BRICK) and Miami, FL and Boise, ID offices."
+    - id: "src_000208"
+      type: "terms-or-fees"
+      url: "https://www.bricksrus.com/downloads/Downloads/pricing.pdf"
+      title: "Bricks R Us Product Pricing List (PDF)"
+      checked_at: "2026-12-15"
+      status: "current"
+      supports:
+        - path: "programs.engraved-brick-paver-and-tile-fundraising.economics"
+          status: "current"
+          notes: null
+        - path: "programs.engraved-brick-paver-and-tile-fundraising.requirements"
+          status: "current"
+          notes: null
+      notes: "PDF HTTP Last-Modified Dec 18, 2025; linked from bricksrus.com/fundraising/download/. Verifies no minimum order quantity, $25 total fee for orders of 10 bricks or less, published unit prices ($13–$2,600), and free shipping exclusions."
+    - id: "src_000209"
+      type: "terms-or-fees"
+      url: "https://www.bricksrus.com/pricing/"
+      title: "Engraved Brick Pricing & Brick Engraving Costs — Bricks R Us"
+      checked_at: "2026-12-15"
+      status: "current"
+      supports:
+        - path: "programs.engraved-brick-paver-and-tile-fundraising.economics"
+          status: "current"
+          notes: null
+        - path: "programs.engraved-brick-paver-and-tile-fundraising.timing"
+          status: "current"
+          notes: null
+      notes: "Verified current published pricing tables, fewer-than-10-bricks $25 fee wording, contiguous US free shipping, and production-after-payment policy."
+    - id: "src_000210"
+      type: "official-program"
+      url: "https://www.bricksrus.com/faq/"
+      title: "Engraved Brick Fundraiser FAQ — Bricks R Us"
+      checked_at: "2026-12-15"
+      status: "current"
+      supports:
+        - path: "programs.engraved-brick-paver-and-tile-fundraising.requirements"
+          status: "current"
+          notes: null
+        - path: "programs.engraved-brick-paver-and-tile-fundraising.timing"
+          status: "current"
+          notes: null
+        - path: "programs.engraved-brick-paver-and-tile-fundraising.logistics"
+          status: "current"
+          notes: null
+      notes: "Verified 48-hour Donor Site turnaround claim, 2–3 week standard order processing, 7-day shipping damage reporting, lifetime guarantee, and non-installation policy."
+    - id: "src_000211"
+      type: "official-program"
+      url: "https://www.bricksrus.com/donorsite/owlsathleticbricks"
+      title: "Sample Donor Site (Lynbrook Legacy Lane) — Bricks R Us"
+      checked_at: "2026-12-15"
+      status: "current"
+      supports:
+        - path: "programs.engraved-brick-paver-and-tile-fundraising.logistics"
+          status: "current"
+          notes: null
+        - path: "classification.methods"
+          status: "current"
+          notes: null
+      notes: "Verified optional AdditionalDonationAmount field inside brick purchase checkout and credit card fee cover option."
+    - id: "src_000212"
+      type: "official-program"
+      url: "https://www.bricksrus.com/faq/donor-site-faq/"
+      title: "Donor Site FAQ — Bricks R Us"
+      checked_at: "2026-12-15"
+      status: "current"
+      supports:
+        - path: "programs.engraved-brick-paver-and-tile-fundraising.economics"
+          status: "current"
+          notes: null
+        - path: "programs.engraved-brick-paver-and-tile-fundraising.timing"
+          status: "current"
+          notes: null
+      notes: "Verified 1-week Donor Site timeline, organization-direct payment flow, and optional Merchant Services 3.6% + $0.43 fee with monthly payout by the 15th."
+    - id: "src_000213"
+      type: "frd-editorial-note"
+      url: "https://www.bricksrus.com/contact/"
+      title: "Dec 13, 2026 Provider Listing Submission Summary (Bricks R Us)"
+      checked_at: "2026-12-15"
+      status: "current"
+      supports:
+        - path: "identity.contact"
+          status: "current"
+          notes: null
+        - path: "geography"
+          status: "current"
+          notes: null
+      notes: "Dec 13, 2026 submission reported nationwide US service and supplied fundraising@bricksrus.com and 888-692-7425 for public contact fields. Private correspondence and personal addresses excluded."
+provenance:
+  discovered_via:
+    - "editorial-research"
+  intake_origins:
+    - "internal-research"
+  legacy:
+    listed: false
+    name: null
+    url: null
+commercial_research:
+  affiliate_status: "none-found"
+  affiliate_program_url: null
+  affiliate_network: null
+  commission_structure: null
+  cookie_duration_days: null
+  eligibility_requirements: null
+  checked_at: "2026-12-15"
+  approved_destination_url: null
+  internal_notes: "Standard free listing; no affiliate or sponsorship relationship."
+affiliation:
+  type: "none"
+  disclosure_required: false
+editorial:
+  featured: false
+  profile_layout: "hybrid"

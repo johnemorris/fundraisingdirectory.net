@@ -9,25 +9,33 @@ import SiteLayout from "../../layouts/SiteLayout.astro";
 import { DISCOVERY_GROUP_CONTEXTS } from "../../data/discovery";
 import { formatProviderLabel } from "../../data/providerLabels";
 import { providerProfilePath } from "../../data/providerLinks";
+import { hasVerifiedResearchSources } from "../../data/providerPresentation";
 import { buildProviderSearchText } from "../../lib/providerSearch";
+import { SITE_ROUTES } from "../../data/site";
 import { GROUP_OPTIONS, DIRECTORY_METHOD_OPTIONS as METHOD_OPTIONS, semanticClass, semanticToneClass } from "../../data/semanticTaxonomy";
 import { PRODUCTS_SERVICES } from "../../data/taxonomies/products-services";
 import "../../styles/providers.css";
 import ProviderComparison from "../ProviderComparison.astro";
 import StructuredData from "../StructuredData.astro";
+import SpecialtyCategoryGuide from "./SpecialtyCategoryGuide.astro";
+import SpecialtyCategoryIntro from "./SpecialtyCategoryIntro.astro";
+import { COMMEMORATIVE_KEEPSAKES_LANDING } from "../../data/specialtyPages";
 import { providerItemList } from "../../data/structuredData";
 
-interface Props { schoolCategory?: boolean }
-const { schoolCategory = false } = Astro.props;
+interface Props { schoolCategory?: boolean; commemorativeCategory?: boolean }
+const { schoolCategory = false, commemorativeCategory = false } = Astro.props;
 
 const allProviders = (await getCollection("providers"))
   .filter((provider) => !provider.data.meta.deleted && provider.data.status.lifecycle === "active")
   .sort((a, b) => a.data.identity.name.localeCompare(b.data.identity.name));
 
-const providers = schoolCategory ? allProviders.filter(({ data }) => data.classification.organizations.includes("schools")) : allProviders;
+const providers = schoolCategory
+  ? allProviders.filter(({ data }) => data.classification.organizations.includes("schools"))
+  : commemorativeCategory
+    ? allProviders.filter(({ data }) => data.classification.products_services.includes("commemorative-keepsakes"))
+    : allProviders;
 const easeRank = { easy: 1, moderate: 2, "hands-on": 3 } as const;
 const easeLabel = { easy: "Easy", moderate: "Moderate", "hands-on": "Hands-On" } as const;
-const verificationLabel = { verified: "Sources checked", "partially-verified": "Research in progress", unverified: "Research pending" } as const;
 const providerEase = (programs: (typeof providers)[number]["data"]["programs"]) => {
   const rated = programs.filter((program): program is typeof program & { ease_to_raise: keyof typeof easeRank } => program.ease_to_raise !== null);
   return [...rated].sort((a, b) => easeRank[a.ease_to_raise] - easeRank[b.ease_to_raise])[0]?.ease_to_raise ?? null;
@@ -48,14 +56,43 @@ const filterTones = Object.fromEntries([
   ...PRODUCTS_SERVICES.map((value) => [value, "warm"]),
   ["other", "navy"],
 ]);
+const pageTitle = schoolCategory
+  ? "School Fundraising Providers: Compare Programs & Requirements | FundraisingDirectory.net"
+  : commemorativeCategory
+    ? "Commemorative & Custom Keepsakes Fundraising Providers | FundraisingDirectory.net"
+    : "Fundraising Providers | FundraisingDirectory.net";
+const pageDescription = schoolCategory
+  ? "Compare school fundraising providers by program, fees, eligibility, delivery and volunteer responsibilities, with links to source-backed profiles."
+  : commemorativeCategory
+    ? "Compare custom keepsake, engraved brick, student art, and community cookbook fundraisers by minimums, design approvals, delivery, and installation costs."
+    : "Browse researched fundraising providers and filter by group and fundraising method.";
+const canonicalPath = schoolCategory
+  ? SITE_ROUTES.schools
+  : commemorativeCategory
+    ? SITE_ROUTES.commemorativeKeepsakes
+    : SITE_ROUTES.directory;
+const breadcrumbs = schoolCategory
+  ? [{ label: "Home", href: "/" }, { label: "Fundraising Providers", href: "/providers/" }, { label: "Schools" }]
+  : commemorativeCategory
+    ? [{ label: "Home", href: "/" }, { label: "Fundraising Providers", href: "/providers/" }, { label: "Product Sales", href: SITE_ROUTES.productSales }, { label: "Commemorative & Custom Keepsakes" }]
+    : [{ label: "Home", href: "/" }, { label: "Fundraising Providers", dynamic: "group-parent" }, { label: "Category", dynamic: "group" }];
 ---
 
-<SiteLayout title={schoolCategory ? "School Fundraising Providers: Compare Programs & Requirements | FundraisingDirectory.net" : "Fundraising Providers | FundraisingDirectory.net"} description={schoolCategory ? "Compare school fundraising providers by program, fees, eligibility, delivery and volunteer responsibilities, with links to source-backed profiles." : "Browse researched fundraising providers and filter by group and fundraising method."}>
-  <StructuredData value={providerItemList(providers.map(({ data }) => data), schoolCategory ? "/providers/schools/" : "/providers/")} />
-  <Breadcrumbs items={schoolCategory ? [{ label: "Home", href: "/" }, { label: "Fundraising Providers", href: "/providers/" }, { label: "Schools" }] : [{ label: "Home", href: "/" }, { label: "Fundraising Providers", dynamic: "group-parent" }, { label: "Category", dynamic: "group" }]} />
+<SiteLayout title={pageTitle} description={pageDescription}>
+  <StructuredData value={providerItemList(providers.map(({ data }) => data), canonicalPath)} />
+  <Breadcrumbs items={breadcrumbs} />
 
   <main class="directory-shell directory-index">
-    <DiscoveryHero eyebrow="Fundraising provider directory" title={schoolCategory ? "Compare school fundraising providers" : "Find fundraising providers that fit your group"} description="Compare independently researched fundraising companies and platforms by who they serve and how their programs work." tone="navy" visualLabel="Provider discovery" visualKey="provider-directory" dynamic compact />
+    <DiscoveryHero
+      eyebrow={commemorativeCategory ? "Product sales specialty" : "Fundraising provider directory"}
+      title={schoolCategory ? "Compare school fundraising providers" : commemorativeCategory ? "Commemorative & custom keepsake fundraisers" : "Find fundraising providers that fit your group"}
+      description={commemorativeCategory ? "Compare personalized brick, tile, student art, and community cookbook programs that honor donors, milestones, and shared history." : "Compare independently researched fundraising companies and platforms by who they serve and how their programs work."}
+      tone={commemorativeCategory ? "warm" : "navy"}
+      visualLabel={commemorativeCategory ? "Commemorative keepsakes" : "Provider discovery"}
+      visualKey={commemorativeCategory ? "product" : "provider-directory"}
+      dynamic
+      compact
+    />
 
     {schoolCategory && <section class="category-intro" aria-label="Choosing school fundraising programs">
       <h2>Start with the school’s purpose and responsibilities</h2>
@@ -64,6 +101,8 @@ const filterTones = Object.fromEntries([
       <p>Compare platform fees separately from processing fees, and product profits separately from donation proceeds. Ask about minimum orders, shipping, unsold inventory, prizes and payout timing before promising a result. Unknown terms are marked in the profiles; an absent fee is not a zero fee. Use the comparison controls below to read documented terms side by side, then confirm your chosen program with the provider.</p>
       <p>For a planning checklist, read <a href="/Elementary-School-Fundraising.html">elementary school fundraising</a> or <a href="/High-School-Fundraising.html">high school fundraising</a>. For a tailored shortlist, <a href="/finder/?group=schools">start the Finder with schools selected</a>. You can also <a href="/providers/">browse every provider</a>.</p>
     </section>}
+
+    {commemorativeCategory && <SpecialtyCategoryIntro config={COMMEMORATIVE_KEEPSAKES_LANDING} />}
     <ProviderComparison providers={allProviders} />
     <p><a href="/providers/local/">Find local fundraising opportunities by ZIP</a> · <a href="/local/wake-county-nc/">Wake County pilot guide</a>. Nearby participation is researched separately from brand availability.</p>
     <section class="directory-results" id="directory-results" aria-labelledby="provider-results-title" data-directory-results-panel>
@@ -96,6 +135,12 @@ const filterTones = Object.fromEntries([
         <div class="active-filters" data-active-filters aria-label="Active filters"></div>
         <a href="/providers/" data-filter-reset hidden>Clear refinements</a>
       </div>
+      {!commemorativeCategory && (
+        <p class="product-specialty-callout" data-product-specialty-callout hidden>
+          Looking for engraved bricks, student art keepsakes, or community cookbooks?{" "}
+          <a href={SITE_ROUTES.commemorativeKeepsakes}>Explore Commemorative &amp; Custom Keepsakes →</a>
+        </p>
+      )}
     </section>
 
     <div class="directory-compact-toolbar" data-directory-compact-toolbar hidden aria-hidden="true">
@@ -129,7 +174,9 @@ const filterTones = Object.fromEntries([
             <BrandLogo brandId={identity.brand_id} name={identity.name} />
             <div class="provider-card-top">
               <div>
-                <p class:list={["provider-research", { "research-neutral": provider.data.verification.level !== "verified" }]}>{provider.data.verification.level === "verified" && <span aria-hidden="true">✓</span>} {verificationLabel[provider.data.verification.level] ?? "Research needs review"}</p>
+                {hasVerifiedResearchSources(provider.data.verification) && (
+                  <p class="provider-research"><span aria-hidden="true">✓</span> Sources checked</p>
+                )}
                 <h2><a class="provider-name-link" href={providerProfilePath(identity.slug)}>{identity.name}</a></h2>
               </div>
               {ease && <span class={`ease-badge ease-${ease}`}><span class="ease-dot" aria-hidden="true" />{easeLabel[ease]}</span>}
@@ -165,10 +212,11 @@ const filterTones = Object.fromEntries([
         </div>
       </section>
     </div>
+    {commemorativeCategory && <SpecialtyCategoryGuide config={COMMEMORATIVE_KEEPSAKES_LANDING} />}
   </main>
 </SiteLayout>
 
-<script define:vars={{ filterLabels, filterTones, validGroups, validMethods, validProducts, discoveryContexts: DISCOVERY_GROUP_CONTEXTS, schoolCategory }}>
+<script define:vars={{ filterLabels, filterTones, validGroups, validMethods, validProducts, discoveryContexts: DISCOVERY_GROUP_CONTEXTS, schoolCategory, commemorativeCategory, commemorativePath: SITE_ROUTES.commemorativeKeepsakes }}>
   const cards = Array.from(document.querySelectorAll(".provider-card"));
   const summary = document.querySelector("[data-filter-summary]");
   const heading = document.querySelector("#provider-results-title");
@@ -190,6 +238,7 @@ const filterTones = Object.fromEntries([
   const siteHeader = document.querySelector("[data-site-header]");
   const siteHeaderMain = siteHeader?.querySelector(".site-header-main");
   const emptyState = document.querySelector("[data-provider-empty-state]");
+  const specialtyCallout = document.querySelector("[data-product-specialty-callout]");
   const pendingSearchKey = "fdn_provider_search_pending";
   const pendingSearch = window.sessionStorage.getItem(pendingSearchKey) ?? "";
   window.sessionStorage.removeItem(pendingSearchKey);
@@ -197,14 +246,15 @@ const filterTones = Object.fromEntries([
   const params = new URLSearchParams(window.location.search);
   const groupValues = params.has("group") ? params.getAll("group") : schoolCategory ? ["schools"] : [];
   const methodValues = params.getAll("method");
-  const productValues = params.getAll("product");
+  const productValues = params.has("product") ? params.getAll("product") : commemorativeCategory ? ["commemorative-keepsakes"] : [];
   const group = groupValues.find((value) => validGroups.includes(value)) ?? null;
   const methods = [...new Set(methodValues.filter((value) => validMethods.includes(value)))];
   const products = [...new Set(productValues.filter((value) => validProducts.includes(value)))];
   const hasUnknownFilters = groupValues.some((value) => !validGroups.includes(value)) || methodValues.some((value) => !validMethods.includes(value)) || productValues.some((value) => !validProducts.includes(value));
-  const hasCategoryContext = Boolean(group && discoveryContexts[group]);
+  const hasGroupCategoryContext = Boolean(group && discoveryContexts[group]);
+  const hasCategoryContext = hasGroupCategoryContext || commemorativeCategory;
   const hasFilters = Boolean(group || methods.length || products.length);
-  const hasRefinements = Boolean(methods.length || products.length || (group && !hasCategoryContext));
+  const hasRefinements = Boolean(methods.length || (products.length && !commemorativeCategory) || (group && !hasGroupCategoryContext));
 
   const normalizeSearch = (value) => value.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLocaleLowerCase().trim().replace(/\s+/g, " ");
   const normalizedSearchText = new Map(cards.map((card) => [card, normalizeSearch(card.dataset.searchText ?? "")]));
@@ -212,11 +262,14 @@ const filterTones = Object.fromEntries([
   const dispatchAnalytics = (eventName, parameters) => document.dispatchEvent(new CustomEvent("fdn:analytics", { detail: { eventName, parameters } }));
 
   const navigateWith = ({ nextGroup = group, nextMethods = methods, nextProducts = products, returnToResults = true, source = "directory" } = {}) => {
-    const url = new URL("/providers/", window.location.origin);
+    const stayOnCommemorative = commemorativeCategory && !nextGroup && !nextMethods.length && nextProducts.length === 1 && nextProducts[0] === "commemorative-keepsakes";
+    const url = new URL(stayOnCommemorative ? commemorativePath : "/providers/", window.location.origin);
     new URLSearchParams(location.search).getAll("compare").forEach((slug) => url.searchParams.append("compare", slug));
-    if (nextGroup) url.searchParams.set("group", nextGroup);
-    nextMethods.forEach((value) => url.searchParams.append("method", value));
-    nextProducts.forEach((value) => url.searchParams.append("product", value));
+    if (!stayOnCommemorative) {
+      if (nextGroup) url.searchParams.set("group", nextGroup);
+      nextMethods.forEach((value) => url.searchParams.append("method", value));
+      nextProducts.forEach((value) => url.searchParams.append("product", value));
+    }
     if (returnToResults) url.hash = "directory-results";
     const currentSearch = searchInput?.value.trim() ?? "";
     if (currentSearch) window.sessionStorage.setItem(pendingSearchKey, currentSearch);
@@ -229,9 +282,13 @@ const filterTones = Object.fromEntries([
     window.location.assign(`${url.pathname}${url.search}${url.hash}`);
   };
 
+  if (specialtyCallout) {
+    specialtyCallout.hidden = !(methods.includes("product-sales") || products.includes("commemorative-keepsakes"));
+  }
+
   const refinementLabels = [...methods.map((value) => filterLabels[value]), ...products.map((value) => filterLabels[value])].filter(Boolean);
   const refinementContext = refinementLabels.join(" + ");
-  const generalContext = [group && !hasCategoryContext ? filterLabels[group] : null, ...refinementLabels].filter(Boolean).join(" + ");
+  const generalContext = [group && !hasGroupCategoryContext ? filterLabels[group] : null, ...refinementLabels].filter(Boolean).join(" + ");
   const filterMatches = cards.filter((card) => {
     const organizations = card.dataset.organizations?.split(",") ?? [];
     const providerMethods = card.dataset.methods?.split(",") ?? [];
@@ -250,14 +307,16 @@ const filterTones = Object.fromEntries([
 
     if (!heading || !summary) return visibleCount;
     const groupLabel = group ? filterLabels[group] : null;
-    if (query && hasCategoryContext) { heading.textContent = `Fundraising providers for ${groupLabel}`; summary.textContent = `Showing ${visibleCount} of ${cards.length} providers matching your search and selected filters.`; }
+    if (query && hasGroupCategoryContext) { heading.textContent = `Fundraising providers for ${groupLabel}`; summary.textContent = `Showing ${visibleCount} of ${cards.length} providers matching your search and selected filters.`; }
+    else if (query && commemorativeCategory) { heading.textContent = "Commemorative & Custom Keepsakes providers"; summary.textContent = `Showing ${visibleCount} of ${cards.length} keepsake providers matching your search.`; }
     else if (query && hasFilters) { heading.textContent = "Search results"; summary.textContent = `Showing ${visibleCount} of ${cards.length} providers matching your search and selected filters.`; }
     else if (query) { heading.textContent = "Search results"; summary.textContent = `Showing ${visibleCount} of ${cards.length} providers matching your search.`; }
     else if (!hasFilters && hasUnknownFilters) { heading.textContent = "All providers"; summary.textContent = `Unknown filters were ignored. Showing all ${cards.length} researched providers.`; }
     else if (!hasFilters) { heading.textContent = "All providers"; summary.textContent = `Showing all ${cards.length} researched providers.`; }
-    else if (filterMatches.length === 0) { heading.textContent = hasCategoryContext ? `No exact provider matches for ${groupLabel}` : `No exact matches for ${generalContext}`; summary.textContent = `Showing all ${cards.length} providers so you can compare broader options.`; }
-    else if (hasCategoryContext && !refinementLabels.length) { heading.textContent = `Fundraising providers for ${groupLabel}`; summary.textContent = `Showing ${filterMatches.length} providers for ${groupLabel.toLowerCase()}.${hasUnknownFilters ? " Unknown filters were ignored." : ""}`; }
-    else if (hasCategoryContext) { heading.textContent = `Fundraising providers for ${groupLabel}`; summary.textContent = `Showing ${filterMatches.length} providers matching ${refinementContext}.${hasUnknownFilters ? " Unknown filters were ignored." : ""}`; }
+    else if (filterMatches.length === 0) { heading.textContent = hasGroupCategoryContext ? `No exact provider matches for ${groupLabel}` : `No exact matches for ${generalContext}`; summary.textContent = `Showing all ${cards.length} providers so you can compare broader options.`; }
+    else if (hasGroupCategoryContext && !refinementLabels.length) { heading.textContent = `Fundraising providers for ${groupLabel}`; summary.textContent = `Showing ${filterMatches.length} providers for ${groupLabel.toLowerCase()}.${hasUnknownFilters ? " Unknown filters were ignored." : ""}`; }
+    else if (hasGroupCategoryContext) { heading.textContent = `Fundraising providers for ${groupLabel}`; summary.textContent = `Showing ${filterMatches.length} providers matching ${refinementContext}.${hasUnknownFilters ? " Unknown filters were ignored." : ""}`; }
+    else if (commemorativeCategory && !group && !methods.length) { heading.textContent = "Commemorative & Custom Keepsakes providers"; summary.textContent = `Showing ${filterMatches.length} providers offering personalized commemorative keepsakes.${hasUnknownFilters ? " Unknown filters were ignored." : ""}`; }
     else { heading.textContent = `Matches for ${generalContext}`; summary.textContent = `Showing ${filterMatches.length} of ${cards.length} providers.${group === "other" ? " “Any Group Type” uses a broad match." : ""}${hasUnknownFilters ? " Unknown filters were ignored." : ""}`; }
     return visibleCount;
   };
@@ -357,7 +416,11 @@ const filterTones = Object.fromEntries([
       button.addEventListener("click", () => navigateWith({ nextGroup: kind === "group" ? null : group, nextMethods: kind === "method" ? methods.filter((item) => item !== value) : methods, nextProducts: kind === "product" ? products.filter((item) => item !== value) : products, source: "active_filter" }));
       activeFilters.append(button);
     });
-    if (reset) { reset.hidden = false; reset.textContent = hasCategoryContext ? "Clear refinements" : "Clear all"; reset.href = `${hasCategoryContext ? `/providers/?group=${group}` : "/providers/"}#directory-results`; }
+    if (reset) {
+      reset.hidden = false;
+      reset.textContent = hasCategoryContext ? "Clear refinements" : "Clear all";
+      reset.href = `${commemorativeCategory ? commemorativePath : hasGroupCategoryContext ? `/providers/?group=${group}` : "/providers/"}#directory-results`;
+    }
   }
   reset?.addEventListener("click", () => {
     const currentSearch = searchInput?.value.trim() ?? "";
@@ -368,6 +431,7 @@ const filterTones = Object.fromEntries([
     const groupControl = filterForm.querySelector(`input[name="group"][value="${group ?? ""}"]`);
     if (groupControl) groupControl.checked = true;
     methods.forEach((value) => { const control = filterForm.querySelector(`input[name="method"][value="${value}"]`); if (control) control.checked = true; });
+    products.forEach((value) => { const control = filterForm.querySelector(`input[name="product"][value="${value}"]`); if (control) control.checked = true; });
 
     filterForm.querySelectorAll("[data-filter-facet]").forEach((facet) => {
       const kind = facet.dataset.filterFacetKind;
@@ -379,11 +443,12 @@ const filterTones = Object.fromEntries([
       const updateFacetSummary = () => {
         const checked = Array.from(facet.querySelectorAll("input:checked")).filter((input) => input.value);
         if (kind === "group") facetSummary.textContent = checked[0] ? filterLabels[checked[0].value] : "All group types";
+        else if (kind === "product") facetSummary.textContent = checked.length ? `${checked.length} selected` : "Choose specialties";
         else facetSummary.textContent = checked.length ? `${checked.length} selected` : "Choose methods";
       };
       const selectedCount = Array.from(facet.querySelectorAll("input:checked")).filter((input) => input.value).length;
       const isDesktopRail = filterForm.classList.contains("facet-form");
-      const initiallyOpen = !facet.hidden && ((kind === "method" && selectedCount > 0) || (!isDesktopRail && ((kind === "group" && !group) || (kind === "method" && hasCategoryContext))));
+      const initiallyOpen = !facet.hidden && ((kind !== "group" && selectedCount > 0) || (!isDesktopRail && ((kind === "group" && !group) || (kind === "method" && hasGroupCategoryContext) || (kind === "product" && (methods.includes("product-sales") || commemorativeCategory)))));
       let userOpen = initiallyOpen;
       const setFacetOpen = (open) => {
         userOpen = open;
@@ -399,24 +464,24 @@ const filterTones = Object.fromEntries([
       }));
     });
 
-    filterForm.addEventListener("submit", (event) => { event.preventDefault(); const data = new FormData(filterForm); navigateWith({ nextGroup: data.get("group") || null, nextMethods: data.getAll("method"), nextProducts: products, source: "filter_form" }); });
+    filterForm.addEventListener("submit", (event) => { event.preventDefault(); const data = new FormData(filterForm); navigateWith({ nextGroup: data.get("group") || null, nextMethods: data.getAll("method"), nextProducts: data.getAll("product"), source: "filter_form" }); });
   });
   const facetGuidance = document.querySelector("[data-facet-guidance]");
-  if (hasCategoryContext && facetGuidance) facetGuidance.textContent = "Change the group or refine by fundraising method.";
+  if (hasCategoryContext && facetGuidance) facetGuidance.textContent = commemorativeCategory ? "Filter keepsake providers by group or combine with Product Sales." : "Change the group or refine by fundraising method.";
   document.querySelector("[data-filter-close]")?.addEventListener("click", () => filterPanel?.removeAttribute("open"));
 
   document.querySelectorAll("[data-filter-kind]").forEach((control) => {
     const kind = control.dataset.filterKind;
     const value = control.dataset.filterValue;
     const isActive = kind === "method" && methods.includes(value);
-    if (kind === "group" && hasCategoryContext) { control.setAttribute("disabled", ""); control.setAttribute("title", "Group category shown for reference"); }
+    if (kind === "group" && hasGroupCategoryContext) { control.setAttribute("disabled", ""); control.setAttribute("title", "Group category shown for reference"); }
     control.classList.toggle("is-active", isActive);
-    if (!(kind === "group" && hasCategoryContext)) control.setAttribute("aria-pressed", String(isActive));
-    control.addEventListener("click", () => { if (!isActive && !(kind === "group" && hasCategoryContext)) navigateWith({ nextGroup: kind === "group" ? value : group, nextMethods: kind === "method" ? [...methods, value] : methods, nextProducts: products, source: "provider_card" }); });
+    if (!(kind === "group" && hasGroupCategoryContext)) control.setAttribute("aria-pressed", String(isActive));
+    control.addEventListener("click", () => { if (!isActive && !(kind === "group" && hasGroupCategoryContext)) navigateWith({ nextGroup: kind === "group" ? value : group, nextMethods: kind === "method" ? [...methods, value] : methods, nextProducts: products, source: "provider_card" }); });
   });
 
 
-  if (!schoolCategory && group && discoveryContexts[group]) {
+  if (!schoolCategory && !commemorativeCategory && group && discoveryContexts[group]) {
     const discovery = discoveryContexts[group];
     document.querySelector("[data-discovery-eyebrow]").textContent = discovery.eyebrow;
     document.querySelector("[data-discovery-title]").textContent = discovery.title;
@@ -433,13 +498,22 @@ const filterTones = Object.fromEntries([
 
 <style lang="scss">
   .category-intro { max-width: 76ch; margin: 1.5rem auto; line-height: 1.75; }
+  .product-specialty-callout {
+    margin: 0.9rem 0 0;
+    padding: 0.75rem 1rem;
+    border-left: 3px solid var(--warm, #b96d27);
+    border-radius: 0.5rem;
+    background: var(--surface-warm, #fbf5ee);
+    color: var(--ink);
+    font-size: 0.9rem;
+
+    a { font-weight: 650; }
+  }
   .research-neutral { color: var(--text-muted); background: var(--surface-alternate); }
   .compare-choice { position: relative; z-index: 2; display: flex; align-items: center; gap: .5rem; min-height: 2.75rem; cursor: pointer; }
   .compare-choice input { width: 1.125rem; height: 1.125rem; }
   .sr-only { position: absolute; width: .0625rem; height: .0625rem; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-  :global(.directory-index .provider-card) { display: flex; grid-row: auto; }
   :global(.directory-index .provider-metadata) { display: grid; }
-  :global(.directory-index .provider-card-footer) { margin-top: auto; flex-wrap: wrap; gap: .5rem; }
 
   .directory-search-home {
     position: relative;

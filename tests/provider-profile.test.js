@@ -3,6 +3,8 @@ import { readFile } from "node:fs/promises";
 import test from "node:test";
 import { load } from "js-yaml";
 import {
+  buildHybridEssentialFacts,
+  deriveProcessSteps,
   formatDuration,
   formatEconomicArrangement,
   formatEconomicValue,
@@ -10,6 +12,8 @@ import {
   formatGradeRange,
   formatLegalStatus,
   formatPayoutSchedule,
+  formatProviderDate,
+  hasVerifiedResearchSources,
   RESEARCH_STATE_COPY,
   resolveProgramPresentation,
 } from "../src/data/providerPresentation.ts";
@@ -101,11 +105,102 @@ test("multi-program presentation retains meaningful program differences", async 
 });
 
 test("profile templates render direct program URLs and prefer canonical source titles", async () => {
-  const [page, card] = await Promise.all([
+  const [page, card, hybrid] = await Promise.all([
     readFile("src/pages/providers/[slug].astro", "utf8"),
     readFile("src/components/ProviderProgramCard.astro", "utf8"),
+    readFile("src/components/ProviderHybridProfile.astro", "utf8"),
   ]);
   assert.match(card, /href=\{presentation\.programUrl\}/);
   assert.match(card, />View program/);
   assert.match(page, /source\.title \?\? formatProviderLabel\(source\.type\)/);
+  assert.match(hybrid, /source\.title \?\? formatProviderLabel\(source\.type\)/);
+  assert.match(hybrid, /href=\{presentation\.programUrl\}/);
+  assert.match(hybrid, /View program/);
+});
+
+test("opt-in hybrid profile presentation uses canonical data and isolates other providers", async () => {
+  const [bricks, squareOne, morris, zeffy] = await Promise.all([
+    loadProvider("bricks-r-us"),
+    loadProvider("square-1-art"),
+    loadProvider("morris-press-cookbooks"),
+    loadProvider("zeffy"),
+  ]);
+
+  assert.equal(bricks.editorial.profile_layout, "hybrid");
+  assert.equal(bricks.content.process_steps?.length, 3);
+  assert.equal(squareOne.editorial.profile_layout, "hybrid");
+  assert.equal(morris.editorial.profile_layout, "hybrid");
+  assert.equal(zeffy.editorial.profile_layout, undefined);
+
+  const steps = deriveProcessSteps(bricks.content);
+  assert.equal(steps.length, 3);
+  assert.equal(steps[0].title, bricks.content.process_steps[0].title);
+
+  const fallbackSteps = deriveProcessSteps({ ...squareOne.content, process_steps: undefined });
+  assert.ok(fallbackSteps.length >= 1 && fallbackSteps.length <= 3);
+
+  const primaryPresentation = resolveProgramPresentation(bricks, bricks.programs[0], { includeExpired: true });
+  const essentials = buildHybridEssentialFacts(bricks, primaryPresentation);
+  assert.equal(essentials.length, 4);
+  assert.ok(essentials.some((fact) => fact.value.includes("$25") || fact.value.includes("10")));
+
+  // Visitor-facing copy stays free of pilot/internal commentary while expanded details retain full discrepancy
+  const primaryCopy = [
+    bricks.content.summary,
+    bricks.content.how_it_works,
+    ...bricks.content.best_for,
+    ...bricks.content.considerations,
+    bricks.geography.notes ?? "",
+    bricks.identity.contact?.notes ?? "",
+  ].join("\n");
+  assert.doesNotMatch(primaryCopy, /North Carolina|local pilot|Dec 13|submission/i);
+  assert.ok(
+    bricks.content.considerations.includes(
+      "No minimum order is required. A $25 small-order fee may apply to orders of 10 or fewer bricks. Confirm the exact threshold with Bricks R Us.",
+    ),
+  );
+  assert.match(bricks.programs[0].requirements.other_restrictions.join(" "), /10 bricks or fewer.*fewer than 10 bricks/i);
+
+  const [page, hybrid] = await Promise.all([
+    readFile("src/pages/providers/[slug].astro", "utf8"),
+    readFile("src/components/ProviderHybridProfile.astro", "utf8"),
+  ]);
+  assert.match(page, /editorial\.profile_layout === "hybrid"/);
+  assert.doesNotMatch(page, /bricks-r-us/i);
+  assert.doesNotMatch(hybrid, /bricks-r-us|Bricks R Us/i);
+  assert.match(hybrid, /<ProviderVisual/);
+  assert.match(hybrid, /<details class="hybrid-disclosure"/);
+});
+
+test("research verification status is independent of logo availability and omits insufficient badges", async () => {
+  const [beacon, tomPollard, bricks] = await Promise.all([
+    loadProvider("beacon-design"),
+    loadProvider("tom-pollard-designs"),
+    loadProvider("bricks-r-us"),
+  ]);
+
+  assert.equal(beacon.identity.logo, null);
+  assert.equal(tomPollard.identity.logo, null);
+  assert.equal(hasVerifiedResearchSources(beacon.verification), true);
+  assert.equal(hasVerifiedResearchSources(tomPollard.verification), true);
+  assert.equal(hasVerifiedResearchSources(bricks.verification), true);
+
+  // Insufficient verification omits the badge rather than falsely claiming verification
+  assert.equal(hasVerifiedResearchSources({ ...beacon.verification, level: "unverified" }), false);
+  assert.equal(hasVerifiedResearchSources({ ...beacon.verification, review_status: "stale" }), false);
+  assert.equal(hasVerifiedResearchSources({ ...bricks.verification, sources: [] }), false);
+
+  const directorySource = await readFile("src/components/directory/ProviderDirectory.astro", "utf8");
+  assert.doesNotMatch(directorySource, /Research in progress/);
+  assert.match(directorySource, /hasVerifiedResearchSources/);
+});
+
+test("shared provider cards use CSS Grid subgrid alignment globally without directory-index flex override", async () => {
+  const [css, directorySource] = await Promise.all([
+    readFile("src/styles/providers.css", "utf8"),
+    readFile("src/components/directory/ProviderDirectory.astro", "utf8"),
+  ]);
+  assert.match(css, /grid-template-rows:\s*subgrid/);
+  assert.match(css, /\.provider-card\[hidden\]\s*\{\s*display:\s*none;/);
+  assert.doesNotMatch(directorySource, /\.directory-index \.provider-card\)\s*\{\s*display:\s*flex;\s*grid-row:\s*auto;/);
 });

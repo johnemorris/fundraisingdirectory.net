@@ -1,5 +1,5 @@
 ---
-import { GROUP_OPTIONS, DIRECTORY_METHOD_OPTIONS as METHOD_OPTIONS } from "../data/semanticTaxonomy";
+import { GROUP_OPTIONS, DIRECTORY_METHOD_OPTIONS as METHOD_OPTIONS, PRODUCT_SPECIALTY_OPTIONS } from "../data/semanticTaxonomy";
 
 interface Props {
   idPrefix: string;
@@ -34,6 +34,20 @@ const { idPrefix } = Astro.props;
     <fieldset>
       <legend>Fundraising methods</legend>
       {METHOD_OPTIONS.map((option) => <label class={`semantic-${option.tone}`}><input type="checkbox" name="method" value={option.value} /> <span>{option.label}</span></label>)}
+    </fieldset>
+  </div>
+</div>
+
+<div class="filter-facet" data-filter-facet data-filter-facet-kind="product">
+  <button class="filter-facet-toggle" type="button" aria-expanded="false" aria-controls={`${idPrefix}-product-options`} data-filter-facet-toggle>
+    <span>Product Sales specialty</span>
+    <small data-filter-facet-summary>Choose specialties</small>
+    <i aria-hidden="true"></i>
+  </button>
+  <div class="filter-facet-panel" id={`${idPrefix}-product-options`} data-filter-facet-panel hidden>
+    <fieldset>
+      <legend>Product Sales specialty</legend>
+      {PRODUCT_SPECIALTY_OPTIONS.map((option) => <label class={`semantic-${option.tone}`}><input type="checkbox" name="product" value={option.value} /> <span>{option.label}</span></label>)}
     </fieldset>
   </div>
 </div>

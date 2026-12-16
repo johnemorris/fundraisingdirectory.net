@@ -1,6 +1,7 @@
 import { formatProviderLabel } from "./providerLabels.ts";
 import { DISCOVERY_METHODS, FUNDRAISING_METHODS, type DiscoveryMethod } from "./taxonomies/methods.ts";
 import { ORGANIZATION_TYPES, type OrganizationType } from "./taxonomies/organizations.ts";
+import { PRODUCTS_SERVICES_BY_CATEGORY } from "./taxonomies/products-services.ts";
 
 export type SemanticKind = "method" | "group";
 export type SemanticTone = "teal" | "blue" | "purple" | "navy" | "warm";
@@ -49,6 +50,19 @@ export const GROUP_OPTIONS = ORGANIZATION_TYPES.map((value) => ({
 export const DIRECTORY_METHOD_OPTIONS = FUNDRAISING_METHODS.map((value) => ({
   value, label: formatProviderLabel(value),
   tone: METHOD_TONES[value as DiscoveryMethod] ?? "teal",
+}));
+
+const PRODUCT_SALES_SPECIALTIES = [
+  "commemorative-keepsakes",
+  ...PRODUCTS_SERVICES_BY_CATEGORY.merchandise.filter((value) => value !== "commemorative-keepsakes"),
+  ...PRODUCTS_SERVICES_BY_CATEGORY["food-treats"],
+  ...PRODUCTS_SERVICES_BY_CATEGORY.savings,
+] as const;
+
+export const PRODUCT_SPECIALTY_OPTIONS = PRODUCT_SALES_SPECIALTIES.map((value) => ({
+  value,
+  label: formatProviderLabel(value),
+  tone: "warm" as SemanticTone,
 }));
 
 export function semanticClass(kind: SemanticKind, value: string) {
