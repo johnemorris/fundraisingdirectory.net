@@ -165,6 +165,13 @@ geography:
 content:
   summary: "Supporters sponsor engraved bricks, pavers or tiles for a school walkway, stadium plaza or memorial garden."
   how_it_works: "Groups choose a product and set the amount supporters pay. Supporters submit a name or dedication through an order form or campaign website. Bricks R Us engraves the pieces and ships them to the group. When setting a goal, budget for site preparation and installation as well as the engraved pieces."
+  process_steps:
+    - title: "Choose a product & set pricing"
+      description: "Groups choose a brick, paver, tile, or plaque format and set what supporters pay, budgeting for both the engraved pieces and local site preparation or installation."
+    - title: "Collect dedications & orders"
+      description: "Supporters submit a name or dedication through an order form or campaign Donor Site, and organizers approve inscriptions before submitting orders."
+    - title: "Engrave, ship & install locally"
+      description: "Bricks R Us engraves the pieces and ships them to your group for local installation along a walkway, stadium plaza, wall, or memorial garden."
   best_for:
     - "Schools, PTOs/PTAs, sports teams, booster clubs, churches, and nonprofits planning buy-a-brick campaigns, engraved brick walkways, plazas, walls, memorials, or donor recognition gardens."
     - "Groups wanting transparent published unit pricing, no minimum order quantity, and optional online ordering via a Donor Site."
@@ -334,3 +341,4 @@ affiliation:
   disclosure_required: false
 editorial:
   featured: false
+  profile_layout: "hybrid"

@@ -441,6 +441,11 @@ export const publicContactSchema = z.object({
   notes: nullableText.optional(),
 });
 
+export const processStepSchema = z.object({
+  title: z.string().min(1),
+  description: z.string().min(1),
+});
+
 export const providerSchema = z.object({
   meta: z.object({
     id: z.string().regex(/^prov_\d{6}$/),
@@ -497,6 +502,7 @@ export const providerSchema = z.object({
   content: z.object({
     summary: z.string().min(1),
     how_it_works: z.string().min(1),
+    process_steps: z.array(processStepSchema).min(2).max(5).optional(),
     best_for: z.array(z.string().min(1)),
     considerations: z.array(z.string().min(1)),
   }),
@@ -555,6 +561,7 @@ export const providerSchema = z.object({
   }),
   editorial: z.object({
     featured: z.boolean(),
+    profile_layout: z.enum(["standard", "hybrid"]).optional(),
   }),
 }).superRefine((provider, context) => {
   provider.programs.forEach((program, index) => {

@@ -3,6 +3,8 @@ import { readFile } from "node:fs/promises";
 import test from "node:test";
 import { load } from "js-yaml";
 import {
+  buildHybridEssentialFacts,
+  deriveProcessSteps,
   formatDuration,
   formatEconomicArrangement,
   formatEconomicValue,
@@ -101,11 +103,52 @@ test("multi-program presentation retains meaningful program differences", async 
 });
 
 test("profile templates render direct program URLs and prefer canonical source titles", async () => {
-  const [page, card] = await Promise.all([
+  const [page, card, hybrid] = await Promise.all([
     readFile("src/pages/providers/[slug].astro", "utf8"),
     readFile("src/components/ProviderProgramCard.astro", "utf8"),
+    readFile("src/components/ProviderHybridProfile.astro", "utf8"),
   ]);
   assert.match(card, /href=\{presentation\.programUrl\}/);
   assert.match(card, />View program/);
   assert.match(page, /source\.title \?\? formatProviderLabel\(source\.type\)/);
+  assert.match(hybrid, /source\.title \?\? formatProviderLabel\(source\.type\)/);
+  assert.match(hybrid, /href=\{presentation\.programUrl\}/);
+  assert.match(hybrid, /View program/);
+});
+
+test("opt-in hybrid profile presentation uses canonical data and isolates other providers", async () => {
+  const [bricks, squareOne, morris, zeffy] = await Promise.all([
+    loadProvider("bricks-r-us"),
+    loadProvider("square-1-art"),
+    loadProvider("morris-press-cookbooks"),
+    loadProvider("zeffy"),
+  ]);
+
+  assert.equal(bricks.editorial.profile_layout, "hybrid");
+  assert.equal(bricks.content.process_steps?.length, 3);
+  assert.equal(squareOne.editorial.profile_layout, undefined);
+  assert.equal(morris.editorial.profile_layout, undefined);
+  assert.equal(zeffy.editorial.profile_layout, undefined);
+
+  const steps = deriveProcessSteps(bricks.content);
+  assert.equal(steps.length, 3);
+  assert.equal(steps[0].title, bricks.content.process_steps[0].title);
+
+  const fallbackSteps = deriveProcessSteps(squareOne.content);
+  assert.ok(fallbackSteps.length >= 1 && fallbackSteps.length <= 3);
+
+  const primaryPresentation = resolveProgramPresentation(bricks, bricks.programs[0], { includeExpired: true });
+  const essentials = buildHybridEssentialFacts(bricks, primaryPresentation);
+  assert.equal(essentials.length, 4);
+  assert.ok(essentials.some((fact) => fact.value.includes("$25") || fact.value.includes("10")));
+
+  const [page, hybrid] = await Promise.all([
+    readFile("src/pages/providers/[slug].astro", "utf8"),
+    readFile("src/components/ProviderHybridProfile.astro", "utf8"),
+  ]);
+  assert.match(page, /editorial\.profile_layout === "hybrid"/);
+  assert.doesNotMatch(page, /bricks-r-us/i);
+  assert.doesNotMatch(hybrid, /bricks-r-us|Bricks R Us/i);
+  assert.match(hybrid, /<ProviderVisual/);
+  assert.match(hybrid, /<details class="hybrid-disclosure"/);
 });

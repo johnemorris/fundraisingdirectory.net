@@ -2,6 +2,7 @@
 import { getCollection } from "astro:content";
 import BrandLogo from "../../components/BrandLogo.astro";
 import ProviderBottomCta from "../../components/ProviderBottomCta.astro";
+import ProviderHybridProfile from "../../components/ProviderHybridProfile.astro";
 import ProviderProgramCard from "../../components/ProviderProgramCard.astro";
 import ProviderVisual from "../../components/ProviderVisual.astro";
 import { formatProviderLabel } from "../../data/providerLabels";
@@ -32,7 +33,8 @@ export async function getStaticPaths() {
 }
 
 const { provider, providerOptions, relatedTopics } = Astro.props;
-const { identity, classification, programs, geography, content, status, verification, affiliation } = provider.data;
+const { identity, classification, programs, geography, content, status, verification, affiliation, editorial } = provider.data;
+const isHybridLayout = editorial.profile_layout === "hybrid";
 const visual = getProviderVisual(identity.slug);
 const hasVisual = Boolean(visual);
 const hasCompactName = identity.name.length > 14 || (!identity.name.includes(" ") && identity.name.length > 10);
@@ -92,7 +94,30 @@ const sharedEconomicsRows = provider.data.economics?.status === "known"
   </nav>
 
   <main class="directory-shell provider-detail-shell">
-    <article class="provider-page">
+    <article class:list={["provider-page", { "provider-page-hybrid": isHybridLayout }]}>
+      {isHybridLayout ? (
+        <>
+          <ProviderHybridProfile
+            provider={provider.data}
+            visual={visual}
+            outboundUrl={outboundUrl}
+            outboundRel={outboundRel}
+            statusLabel={statusLabel[status.lifecycle]}
+            availabilitySummary={availabilitySummary}
+          />
+
+          {relatedTopics.length > 0 && <RelatedTopics title="Related fundraising guides" items={relatedTopics.map((route) => ({ title: route.title, href: topicPath(route.path) }))} />}
+
+          <ProviderBottomCta
+            providerName={identity.name}
+            providerId={provider.data.meta.id}
+            providerSlug={identity.slug}
+            href={outboundUrl}
+            rel={outboundRel}
+          />
+        </>
+      ) : (
+        <>
       <header class:list={["provider-hero", { "provider-hero-with-visual": hasVisual }]}>
         <div class="provider-identity">
           <p class="eyebrow">Fundraising provider</p>
@@ -234,6 +259,8 @@ const sharedEconomicsRows = provider.data.economics?.status === "known"
       </details>
 
       <footer class="provider-disclaimer"><strong>Independent directory notice:</strong> FundraisingDirectory.net is an information and discovery resource. Unless explicitly disclosed, it is not affiliated with, endorsed by, or responsible for listed fundraising providers. Organizations are responsible for evaluating providers and conducting their own transactions.</footer>
+        </>
+      )}
     </article>
   </main>
 
