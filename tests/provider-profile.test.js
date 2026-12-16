@@ -12,6 +12,8 @@ import {
   formatGradeRange,
   formatLegalStatus,
   formatPayoutSchedule,
+  formatProviderDate,
+  hasVerifiedResearchSources,
   RESEARCH_STATE_COPY,
   resolveProgramPresentation,
 } from "../src/data/providerPresentation.ts";
@@ -168,4 +170,27 @@ test("opt-in hybrid profile presentation uses canonical data and isolates other 
   assert.doesNotMatch(hybrid, /bricks-r-us|Bricks R Us/i);
   assert.match(hybrid, /<ProviderVisual/);
   assert.match(hybrid, /<details class="hybrid-disclosure"/);
+});
+
+test("research verification status is independent of logo availability and omits insufficient badges", async () => {
+  const [beacon, tomPollard, bricks] = await Promise.all([
+    loadProvider("beacon-design"),
+    loadProvider("tom-pollard-designs"),
+    loadProvider("bricks-r-us"),
+  ]);
+
+  assert.equal(beacon.identity.logo, null);
+  assert.equal(tomPollard.identity.logo, null);
+  assert.equal(hasVerifiedResearchSources(beacon.verification), true);
+  assert.equal(hasVerifiedResearchSources(tomPollard.verification), true);
+  assert.equal(hasVerifiedResearchSources(bricks.verification), true);
+
+  // Insufficient verification omits the badge rather than falsely claiming verification
+  assert.equal(hasVerifiedResearchSources({ ...beacon.verification, level: "unverified" }), false);
+  assert.equal(hasVerifiedResearchSources({ ...beacon.verification, review_status: "stale" }), false);
+  assert.equal(hasVerifiedResearchSources({ ...bricks.verification, sources: [] }), false);
+
+  const directorySource = await readFile("src/components/directory/ProviderDirectory.astro", "utf8");
+  assert.doesNotMatch(directorySource, /Research in progress/);
+  assert.match(directorySource, /hasVerifiedResearchSources/);
 });

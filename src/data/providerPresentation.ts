@@ -275,6 +275,12 @@ export const formatProviderDate = (value: string) =>
   new Intl.DateTimeFormat("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" })
     .format(new Date(`${value.slice(0, 10)}T12:00:00Z`));
 
+export function hasVerifiedResearchSources(verification: CanonicalProvider["verification"]): boolean {
+  if (verification.sources.length === 0) return false;
+  if (verification.level === "verified") return true;
+  return verification.level === "partially-verified" && verification.review_status === "current";
+}
+
 export function buildHybridEssentialFacts(
   provider: CanonicalProvider,
   primaryPresentation: ReturnType<typeof resolveProgramPresentation> | null,

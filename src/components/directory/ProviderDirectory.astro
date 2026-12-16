@@ -9,6 +9,7 @@ import SiteLayout from "../../layouts/SiteLayout.astro";
 import { DISCOVERY_GROUP_CONTEXTS } from "../../data/discovery";
 import { formatProviderLabel } from "../../data/providerLabels";
 import { providerProfilePath } from "../../data/providerLinks";
+import { hasVerifiedResearchSources } from "../../data/providerPresentation";
 import { buildProviderSearchText } from "../../lib/providerSearch";
 import { SITE_ROUTES } from "../../data/site";
 import { GROUP_OPTIONS, DIRECTORY_METHOD_OPTIONS as METHOD_OPTIONS, semanticClass, semanticToneClass } from "../../data/semanticTaxonomy";
@@ -35,7 +36,6 @@ const providers = schoolCategory
     : allProviders;
 const easeRank = { easy: 1, moderate: 2, "hands-on": 3 } as const;
 const easeLabel = { easy: "Easy", moderate: "Moderate", "hands-on": "Hands-On" } as const;
-const verificationLabel = { verified: "Sources checked", "partially-verified": "Research in progress", unverified: "Research pending" } as const;
 const providerEase = (programs: (typeof providers)[number]["data"]["programs"]) => {
   const rated = programs.filter((program): program is typeof program & { ease_to_raise: keyof typeof easeRank } => program.ease_to_raise !== null);
   return [...rated].sort((a, b) => easeRank[a.ease_to_raise] - easeRank[b.ease_to_raise])[0]?.ease_to_raise ?? null;
@@ -174,7 +174,9 @@ const breadcrumbs = schoolCategory
             <BrandLogo brandId={identity.brand_id} name={identity.name} />
             <div class="provider-card-top">
               <div>
-                <p class:list={["provider-research", { "research-neutral": provider.data.verification.level !== "verified" }]}>{provider.data.verification.level === "verified" && <span aria-hidden="true">✓</span>} {verificationLabel[provider.data.verification.level] ?? "Research needs review"}</p>
+                {hasVerifiedResearchSources(provider.data.verification) && (
+                  <p class="provider-research"><span aria-hidden="true">✓</span> Sources checked</p>
+                )}
                 <h2><a class="provider-name-link" href={providerProfilePath(identity.slug)}>{identity.name}</a></h2>
               </div>
               {ease && <span class={`ease-badge ease-${ease}`}><span class="ease-dot" aria-hidden="true" />{easeLabel[ease]}</span>}
