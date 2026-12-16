@@ -158,8 +158,6 @@ const heroImage = {
     position: relative;
     display: grid;
     align-items: center;
-    min-block-size: clamp(36rem, 48vw, 47rem);
-    padding-block: clamp(2rem, 3.1vw, 3.125rem);
     background: var(--hero-ice);
     color: var(--ink-deep);
   }
@@ -200,11 +198,9 @@ const heroImage = {
     position: absolute;
     inset-block: 0;
     inset-inline-end: 0;
-    inline-size: calc(100% - var(--hero-gutter) - var(--hero-copy-width));
     block-size: 100%;
     object-fit: cover;
     object-position: left center;
-    mask-image: linear-gradient(to right, transparent, #000 clamp(2.5rem, 4vw, 4.5rem));
   }
 
   .finder-panel {
@@ -392,9 +388,44 @@ const heroImage = {
     }
   }
 
+  @media (width > $stacked-hero) {
+    .hero-section {
+      --hero-feather: clamp(5rem, 8vw, 9rem);
+      min-block-size: clamp(32rem, 43vw, 42rem);
+      padding-block: 1.375rem;
+    }
+
+    .hero-copy {
+      .eyebrow,
+      h1 {
+        margin-bottom: 0.625rem;
+      }
+    }
+
+    .hero-intro {
+      margin-bottom: 1rem;
+    }
+
+    .hero-visual {
+      inline-size: calc(100% - var(--hero-gutter) - var(--hero-copy-width) + var(--hero-feather) * 0.42);
+      // Keep the overlap subtle under the copy and reach full opacity near the chalkboard.
+      mask-image: linear-gradient(
+        to right,
+        transparent,
+        rgb(0 0 0 / 12%) calc(var(--hero-feather) * 0.35),
+        rgb(0 0 0 / 45%) calc(var(--hero-feather) * 0.55),
+        rgb(0 0 0 / 85%) calc(var(--hero-feather) * 0.8),
+        #000 var(--hero-feather)
+      );
+    }
+
+    .finder-panel {
+      padding-block: 1.25rem;
+    }
+  }
+
   @media (max-width: $stacked-hero) {
     .hero-section {
-      min-block-size: auto;
       padding-block: clamp(1.75rem, 5vw, 3rem) 0;
       gap: 1rem;
     }
