@@ -4076,6 +4076,18 @@
         }
       ],
       "asset": null
+    },
+    {
+      "brand_id": "brand-seedosity",
+      "name": "Seedosity",
+      "official_page": "https://seedosity.com/",
+      "source_url": "https://seedosity.com/",
+      "acquired_at": null,
+      "status": "unavailable",
+      "notes": "Using existing fallback treatment; no local logo asset ingested.",
+      "restrictions": [],
+      "attempts": [],
+      "asset": null
     }
   ]
 }

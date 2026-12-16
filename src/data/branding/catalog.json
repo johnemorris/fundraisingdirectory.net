@@ -4010,5 +4010,23 @@
       ],
       "restrictions": "The official public page exposes its header artwork URL, but direct asset retrieval returned HTTP 403. No downloadable alternate official asset was verified."
     }
+  },
+  {
+    "id": "brand-seedosity",
+    "name": "Seedosity",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [
+        {
+          "url": "https://seedosity.com/",
+          "checked_at": "2026-12-16",
+          "notes": "Using existing fallback treatment for independent editorial identification; no local logo asset ingested."
+        }
+      ],
+      "restrictions": "Independent business identification only; no affiliation or endorsement implied."
+    },
+    "category": "fundraising"
   }
 ]
