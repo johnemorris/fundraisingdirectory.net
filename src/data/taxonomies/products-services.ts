@@ -15,6 +15,7 @@ export const PRODUCTS_SERVICES_BY_CATEGORY = {
     "gifts-seasonal",
     "home-household",
     "books-educational",
+    "commemorative-keepsakes",
   ],
   savings: ["discount-cards-coupon-books"],
   "purchase-linked-earnings": [

@@ -10,23 +10,24 @@ meta:
   deleted_by: null
   deletion_reason: null
 identity:
-  legal_name: null
-  aliases: []
-  fundraising_url: "https://www.square1art.com/plan-a-fundraiser/"
-  logo: null
   brand_id: "brand-square-1-art"
   name: "Square 1 Art"
   slug: "square-1-art"
+  legal_name: null
+  aliases: []
   website: "https://www.square1art.com/"
+  fundraising_url: "https://www.square1art.com/plan-a-fundraiser/"
+  logo: null
   contact:
     phone: "1-888-332-3294"
     notes: "Toll-free customer support 1-888-332-3294 (M-F 9AM-5PM EST) verified on square1art.com."
 classification:
-  products_services:
-    - "gifts-seasonal"
-    - "merchandise-online-store"
   methods:
     - "product-sales"
+  products_services:
+    - "commemorative-keepsakes"
+    - "gifts-seasonal"
+    - "merchandise-online-store"
   organizations:
     - "schools"
     - "pto-pta"
@@ -77,15 +78,23 @@ economics:
     - "All profit is earned during the fundraiser order phase; profit check and statement are mailed 10–14 days after the fundraiser completes."
 programs:
   - id: "prog_000073"
+    name: "Traditional Free Sticker Program"
+    slug: "traditional-free-sticker-program"
+    url: "https://www.square1art.com/free-product-program/"
+    method: "product-sales"
     products_services:
+      - "commemorative-keepsakes"
       - "gifts-seasonal"
       - "merchandise-online-store"
+    channels:
+      - "hybrid"
     online_ordering: true
     fulfillment:
       - "direct-to-supporter"
     inventory_model: "no-inventory"
     upfront_cost: "none"
     ease_to_raise: null
+    summary: "Students create student art on supplied paper, families receive custom catalogs with free art stickers, and families order personalized keepsakes such as mugs, ornaments, and tote bags ($5–$60) shipped directly to home."
     economics_mode: "inherit-provider"
     requirements:
       status: "known"
@@ -129,13 +138,6 @@ programs:
       notes:
         - "Square 1 Art supplies free art paper (+10% extra), posters, lesson plans, and a UPS return shipping label; original art is returned to the school."
         - "Every participating student with shipped-in art receives a custom catalog and free stickers of their artwork; uploaded hybrid art does not receive custom catalogs or stickers."
-    name: "Traditional Free Sticker Program"
-    slug: "traditional-free-sticker-program"
-    url: "https://www.square1art.com/free-product-program/"
-    method: "product-sales"
-    channels:
-      - "hybrid"
-    summary: "Students create artwork on supplied paper, families receive custom catalogs with free art stickers, and families order personalized keepsakes ($5–$60) shipped directly to home."
     outcomes:
       - "cash"
     capabilities:
@@ -145,9 +147,16 @@ programs:
       - "own-organization"
       - "own-project-or-program"
   - id: "prog_000074"
+    name: "Traditional Sticker + Tile Wall Program"
+    slug: "traditional-sticker-tile-wall-program"
+    url: "https://www.square1art.com/free-product-program-tile-wall/"
+    method: "product-sales"
     products_services:
+      - "commemorative-keepsakes"
       - "gifts-seasonal"
       - "merchandise-online-store"
+    channels:
+      - "hybrid"
     online_ordering: true
     fulfillment:
       - "direct-to-supporter"
@@ -155,6 +164,7 @@ programs:
     inventory_model: "no-inventory"
     upfront_cost: "none"
     ease_to_raise: null
+    summary: "Combines the student art keepsake catalog (including ornaments, mugs, and stationery) with an optional indoor ceramic tile purchase at checkout to build a permanent or backer-board school tile wall."
     economics_mode: "inherit-provider"
     requirements:
       status: "known"
@@ -195,13 +205,6 @@ programs:
       status: "known"
       notes:
         - "Keepsakes ship directly to buyers' homes; tile wall tiles ship in a separate delivery to the school with installation instructions."
-    name: "Traditional Sticker + Tile Wall Program"
-    slug: "traditional-sticker-tile-wall-program"
-    url: "https://www.square1art.com/free-product-program-tile-wall/"
-    method: "product-sales"
-    channels:
-      - "hybrid"
-    summary: "Combines the student-art keepsake catalog with an optional indoor ceramic tile purchase at checkout to build a permanent or backer-board school tile wall."
     outcomes:
       - "cash"
     capabilities:
@@ -211,15 +214,23 @@ programs:
       - "own-organization"
       - "own-project-or-program"
   - id: "prog_000075"
+    name: "Virtual Art Fundraiser"
+    slug: "virtual-art-fundraiser"
+    url: "https://www.square1art.com/virtual-program/"
+    method: "product-sales"
     products_services:
+      - "commemorative-keepsakes"
       - "gifts-seasonal"
       - "merchandise-online-store"
+    channels:
+      - "online"
     online_ordering: true
     fulfillment:
       - "direct-to-supporter"
     inventory_model: "no-inventory"
     upfront_cost: "none"
     ease_to_raise: null
+    summary: "100% digital art upload format where families create student art at home (8.5x8.5 square), upload online, and order keepsakes shipped directly to home."
     economics_mode: "inherit-provider"
     requirements:
       status: "known"
@@ -254,13 +265,6 @@ programs:
       status: "known"
       notes:
         - "Digital Toolbox provides videos, email templates, and lesson plans; optional hybrid classroom art paper is available on request."
-    name: "Virtual Art Fundraiser"
-    slug: "virtual-art-fundraiser"
-    url: "https://www.square1art.com/virtual-program/"
-    method: "product-sales"
-    channels:
-      - "online"
-    summary: "100% digital art upload format where families create student art at home (8.5x8.5 square), upload online, and order keepsakes shipped directly to home."
     outcomes:
       - "cash"
     capabilities:
@@ -270,14 +274,16 @@ programs:
       - "own-organization"
       - "own-project-or-program"
 geography:
+  scope:
+    - "us-nationwide"
   countries:
     - "US"
   states: []
   regions: []
   notes: "Serves schools and nonprofit groups across the United States (headquartered in Norcross, GA)."
-  scope:
-    - "us-nationwide"
 content:
+  summary: "Schools and youth groups turn student artwork into custom keepsakes—mugs, tiles, pillows, ornaments, and stationery—shipped directly to families."
+  how_it_works: "Students create artwork on supplied or 8.5x8.5 square paper, Square 1 Art digitizes the pieces and generates custom family order catalogs or access codes, families purchase keepsakes online or by phone by the deadline, and orders ship directly to homes."
   best_for:
     - "Elementary schools, preschools, PTOs/PTAs, and art programs seeking an artwork-centered keepsake fundraiser with direct-to-home shipping."
     - "Schools adding an indoor student-art ceramic tile wall alongside family keepsake sales."
@@ -285,8 +291,6 @@ content:
     - "33% standard and 38% Super Star profit tiers require at least 150 artworks and participation thresholds; smaller programs earn 25% unless total sales reach $3,300+."
     - "School profit applies only to keepsake orders placed by the fundraiser deadline; buyers pay a small shipping fee at checkout."
     - "Tile Wall ceramic tiles are not kiln fired and are suitable only for indoor installation, not outdoor walkways or plazas."
-  summary: "Schools and youth groups turn student artwork into custom keepsakes—mugs, tiles, pillows, ornaments, and stationery—shipped directly to families."
-  how_it_works: "Students create artwork on supplied or 8.5x8.5 square paper, Square 1 Art digitizes the pieces and generates custom family order catalogs or access codes, families purchase keepsakes online or by phone by the deadline, and orders ship directly to homes."
 status:
   lifecycle: "active"
   first_verified_at: "2026-12-15"
@@ -303,7 +307,10 @@ verification:
   verified_by: "FRD editorial research"
   sources:
     - id: "src_000214"
+      type: "official-provider"
+      url: "https://www.square1art.com/"
       title: "Square 1 Art — Student Art Keepsake Fundraisers"
+      checked_at: "2026-12-15"
       status: "current"
       supports:
         - path: "identity"
@@ -319,11 +326,11 @@ verification:
           status: "current"
           notes: null
       notes: "Verified brand identity, Norcross, GA address, 1-888-332-3294 support line, and nationwide US school service."
-      type: "official-provider"
-      url: "https://www.square1art.com/"
-      checked_at: "2026-12-15"
     - id: "src_000215"
+      type: "official-program"
+      url: "https://www.square1art.com/plan-a-fundraiser/"
       title: "Plan a Fundraiser — Square 1 Art"
+      checked_at: "2026-12-15"
       status: "current"
       supports:
         - path: "content"
@@ -333,11 +340,11 @@ verification:
           status: "current"
           notes: null
       notes: "Verified 5-step process, free supplies, ship-to-home model, and 10–14 day profit check mailing."
-      type: "official-program"
-      url: "https://www.square1art.com/plan-a-fundraiser/"
-      checked_at: "2026-12-15"
     - id: "src_000216"
+      type: "official-program"
+      url: "https://www.square1art.com/free-product-program/"
       title: "Traditional Free Sticker Program — Square 1 Art"
+      checked_at: "2026-12-15"
       status: "current"
       supports:
         - path: "economics"
@@ -353,11 +360,11 @@ verification:
           status: "current"
           notes: null
       notes: "Verified 25% / 33% / 38% profit tiers, 150-art minimum for 33%/38%, $5–$60 item range, and 2–3 week delivery."
-      type: "official-program"
-      url: "https://www.square1art.com/free-product-program/"
-      checked_at: "2026-12-15"
     - id: "src_000217"
+      type: "official-program"
+      url: "https://www.square1art.com/free-product-program-tile-wall/"
       title: "Traditional Sticker + Tile Wall Program — Square 1 Art"
+      checked_at: "2026-12-15"
       status: "current"
       supports:
         - path: "programs.traditional-sticker-tile-wall-program.requirements"
@@ -370,11 +377,11 @@ verification:
           status: "current"
           notes: null
       notes: "Verified 4.25x4.25 and 6x6 indoor-only ceramic tiles (not kiln fired) shipped separately to the school."
-      type: "official-program"
-      url: "https://www.square1art.com/free-product-program-tile-wall/"
-      checked_at: "2026-12-15"
     - id: "src_000218"
+      type: "official-program"
+      url: "https://www.square1art.com/virtual-program/"
       title: "Virtual Art Fundraiser — Square 1 Art"
+      checked_at: "2026-12-15"
       status: "current"
       supports:
         - path: "programs.virtual-art-fundraiser.requirements"
@@ -387,20 +394,17 @@ verification:
           status: "current"
           notes: null
       notes: "Verified 100% digital upload option, Digital Toolbox, and special-request note for custom catalogs/stickers."
-      type: "official-program"
-      url: "https://www.square1art.com/virtual-program/"
-      checked_at: "2026-12-15"
     - id: "src_000219"
+      type: "terms-or-fees"
+      url: "https://www.square1art.com/terms-of-use/"
       title: "Terms of Use — Square 1 Art"
+      checked_at: "2026-12-15"
       status: "current"
       supports:
         - path: "programs.traditional-free-sticker-program.requirements"
           status: "current"
           notes: null
       notes: "Verified age-13 account/checkout restriction and customer-type eligibility."
-      type: "terms-or-fees"
-      url: "https://www.square1art.com/terms-of-use/"
-      checked_at: "2026-12-15"
 provenance:
   discovered_via:
     - "editorial-research"

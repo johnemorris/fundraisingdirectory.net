@@ -10,23 +10,24 @@ meta:
   deleted_by: null
   deletion_reason: null
 identity:
-  legal_name: null
-  aliases:
-    - "Morris Press"
-  fundraising_url: "https://www.morriscookbooks.com/fundraising/fundraiser-keepsake-cookbooks.cfm"
-  logo: null
   brand_id: "brand-morris-press-cookbooks"
   name: "Morris Press Cookbooks"
   slug: "morris-press-cookbooks"
+  legal_name: null
+  aliases:
+    - "Morris Press"
   website: "https://www.morriscookbooks.com/"
+  fundraising_url: "https://www.morriscookbooks.com/fundraising/fundraiser-keepsake-cookbooks.cfm"
+  logo: null
   contact:
     phone: "800-445-6621"
     notes: "Toll-free phone 800-445-6621 verified on morriscookbooks.com."
 classification:
-  products_services:
-    - "books-educational"
   methods:
     - "product-sales"
+  products_services:
+    - "commemorative-keepsakes"
+    - "books-educational"
   organizations:
     - "schools"
     - "pto-pta"
@@ -46,8 +47,15 @@ classification:
     - "own-project-or-program"
 programs:
   - id: "prog_000076"
+    name: "Community & Keepsake Cookbook Fundraising"
+    slug: "community-and-keepsake-cookbook-fundraising"
+    url: "https://www.morriscookbooks.com/fundraising/fundraiser-keepsake-cookbooks.cfm"
+    method: "product-sales"
     products_services:
+      - "commemorative-keepsakes"
       - "books-educational"
+    channels:
+      - "hybrid"
     online_ordering: true
     fulfillment:
       - "provider-delivery"
@@ -55,6 +63,7 @@ programs:
     inventory_model: "upfront-inventory"
     upfront_cost: "varies"
     ease_to_raise: null
+    summary: "Organizations collect community recipes, photos, and group history—online via typensave or on paper forms—order custom-printed community cookbooks and keepsake cookbooks (100-book minimum), and sell them locally."
     economics_mode: "program-specific"
     economics:
       status: "known"
@@ -130,13 +139,6 @@ programs:
       notes:
         - "Books ship to a street address via UPS ground or truck freight (commercial truck unload fees may apply); 3% free extra books help offset freight charges."
         - "First cookbook proof is free (hardcopy for Morris-typeset; digital for typensave or press-ready); additional text proofs ($40) or cover proofs ($35) carry fees."
-    name: "Community & Keepsake Cookbook Fundraising"
-    slug: "community-and-keepsake-cookbook-fundraising"
-    url: "https://www.morriscookbooks.com/fundraising/fundraiser-keepsake-cookbooks.cfm"
-    method: "product-sales"
-    channels:
-      - "hybrid"
-    summary: "Organizations collect community recipes, photos, and group history—online via typensave or on paper forms—order custom-printed cookbooks (100-book minimum), and sell them locally."
     outcomes:
       - "cash"
     capabilities:
@@ -145,14 +147,16 @@ programs:
       - "own-organization"
       - "own-project-or-program"
 geography:
+  scope:
+    - "us-nationwide"
   countries:
     - "US"
   states: []
   regions: []
   notes: "Serves the United States including AK, HI, APO, FPO, and US territories (territories/APO/FPO require typensave submission and prepayment); other international orders are not accepted."
-  scope:
-    - "us-nationwide"
 content:
+  summary: "Organizations publish custom fundraising and keepsake cookbooks from member recipes, photos, and community history with a 100-book minimum."
+  how_it_works: "Groups gather recipes and personal history pages online through typensave or on collection sheets, choose cover and divider options, approve a free proof, order at least 100 printed cookbooks, and sell them directly to supporters."
   best_for:
     - "Churches, schools, PTOs/PTAs, civic clubs, bands, historical societies, and community organizations with strong contributor networks."
     - "Groups seeking delayed 37/90-day invoice billing rather than upfront cash outlays."
@@ -160,8 +164,6 @@ content:
     - "100-book minimum order applies; groups need enough recipe contributors and buyers (or meet adult-contributor thresholds for the optional No-Risk Guarantee) to avoid leftover inventory."
     - "Production takes 20–45 business days plus shipping, and the plant closes for two weeks in late December—plan well ahead of holiday sales."
     - "Per-book shipping, optional custom features, and +/-10% printing overruns/underruns affect total invoice cost."
-  summary: "Organizations publish custom fundraising and keepsake cookbooks from member recipes, photos, and community history with a 100-book minimum."
-  how_it_works: "Groups gather recipes and personal history pages online through typensave or on collection sheets, choose cover and divider options, approve a free proof, order at least 100 printed cookbooks, and sell them directly to supporters."
 status:
   lifecycle: "active"
   first_verified_at: "2026-12-15"
@@ -178,7 +180,10 @@ verification:
   verified_by: "FRD editorial research"
   sources:
     - id: "src_000220"
+      type: "official-program"
+      url: "https://www.morriscookbooks.com/fundraising/fundraiser-keepsake-cookbooks.cfm"
       title: "Fundraiser or Keepsake Cookbook? — Morris Press Cookbooks"
+      checked_at: "2026-12-15"
       status: "current"
       supports:
         - path: "identity"
@@ -191,11 +196,11 @@ verification:
           status: "current"
           notes: null
       notes: "Verified eligible group types, fundraising vs. keepsake model, and 800-445-6621 contact."
-      type: "official-program"
-      url: "https://www.morriscookbooks.com/fundraising/fundraiser-keepsake-cookbooks.cfm"
-      checked_at: "2026-12-15"
     - id: "src_000221"
+      type: "terms-or-fees"
+      url: "https://www.morriscookbooks.com/dc/PriceList.pdf"
       title: "Cookbook Base Prices & Optional Features Pricing (PDF, Effective Feb 1, 2025)"
+      checked_at: "2026-12-15"
       status: "current"
       supports:
         - path: "programs.community-and-keepsake-cookbook-fundraising.economics"
@@ -205,11 +210,11 @@ verification:
           status: "current"
           notes: null
       notes: "Verified 100-book minimum, Feb 1, 2025 base price grid ($2.30–$12.85/book), suggested retail ($12–$36), and optional feature pricing."
-      type: "terms-or-fees"
-      url: "https://www.morriscookbooks.com/dc/PriceList.pdf"
-      checked_at: "2026-12-15"
     - id: "src_000222"
+      type: "terms-or-fees"
+      url: "https://www.morriscookbooks.com/ordering/ordering-terms.cfm"
       title: "Ordering & Terms — Morris Press Cookbooks"
+      checked_at: "2026-12-15"
       status: "current"
       supports:
         - path: "programs.community-and-keepsake-cookbook-fundraising.economics"
@@ -222,11 +227,11 @@ verification:
           status: "current"
           notes: null
       notes: "Verified 37/90-day nonprofit credit terms, 50% family/business deposit, 10% overrun/underrun custom, free proof, and APO/FPO/US territory rules."
-      type: "terms-or-fees"
-      url: "https://www.morriscookbooks.com/ordering/ordering-terms.cfm"
-      checked_at: "2026-12-15"
     - id: "src_000223"
+      type: "official-program"
+      url: "https://www.morriscookbooks.com/ordering/production-shipping.cfm"
       title: "Production & Shipping — Morris Press Cookbooks"
+      checked_at: "2026-12-15"
       status: "current"
       supports:
         - path: "programs.community-and-keepsake-cookbook-fundraising.timing"
@@ -236,20 +241,17 @@ verification:
           status: "current"
           notes: null
       notes: "Verified 20–25 and 35–45 business-day production schedules, RUSH 20%/$200 min service, 3% free books, late-December shutdown, and 2–5 day US shipping."
-      type: "official-program"
-      url: "https://www.morriscookbooks.com/ordering/production-shipping.cfm"
-      checked_at: "2026-12-15"
     - id: "src_000224"
+      type: "terms-or-fees"
+      url: "https://www.morriscookbooks.com/ordering/no-risk-guarantee.cfm"
       title: "No-Risk Guarantee — Morris Press Cookbooks"
+      checked_at: "2026-12-15"
       status: "current"
       supports:
         - path: "programs.community-and-keepsake-cookbook-fundraising.economics"
           status: "current"
           notes: null
       notes: "Verified No-Risk Guarantee return conditions and recipe contributor minimums."
-      type: "terms-or-fees"
-      url: "https://www.morriscookbooks.com/ordering/no-risk-guarantee.cfm"
-      checked_at: "2026-12-15"
 provenance:
   discovered_via:
     - "editorial-research"
