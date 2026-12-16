@@ -973,7 +973,8 @@ button.semantic-group:disabled {
     align-content: start;
   }
   .provider-card-footer {
-    align-self: end;
+    align-self: stretch;
+    align-items: center;
     flex-wrap: wrap;
     gap: 0.5rem;
     margin-top: 0;
