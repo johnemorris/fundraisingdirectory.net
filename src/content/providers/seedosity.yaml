@@ -1,5 +1,5 @@
 meta:
-  id: "prov_500060"
+  id: "prov_000055"
   schema_version: 2
   created_at: "2026-12-16"
   created_by: "user_000001"
@@ -40,7 +40,7 @@ classification:
     - "own-organization"
     - "open-or-unspecified-cause"
 programs:
-  - id: "prog_590050"
+  - id: "prog_000082"
     name: "Voluntary Business Support & Content Pages"
     slug: "voluntary-business-support-and-content-pages"
     url: "https://seedosity.com/"
@@ -171,7 +171,7 @@ verification:
   reviewed_by: "FRD editorial research"
   verified_by: "FRD editorial research"
   sources:
-    - id: "src_591252"
+    - id: "src_000239"
       type: "official-provider"
       title: "Seedosity Homepage"
       url: "https://seedosity.com/"
@@ -187,7 +187,7 @@ verification:
           status: "current"
           notes: null
       notes: "Verified live homepage, product model, Discover December 2026 note, and support@seedosity.com contact."
-    - id: "src_591253"
+    - id: "src_000240"
       type: "official-provider"
       title: "Voluntary support explained and service limits | Seedosity"
       url: "https://seedosity.com/terms"
@@ -203,7 +203,7 @@ verification:
           status: "current"
           notes: null
       notes: "Verified 10% + $0.30 Seedosity fee, separate Stripe processing, U.S. small business eligibility, no tax deduction, and refund/closure rules."
-    - id: "src_591254"
+    - id: "src_000241"
       type: "direct-provider-contact"
       title: "Provider submission (Dec 13, 2026)"
       url: "https://seedosity.com/"
