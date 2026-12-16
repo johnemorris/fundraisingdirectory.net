@@ -194,3 +194,13 @@ test("research verification status is independent of logo availability and omits
   assert.doesNotMatch(directorySource, /Research in progress/);
   assert.match(directorySource, /hasVerifiedResearchSources/);
 });
+
+test("shared provider cards use CSS Grid subgrid alignment globally without directory-index flex override", async () => {
+  const [css, directorySource] = await Promise.all([
+    readFile("src/styles/providers.css", "utf8"),
+    readFile("src/components/directory/ProviderDirectory.astro", "utf8"),
+  ]);
+  assert.match(css, /grid-template-rows:\s*subgrid/);
+  assert.match(css, /\.provider-card\[hidden\]\s*\{\s*display:\s*none;/);
+  assert.doesNotMatch(directorySource, /\.directory-index \.provider-card\)\s*\{\s*display:\s*flex;\s*grid-row:\s*auto;/);
+});
