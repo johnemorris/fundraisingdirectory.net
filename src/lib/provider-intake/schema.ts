@@ -9,6 +9,7 @@ import {
   programRequirementsSchema,
   programTimingSchema,
   PROGRAM_ECONOMICS_MODES,
+  publicContactSchema,
   publicDateSchema,
   SOURCE_REVIEW_STATES,
 } from "../../data/providerSchema.ts";
@@ -121,6 +122,7 @@ export const intakeRecordSchema = z.object({
     website: z.string().url().optional(),
     fundraising_url: nullableUrl.optional(),
     logo: nullableUrl.optional(),
+    contact: publicContactSchema.optional(),
   }),
   classification: z.object({
     methods: z.array(fundraisingMethodSchema).min(1).optional(),

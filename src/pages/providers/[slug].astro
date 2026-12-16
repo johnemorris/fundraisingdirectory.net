@@ -196,7 +196,22 @@ const sharedEconomicsRows = provider.data.economics?.status === "known"
       <section class:list={["research-columns", `research-columns-${researchColumnCount}`]} aria-label="Provider decision details">
         {content.best_for.length > 0 && <div><p class="eyebrow">Potential fit</p><h2>Best for</h2><ul class="clean-list">{content.best_for.map((item) => <li>{item}</li>)}</ul></div>}
         {content.considerations.length > 0 && <div><p class="eyebrow eyebrow-purple">Before you choose</p><h2>Requirements &amp; considerations</h2><ul class="clean-list">{content.considerations.map((item) => <li>{item}</li>)}</ul></div>}
-        <div><p class="eyebrow">Availability</p><h2>Where it operates</h2><p>{availabilitySummary}</p>{geography.notes && <p class="muted-copy">{geography.notes}</p>}</div>
+        <div>
+          <p class="eyebrow">Availability</p>
+          <h2>Where it operates</h2>
+          <p>{availabilitySummary}</p>
+          {geography.notes && <p class="muted-copy">{geography.notes}</p>}
+          {identity.contact && (identity.contact.phone || identity.contact.email) && (
+            <div class="public-contact">
+              <h3>Public contact</h3>
+              <p class="public-contact-links">
+                {identity.contact.phone && <span>Phone: <a href={`tel:${identity.contact.phone.replace(/[^\d+]/g, "")}`}>{identity.contact.phone}</a></span>}
+                {identity.contact.email && <span>Email: <a href={`mailto:${identity.contact.email}`}>{identity.contact.email}</a></span>}
+              </p>
+              {identity.contact.notes && <p class="muted-copy">{identity.contact.notes}</p>}
+            </div>
+          )}
+        </div>
       </section>
 
       {relatedTopics.length > 0 && <RelatedTopics title="Related fundraising guides" items={relatedTopics.map((route) => ({ title: route.title, href: topicPath(route.path) }))} />}
@@ -242,6 +257,25 @@ const sharedEconomicsRows = provider.data.economics?.status === "known"
 </SiteLayout>
 
 <style lang="scss">
+  .public-contact {
+    margin-top: 1.25rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--provider-border);
+
+    h3 {
+      margin: 0 0 0.4rem;
+      color: var(--ink);
+      font-size: 1rem;
+    }
+  }
+
+  .public-contact-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem 1rem;
+    margin: 0 0 0.35rem;
+  }
+
   // Text-only profiles need no reserved hero-image row.
   @media (min-width: 64rem) {
     .provider-hero:not(.provider-hero-with-visual) {

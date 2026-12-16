@@ -435,6 +435,12 @@ export const providerProgramSchema = z.object({
   }
 });
 
+export const publicContactSchema = z.object({
+  email: z.string().email().nullable().optional(),
+  phone: z.string().min(1).nullable().optional(),
+  notes: nullableText.optional(),
+});
+
 export const providerSchema = z.object({
   meta: z.object({
     id: z.string().regex(/^prov_\d{6}$/),
@@ -471,6 +477,7 @@ export const providerSchema = z.object({
     website: z.string().url(),
     fundraising_url: z.string().url().nullable(),
     logo: z.string().url().nullable(),
+    contact: publicContactSchema.optional(),
   }),
   classification: z.object({
     methods: z.array(fundraisingMethodSchema).min(1),
