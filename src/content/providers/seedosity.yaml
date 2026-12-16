@@ -1,0 +1,246 @@
+meta:
+  id: "prov_500060"
+  schema_version: 2
+  created_at: "2026-12-16"
+  created_by: "user_000001"
+  modified_at: "2026-12-16"
+  modified_by: "user_000001"
+  deleted: false
+  deleted_at: null
+  deleted_by: null
+  deletion_reason: null
+identity:
+  brand_id: "brand-seedosity"
+  name: "Seedosity"
+  slug: "seedosity"
+  legal_name: null
+  aliases: []
+  website: "https://seedosity.com/"
+  fundraising_url: "https://seedosity.com/"
+  logo: null
+  contact:
+    email: "support@seedosity.com"
+    phone: null
+    notes: "Official support email published on seedosity.com and seedosity.com/terms."
+classification:
+  methods:
+    - "crowdfunding"
+  products_services:
+    - "crowdfunding-platform"
+  organizations:
+    - "individuals-personal-causes"
+    - "arts-music-performance"
+    - "clubs-community"
+  outcomes:
+    - "cash"
+  capabilities:
+    - "crowdfunding-pages"
+    - "recurring-giving"
+  beneficiary_types:
+    - "own-organization"
+    - "open-or-unspecified-cause"
+programs:
+  - id: "prog_590050"
+    name: "Voluntary Business Support & Content Pages"
+    slug: "voluntary-business-support-and-content-pages"
+    url: "https://seedosity.com/"
+    method: "crowdfunding"
+    products_services:
+      - "crowdfunding-platform"
+    channels:
+      - "online"
+    online_ordering: true
+    fulfillment:
+      - "not-applicable"
+    inventory_model: "not-applicable"
+    upfront_cost: "none"
+    ease_to_raise: null
+    summary: "Independent U.S. business owners, shops, and working studios create a free page to share goals and behind-the-scenes photos, videos, and notes, and—where support is enabled—receive voluntary one-time or monthly contributions from customers and followers."
+    economics_mode: "program-specific"
+    economics:
+      status: "known"
+      arrangements:
+        - type: "upfront-cost"
+          value:
+            kind: "amount"
+            amount: 0
+            currency: "USD"
+          basis: "Creating a business page, following, and sharing are free"
+          conditions: []
+          caveats: []
+        - type: "platform-fee"
+          value:
+            kind: "variable"
+            description: "10% platform fee + $0.30 Seedosity transaction fee per successful support payment"
+          basis: "10% platform fee plus $0.30 Seedosity transaction fee per successful support payment"
+          conditions:
+            - "Deducted from the support amount before tax"
+          caveats:
+            - "Official terms illustrate a $10 support payment with Stripe's standard 2.9% + $0.30 U.S. domestic card rate resulting in $8.11 net to the business ($1.00 platform fee, $0.30 Seedosity fee, $0.59 Stripe fee); illustration is not a guaranteed rate or payout."
+        - type: "processing-fee"
+          value:
+            kind: "variable"
+            description: "Separate Stripe card processing fee deducted from the business's proceeds"
+          basis: "Per successful support payment"
+          conditions:
+            - "Seedosity does not add a card surcharge to the supporter's checkout total"
+          caveats:
+            - "Checkout charges the supporter's chosen amount in USD and adds no separate tax line."
+      notes:
+        - "Verified against seedosity.com/terms: 10% platform fee + $0.30 Seedosity transaction fee per successful payment, plus separate Stripe card processing deducted from business proceeds."
+    requirements:
+      status: "known"
+      legal_status: []
+      age_range: null
+      grade_range: null
+      participation_requirements:
+        - "Listings are for currently operating U.S. small businesses."
+        - "Owners must confirm their email, complete required profile fields, and be authorized to represent the business."
+        - "Checkout and payouts require separate Stripe checks."
+      minimum_group_size: null
+      minimum_order: null
+      minimum_sales: null
+      other_restrictions:
+        - "Voluntary support only: businesses may not offer goods, perks, repayment, ownership, or investment returns in exchange for support."
+        - "No charitable tax deduction is promised."
+        - "Email confirmation or a published page does not mean Seedosity independently verified the business."
+      editorial_summary: "Currently operating U.S. small businesses only; checkout and payouts require separate Stripe verification."
+    timing:
+      status: "known"
+      setup_lead_time: null
+      campaign_duration:
+        open_ended: true
+      fulfillment_time: null
+      funds_available_time: null
+      payout_time: null
+      payout_schedules: []
+      notes:
+        - "One-time support does not renew; monthly support (if offered and authorized) can be changed or canceled in My Backing, though cancellation does not refund earlier payments."
+        - "Discover feed is noted on seedosity.com as opening December 2026."
+    logistics:
+      status: "known"
+      notes:
+        - "No extra rewards to make or orders to fulfill; updates are for following the work."
+        - "Refund requests, unfamiliar charges, or missing receipts are handled via Seedosity Support (support@seedosity.com), though a request does not guarantee a refund."
+        - "Businesses that permanently close must report the closure in their business workspace no later than the last day of operation and stop requesting support."
+    outcomes:
+      - "cash"
+    capabilities:
+      - "crowdfunding-pages"
+      - "recurring-giving"
+    beneficiary_types:
+      - "own-organization"
+      - "open-or-unspecified-cause"
+geography:
+  scope:
+    - "us-nationwide"
+  countries:
+    - "US"
+  states: []
+  regions: []
+  notes: "Listings are for currently operating U.S. small businesses; checkout is in U.S. dollars."
+content:
+  summary: "Independent U.S. business owners, shops, and working studios share goals and behind-the-scenes updates and receive voluntary customer support."
+  how_it_works: "Business owners create a free Seedosity page and post photos, videos, and notes about their work. Where support is enabled, customers and followers can contribute voluntarily once or monthly via Stripe. Voluntary support is not a charitable donation, loan, investment, or purchase, and no goods, perks, or tax deductions are promised."
+  process_steps:
+    - title: "Create a free business page"
+      description: "Currently operating U.S. small businesses confirm their email, complete profile details, and share goals and behind-the-scenes photos, videos, or notes."
+    - title: "Enable Stripe checkout"
+      description: "Businesses complete separate Stripe checks to enable voluntary one-time or monthly support in U.S. dollars."
+    - title: "Receive voluntary support"
+      description: "Followers can follow for free or contribute voluntarily with no rewards to fulfill; Seedosity deducts 10% + $0.30 per successful payment plus separate Stripe processing."
+  best_for:
+    - "Independent business owners, shops, and working studios in the U.S. that already share behind-the-scenes content and want a direct way for customers to follow and support their work."
+  considerations:
+    - "Voluntary support is not a charitable contribution, loan, investment, or purchase; no charitable tax deduction is promised and no goods, perks, or financial returns are owed."
+    - "Support cannot guarantee a business's success, continued operation, or achievement of its goals."
+    - "Seedosity deducts a 10% platform fee plus $0.30 per successful payment, and Stripe card processing is deducted separately from business proceeds."
+    - "Published pages do not mean Seedosity independently verified the business; checkout and payouts require separate Stripe checks."
+status:
+  lifecycle: "active"
+  first_verified_at: "2026-12-16"
+  last_verified_at: "2026-12-16"
+  next_review_at: null
+  inactive_since: null
+  inactive_reason: null
+verification:
+  level: "verified"
+  review_status: "current"
+  completeness: "anchor-quality"
+  first_researched_at: "2026-12-16"
+  reviewed_by: "FRD editorial research"
+  verified_by: "FRD editorial research"
+  sources:
+    - id: "src_591252"
+      type: "official-provider"
+      title: "Seedosity Homepage"
+      url: "https://seedosity.com/"
+      publisher: "Seedosity"
+      retrieved_at: "2026-12-16"
+      checked_at: "2026-12-16"
+      status: "current"
+      supports:
+        - path: "identity"
+          status: "current"
+          notes: null
+        - path: "content"
+          status: "current"
+          notes: null
+      notes: "Verified live homepage, product model, Discover December 2026 note, and support@seedosity.com contact."
+    - id: "src_591253"
+      type: "official-provider"
+      title: "Voluntary support explained and service limits | Seedosity"
+      url: "https://seedosity.com/terms"
+      publisher: "Seedosity"
+      retrieved_at: "2026-12-16"
+      checked_at: "2026-12-16"
+      status: "current"
+      supports:
+        - path: "programs"
+          status: "current"
+          notes: "Verified economics and requirements"
+        - path: "geography"
+          status: "current"
+          notes: null
+      notes: "Verified 10% + $0.30 Seedosity fee, separate Stripe processing, U.S. small business eligibility, no tax deduction, and refund/closure rules."
+    - id: "src_591254"
+      type: "direct-provider-contact"
+      title: "Provider submission (Dec 13, 2026)"
+      url: "https://seedosity.com/"
+      publisher: "Seedosity"
+      retrieved_at: "2026-12-13"
+      checked_at: "2026-12-16"
+      status: "current"
+      supports:
+        - path: "identity.contact"
+          status: "current"
+          notes: null
+        - path: "classification"
+          status: "current"
+          notes: null
+      notes: "Inbound provider submission received December 13, 2026 requesting Crowdfunding / Other for independent business owners, shops, and working studios."
+provenance:
+  discovered_via:
+    - "provider-submission"
+  intake_origins:
+    - "provider-submission"
+  legacy:
+    listed: false
+    name: null
+    url: null
+commercial_research:
+  affiliate_status: "none-found"
+  affiliate_program_url: null
+  affiliate_network: null
+  commission_structure: null
+  cookie_duration_days: null
+  eligibility_requirements: null
+  checked_at: "2026-12-16"
+  approved_destination_url: null
+  internal_notes: "Standard free listing; no affiliate or sponsorship relationship."
+affiliation:
+  type: "none"
+  disclosure_required: false
+editorial:
+  featured: false
+  profile_layout: "hybrid"
