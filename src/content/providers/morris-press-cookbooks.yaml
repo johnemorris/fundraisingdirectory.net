@@ -157,6 +157,13 @@ geography:
 content:
   summary: "Organizations publish custom fundraising and keepsake cookbooks from member recipes, photos, and community history with a 100-book minimum."
   how_it_works: "Groups gather recipes and personal history pages online through typensave or on collection sheets, choose cover and divider options, approve a free proof, order at least 100 printed cookbooks, and sell them directly to supporters."
+  process_steps:
+    - title: "Collect your community’s recipes"
+      description: "Gather recipes and personal stories through typensave or on collection sheets."
+    - title: "Design the cookbook and approve your proof"
+      description: "Choose covers and dividers, review the free proof and check your production, shipping and payment terms."
+    - title: "Order and sell your cookbooks"
+      description: "Order at least 100 copies and distribute them to supporters. Price the books with print and delivery costs in mind."
   best_for:
     - "Churches, schools, PTOs/PTAs, civic clubs, bands, historical societies, and community organizations with strong contributor networks."
     - "Groups seeking delayed 37/90-day invoice billing rather than upfront cash outlays."
@@ -276,3 +283,4 @@ affiliation:
   disclosure_required: false
 editorial:
   featured: false
+  profile_layout: "hybrid"

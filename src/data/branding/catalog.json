@@ -3974,5 +3974,41 @@
       "restrictions": "Preserve the official proportions, colors and identity. Independent business identification only; no affiliation or endorsement implied. Any identified source-specific restriction is recorded in the acquisition ledger."
     },
     "category": "fundraising"
+  },
+  {
+    "id": "brand-beacon-design",
+    "name": "Beacon Design",
+    "category": "fundraising",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "restricted",
+      "basis": [
+        {
+          "url": "https://beacondesign.com/terms-of-use/",
+          "checked_at": "2026-12-16",
+          "notes": "Official header identifies the logo. Website terms reserve trademark and image reuse rights and require written consent for redistribution. No authorized public media asset was verified."
+        }
+      ],
+      "restrictions": "Official header identifies the logo. Website terms reserve trademark and image reuse rights and require written consent for redistribution. No authorized public media asset was verified."
+    }
+  },
+  {
+    "id": "brand-tom-pollard-designs",
+    "name": "Tom Pollard Designs",
+    "category": "fundraising",
+    "variants": {},
+    "colors": [],
+    "usage": {
+      "status": "pending",
+      "basis": [
+        {
+          "url": "https://tompollarddesigns.com/ornament-pricing/",
+          "checked_at": "2026-12-16",
+          "notes": "The official public page exposes its header artwork URL, but direct asset retrieval returned HTTP 403. No downloadable alternate official asset was verified."
+        }
+      ],
+      "restrictions": "The official public page exposes its header artwork URL, but direct asset retrieval returned HTTP 403. No downloadable alternate official asset was verified."
+    }
   }
 ]

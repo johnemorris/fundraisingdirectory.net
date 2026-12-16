@@ -126,15 +126,15 @@ test("opt-in hybrid profile presentation uses canonical data and isolates other 
 
   assert.equal(bricks.editorial.profile_layout, "hybrid");
   assert.equal(bricks.content.process_steps?.length, 3);
-  assert.equal(squareOne.editorial.profile_layout, undefined);
-  assert.equal(morris.editorial.profile_layout, undefined);
+  assert.equal(squareOne.editorial.profile_layout, "hybrid");
+  assert.equal(morris.editorial.profile_layout, "hybrid");
   assert.equal(zeffy.editorial.profile_layout, undefined);
 
   const steps = deriveProcessSteps(bricks.content);
   assert.equal(steps.length, 3);
   assert.equal(steps[0].title, bricks.content.process_steps[0].title);
 
-  const fallbackSteps = deriveProcessSteps(squareOne.content);
+  const fallbackSteps = deriveProcessSteps({ ...squareOne.content, process_steps: undefined });
   assert.ok(fallbackSteps.length >= 1 && fallbackSteps.length <= 3);
 
   const primaryPresentation = resolveProgramPresentation(bricks, bricks.programs[0], { includeExpired: true });

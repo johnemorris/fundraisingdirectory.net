@@ -282,9 +282,7 @@ export function buildHybridEssentialFacts(
   const primaryProgram = provider.programs[0];
   const upfrontValue = primaryProgram && primaryProgram.upfront_cost !== "unknown"
     ? formatProviderLabel(primaryProgram.upfront_cost)
-    : primaryPresentation?.economics?.status === "known"
-      ? formatProviderLabel(primaryPresentation.economics.upfront_cost)
-      : "Check program terms";
+    : "Check program terms";
 
   const channels = [...new Set(provider.programs.flatMap((program) => program.channels))].map(formatProviderLabel);
   const fulfillmentValues = primaryProgram

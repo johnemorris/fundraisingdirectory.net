@@ -1,0 +1,774 @@
+[
+  {
+    "record_type": "provider",
+    "origin": "internal-research",
+    "identity": {
+      "name": "Beacon Design",
+      "slug": "beacon-design",
+      "website": "https://beacondesign.com/",
+      "fundraising_url": "https://beacondesign.com/industry-specific-ornaments/custom-non-profit-organization-ornaments/",
+      "brand_id": "brand-beacon-design",
+      "contact": {
+        "phone": "800-521-5001",
+        "email": "info@beacondesign.com"
+      }
+    },
+    "classification": {
+      "methods": [
+        "product-sales"
+      ],
+      "products_services": [
+        "commemorative-keepsakes"
+      ],
+      "organizations": [
+        "nonprofits-charities",
+        "churches-faith"
+      ],
+      "outcomes": [
+        "cash"
+      ],
+      "beneficiary_types": [
+        "own-organization"
+      ]
+    },
+    "programs": [
+      {
+        "slug": "custom-ornament-fundraising",
+        "name": "Custom Ornament Fundraising",
+        "url": "https://beacondesign.com/industry-specific-ornaments/custom-non-profit-organization-ornaments/",
+        "summary": "Commission brass ornaments for an annual fundraiser, anniversary or donor campaign.",
+        "method": "product-sales",
+        "products_services": [
+          "commemorative-keepsakes"
+        ],
+        "organizations": [],
+        "channels": [
+          "hybrid"
+        ],
+        "online_ordering": null,
+        "fulfillment": [
+          "provider-delivery",
+          "group-distribution"
+        ],
+        "inventory_model": "varies",
+        "upfront_cost": "unknown",
+        "ease_to_raise": null,
+        "economics_mode": "program-specific",
+        "economics": {
+          "status": "known",
+          "arrangements": [
+            {
+              "type": "minimum-order",
+              "value": {
+                "kind": "variable",
+                "description": "250 ornaments on the first custom order, 150 on reorders"
+              },
+              "basis": "Fully custom designs",
+              "conditions": [],
+              "caveats": []
+            },
+            {
+              "type": "upfront-cost",
+              "value": {
+                "kind": "variable",
+                "description": "Published planning range of $8 to $20+ each, typically $10 to $13"
+              },
+              "basis": "Quote depends on finish, size, quantity and packaging",
+              "conditions": [
+                "One art revision is included. Extra revisions and artwork on a cancelled or abandoned project can cost extra.",
+                "Ask what payment or deposit is due and when."
+              ],
+              "caveats": []
+            },
+            {
+              "type": "product-sale-profit",
+              "value": {
+                "kind": "variable",
+                "description": "Your sales revenue minus product, setup, delivery and distribution costs"
+              },
+              "basis": "Group sets supporter prices and keeps what remains",
+              "conditions": [
+                "Unsold stock can reduce or eliminate profit."
+              ],
+              "caveats": []
+            }
+          ],
+          "notes": []
+        },
+        "requirements": {
+          "status": "known",
+          "legal_status": [],
+          "age_range": null,
+          "grade_range": null,
+          "participation_requirements": [
+            "Use the nonprofit inquiry form or call with your idea, quantity and target date. Beacon sells wholesale to businesses and organizations, and wholesale registration asks for tax ID and business details."
+          ],
+          "minimum_group_size": null,
+          "minimum_order": {
+            "kind": "quantity",
+            "amount": 250,
+            "unit": "ornaments"
+          },
+          "minimum_sales": null,
+          "other_restrictions": [
+            "Beacon generally treats accepted orders as noncancelable and does not accept returns of approved custom items that meet specifications."
+          ],
+          "editorial_summary": null
+        },
+        "timing": {
+          "status": "known",
+          "notes": [
+            "Plan for about two to three weeks for initial art and four to six weeks for production after final approval. Complexity, quantity and season affect timing. Custom packaging generally adds a week. Confirm timing for large or rush orders and allow time for freight."
+          ]
+        },
+        "logistics": {
+          "status": "known",
+          "notes": [
+            "The terms list FOB Lincoln, Rhode Island, with freight prepaid and added to the invoice unless arranged otherwise. Ask for the freight total and confirm delivery to your ZIP.",
+            "Plan for group distribution. Direct-to-supporter fulfillment was not confirmed. Report damage or discrepancies within 10 days of receipt."
+          ]
+        }
+      }
+    ],
+    "geography": {
+      "scope": [
+        "us-nationwide"
+      ],
+      "countries": [
+        "US"
+      ],
+      "notes": "US examples and manufacturing in Lincoln, Rhode Island. Confirm delivery, freight and any destination restrictions for your order."
+    },
+    "content": {
+      "summary": "Create a custom brass ornament your supporters can buy or collect each year. Beacon designs and manufactures the pieces, and your group runs the sale.",
+      "how_it_works": "Share your idea, quantity and event date for a quote. Review the design and confirm the order, freight and payment terms. Set a supporter price and distribute the ornaments when they arrive.",
+      "best_for": [
+        "Nonprofits, churches and civic or alumni groups with enough demand to order at least 250 pieces."
+      ],
+      "considerations": [
+        "Budget for a bulk order and ask for the total including freight and packaging before setting a sale price. Deposit and supporter fulfillment terms need a quote.",
+        "Smaller open-line orders have separate wholesale terms. The custom design minimum applies to new designs."
+      ]
+    },
+    "publication": {
+      "lifecycle": "active"
+    },
+    "sources": [
+      {
+        "url": "https://beacondesign.com/industry-specific-ornaments/custom-non-profit-organization-ornaments/",
+        "title": "Nonprofit fundraising ornaments",
+        "source_type": "official-provider",
+        "supports": [
+          "classification",
+          "content",
+          "programs.custom-ornament-fundraising.summary",
+          "programs.custom-ornament-fundraising.requirements"
+        ],
+        "notes": "Documents annual nonprofit ornament fundraising and the 250-piece minimum.",
+        "checked_at": "2026-12-16"
+      },
+      {
+        "url": "https://beacondesign.com/custom-ornaments-creation/",
+        "title": "Custom ornament creation and FAQ",
+        "source_type": "official-provider",
+        "supports": [
+          "identity.contact",
+          "geography",
+          "programs.custom-ornament-fundraising.requirements",
+          "programs.custom-ornament-fundraising.timing",
+          "programs.custom-ornament-fundraising.economics"
+        ],
+        "notes": "Documents custom manufacturing, contact details, revisions, quantities and typical production.",
+        "checked_at": "2026-12-16"
+      },
+      {
+        "url": "https://beacondesign.com/design-options/",
+        "title": "Custom design options and estimated prices",
+        "source_type": "official-provider",
+        "supports": [
+          "programs.custom-ornament-fundraising.economics",
+          "programs.custom-ornament-fundraising.timing"
+        ],
+        "notes": "Published planning range and design timing.",
+        "checked_at": "2026-12-16"
+      },
+      {
+        "url": "https://beacondesign.com/terms-of-sale/",
+        "title": "Terms of sale",
+        "source_type": "official-provider",
+        "supports": [
+          "programs.custom-ornament-fundraising.logistics",
+          "programs.custom-ornament-fundraising.requirements"
+        ],
+        "notes": "Freight terms, damage reporting and approved custom-product return restrictions.",
+        "checked_at": "2026-12-16"
+      },
+      {
+        "url": "https://beacondesign.com/register/",
+        "title": "Wholesale registration requirements",
+        "source_type": "official-provider",
+        "supports": [
+          "programs.custom-ornament-fundraising.requirements"
+        ],
+        "notes": "Wholesale registration is for businesses and organizations.",
+        "checked_at": "2026-12-16"
+      }
+    ],
+    "verification": {
+      "status": "partially-verified",
+      "first_researched_at": "2026-12-16",
+      "first_verified_at": "2026-12-16",
+      "last_verified_at": "2026-12-16",
+      "reviewer": "FRD editorial research"
+    },
+    "completeness": "standard",
+    "commercial_research": {
+      "affiliate_status": "unknown"
+    },
+    "workflow": {
+      "approved": true,
+      "approved_by": "FRD editorial research (feature branch onboarding)",
+      "approved_at": "2026-12-16"
+    }
+  },
+  {
+    "record_type": "provider",
+    "origin": "internal-research",
+    "identity": {
+      "name": "Tom Pollard Designs",
+      "slug": "tom-pollard-designs",
+      "website": "https://tompollarddesigns.com/",
+      "fundraising_url": "https://tompollarddesigns.com/fundraising/",
+      "brand_id": "brand-tom-pollard-designs",
+      "contact": {
+        "phone": "800-231-4788",
+        "email": "info@tompollarddesigns.com"
+      }
+    },
+    "classification": {
+      "methods": [
+        "product-sales"
+      ],
+      "products_services": [
+        "commemorative-keepsakes"
+      ],
+      "organizations": [
+        "schools",
+        "pto-pta",
+        "churches-faith",
+        "nonprofits-charities",
+        "sports-athletics"
+      ],
+      "outcomes": [
+        "cash"
+      ],
+      "beneficiary_types": [
+        "own-organization"
+      ]
+    },
+    "programs": [
+      {
+        "slug": "custom-brass-ornaments",
+        "name": "Custom Brass Ornament Fundraiser",
+        "url": "https://tompollarddesigns.com/fundraising/custom-ornament-fundraiser/",
+        "summary": "Create a new brass ornament for your community, school or anniversary. You set the sale price.",
+        "method": "product-sales",
+        "products_services": [
+          "commemorative-keepsakes"
+        ],
+        "organizations": [],
+        "channels": [
+          "hybrid"
+        ],
+        "online_ordering": null,
+        "fulfillment": [
+          "provider-delivery",
+          "group-distribution",
+          "direct-to-supporter"
+        ],
+        "inventory_model": "preorder",
+        "upfront_cost": "required",
+        "ease_to_raise": null,
+        "economics_mode": "program-specific",
+        "economics": {
+          "status": "known",
+          "arrangements": [
+            {
+              "type": "minimum-order",
+              "value": {
+                "kind": "variable",
+                "description": "50 single-piece or 100 multi-piece or decal ornaments"
+              },
+              "basis": "Minimum varies by design",
+              "conditions": [],
+              "caveats": []
+            },
+            {
+              "type": "upfront-cost",
+              "value": {
+                "kind": "amount",
+                "amount": 395,
+                "currency": "USD"
+              },
+              "basis": "One-time artwork and tooling for standard custom brass. Reorders exclude this fee.",
+              "conditions": [
+                "The $200 nonrefundable artwork deposit counts toward the $395 fee. Orders of 1,000 or more require 50% before production. Remaining balance is due before shipping."
+              ],
+              "caveats": []
+            },
+            {
+              "type": "upfront-cost",
+              "value": {
+                "kind": "variable",
+                "description": "Single-piece tiers run from $10 each at 50–99 pieces to $6 each at 400–599. Multi-piece tiers are $10 each at 100–249 and $9.50 each at 250–499."
+              },
+              "basis": "Decal styles cost $9 each at 100–199, $8.50 at 200–299 and $8 at 300–399. Standard brass includes two art edits. Additional colors cost $100 setup plus $0.10 per piece per color. Ask about higher quantities and packaging.",
+              "conditions": [],
+              "caveats": []
+            },
+            {
+              "type": "product-sale-profit",
+              "value": {
+                "kind": "variable",
+                "description": "Your sales revenue minus product, setup, delivery and distribution costs"
+              },
+              "basis": "Group sets supporter prices and keeps what remains",
+              "conditions": [
+                "Unsold stock can reduce or eliminate profit."
+              ],
+              "caveats": []
+            }
+          ],
+          "notes": []
+        },
+        "requirements": {
+          "status": "known",
+          "legal_status": [],
+          "age_range": null,
+          "grade_range": null,
+          "participation_requirements": [
+            "Send reference artwork or an idea, approve the proof and confirm quantities. Approved color artwork can be requested for presales."
+          ],
+          "minimum_group_size": null,
+          "minimum_order": {
+            "kind": "quantity",
+            "amount": 50,
+            "unit": "ornaments"
+          },
+          "minimum_sales": null,
+          "other_restrictions": [
+            "Custom ornaments cannot be returned for unsold inventory. Multi-piece orders do not qualify for rush production."
+          ],
+          "editorial_summary": null
+        },
+        "timing": {
+          "status": "known",
+          "notes": [
+            "Allow roughly two weeks for art, longer with revisions, then six to eight weeks of production. Allow extra time for transit. Rush availability and fees depend on the design and season."
+          ]
+        },
+        "logistics": {
+          "status": "known",
+          "notes": [
+            "Standard custom brass pricing includes shipping to one location. Confirm rush and destination charges in the quote. Optional direct shipping is listed at $50 plus postage and $1.50 handling per package when the group supplies supporter names and addresses.",
+            "Basic sleeves need assembly by the group. Paid gift-box options arrive assembled."
+          ]
+        }
+      },
+      {
+        "slug": "mascot-ornaments",
+        "name": "School and Team Mascot Ornaments",
+        "url": "https://tompollarddesigns.com/fundraising/mascot-ornament-fundraiser/",
+        "summary": "Sell an undated ornament with your school or team mascot, with separate pricing and quantities.",
+        "method": "product-sales",
+        "products_services": [
+          "commemorative-keepsakes"
+        ],
+        "organizations": [
+          "booster-clubs"
+        ],
+        "channels": [
+          "hybrid"
+        ],
+        "online_ordering": null,
+        "fulfillment": [
+          "provider-delivery",
+          "group-distribution"
+        ],
+        "inventory_model": "preorder",
+        "upfront_cost": "required",
+        "ease_to_raise": null,
+        "economics_mode": "program-specific",
+        "economics": {
+          "status": "known",
+          "arrangements": [
+            {
+              "type": "minimum-order",
+              "value": {
+                "kind": "variable",
+                "description": "200 for a first order, 100 on reorders"
+              },
+              "basis": "Mascot program",
+              "conditions": [],
+              "caveats": []
+            },
+            {
+              "type": "upfront-cost",
+              "value": {
+                "kind": "amount",
+                "amount": 6.5,
+                "currency": "USD"
+              },
+              "basis": "Per ornament at the published starting terms",
+              "conditions": [
+                "First order starts at $1,300 before selected extras. Design and first color are included. Each extra color costs $100 setup plus $0.10 per ornament.",
+                "Ask when payment is due. The mascot pages do not confirm a program-specific deposit."
+              ],
+              "caveats": []
+            },
+            {
+              "type": "product-sale-profit",
+              "value": {
+                "kind": "variable",
+                "description": "Your sales revenue minus product, setup, delivery and distribution costs"
+              },
+              "basis": "Group sets supporter prices and keeps what remains",
+              "conditions": [
+                "Unsold stock can reduce or eliminate profit."
+              ],
+              "caveats": []
+            }
+          ],
+          "notes": []
+        },
+        "requirements": {
+          "status": "known",
+          "legal_status": [],
+          "age_range": null,
+          "grade_range": null,
+          "participation_requirements": [
+            "Provide the approved school or team emblem and choose a plated finish."
+          ],
+          "minimum_group_size": null,
+          "minimum_order": {
+            "kind": "quantity",
+            "amount": 200,
+            "unit": "ornaments"
+          },
+          "minimum_sales": null,
+          "other_restrictions": [
+            "Multi-piece and rush orders are excluded. Pop-up designs require the black felt box."
+          ],
+          "editorial_summary": null
+        },
+        "timing": {
+          "status": "known",
+          "notes": [
+            "Confirm mascot production and delivery dates before opening orders. Rush service is unavailable."
+          ]
+        },
+        "logistics": {
+          "status": "known",
+          "notes": [
+            "US shipping is offered. The group assembles the included sleeve and backing. Ask about shipping charges and optional individual fulfillment."
+          ]
+        }
+      },
+      {
+        "slug": "stock-ornament-resale",
+        "name": "Collectible Ornament Bulk Resale",
+        "url": "https://tompollarddesigns.com/fundraising/collectible-ornament-fundraiser/",
+        "summary": "Buy in-stock ornaments in quantity and set your own supporter price.",
+        "method": "product-sales",
+        "products_services": [
+          "commemorative-keepsakes"
+        ],
+        "organizations": [],
+        "channels": [
+          "hybrid"
+        ],
+        "online_ordering": null,
+        "fulfillment": [
+          "provider-delivery",
+          "group-distribution"
+        ],
+        "inventory_model": "upfront-inventory",
+        "upfront_cost": "required",
+        "ease_to_raise": null,
+        "economics_mode": "program-specific",
+        "economics": {
+          "status": "known",
+          "arrangements": [
+            {
+              "type": "upfront-cost",
+              "value": {
+                "kind": "variable",
+                "description": "Ask for volume pricing and stock availability"
+              },
+              "basis": "Organization purchases ornaments in quantity",
+              "conditions": [],
+              "caveats": []
+            },
+            {
+              "type": "product-sale-profit",
+              "value": {
+                "kind": "variable",
+                "description": "Your sales revenue minus product, setup, delivery and distribution costs"
+              },
+              "basis": "Group sets supporter prices and keeps what remains",
+              "conditions": [
+                "Unsold stock can reduce or eliminate profit."
+              ],
+              "caveats": []
+            }
+          ],
+          "notes": []
+        },
+        "requirements": {
+          "status": "known",
+          "legal_status": [],
+          "age_range": null,
+          "grade_range": null,
+          "participation_requirements": [
+            "Ask for a group quote on your chosen stock designs."
+          ],
+          "minimum_group_size": null,
+          "minimum_order": null,
+          "minimum_sales": null,
+          "other_restrictions": [],
+          "editorial_summary": null
+        },
+        "timing": {
+          "status": "known",
+          "notes": [
+            "Confirm current inventory and delivery dates before promoting your sale."
+          ]
+        },
+        "logistics": {
+          "status": "known",
+          "notes": [
+            "Plan to distribute the ornaments. Ask if the quote includes shipping and whether any bulk minimum applies."
+          ]
+        }
+      },
+      {
+        "slug": "tracked-collectible-sales",
+        "name": "Tracked Collectible Ornament Sales",
+        "url": "https://tompollarddesigns.com/fundraising/collectible-ornament-fundraiser/",
+        "summary": "Share a provider-issued link or checkout code and earn a share of tracked shop purchases.",
+        "method": "product-sales",
+        "products_services": [
+          "commemorative-keepsakes"
+        ],
+        "organizations": [],
+        "channels": [
+          "online"
+        ],
+        "online_ordering": true,
+        "fulfillment": [
+          "direct-to-supporter"
+        ],
+        "inventory_model": "no-inventory",
+        "upfront_cost": "none",
+        "ease_to_raise": null,
+        "economics_mode": "program-specific",
+        "economics": {
+          "status": "known",
+          "arrangements": [
+            {
+              "type": "product-sale-profit",
+              "value": {
+                "kind": "percentage",
+                "percent": 25
+              },
+              "basis": "Provider-described proceeds from eligible tracked store purchases",
+              "conditions": [
+                "Paid quarterly. Ask how returns, taxes, shipping and discounts affect eligible proceeds."
+              ],
+              "caveats": []
+            }
+          ],
+          "notes": []
+        },
+        "requirements": {
+          "status": "known",
+          "legal_status": [],
+          "age_range": null,
+          "grade_range": null,
+          "participation_requirements": [
+            "Contact Tom Pollard Designs to set up the group account. Supporters use the group code at checkout."
+          ],
+          "minimum_group_size": null,
+          "minimum_order": null,
+          "minimum_sales": null,
+          "other_restrictions": [],
+          "editorial_summary": null
+        },
+        "timing": {
+          "status": "known",
+          "notes": [
+            "The provider describes quarterly payment. Confirm the payout dates and any threshold."
+          ]
+        },
+        "logistics": {
+          "status": "known",
+          "notes": [
+            "The provider handles online store orders and fulfillment. The group promotes its code and does not buy inventory upfront."
+          ]
+        }
+      }
+    ],
+    "geography": {
+      "scope": [
+        "us-nationwide"
+      ],
+      "countries": [
+        "US"
+      ],
+      "notes": "US shipping is explicit for mascot orders. For the other formats, confirm delivery to your ZIP and any exclusions before opening the fundraiser."
+    },
+    "content": {
+      "summary": "Sell custom brass, mascot or collectible ornaments. Choose between setting your own price and sharing a shop code that earns a percentage for your group.",
+      "how_it_works": "Choose a custom design, bulk stock order or tracked shop sales. For a custom piece, approve artwork and budget for production and delivery. Collect orders and distribute bulk shipments, or let the provider fulfill tracked shop purchases.",
+      "best_for": [
+        "Schools, PTOs, churches, teams and nonprofits selling a keepsake tied to a mascot, milestone or local landmark.",
+        "Groups that prefer to share an online code without buying inventory."
+      ],
+      "considerations": [
+        "Compare the setup fee and quantity rules before collecting money. Custom and mascot orders have different terms.",
+        "Ask for written shipping and payment terms. The tracked shop arrangement pays the organizing group."
+      ]
+    },
+    "publication": {
+      "lifecycle": "active"
+    },
+    "sources": [
+      {
+        "url": "https://tompollarddesigns.com/fundraising/",
+        "title": "Ornament fundraising options",
+        "source_type": "official-provider",
+        "supports": [
+          "classification",
+          "content",
+          "programs.custom-brass-ornaments.summary",
+          "programs.custom-brass-ornaments.economics"
+        ],
+        "notes": "Documents organization types, custom resale and the separate mascot and collectible formats.",
+        "checked_at": "2026-12-16"
+      },
+      {
+        "url": "https://tompollarddesigns.com/ornament-pricing/",
+        "title": "Custom brass pricing",
+        "source_type": "official-provider",
+        "supports": [
+          "programs.custom-brass-ornaments.economics",
+          "programs.custom-brass-ornaments.requirements"
+        ],
+        "notes": "Lists single-piece and multi-piece price tiers and art deposit.",
+        "checked_at": "2026-12-16"
+      },
+      {
+        "url": "https://tompollarddesigns.com/faq/custom-ornament-faq/",
+        "title": "Custom ornament FAQ",
+        "source_type": "official-provider",
+        "supports": [
+          "programs.custom-brass-ornaments.economics",
+          "programs.custom-brass-ornaments.requirements",
+          "programs.custom-brass-ornaments.timing",
+          "programs.custom-brass-ornaments.logistics"
+        ],
+        "notes": "Documents deposit credit, prepayment at 1,000+, presales, production, packaging and return limits.",
+        "checked_at": "2026-12-16"
+      },
+      {
+        "url": "https://tompollarddesigns.com/rush-order-charges/",
+        "title": "Rush and shipping terms",
+        "source_type": "official-provider",
+        "supports": [
+          "programs.custom-brass-ornaments.timing",
+          "programs.custom-brass-ornaments.logistics",
+          "programs.mascot-ornaments.timing"
+        ],
+        "notes": "Describes lead times, seasonal rush fees and exclusions.",
+        "checked_at": "2026-12-16"
+      },
+      {
+        "url": "https://tompollarddesigns.com/help-selling-your-custom-ornaments/",
+        "title": "Optional sales and shipping services",
+        "source_type": "official-provider",
+        "supports": [
+          "programs.custom-brass-ornaments.logistics",
+          "programs.mascot-ornaments.logistics"
+        ],
+        "notes": "Documents assisted shipping fees and organizer-supplied delivery data.",
+        "checked_at": "2026-12-16"
+      },
+      {
+        "url": "https://tompollarddesigns.com/fundraising/mascot-ornament-fundraiser/",
+        "title": "Mascot ornament fundraiser",
+        "source_type": "official-provider",
+        "supports": [
+          "geography",
+          "programs.mascot-ornaments.summary",
+          "programs.mascot-ornaments.requirements",
+          "programs.mascot-ornaments.economics",
+          "programs.mascot-ornaments.logistics"
+        ],
+        "notes": "Lists initial quantity, basic price, setup inclusion and US shipment.",
+        "checked_at": "2026-12-16"
+      },
+      {
+        "url": "https://tompollarddesigns.com/faq/mascot-ornament-fundraiser-faq/",
+        "title": "Mascot program FAQ",
+        "source_type": "official-provider",
+        "supports": [
+          "programs.mascot-ornaments.requirements",
+          "programs.mascot-ornaments.economics"
+        ],
+        "notes": "Documents color surcharges and reorder minimum.",
+        "checked_at": "2026-12-16"
+      },
+      {
+        "url": "https://tompollarddesigns.com/fundraising/collectible-ornament-fundraiser/",
+        "title": "Collectible ornament fundraiser",
+        "source_type": "official-provider",
+        "supports": [
+          "programs.stock-ornament-resale.economics",
+          "programs.stock-ornament-resale.requirements",
+          "programs.tracked-collectible-sales.economics",
+          "programs.tracked-collectible-sales.requirements",
+          "programs.tracked-collectible-sales.timing",
+          "programs.tracked-collectible-sales.logistics"
+        ],
+        "notes": "Distinguishes volume purchases from free group enrollment, provider fulfillment, 25% proceeds and quarterly payout.",
+        "checked_at": "2026-12-16"
+      },
+      {
+        "url": "https://tompollarddesigns.com/contact/",
+        "title": "Provider contact",
+        "source_type": "official-provider",
+        "supports": [
+          "identity.contact"
+        ],
+        "notes": "Public provider contact form and support line.",
+        "checked_at": "2026-12-16"
+      }
+    ],
+    "verification": {
+      "status": "partially-verified",
+      "first_researched_at": "2026-12-16",
+      "first_verified_at": "2026-12-16",
+      "last_verified_at": "2026-12-16",
+      "reviewer": "FRD editorial research"
+    },
+    "completeness": "standard",
+    "commercial_research": {
+      "affiliate_status": "unknown"
+    },
+    "workflow": {
+      "approved": true,
+      "approved_by": "FRD editorial research (feature branch onboarding)",
+      "approved_at": "2026-12-16"
+    }
+  }
+]

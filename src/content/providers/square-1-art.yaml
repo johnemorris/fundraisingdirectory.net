@@ -284,6 +284,13 @@ geography:
 content:
   summary: "Schools and youth groups turn student artwork into custom keepsakes—mugs, tiles, pillows, ornaments, and stationery—shipped directly to families."
   how_it_works: "Students create artwork on supplied or 8.5x8.5 square paper, Square 1 Art digitizes the pieces and generates custom family order catalogs or access codes, families purchase keepsakes online or by phone by the deadline, and orders ship directly to homes."
+  process_steps:
+    - title: "Choose how students take part"
+      description: "Pick the traditional or digital fundraiser. If you want an indoor tile wall, review that program separately."
+    - title: "Make and submit the artwork"
+      description: "Have students create art on square paper, then collect and send it or upload it according to your chosen program."
+    - title: "Share order details with families"
+      description: "Send the catalogs or access codes and remind families of the deadline. Square 1 Art ships family orders directly to homes."
   best_for:
     - "Elementary schools, preschools, PTOs/PTAs, and art programs seeking an artwork-centered keepsake fundraiser with direct-to-home shipping."
     - "Schools adding an indoor student-art ceramic tile wall alongside family keepsake sales."
@@ -429,3 +436,4 @@ affiliation:
   disclosure_required: false
 editorial:
   featured: false
+  profile_layout: "hybrid"
