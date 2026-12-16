@@ -142,6 +142,23 @@ test("opt-in hybrid profile presentation uses canonical data and isolates other 
   assert.equal(essentials.length, 4);
   assert.ok(essentials.some((fact) => fact.value.includes("$25") || fact.value.includes("10")));
 
+  // Visitor-facing copy stays free of pilot/internal commentary while expanded details retain full discrepancy
+  const primaryCopy = [
+    bricks.content.summary,
+    bricks.content.how_it_works,
+    ...bricks.content.best_for,
+    ...bricks.content.considerations,
+    bricks.geography.notes ?? "",
+    bricks.identity.contact?.notes ?? "",
+  ].join("\n");
+  assert.doesNotMatch(primaryCopy, /North Carolina|local pilot|Dec 13|submission/i);
+  assert.ok(
+    bricks.content.considerations.includes(
+      "No minimum order is required. A $25 small-order fee may apply to orders of 10 or fewer bricks. Confirm the exact threshold with Bricks R Us.",
+    ),
+  );
+  assert.match(bricks.programs[0].requirements.other_restrictions.join(" "), /10 bricks or fewer.*fewer than 10 bricks/i);
+
   const [page, hybrid] = await Promise.all([
     readFile("src/pages/providers/[slug].astro", "utf8"),
     readFile("src/components/ProviderHybridProfile.astro", "utf8"),
