@@ -118,10 +118,12 @@ test("Finder keeps existing scoring weights and matches keepsake providers under
 
 test("directory refinement, category page, and SEO wiring cover Commemorative & Custom Keepsakes", async () => {
   assert.equal(SITE_ROUTES.commemorativeKeepsakes, "/fundraisers/commemorative-keepsakes/");
-  const [filterFields, directory, layout, sitemap, specialtyIntro, specialtyGuide, specialtyData] = await Promise.all([
+  const [filterFields, directory, layout, header, footer, sitemap, specialtyIntro, specialtyGuide, specialtyData] = await Promise.all([
     readFile("src/components/ProviderFilterFields.astro", "utf8"),
     readFile("src/components/directory/ProviderDirectory.astro", "utf8"),
     readFile("src/layouts/SiteLayout.astro", "utf8"),
+    readFile("src/components/SiteHeader.astro", "utf8"),
+    readFile("src/components/SiteFooter.astro", "utf8"),
     readFile("src/pages/sitemap.xml.ts", "utf8"),
     readFile("src/components/directory/SpecialtyCategoryIntro.astro", "utf8"),
     readFile("src/components/directory/SpecialtyCategoryGuide.astro", "utf8"),
@@ -142,6 +144,9 @@ test("directory refinement, category page, and SEO wiring cover Commemorative & 
   assert.match(specialtyIntro, /<details class="specialty-more-disclosure"/);
   assert.match(specialtyGuide, /<details class="specialty-faq-item"/);
   assert.doesNotMatch(specialtyGuide, /FAQPage/);
+  assert.doesNotMatch(header, /Commemorative\s+(?:&amp;\s+Custom\s+)?Keepsakes/i);
+  assert.doesNotMatch(header, /data-provider-child="commemorative-keepsakes"/);
+  assert.match(footer, /SITE_ROUTES\.commemorativeKeepsakes/);
   assert.match(layout, /SITE_ROUTES\.commemorativeKeepsakes/);
   assert.match(sitemap, /SITE_ROUTES\.commemorativeKeepsakes/);
 });
