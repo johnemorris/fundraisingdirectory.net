@@ -2662,6 +2662,45 @@
       }
     },
     {
+      "brand_id": "brand-morris-press-cookbooks",
+      "name": "Morris Press Cookbooks",
+      "official_page": "https://www.morriscookbooks.com/",
+      "source_url": "https://www.morriscookbooks.com/images/CBlogo.png",
+      "acquired_at": "2026-12-15",
+      "status": "integrated",
+      "notes": "Official Morris Press Cookbooks header logo acquired from morriscookbooks.com. Original artwork retained without redraw or recolor.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://www.morriscookbooks.com/",
+          "status": 200
+        },
+        {
+          "url": "https://www.morriscookbooks.com/images/CBlogo.png",
+          "status": 200
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-morris-press-cookbooks/primary.webp",
+        "width": 220,
+        "height": 94,
+        "sha256": "0043056c40d2d0feeda16da46de8cc8d985de819ea0687d14350866236795f89",
+        "surface": "light",
+        "source": {
+          "url": "https://www.morriscookbooks.com/images/CBlogo.png",
+          "checked_at": "2026-12-15",
+          "notes": "Official Morris Press Cookbooks header logo acquired from morriscookbooks.com. Original artwork retained without redraw or recolor."
+        },
+        "acquired_at": "2026-12-15",
+        "original_sha256": "ee7da3aca4f2cd9d0aa4db25247936360562adae54ae0f739d2ac6305f63eed6",
+        "optimization": {
+          "method": "WEBP lossless encoding; metadata removed",
+          "original_bytes": 4513,
+          "output_bytes": 4268
+        }
+      }
+    },
+    {
       "brand_id": "brand-nc-fun-services",
       "name": "North Carolina Fun Services",
       "official_page": "https://funservicesnc.com/",
@@ -3501,6 +3540,45 @@
           "method": "SVG sanitized; CSS inlined; structural optimization at five-decimal precision",
           "original_bytes": 4566,
           "output_bytes": 3439
+        }
+      }
+    },
+    {
+      "brand_id": "brand-square-1-art",
+      "name": "Square 1 Art",
+      "official_page": "https://www.square1art.com/",
+      "source_url": "https://www.square1art.com/app/uploads/2025/10/S1A-Logo25yearsFireworks.png",
+      "acquired_at": "2026-12-15",
+      "status": "integrated",
+      "notes": "Official Square 1 Art header wordmark acquired from square1art.com. Original artwork retained without redraw or recolor.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://www.square1art.com/",
+          "status": 200
+        },
+        {
+          "url": "https://www.square1art.com/app/uploads/2025/10/S1A-Logo25yearsFireworks.png",
+          "status": 200
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-square-1-art/primary.webp",
+        "width": 1064,
+        "height": 232,
+        "sha256": "0dd216dfa38d0bc8512db9396ec6fb0cdfff5a8421abaec81110012a77c3b674",
+        "surface": "light",
+        "source": {
+          "url": "https://www.square1art.com/app/uploads/2025/10/S1A-Logo25yearsFireworks.png",
+          "checked_at": "2026-12-15",
+          "notes": "Official Square 1 Art header wordmark acquired from square1art.com. Original artwork retained without redraw or recolor."
+        },
+        "acquired_at": "2026-12-15",
+        "original_sha256": "5124ffb305e3bbb6dd1bd3de259bb57bd6bfb0f036f43fad0e7ee679c871e085",
+        "optimization": {
+          "method": "WEBP lossless encoding; metadata removed",
+          "original_bytes": 42460,
+          "output_bytes": 25154
         }
       }
     },

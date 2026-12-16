@@ -2565,6 +2565,44 @@
     "category": "dining"
   },
   {
+    "id": "brand-morris-press-cookbooks",
+    "name": "Morris Press Cookbooks",
+    "variants": {
+      "primary": {
+        "path": "/brands/brand-morris-press-cookbooks/primary.webp",
+        "width": 220,
+        "height": 94,
+        "sha256": "0043056c40d2d0feeda16da46de8cc8d985de819ea0687d14350866236795f89",
+        "surface": "light",
+        "source": {
+          "url": "https://www.morriscookbooks.com/images/CBlogo.png",
+          "checked_at": "2026-12-15",
+          "notes": "Official Morris Press Cookbooks header logo acquired from morriscookbooks.com. Original artwork retained without redraw or recolor."
+        },
+        "acquired_at": "2026-12-15",
+        "original_sha256": "ee7da3aca4f2cd9d0aa4db25247936360562adae54ae0f739d2ac6305f63eed6",
+        "optimization": {
+          "method": "WEBP lossless encoding; metadata removed",
+          "original_bytes": 4513,
+          "output_bytes": 4268
+        }
+      }
+    },
+    "colors": [],
+    "usage": {
+      "status": "editorial-identification",
+      "basis": [
+        {
+          "url": "https://www.morriscookbooks.com/",
+          "checked_at": "2026-12-15",
+          "notes": "Public official business logo acquired for independent editorial identification. No media kit or affirmative permission required; no express license asserted beyond documented source guidance."
+        }
+      ],
+      "restrictions": "Preserve the official proportions, colors and identity. Independent business identification only; no affiliation or endorsement implied. Any identified source-specific restriction is recorded in the acquisition ledger."
+    },
+    "category": "fundraising"
+  },
+  {
     "id": "brand-nc-fun-services",
     "name": "North Carolina Fun Services",
     "category": "services",
@@ -3436,6 +3474,44 @@
         {
           "url": "https://www.snapraise.com/",
           "checked_at": "2026-11-29",
+          "notes": "Public official business logo acquired for independent editorial identification. No media kit or affirmative permission required; no express license asserted beyond documented source guidance."
+        }
+      ],
+      "restrictions": "Preserve the official proportions, colors and identity. Independent business identification only; no affiliation or endorsement implied. Any identified source-specific restriction is recorded in the acquisition ledger."
+    },
+    "category": "fundraising"
+  },
+  {
+    "id": "brand-square-1-art",
+    "name": "Square 1 Art",
+    "variants": {
+      "primary": {
+        "path": "/brands/brand-square-1-art/primary.webp",
+        "width": 1064,
+        "height": 232,
+        "sha256": "0dd216dfa38d0bc8512db9396ec6fb0cdfff5a8421abaec81110012a77c3b674",
+        "surface": "light",
+        "source": {
+          "url": "https://www.square1art.com/app/uploads/2025/10/S1A-Logo25yearsFireworks.png",
+          "checked_at": "2026-12-15",
+          "notes": "Official Square 1 Art header wordmark acquired from square1art.com. Original artwork retained without redraw or recolor."
+        },
+        "acquired_at": "2026-12-15",
+        "original_sha256": "5124ffb305e3bbb6dd1bd3de259bb57bd6bfb0f036f43fad0e7ee679c871e085",
+        "optimization": {
+          "method": "WEBP lossless encoding; metadata removed",
+          "original_bytes": 42460,
+          "output_bytes": 25154
+        }
+      }
+    },
+    "colors": [],
+    "usage": {
+      "status": "editorial-identification",
+      "basis": [
+        {
+          "url": "https://www.square1art.com/",
+          "checked_at": "2026-12-15",
           "notes": "Public official business logo acquired for independent editorial identification. No media kit or affirmative permission required; no express license asserted beyond documented source guidance."
         }
       ],

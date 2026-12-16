@@ -1,0 +1,276 @@
+meta:
+  id: "prov_000052"
+  schema_version: 2
+  created_at: "2026-12-16"
+  created_by: "user_000001"
+  modified_at: "2026-12-16"
+  modified_by: "user_000001"
+  deleted: false
+  deleted_at: null
+  deleted_by: null
+  deletion_reason: null
+identity:
+  legal_name: null
+  aliases:
+    - "Morris Press"
+  fundraising_url: "https://www.morriscookbooks.com/fundraising/fundraiser-keepsake-cookbooks.cfm"
+  logo: null
+  brand_id: "brand-morris-press-cookbooks"
+  name: "Morris Press Cookbooks"
+  slug: "morris-press-cookbooks"
+  website: "https://www.morriscookbooks.com/"
+  contact:
+    phone: "800-445-6621"
+    notes: "Toll-free phone 800-445-6621 verified on morriscookbooks.com."
+classification:
+  products_services:
+    - "books-educational"
+  methods:
+    - "product-sales"
+  organizations:
+    - "schools"
+    - "pto-pta"
+    - "sports-athletics"
+    - "churches-faith"
+    - "nonprofits-charities"
+    - "youth-organizations"
+    - "clubs-community"
+    - "arts-music-performance"
+    - "animal-rescue"
+  outcomes:
+    - "cash"
+  capabilities:
+    - "fulfillment"
+  beneficiary_types:
+    - "own-organization"
+    - "own-project-or-program"
+programs:
+  - id: "prog_000076"
+    products_services:
+      - "books-educational"
+    online_ordering: true
+    fulfillment:
+      - "provider-delivery"
+      - "group-distribution"
+    inventory_model: "upfront-inventory"
+    upfront_cost: "varies"
+    ease_to_raise: null
+    economics_mode: "program-specific"
+    economics:
+      status: "known"
+      arrangements:
+        - type: "upfront-cost"
+          value:
+            kind: "variable"
+            description: "$0 prepayment for approved recognized nonprofits (50% due 37 days from invoice, balance due 90 days); 50% deposit at order for families, individuals, and businesses"
+          basis: "Printing order payment terms"
+          conditions:
+            - "Credit terms without prepayment are subject to Morris Press approval for recognized nonprofit fundraising organizations"
+          caveats: []
+        - type: "minimum-order"
+          value:
+            kind: "quantity"
+            amount: 100
+            unit: "books"
+          basis: "Minimum printing run per order"
+          conditions:
+            - "Orders under 100 cookbooks are referred to sister company Simply Cookbooks"
+          caveats: []
+        - type: "product-sale-profit"
+          value:
+            kind: "variable"
+            description: "Selling price minus per-book cost ($4.75–$12.85 base across published 100–3,000 book / up to 1,050 recipe tiers; $12–$36 suggested price yields $7.25–$25.15/book before optional features and shipping)"
+          basis: "Base prices effective February 1, 2025"
+          conditions:
+            - "typensave online entry saves $0.25 per book (up to $300); every order includes 3% free extra books to help offset shipping"
+          caveats:
+            - "Shipping, optional cover/divider/ink upgrades, change orders after production begins, and sales tax (unless exempt) reduce net profit"
+            - "Printing orders are subject to a +/-10% overrun/underrun trade custom; groups are invoiced for actual books received minus 3% free books"
+      notes:
+        - "Optional No-Risk Guarantee allows qualifying fundraising organizations to return unsold books if books are sold at or above suggested price, recipes come from adult contributors with names printed, and contributor thresholds are met (e.g., 50 contributors for 100–200 books, 150 for 201–500 books)."
+    requirements:
+      status: "known"
+      legal_status: []
+      age_range: null
+      grade_range: null
+      participation_requirements:
+        - "Groups collect recipes, personal pages, and cover choices via typensave online or signed order forms (chairperson and alternate signatures required for typeset/press-ready orders)."
+        - "A free first proof must be approved before printing."
+      minimum_group_size: null
+      minimum_order:
+        kind: "quantity"
+        amount: 100
+        unit: "books"
+      minimum_sales: null
+      other_restrictions:
+        - "Minimum order is 100 cookbooks."
+        - "APO, FPO, and US territory orders must be submitted via typensave and paid in full before shipping; other foreign orders are not accepted."
+        - "Orders require a physical street address (no P.O. boxes)."
+      editorial_summary: "100-cookbook minimum order; 90-day credit terms without prepayment require approved recognized nonprofit status."
+    timing:
+      status: "known"
+      setup_lead_time: null
+      campaign_duration: null
+      fulfillment_time:
+        minimum:
+          value: 20
+          unit: "business-days"
+        maximum:
+          value: 45
+          unit: "business-days"
+      funds_available_time: null
+      payout_time: null
+      payout_schedules: []
+      notes:
+        - "Production takes 20–25 business days (4–5 weeks) for typensave or reprints, and 35–45 business days (7–9 weeks) for Morris-typeset or press-ready orders. RUSH service is 20 or 25 business days for a 20% upcharge ($200 minimum)."
+        - "Allow 2–5 business days UPS/truck shipping in the contiguous US (2–3 weeks for AK/HI/APO/FPO/territories). Plant closes weekends, holidays, and for two weeks in late December."
+        - "Groups sell books directly and collect supporter revenue in hand, paying Morris Press per 37/90-day invoice terms or 50% deposit."
+    logistics:
+      status: "known"
+      notes:
+        - "Books ship to a street address via UPS ground or truck freight (commercial truck unload fees may apply); 3% free extra books help offset freight charges."
+        - "First cookbook proof is free (hardcopy for Morris-typeset; digital for typensave or press-ready); additional text proofs ($40) or cover proofs ($35) carry fees."
+    name: "Community & Keepsake Cookbook Fundraising"
+    slug: "community-and-keepsake-cookbook-fundraising"
+    url: "https://www.morriscookbooks.com/fundraising/fundraiser-keepsake-cookbooks.cfm"
+    method: "product-sales"
+    channels:
+      - "hybrid"
+    summary: "Organizations collect community recipes, photos, and group history—online via typensave or on paper forms—order custom-printed cookbooks (100-book minimum), and sell them locally."
+    outcomes:
+      - "cash"
+    capabilities:
+      - "fulfillment"
+    beneficiary_types:
+      - "own-organization"
+      - "own-project-or-program"
+geography:
+  countries:
+    - "US"
+  states: []
+  regions: []
+  notes: "Serves the United States including AK, HI, APO, FPO, and US territories (territories/APO/FPO require typensave submission and prepayment); other international orders are not accepted."
+  scope:
+    - "us-nationwide"
+content:
+  best_for:
+    - "Churches, schools, PTOs/PTAs, civic clubs, bands, historical societies, and community organizations with strong contributor networks."
+    - "Groups seeking delayed 37/90-day invoice billing rather than upfront cash outlays."
+  considerations:
+    - "100-book minimum order applies; groups need enough recipe contributors and buyers (or meet adult-contributor thresholds for the optional No-Risk Guarantee) to avoid leftover inventory."
+    - "Production takes 20–45 business days plus shipping, and the plant closes for two weeks in late December—plan well ahead of holiday sales."
+    - "Per-book shipping, optional custom features, and +/-10% printing overruns/underruns affect total invoice cost."
+  summary: "Organizations publish custom fundraising and keepsake cookbooks from member recipes, photos, and community history with a 100-book minimum."
+  how_it_works: "Groups gather recipes and personal history pages online through typensave or on collection sheets, choose cover and divider options, approve a free proof, order at least 100 printed cookbooks, and sell them directly to supporters."
+status:
+  lifecycle: "active"
+  first_verified_at: "2026-12-15"
+  last_verified_at: "2026-12-15"
+  next_review_at: null
+  inactive_since: null
+  inactive_reason: null
+verification:
+  level: "verified"
+  review_status: "current"
+  completeness: "anchor-quality"
+  first_researched_at: "2026-12-15"
+  reviewed_by: "FRD editorial research"
+  verified_by: "FRD editorial research"
+  sources:
+    - id: "src_000220"
+      title: "Fundraiser or Keepsake Cookbook? — Morris Press Cookbooks"
+      status: "current"
+      supports:
+        - path: "identity"
+          status: "current"
+          notes: null
+        - path: "classification"
+          status: "current"
+          notes: null
+        - path: "content"
+          status: "current"
+          notes: null
+      notes: "Verified eligible group types, fundraising vs. keepsake model, and 800-445-6621 contact."
+      type: "official-program"
+      url: "https://www.morriscookbooks.com/fundraising/fundraiser-keepsake-cookbooks.cfm"
+      checked_at: "2026-12-15"
+    - id: "src_000221"
+      title: "Cookbook Base Prices & Optional Features Pricing (PDF, Effective Feb 1, 2025)"
+      status: "current"
+      supports:
+        - path: "programs.community-and-keepsake-cookbook-fundraising.economics"
+          status: "current"
+          notes: null
+        - path: "programs.community-and-keepsake-cookbook-fundraising.requirements"
+          status: "current"
+          notes: null
+      notes: "Verified 100-book minimum, Feb 1, 2025 base price grid ($2.30–$12.85/book), suggested retail ($12–$36), and optional feature pricing."
+      type: "terms-or-fees"
+      url: "https://www.morriscookbooks.com/dc/PriceList.pdf"
+      checked_at: "2026-12-15"
+    - id: "src_000222"
+      title: "Ordering & Terms — Morris Press Cookbooks"
+      status: "current"
+      supports:
+        - path: "programs.community-and-keepsake-cookbook-fundraising.economics"
+          status: "current"
+          notes: null
+        - path: "programs.community-and-keepsake-cookbook-fundraising.requirements"
+          status: "current"
+          notes: null
+        - path: "geography"
+          status: "current"
+          notes: null
+      notes: "Verified 37/90-day nonprofit credit terms, 50% family/business deposit, 10% overrun/underrun custom, free proof, and APO/FPO/US territory rules."
+      type: "terms-or-fees"
+      url: "https://www.morriscookbooks.com/ordering/ordering-terms.cfm"
+      checked_at: "2026-12-15"
+    - id: "src_000223"
+      title: "Production & Shipping — Morris Press Cookbooks"
+      status: "current"
+      supports:
+        - path: "programs.community-and-keepsake-cookbook-fundraising.timing"
+          status: "current"
+          notes: null
+        - path: "programs.community-and-keepsake-cookbook-fundraising.logistics"
+          status: "current"
+          notes: null
+      notes: "Verified 20–25 and 35–45 business-day production schedules, RUSH 20%/$200 min service, 3% free books, late-December shutdown, and 2–5 day US shipping."
+      type: "official-program"
+      url: "https://www.morriscookbooks.com/ordering/production-shipping.cfm"
+      checked_at: "2026-12-15"
+    - id: "src_000224"
+      title: "No-Risk Guarantee — Morris Press Cookbooks"
+      status: "current"
+      supports:
+        - path: "programs.community-and-keepsake-cookbook-fundraising.economics"
+          status: "current"
+          notes: null
+      notes: "Verified No-Risk Guarantee return conditions and recipe contributor minimums."
+      type: "terms-or-fees"
+      url: "https://www.morriscookbooks.com/ordering/no-risk-guarantee.cfm"
+      checked_at: "2026-12-15"
+provenance:
+  discovered_via:
+    - "editorial-research"
+  intake_origins:
+    - "internal-research"
+  legacy:
+    listed: false
+    name: null
+    url: null
+commercial_research:
+  affiliate_status: "none-found"
+  affiliate_program_url: null
+  affiliate_network: null
+  commission_structure: null
+  cookie_duration_days: null
+  eligibility_requirements: null
+  checked_at: "2026-12-15"
+  approved_destination_url: null
+  internal_notes: "Editorial onboarding candidate; no affiliate relationship."
+affiliation:
+  type: "none"
+  disclosure_required: false
+editorial:
+  featured: false
