@@ -16,6 +16,9 @@ import { PRODUCTS_SERVICES } from "../../data/taxonomies/products-services";
 import "../../styles/providers.css";
 import ProviderComparison from "../ProviderComparison.astro";
 import StructuredData from "../StructuredData.astro";
+import SpecialtyCategoryGuide from "./SpecialtyCategoryGuide.astro";
+import SpecialtyCategoryIntro from "./SpecialtyCategoryIntro.astro";
+import { COMMEMORATIVE_KEEPSAKES_LANDING } from "../../data/specialtyPages";
 import { providerItemList } from "../../data/structuredData";
 
 interface Props { schoolCategory?: boolean; commemorativeCategory?: boolean }
@@ -99,13 +102,7 @@ const breadcrumbs = schoolCategory
       <p>For a planning checklist, read <a href="/Elementary-School-Fundraising.html">elementary school fundraising</a> or <a href="/High-School-Fundraising.html">high school fundraising</a>. For a tailored shortlist, <a href="/finder/?group=schools">start the Finder with schools selected</a>. You can also <a href="/providers/">browse every provider</a>.</p>
     </section>}
 
-    {commemorativeCategory && <section class="category-intro" aria-label="Planning a commemorative or custom keepsake fundraiser">
-      <h2>Compare permanent installations with take-home keepsakes</h2>
-      <p>Commemorative and custom keepsake fundraisers pair a supporter contribution with a personalized item that honors donors, people, places, student artwork, or community history—such as engraved walkway bricks, indoor tile walls, student art gifts, or custom group cookbooks. Generic group-branded merchandise or general gift catalogs do not belong in this specialty unless personalization commemorates an individual donor, story, artwork, or milestone.</p>
-      <p>Start by separating <strong>permanent installations</strong> from <strong>take-home products</strong>. Engraved bricks, pavers, and ceramic wall tiles stay on campus, at a stadium plaza, or in a memorial garden, so your group must confirm property placement, site preparation, and installation labor alongside piece pricing. Take-home keepsakes—including ship-to-home student art items and community cookbooks—avoid site construction, though groups still manage artwork deadlines, recipe collection, or local book distribution.</p>
-      <p>Check <strong>order minimums</strong>, <strong>design approvals</strong>, and <strong>total delivery or installation costs</strong> before setting supporter prices. Minimums vary from single-order engraving (with small-order fees below 10 bricks) to 100-book print runs or artwork volume thresholds that affect profit tiers. Decide early who approves inscriptions, artwork cropping, or recipe proofs, how corrections or later add-on orders work, and whether shipping is included, billed at buyer checkout, or charged via freight. Upfront terms also vary across providers—from $0 upfront preorder/online campaigns to delayed invoice credit or deposits—so compare the full terms in each profile rather than assuming a single margin.</p>
-      <p>Want to broaden your shortlist? <a href="/providers/?method=product-sales">Compare all Product Sales providers</a>, <a href="/finder/?method=product-sales">start the Finder with Product Sales selected</a>, or <a href="/providers/">browse every provider</a>.</p>
-    </section>}
+    {commemorativeCategory && <SpecialtyCategoryIntro config={COMMEMORATIVE_KEEPSAKES_LANDING} />}
     <ProviderComparison providers={allProviders} />
     <p><a href="/providers/local/">Find local fundraising opportunities by ZIP</a> · <a href="/local/wake-county-nc/">Wake County pilot guide</a>. Nearby participation is researched separately from brand availability.</p>
     <section class="directory-results" id="directory-results" aria-labelledby="provider-results-title" data-directory-results-panel>
@@ -213,6 +210,7 @@ const breadcrumbs = schoolCategory
         </div>
       </section>
     </div>
+    {commemorativeCategory && <SpecialtyCategoryGuide config={COMMEMORATIVE_KEEPSAKES_LANDING} />}
   </main>
 </SiteLayout>
 

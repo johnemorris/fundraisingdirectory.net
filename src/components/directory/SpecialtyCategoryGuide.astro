@@ -1,0 +1,200 @@
+---
+import type { SpecialtyLandingConfig } from "../../data/specialtyPages";
+
+interface Props {
+  config: SpecialtyLandingConfig;
+}
+
+const { config } = Astro.props;
+---
+
+<section class="specialty-guide" aria-labelledby="specialty-guide-heading">
+  <div class="specialty-guide-head">
+    <p class="eyebrow">{config.guideEyebrow}</p>
+    <h2 id="specialty-guide-heading">{config.guideHeading}</h2>
+    <p class="specialty-guide-lead">{config.guideIntro}</p>
+  </div>
+
+  <div class="specialty-guide-grid">
+    {config.guideSections.map((section) => (
+      <article class="specialty-guide-block">
+        <h3>{section.title}</h3>
+        <p>{section.body}</p>
+      </article>
+    ))}
+  </div>
+
+  <div class="specialty-faq" aria-labelledby="specialty-faq-heading">
+    <div class="specialty-faq-head">
+      <p class="eyebrow">{config.faqEyebrow}</p>
+      <h2 id="specialty-faq-heading">{config.faqHeading}</h2>
+    </div>
+
+    <div class="specialty-faq-list">
+      {config.faqs.map((faq) => (
+        <details class="specialty-faq-item">
+          <summary>
+            <span>{faq.question}</span>
+            <i aria-hidden="true"></i>
+          </summary>
+          <div class="specialty-faq-answer">
+            <p>{faq.answer}</p>
+          </div>
+        </details>
+      ))}
+    </div>
+  </div>
+</section>
+
+<style lang="scss">
+  .specialty-guide {
+    display: grid;
+    gap: 2.25rem;
+    margin-top: 3rem;
+    padding-top: 2.25rem;
+    border-top: 0.0625rem solid var(--border);
+  }
+
+  .specialty-guide-head {
+    display: grid;
+    gap: 0.5rem;
+
+    h2 {
+      margin: 0;
+      color: var(--ink);
+      font-size: clamp(1.5rem, 2.5vw, 2.05rem);
+      line-height: 1.2;
+      letter-spacing: -0.03em;
+    }
+  }
+
+  .specialty-guide-lead {
+    margin: 0;
+    max-width: 56rem;
+    color: var(--text-muted);
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+
+  .specialty-guide-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem 2.25rem;
+  }
+
+  .specialty-guide-block {
+    display: grid;
+    gap: 0.5rem;
+    align-content: start;
+    padding-top: 1rem;
+    border-top: 0.125rem solid rgba(185, 109, 39, 0.25);
+
+    h3 {
+      margin: 0;
+      color: var(--ink);
+      font-size: 1.08rem;
+      line-height: 1.3;
+    }
+
+    p {
+      margin: 0;
+      color: var(--text);
+      font-size: 0.96rem;
+      line-height: 1.6;
+    }
+  }
+
+  .specialty-faq {
+    display: grid;
+    gap: 1rem;
+  }
+
+  .specialty-faq-head {
+    display: grid;
+    gap: 0.25rem;
+
+    h2 {
+      margin: 0;
+      color: var(--ink);
+      font-size: clamp(1.35rem, 2.1vw, 1.75rem);
+      line-height: 1.2;
+      letter-spacing: -0.025em;
+    }
+  }
+
+  .specialty-faq-list {
+    display: grid;
+    gap: 0.625rem;
+  }
+
+  .specialty-faq-item {
+    border: 0.0625rem solid var(--border);
+    border-radius: 0.75rem;
+    background: #ffffff;
+
+    summary {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      min-height: 3.25rem;
+      padding: 0.875rem 1.25rem;
+      color: var(--ink);
+      font-size: 0.98rem;
+      font-weight: 700;
+      line-height: 1.4;
+      cursor: pointer;
+      list-style: none;
+
+      &::-webkit-details-marker {
+        display: none;
+      }
+
+      i {
+        width: 0.55rem;
+        height: 0.55rem;
+        flex-shrink: 0;
+        border-right: 0.125rem solid var(--ink);
+        border-bottom: 0.125rem solid var(--ink);
+        transform: rotate(45deg);
+        transition: transform 160ms ease;
+      }
+    }
+
+    summary:hover {
+      background: var(--surface-elevated);
+      border-radius: 0.75rem;
+    }
+
+    &[open] summary {
+      border-bottom: 0.0625rem solid var(--border);
+      border-radius: 0.75rem 0.75rem 0 0;
+
+      i {
+        transform: rotate(-135deg);
+      }
+    }
+
+    summary:focus-visible {
+      outline: 0.125rem solid var(--teal-dark);
+      outline-offset: 0.125rem;
+    }
+  }
+
+  .specialty-faq-answer {
+    padding: 1rem 1.25rem;
+
+    p {
+      margin: 0;
+      color: var(--text);
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+  }
+
+  @media (max-width: 52rem) {
+    .specialty-guide-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

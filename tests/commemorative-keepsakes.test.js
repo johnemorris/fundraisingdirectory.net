@@ -115,17 +115,30 @@ test("Finder keeps existing scoring weights and matches keepsake providers under
 
 test("directory refinement, category page, and SEO wiring cover Commemorative & Custom Keepsakes", async () => {
   assert.equal(SITE_ROUTES.commemorativeKeepsakes, "/fundraisers/commemorative-keepsakes/");
-  const [filterFields, directory, layout, sitemap] = await Promise.all([
+  const [filterFields, directory, layout, sitemap, specialtyIntro, specialtyGuide, specialtyData] = await Promise.all([
     readFile("src/components/ProviderFilterFields.astro", "utf8"),
     readFile("src/components/directory/ProviderDirectory.astro", "utf8"),
     readFile("src/layouts/SiteLayout.astro", "utf8"),
     readFile("src/pages/sitemap.xml.ts", "utf8"),
+    readFile("src/components/directory/SpecialtyCategoryIntro.astro", "utf8"),
+    readFile("src/components/directory/SpecialtyCategoryGuide.astro", "utf8"),
+    readFile("src/data/specialtyPages.ts", "utf8"),
   ]);
   assert.match(filterFields, /data-filter-facet-kind="product"/);
   assert.match(filterFields, /name="product"/);
   assert.match(directory, /nextProducts:\s*data\.getAll\("product"\)/);
   assert.match(directory, /data-product-specialty-callout/);
   assert.match(directory, /commemorativeCategory/);
+  assert.match(directory, /<SpecialtyCategoryIntro/);
+  assert.match(directory, /<SpecialtyCategoryGuide/);
+  assert.match(specialtyData, /What kind of keepsake fundraiser fits your group\?/);
+  assert.match(specialtyData, /Permanent installations/);
+  assert.match(specialtyData, /Take-home keepsakes/);
+  assert.match(specialtyData, /Before you get started/);
+  assert.match(specialtyData, /More about planning a keepsake fundraiser/);
+  assert.match(specialtyIntro, /<details class="specialty-more-disclosure"/);
+  assert.match(specialtyGuide, /<details class="specialty-faq-item"/);
+  assert.doesNotMatch(specialtyGuide, /FAQPage/);
   assert.match(layout, /SITE_ROUTES\.commemorativeKeepsakes/);
   assert.match(sitemap, /SITE_ROUTES\.commemorativeKeepsakes/);
 });
