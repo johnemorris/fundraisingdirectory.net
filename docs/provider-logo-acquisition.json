@@ -1,6 +1,6 @@
 {
   "completed_at": "2026-11-29",
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "brands": [
     {
       "brand_id": "brand-99pledges",
@@ -4041,6 +4041,41 @@
           "output_bytes": 3699
         }
       }
+    },
+    {
+      "brand_id": "brand-beacon-design",
+      "name": "Beacon Design",
+      "official_page": "https://beacondesign.com/",
+      "source_url": "https://beacondesign.com/wp-content/uploads/2022/08/beacondesign_logo.png",
+      "acquired_at": null,
+      "status": "unavailable",
+      "notes": "Official header identifies the logo. Website terms reserve trademark and image reuse rights and require written consent for redistribution. No authorized public media asset was verified.",
+      "restrictions": [
+        {
+          "url": "https://beacondesign.com/terms-of-use/",
+          "notes": "Official header identifies the logo. Website terms reserve trademark and image reuse rights and require written consent for redistribution. No authorized public media asset was verified."
+        }
+      ],
+      "attempts": [],
+      "asset": null
+    },
+    {
+      "brand_id": "brand-tom-pollard-designs",
+      "name": "Tom Pollard Designs",
+      "official_page": "https://tompollarddesigns.com/ornament-pricing/",
+      "source_url": "https://tompollarddesigns.com/wp-content/uploads/2024/10/Artboard-1.png",
+      "acquired_at": null,
+      "status": "unavailable",
+      "notes": "The official public page exposes its header artwork URL, but direct asset retrieval returned HTTP 403. No downloadable alternate official asset was verified.",
+      "restrictions": [],
+      "attempts": [
+        {
+          "url": "https://tompollarddesigns.com/wp-content/uploads/2024/10/Artboard-1.png",
+          "status": 403,
+          "error": "Forbidden"
+        }
+      ],
+      "asset": null
     }
   ]
 }

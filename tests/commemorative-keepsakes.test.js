@@ -32,10 +32,13 @@ test("commemorative-keepsakes subtype sits beneath Product Sales without alterin
     .map((provider) => provider.identity.slug)
     .sort();
 
-  assert.deepEqual(keepsakeSlugs, ["bricks-r-us", "morris-press-cookbooks", "square-1-art"]);
+  assert.deepEqual(keepsakeSlugs, ["beacon-design", "bricks-r-us", "morris-press-cookbooks", "square-1-art", "tom-pollard-designs"]);
   for (const slug of keepsakeSlugs) {
     const provider = providers.find((item) => item.identity.slug === slug);
     assert.ok(provider.classification.methods.includes("product-sales"));
+    assert.equal(provider.editorial.profile_layout, "hybrid");
+    assert.equal(provider.content.process_steps.length, 3);
+    assert.ok(provider.programs.every((program) => !program.local_discovery));
     assert.ok(provider.programs.every((program) => program.products_services.includes("commemorative-keepsakes")));
   }
   for (const genericSlug of ["bonfire", "custom-ink-fundraising", "charleston-wrap", "booster"]) {
@@ -50,7 +53,7 @@ test("Bricks R Us, Square 1 Art, and Morris Press preserve deduplication, pilot 
   assert.equal(new Set(providers.map((p) => p.identity.brand_id)).size, providers.length);
   assert.equal(new Set(providers.map((p) => p.meta.id)).size, providers.length);
 
-  for (const heldSlug of ["beacon-design", "tom-pollard-designs", "b-and-d", "fund-raisers-sports"]) {
+  for (const heldSlug of ["b-and-d", "b-d-donor-recognition", "fund-raisers-sports"]) {
     assert.equal(providers.some((p) => p.identity.slug === heldSlug), false);
   }
 
@@ -108,7 +111,7 @@ test("Finder keeps existing scoring weights and matches keepsake providers under
     methods: ["product-sales"],
     constraints: ["no-food"],
   });
-  for (const slug of ["bricks-r-us", "square-1-art", "morris-press-cookbooks"]) {
+  for (const slug of ["bricks-r-us", "square-1-art", "morris-press-cookbooks", "tom-pollard-designs"]) {
     assert.ok(matches.some((match) => match.providerSlug === slug && match.score > 0), `Finder should match ${slug}`);
   }
 });

@@ -39,6 +39,13 @@ const primaryPresentation = primaryProgram
   : null;
 
 const essentialFacts = buildHybridEssentialFacts(provider, primaryPresentation);
+const hasMultiplePrograms = programs.length > 1;
+const summaryFacts = hasMultiplePrograms
+  ? [
+    ...essentialFacts.filter((fact) => fact.label === "Availability"),
+    { label: "Program terms", value: "Compare costs, requirements and delivery in the individual programs below." },
+  ]
+  : essentialFacts;
 const processSteps = deriveProcessSteps(content);
 
 const programBundles = programs.map((program) => {
@@ -142,7 +149,7 @@ const sectionSlug = identity.slug.replace(/[^a-z0-9-]/gi, "-");
       <aside class="hybrid-summary-panel" aria-label="At a glance summary">
         <p class="eyebrow">At a glance</p>
         <dl class="hybrid-summary-list">
-          {essentialFacts.map((fact) => (
+          {summaryFacts.map((fact) => (
             <div>
               <dt>{fact.label}</dt>
               <dd>{fact.value}</dd>
@@ -150,7 +157,7 @@ const sectionSlug = identity.slug.replace(/[^a-z0-9-]/gi, "-");
           ))}
         </dl>
         <p class="hybrid-summary-foot">
-          {programs.length} program listed · {verification.sources.length} source{verification.sources.length === 1 ? "" : "s"} reviewed
+          {programs.length} {programs.length === 1 ? "program" : "programs"} listed · {verification.sources.length} source{verification.sources.length === 1 ? "" : "s"} reviewed
         </p>
       </aside>
     )}
@@ -159,7 +166,7 @@ const sectionSlug = identity.slug.replace(/[^a-z0-9-]/gi, "-");
   {visual && (
     <aside class="hybrid-essentials-strip" aria-label="Essential provider facts">
       <dl>
-        {essentialFacts.map((fact) => (
+        {summaryFacts.map((fact) => (
           <div>
             <dt>{fact.label}</dt>
             <dd>{fact.value}</dd>
@@ -172,7 +179,7 @@ const sectionSlug = identity.slug.replace(/[^a-z0-9-]/gi, "-");
   <section class="hybrid-steps" aria-labelledby={`${sectionSlug}-how-title`}>
     <div class="hybrid-section-head">
       <p class="eyebrow">How it works</p>
-      <h2 id={`${sectionSlug}-how-title`}>Three steps to run your fundraiser</h2>
+      <h2 id={`${sectionSlug}-how-title`}>Plan your fundraiser</h2>
     </div>
     <ol class="hybrid-step-grid">
       {processSteps.map((step, index) => (
