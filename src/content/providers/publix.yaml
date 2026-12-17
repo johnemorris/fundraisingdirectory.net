@@ -38,10 +38,12 @@ programs:
     online_ordering: null
     fulfillment:
       - varies
-    inventory_model: unknown
-    upfront_cost: unknown
+    inventory_model: not-applicable
+    upfront_cost: none
     ease_to_raise: null
-    summary: Publix Partners. In-store checkout only (phone number or Publix App); excludes Instacart delivery/curbside, gift cards, alcohol, tobacco, lottery, prescriptions, stamps.
+    summary: >-
+      Publix Partners. In-store checkout only (phone number or Publix App); excludes Instacart delivery/curbside, gift
+      cards, alcohol, tobacco, lottery, prescriptions, stamps.
     local_discovery:
       participation_model: corporate-standardized
       program_status: confirmed
@@ -55,7 +57,10 @@ programs:
         time_blocks: []
         notes: Must link My Publix Partner in Club Publix profile.
       seasonal_notes: Year-round
-      participation_notes: In-store checkout only (phone number or Publix App); excludes Instacart delivery/curbside, gift cards, alcohol, tobacco, lottery, prescriptions, stamps. Current enrollment URL needs recheck; contact Publix Community Relations before relying on this program.
+      participation_notes: >-
+        In-store checkout only (phone number or Publix App); excludes Instacart delivery/curbside, gift cards, alcohol,
+        tobacco, lottery, prescriptions, stamps. Current enrollment URL needs recheck; contact Publix Community
+        Relations before relying on this program.
       source_ids:
         - src_590030
       research_id: wc_030
@@ -66,7 +71,9 @@ programs:
         - type: other
           value:
             kind: variable
-            description: Quarterly checks issued up to 4x/year based on linked supporter grocery spend; balances under $250 roll over.
+            description: >-
+              Quarterly checks issued up to 4x/year based on linked supporter grocery spend; balances under $250 roll
+              over.
           basis: Program-specific qualifying activity described by the provider
           conditions:
             - $250 quarterly minimum earning threshold for check issuance.
@@ -85,7 +92,9 @@ programs:
       minimum_order: null
       minimum_sales: null
       other_restrictions:
-        - In-store checkout only (phone number or Publix App); excludes Instacart delivery/curbside, gift cards, alcohol, tobacco, lottery, prescriptions, stamps.
+        - >-
+          In-store checkout only (phone number or Publix App); excludes Instacart delivery/curbside, gift cards,
+          alcohol, tobacco, lottery, prescriptions, stamps.
       editorial_summary: Accredited K-12 schools
     timing:
       status: known
@@ -101,7 +110,9 @@ programs:
     logistics:
       status: known
       notes:
-        - In-store checkout only (phone number or Publix App); excludes Instacart delivery/curbside, gift cards, alcohol, tobacco, lottery, prescriptions, stamps.
+        - >-
+          In-store checkout only (phone number or Publix App); excludes Instacart delivery/curbside, gift cards,
+          alcohol, tobacco, lottery, prescriptions, stamps.
     outcomes:
       - cash
 geography:
@@ -111,16 +122,26 @@ geography:
     - US
   states: []
   regions: []
-  notes: Publix footprint (NC, SC, GA, AL, TN, VA, KY; select store exclusions). Research reports Wake County presence; this does not certify all stores participate.
+  notes: >-
+    Publix footprint (NC, SC, GA, AL, TN, VA, KY; select store exclusions). Research reports Wake County presence; this
+    does not certify all stores participate.
 content:
-  summary: Publix Partners. In-store checkout only (phone number or Publix App); excludes Instacart delivery/curbside, gift cards, alcohol, tobacco, lottery, prescriptions, stamps.
-  how_it_works: Request the provider's approval using its application or local contact process. Must link My Publix Partner in Club Publix profile.
+  summary: >-
+    Publix Partners. In-store checkout only (phone number or Publix App); excludes Instacart delivery/curbside, gift
+    cards, alcohol, tobacco, lottery, prescriptions, stamps.
+  how_it_works: >-
+    Request the provider's approval using its application or local contact process. Must link My Publix Partner in Club
+    Publix profile.
   best_for: []
   considerations:
-    - In-store checkout only (phone number or Publix App); excludes Instacart delivery/curbside, gift cards, alcohol, tobacco, lottery, prescriptions, stamps.
+    - >-
+      In-store checkout only (phone number or Publix App); excludes Instacart delivery/curbside, gift cards, alcohol,
+      tobacco, lottery, prescriptions, stamps.
     - $250 quarterly minimum earning threshold for check issuance.
     - 'Seasonal availability: Year-round'
-    - The research URL publix.com/partners returned 404 during the November 28 automated check. An official participation document supports the program, but confirm current enrollment with Publix Community Relations.
+    - >-
+      The research URL publix.com/partners returned 404 during the November 28 automated check. An official
+      participation document supports the program, but confirm current enrollment with Publix Community Relations.
 status:
   lifecycle: active
   first_verified_at: '2026-11-26'

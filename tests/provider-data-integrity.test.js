@@ -1,0 +1,145 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import fs from "node:fs";
+import path from "node:path";
+import yaml from "js-yaml";
+import {
+  ATTRIBUTE_APPLICABILITY_RULES,
+  getMethodApplicabilityMatrix,
+} from "../src/data/methodApplicability.ts";
+import {
+  COMPARISON_SECTIONS,
+  collectProviderComparisonDataGaps,
+  structuredComparisonRecord,
+} from "../src/data/providerComparison.ts";
+import { providerSchema } from "../src/data/providerSchema.ts";
+import { FUNDRAISING_METHODS } from "../src/data/taxonomies/methods.ts";
+import { validateCanonicalCandidate } from "../src/lib/provider-intake/validate.ts";
+
+const PROVIDERS_DIR = path.resolve("src/content/providers");
+
+function loadActiveProviders() {
+  return fs
+    .readdirSync(PROVIDERS_DIR)
+    .filter((file) => file.endsWith(".yaml"))
+    .sort()
+    .map((file) => yaml.load(fs.readFileSync(path.join(PROVIDERS_DIR, file), "utf8")))
+    .filter((provider) => !provider.meta.deleted && provider.status.lifecycle === "active");
+}
+
+function loadProvider(slug) {
+  return yaml.load(fs.readFileSync(path.join(PROVIDERS_DIR, `${slug}.yaml`), "utf8"));
+}
+
+test("all active providers pass canonical schema, have sources, and none remain unassessed", () => {
+  const providers = loadActiveProviders();
+  assert.equal(providers.length, 105);
+
+  for (const provider of providers) {
+    const parsed = providerSchema.safeParse(provider);
+    assert.ok(parsed.success, `Schema validation failed for ${provider.identity.slug}`);
+    assert.ok(provider.verification.sources.length >= 1, `Missing sources for ${provider.identity.slug}`);
+    assert.notEqual(
+      provider.verification.completeness,
+      "unassessed",
+      `Provider ${provider.identity.slug} must not remain unassessed`,
+    );
+  }
+});
+
+test("method-specific applicability matrix covers all 14 fundraising methods and 25 comparison rows", () => {
+  const matrix = getMethodApplicabilityMatrix();
+  assert.equal(Object.keys(matrix).length, FUNDRAISING_METHODS.length);
+
+  const comparisonKeys = COMPARISON_SECTIONS.flatMap((s) => s.rows.map((r) => r.key));
+  assert.equal(ATTRIBUTE_APPLICABILITY_RULES.length, comparisonKeys.length);
+
+  for (const method of FUNDRAISING_METHODS) {
+    for (const key of comparisonKeys) {
+      assert.ok(key in matrix[method], `Missing applicability entry for ${method}.${key}`);
+    }
+  }
+
+  assert.equal(matrix["restaurant-business-partnerships"]["platform-fee"].applicable, false);
+  assert.equal(matrix["restaurant-business-partnerships"]["proceeds-profit"].applicable, true);
+  assert.equal(matrix["crowdfunding"]["platform-fee"].applicable, true);
+  assert.equal(matrix["crowdfunding"]["inventory-model"].applicable, false);
+});
+
+test("unknown requirements or economics never masquerade as not-applicable or known", () => {
+  const synthetic = structuredClone(loadProvider("double-good"));
+  synthetic.programs[0].requirements = {
+    status: "not-researched",
+    legal_status: [],
+    age_range: null,
+    grade_range: null,
+    participation_requirements: [],
+    minimum_group_size: null,
+    minimum_order: null,
+    minimum_sales: null,
+    other_restrictions: [],
+    editorial_summary: null,
+  };
+  synthetic.programs[0].economics = {
+    status: "researched-unknown",
+    arrangements: [],
+    notes: [],
+  };
+
+  const record = structuredComparisonRecord(synthetic);
+  assert.equal(record.cells["legal-status"].state, "unavailable");
+  assert.equal(record.cells["age-grade"].state, "unavailable");
+  assert.equal(record.cells["group-size"].state, "unavailable");
+  assert.equal(record.cells["participation-restrictions"].state, "unavailable");
+  assert.equal(record.cells["financial-conditions"].state, "unavailable");
+  assert.equal(record.cells["proceeds-profit"].state, "unavailable");
+  assert.match(record.cells["proceeds-profit"].qualifier ?? "", /Not publicly disclosed/);
+});
+
+test("enriched providers preserve conditional/range values and provider vs program attribution", () => {
+  const charleston = structuredComparisonRecord(loadProvider("charleston-wrap"));
+  assert.equal(charleston.cells["proceeds-profit"].state, "known");
+  assert.match(charleston.cells["proceeds-profit"].value, /40–50%/);
+  assert.equal(charleston.cells["upfront-cost"].state, "known");
+
+  const doubleGood = structuredComparisonRecord(loadProvider("double-good"));
+  assert.equal(doubleGood.cells["proceeds-profit"].value, "50%");
+  assert.equal(doubleGood.cells["payout-timing"].state, "known");
+
+  const fundraisingCom = structuredComparisonRecord(loadProvider("fundraising-com"));
+  assert.equal(fundraisingCom.cells["program-count"].value, "4 programs");
+  assert.equal(fundraisingCom.cells["proceeds-profit"].state, "known");
+
+  const gofundme = structuredComparisonRecord(loadProvider("gofundme"));
+  assert.equal(gofundme.cells["platform-fee"].value, "0%");
+  assert.equal(gofundme.cells["payout-timing"].state, "known");
+});
+
+test("completeness calculations and gap collection exclude non-applicable cells", () => {
+  const chipotle = structuredComparisonRecord(loadProvider("chipotle-community-fundraising"));
+  assert.equal(chipotle.cells["platform-fee"].state, "not-applicable");
+  assert.equal(chipotle.cells["processing-fee"].state, "not-applicable");
+  assert.equal(chipotle.cells["fulfillment-time"].state, "not-applicable");
+  assert.equal(chipotle.cells["inventory-model"].state, "not-applicable");
+
+  const gaps = collectProviderComparisonDataGaps([loadProvider("99pledges")]);
+  assert.equal(gaps.length, 0);
+});
+
+test("onboarding validation emits quality-standard warnings for unassessed or incomplete records", () => {
+  const draft = structuredClone(loadProvider("double-good"));
+  draft.verification.completeness = "unassessed";
+  draft.programs[0].timing.status = "not-researched";
+  draft.programs[0].timing.setup_lead_time = null;
+  draft.programs[0].timing.campaign_duration = null;
+  draft.programs[0].timing.fulfillment_time = null;
+  draft.programs[0].timing.funds_available_time = null;
+  draft.programs[0].timing.payout_time = null;
+  draft.programs[0].timing.notes = [];
+
+  const issues = validateCanonicalCandidate(draft);
+  const codes = new Set(issues.map((i) => i.code));
+  assert.ok(codes.has("unassessed-completeness"));
+  assert.ok(codes.has("unresearched-timing"));
+  assert.ok(codes.has("missing-required-comparison-attribute"));
+});

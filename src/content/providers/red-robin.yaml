@@ -38,13 +38,15 @@ programs:
     products_services: []
     channels:
       - in-person
-    online_ordering: null
+    online_ordering: true
     fulfillment:
       - varies
-    inventory_model: unknown
-    upfront_cost: unknown
+    inventory_model: not-applicable
+    upfront_cost: none
     ease_to_raise: null
-    summary: Give-Back Fundraising. Requires individual restaurant approval; excludes catering, third-party delivery, alcohol, gift cards, retail, tax, and gratuity.
+    summary: >-
+      Give-Back Fundraising. Requires individual restaurant approval; excludes catering, third-party delivery, alcohol,
+      gift cards, retail, tax, and gratuity.
     local_discovery:
       participation_model: corporate-standardized
       program_status: confirmed
@@ -58,7 +60,9 @@ programs:
         time_blocks: []
         notes: All promotion must happen before arrival; no on-premises flyers or solicitation.
       seasonal_notes: Year-round
-      participation_notes: Requires individual restaurant approval; excludes catering, third-party delivery, alcohol, gift cards, retail, tax, and gratuity.
+      participation_notes: >-
+        Requires individual restaurant approval; excludes catering, third-party delivery, alcohol, gift cards, retail,
+        tax, and gratuity.
       source_ids:
         - src_500005
       research_id: wc_005
@@ -69,12 +73,38 @@ programs:
         - type: other
           value:
             kind: variable
-            description: 20% of eligible net food sales; $200 minimum qualifying event sales. Exclusions and restaurant approval apply.
+            description: >-
+              20% of eligible net food sales; $200 minimum qualifying event sales. Exclusions and restaurant approval
+              apply.
           basis: Program-specific qualifying activity
           conditions:
             - $200 minimum eligible net sales for event check; $500 minimum for gift card bulk order.
           caveats:
             - Confirm current written terms and location availability.
+        - type: upfront-cost
+          value:
+            kind: amount
+            amount: 0
+            currency: USD
+          basis: Hosting a Red Robin fundraising event
+          conditions: []
+          caveats: []
+        - type: restaurant-give-back
+          value:
+            kind: percentage
+            percent: 20
+          basis: Eligible dine-in and to-go food sales
+          conditions:
+            - Minimum $200 in eligible net sales required; excludes alcohol, gift cards, and third-party delivery.
+          caveats: []
+        - type: minimum-sales
+          value:
+            kind: amount
+            amount: 200
+            currency: USD
+          basis: Minimum eligible net sales to receive a donation check
+          conditions: []
+          caveats: []
       notes: []
     requirements:
       status: known
@@ -86,9 +116,14 @@ programs:
         - $200 minimum eligible net sales for event check; $500 minimum for gift card bulk order.
       minimum_group_size: null
       minimum_order: null
-      minimum_sales: null
+      minimum_sales:
+        kind: amount
+        amount: 200
+        currency: USD
       other_restrictions:
-        - Requires individual restaurant approval; excludes catering, third-party delivery, alcohol, gift cards, retail, tax, and gratuity.
+        - >-
+          Requires individual restaurant approval; excludes catering, third-party delivery, alcohol, gift cards, retail,
+          tax, and gratuity.
       editorial_summary: 501(c)(3) nonprofits; Schools; Qualifying community groups
     timing:
       status: known
@@ -104,7 +139,9 @@ programs:
     logistics:
       status: known
       notes:
-        - Requires individual restaurant approval; excludes catering, third-party delivery, alcohol, gift cards, retail, tax, and gratuity.
+        - >-
+          Requires individual restaurant approval; excludes catering, third-party delivery, alcohol, gift cards, retail,
+          tax, and gratuity.
     outcomes:
       - cash
   - id: prog_510051
@@ -121,7 +158,9 @@ programs:
     inventory_model: unknown
     upfront_cost: unknown
     ease_to_raise: null
-    summary: Bulk Gift Card Program. Requires individual restaurant approval; excludes catering, third-party delivery, alcohol, gift cards, retail, tax, and gratuity.
+    summary: >-
+      Bulk Gift Card Program. Requires individual restaurant approval; excludes catering, third-party delivery, alcohol,
+      gift cards, retail, tax, and gratuity.
     local_discovery:
       participation_model: corporate-standardized
       program_status: confirmed
@@ -135,7 +174,9 @@ programs:
         time_blocks: []
         notes: All promotion must happen before arrival; no on-premises flyers or solicitation.
       seasonal_notes: Year-round
-      participation_notes: Requires individual restaurant approval; excludes catering, third-party delivery, alcohol, gift cards, retail, tax, and gratuity.
+      participation_notes: >-
+        Requires individual restaurant approval; excludes catering, third-party delivery, alcohol, gift cards, retail,
+        tax, and gratuity.
       source_ids:
         - src_500005
       research_id: wc_005
@@ -146,7 +187,9 @@ programs:
         - type: other
           value:
             kind: variable
-            description: 10% bulk gift-card discount; $500 minimum purchase in $25 increments. This is a purchase discount, not an event donation percentage.
+            description: >-
+              10% bulk gift-card discount; $500 minimum purchase in $25 increments. This is a purchase discount, not an
+              event donation percentage.
           basis: Program-specific qualifying activity
           conditions:
             - $200 minimum eligible net sales for event check; $500 minimum for gift card bulk order.
@@ -165,7 +208,9 @@ programs:
       minimum_order: null
       minimum_sales: null
       other_restrictions:
-        - Requires individual restaurant approval; excludes catering, third-party delivery, alcohol, gift cards, retail, tax, and gratuity.
+        - >-
+          Requires individual restaurant approval; excludes catering, third-party delivery, alcohol, gift cards, retail,
+          tax, and gratuity.
       editorial_summary: 501(c)(3) nonprofits; Schools; Qualifying community groups
     timing:
       status: known
@@ -181,7 +226,9 @@ programs:
     logistics:
       status: known
       notes:
-        - Requires individual restaurant approval; excludes catering, third-party delivery, alcohol, gift cards, retail, tax, and gratuity.
+        - >-
+          Requires individual restaurant approval; excludes catering, third-party delivery, alcohol, gift cards, retail,
+          tax, and gratuity.
     outcomes:
       - cash
 geography:
@@ -191,19 +238,27 @@ geography:
     - US
   states: []
   regions: []
-  notes: US participating Red Robin restaurants. Research reports Wake County presence; this does not certify all stores participate.
+  notes: >-
+    US participating Red Robin restaurants. Research reports Wake County presence; this does not certify all stores
+    participate.
 content:
-  summary: Red Robin Give-Back Fundraising & Bulk Gift Card Program. Requires individual restaurant approval; excludes catering, third-party delivery, alcohol, gift cards, retail, tax, and gratuity.
-  how_it_works: Request the provider's approval using its application or local contact process. All promotion must happen before arrival; no on-premises flyers or solicitation.
+  summary: >-
+    Red Robin Give-Back Fundraising & Bulk Gift Card Program. Requires individual restaurant approval; excludes
+    catering, third-party delivery, alcohol, gift cards, retail, tax, and gratuity.
+  how_it_works: >-
+    Request the provider's approval using its application or local contact process. All promotion must happen before
+    arrival; no on-premises flyers or solicitation.
   best_for: []
   considerations:
-    - Requires individual restaurant approval; excludes catering, third-party delivery, alcohol, gift cards, retail, tax, and gratuity.
+    - >-
+      Requires individual restaurant approval; excludes catering, third-party delivery, alcohol, gift cards, retail,
+      tax, and gratuity.
     - $200 minimum eligible net sales for event check; $500 minimum for gift card bulk order.
     - 'Seasonal availability: Year-round'
 status:
   lifecycle: active
   first_verified_at: '2026-11-26'
-  last_verified_at: '2026-11-26'
+  last_verified_at: '2026-12-17'
   next_review_at: null
   inactive_since: null
   inactive_reason: null

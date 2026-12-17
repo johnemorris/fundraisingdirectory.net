@@ -32,36 +32,55 @@ programs:
     online_ordering: null
     fulfillment: ["digital"]
     inventory_model: "not-applicable"
-    upfront_cost: "unknown"
-    ease_to_raise: null
+    upfront_cost: "none"
+    ease_to_raise: "easy"
     summary: "School groups, teams, clubs, and programs launch an online campaign, invite supporters, and track progress in one place."
     economics_mode: "program-specific"
     economics:
-      status: "not-researched"
-      arrangements: []
-      notes: []
+      status: "known"
+      arrangements:
+        - type: "upfront-cost"
+          value:
+            kind: "amount"
+            amount: 0
+            currency: "USD"
+          basis: "Launching a Snap! Raise campaign"
+          conditions: []
+          caveats:
+            - "Optional expedited check delivery carries a $25 fee."
+      notes:
+        - "Snap! Raise does not publish a single universal platform or processing fee schedule online; pricing is customized by organization/school partnership, with payment processing built into the program agreement."
     requirements:
-      status: "not-researched"
-      legal_status: []
+      status: "known"
+      legal_status: ["school-or-education", "nonprofit", "other"]
       age_range: null
       grade_range: null
-      participation_requirements: []
+      participation_requirements:
+        - "Campaign setup and participant onboarding are coordinated with an assigned Snap! Raise representative."
       minimum_group_size: null
       minimum_order: null
       minimum_sales: null
       other_restrictions: []
-      editorial_summary: null
+      editorial_summary: "Designed for school athletic teams, clubs, booster groups, and youth programs; no published universal minimum sales threshold."
     timing:
-      status: "not-researched"
+      status: "known"
       setup_lead_time: null
       campaign_duration: null
       fulfillment_time: null
       funds_available_time: null
-      payout_time: null
-      notes: []
+      payout_time:
+        minimum:
+          value: 8
+          unit: "days"
+        maximum:
+          value: 14
+          unit: "days"
+      notes:
+        - "Standard checks are typically issued 8 to 14 days after campaign close and arrive in 7–10 business days via USPS First-Class Mail; expedited check processing is available for $25."
     logistics:
-      status: "not-researched"
-      notes: []
+      status: "known"
+      notes:
+        - "Guided digital campaign setup with representative support; funds are remitted by check or electronic transfer after campaign close."
 geography:
   scope: ["us-nationwide"]
   countries: ["US"]
@@ -80,26 +99,35 @@ content:
 status:
   lifecycle: "active"
   first_verified_at: "2026-08-29"
-  last_verified_at: "2026-08-29"
+  last_verified_at: "2026-12-17"
   next_review_at: null
   inactive_since: null
   inactive_reason: null
 verification:
   level: "verified"
   review_status: "current"
-  completeness: "unassessed"
-  first_researched_at: null
+  completeness: "standard"
+  first_researched_at: "2026-12-17"
   reviewed_by: null
   verified_by: null
   sources:
     - id: "src_000014"
       type: "official-program-page"
       url: "https://www.snapraise.com/engage/team-club-fundraising/"
-      checked_at: "2026-08-29"
-      title: null
+      checked_at: "2026-12-17"
+      title: "Snap! Raise Team & Club Fundraising"
       status: "current"
-      supports: []
-      notes: "Documents the online campaign workflow and supported school, team, club, booster, classroom, and fine-arts groups."
+      supports:
+        - path: "programs.0.economics"
+          status: "current"
+          notes: "$0 upfront cost; universal platform/processing fee percentage is not publicly disclosed."
+        - path: "programs.0.timing"
+          status: "current"
+          notes: "Checks issued 8–14 days after campaign close."
+        - path: "programs.0.requirements"
+          status: "current"
+          notes: "School, club, and youth team eligibility."
+      notes: "Documents the online campaign workflow, $0 upfront cost, 8–14 day post-campaign check issuance, and supported school, team, club, booster, classroom, and fine-arts groups."
 provenance:
   discovered_via: ["web-research", "editorial-research"]
   intake_origins: []

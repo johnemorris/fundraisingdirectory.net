@@ -1,10 +1,10 @@
 meta:
-  id: "prov_000053"
+  id: prov_000053
   schema_version: 2
-  created_at: "2026-12-16"
-  created_by: "user_000001"
-  modified_at: "2026-12-16"
-  modified_by: "user_000001"
+  created_at: '2026-12-16'
+  created_by: user_000001
+  modified_at: '2026-12-16'
+  modified_by: user_000001
   deleted: false
   deleted_at: null
   deleted_by: null
@@ -12,236 +12,271 @@ meta:
 identity:
   legal_name: null
   aliases: []
-  fundraising_url: "https://beacondesign.com/industry-specific-ornaments/custom-non-profit-organization-ornaments/"
+  fundraising_url: https://beacondesign.com/industry-specific-ornaments/custom-non-profit-organization-ornaments/
   logo: null
-  brand_id: "brand-beacon-design"
-  name: "Beacon Design"
-  slug: "beacon-design"
-  website: "https://beacondesign.com/"
+  brand_id: brand-beacon-design
+  name: Beacon Design
+  slug: beacon-design
+  website: https://beacondesign.com/
   contact:
-    email: "info@beacondesign.com"
-    phone: "800-521-5001"
+    email: info@beacondesign.com
+    phone: 800-521-5001
 classification:
   products_services:
-    - "commemorative-keepsakes"
+    - commemorative-keepsakes
   methods:
-    - "product-sales"
+    - product-sales
   organizations:
-    - "nonprofits-charities"
-    - "churches-faith"
+    - nonprofits-charities
+    - churches-faith
   outcomes:
-    - "cash"
+    - cash
   beneficiary_types:
-    - "own-organization"
+    - own-organization
 programs:
-  - id: "prog_000077"
+  - id: prog_000077
     products_services:
-      - "commemorative-keepsakes"
+      - commemorative-keepsakes
     online_ordering: null
     fulfillment:
-      - "provider-delivery"
-      - "group-distribution"
-    inventory_model: "varies"
-    upfront_cost: "unknown"
+      - provider-delivery
+      - group-distribution
+    inventory_model: varies
+    upfront_cost: unknown
     ease_to_raise: null
-    economics_mode: "program-specific"
+    economics_mode: program-specific
     economics:
-      status: "known"
+      status: known
       arrangements:
-        - type: "minimum-order"
+        - type: minimum-order
           value:
-            kind: "variable"
-            description: "250 ornaments on the first custom order, 150 on reorders"
-          basis: "Fully custom designs"
+            kind: variable
+            description: 250 ornaments on the first custom order, 150 on reorders
+          basis: Fully custom designs
           conditions: []
           caveats: []
-        - type: "upfront-cost"
+        - type: upfront-cost
           value:
-            kind: "variable"
-            description: "Published planning range of $8 to $20+ each, typically $10 to $13"
-          basis: "Quote depends on finish, size, quantity and packaging"
+            kind: variable
+            description: Published planning range of $8 to $20+ each, typically $10 to $13
+          basis: Quote depends on finish, size, quantity and packaging
           conditions:
-            - "One art revision is included. Extra revisions and artwork on a cancelled or abandoned project can cost extra."
-            - "Ask what payment or deposit is due and when."
+            - >-
+              One art revision is included. Extra revisions and artwork on a cancelled or abandoned project can cost
+              extra.
+            - Ask what payment or deposit is due and when.
           caveats: []
-        - type: "product-sale-profit"
+        - type: product-sale-profit
           value:
-            kind: "variable"
-            description: "Your sales revenue minus product, setup, delivery and distribution costs"
-          basis: "Group sets supporter prices and keeps what remains"
+            kind: variable
+            description: Your sales revenue minus product, setup, delivery and distribution costs
+          basis: Group sets supporter prices and keeps what remains
           conditions:
-            - "Unsold stock can reduce or eliminate profit."
+            - Unsold stock can reduce or eliminate profit.
           caveats: []
       notes: []
     requirements:
-      status: "known"
+      status: known
       legal_status: []
       age_range: null
       grade_range: null
       participation_requirements:
-        - "Use the nonprofit inquiry form or call with your idea, quantity and target date. Beacon sells wholesale to businesses and organizations, and wholesale registration asks for tax ID and business details."
+        - >-
+          Use the nonprofit inquiry form or call with your idea, quantity and target date. Beacon sells wholesale to
+          businesses and organizations, and wholesale registration asks for tax ID and business details.
       minimum_group_size: null
       minimum_order:
-        kind: "quantity"
+        kind: quantity
         amount: 250
-        unit: "ornaments"
+        unit: ornaments
       minimum_sales: null
       other_restrictions:
-        - "Beacon generally treats accepted orders as noncancelable and does not accept returns of approved custom items that meet specifications."
+        - >-
+          Beacon generally treats accepted orders as noncancelable and does not accept returns of approved custom items
+          that meet specifications.
       editorial_summary: null
     timing:
-      status: "known"
-      setup_lead_time: null
+      status: known
+      setup_lead_time:
+        minimum:
+          value: 2
+          unit: weeks
+        maximum:
+          value: 3
+          unit: weeks
       campaign_duration: null
-      fulfillment_time: null
+      fulfillment_time:
+        minimum:
+          value: 4
+          unit: weeks
+        maximum:
+          value: 6
+          unit: weeks
       funds_available_time: null
       payout_time: null
       payout_schedules: []
       notes:
-        - "Plan for about two to three weeks for initial art and four to six weeks for production after final approval. Complexity, quantity and season affect timing. Custom packaging generally adds a week. Confirm timing for large or rush orders and allow time for freight."
+        - >-
+          Plan for about two to three weeks for initial art and four to six weeks for production after final approval.
+          Complexity, quantity and season affect timing. Custom packaging generally adds a week. Confirm timing for
+          large or rush orders and allow time for freight.
     logistics:
-      status: "known"
+      status: known
       notes:
-        - "The terms list FOB Lincoln, Rhode Island, with freight prepaid and added to the invoice unless arranged otherwise. Ask for the freight total and confirm delivery to your ZIP."
-        - "Plan for group distribution. Direct-to-supporter fulfillment was not confirmed. Report damage or discrepancies within 10 days of receipt."
-    name: "Custom Ornament Fundraising"
-    slug: "custom-ornament-fundraising"
-    url: "https://beacondesign.com/industry-specific-ornaments/custom-non-profit-organization-ornaments/"
-    method: "product-sales"
+        - >-
+          The terms list FOB Lincoln, Rhode Island, with freight prepaid and added to the invoice unless arranged
+          otherwise. Ask for the freight total and confirm delivery to your ZIP.
+        - >-
+          Plan for group distribution. Direct-to-supporter fulfillment was not confirmed. Report damage or discrepancies
+          within 10 days of receipt.
+    name: Custom Ornament Fundraising
+    slug: custom-ornament-fundraising
+    url: https://beacondesign.com/industry-specific-ornaments/custom-non-profit-organization-ornaments/
+    method: product-sales
     channels:
-      - "hybrid"
-    summary: "Commission brass ornaments for an annual fundraiser, anniversary or donor campaign."
+      - hybrid
+    summary: Commission brass ornaments for an annual fundraiser, anniversary or donor campaign.
 geography:
   countries:
-    - "US"
+    - US
   states: []
   regions: []
-  notes: "US examples and manufacturing in Lincoln, Rhode Island. Confirm delivery, freight and any destination restrictions for your order."
+  notes: >-
+    US examples and manufacturing in Lincoln, Rhode Island. Confirm delivery, freight and any destination restrictions
+    for your order.
   scope:
-    - "us-nationwide"
+    - us-nationwide
 content:
   best_for:
-    - "Nonprofits, churches and civic or alumni groups with enough demand to order at least 250 pieces."
+    - Nonprofits, churches and civic or alumni groups with enough demand to order at least 250 pieces.
   considerations:
-    - "Budget for a bulk order and ask for the total including freight and packaging before setting a sale price. Deposit and supporter fulfillment terms need a quote."
-    - "Smaller open-line orders have separate wholesale terms. The custom design minimum applies to new designs."
-  summary: "Create a custom brass ornament your supporters can buy or collect each year. Beacon designs and manufactures the pieces, and your group runs the sale."
-  how_it_works: "Share your idea, quantity and event date for a quote. Review the design and confirm the order, freight and payment terms. Set a supporter price and distribute the ornaments when they arrive."
+    - >-
+      Budget for a bulk order and ask for the total including freight and packaging before setting a sale price. Deposit
+      and supporter fulfillment terms need a quote.
+    - Smaller open-line orders have separate wholesale terms. The custom design minimum applies to new designs.
+  summary: >-
+    Create a custom brass ornament your supporters can buy or collect each year. Beacon designs and manufactures the
+    pieces, and your group runs the sale.
+  how_it_works: >-
+    Share your idea, quantity and event date for a quote. Review the design and confirm the order, freight and payment
+    terms. Set a supporter price and distribute the ornaments when they arrive.
   process_steps:
-    - title: "Tell Beacon what you want to make"
-      description: "Share the occasion, quantity, delivery ZIP and date so Beacon can quote the design and freight."
-    - title: "Approve the design and price your sale"
-      description: "Review the proof, payment terms and total cost. Set a supporter price that covers your costs at a realistic sales volume."
-    - title: "Receive and distribute the ornaments"
-      description: "Allow time for production and shipping, then hand out orders or sell the remaining ornaments at your event."
+    - title: Tell Beacon what you want to make
+      description: Share the occasion, quantity, delivery ZIP and date so Beacon can quote the design and freight.
+    - title: Approve the design and price your sale
+      description: >-
+        Review the proof, payment terms and total cost. Set a supporter price that covers your costs at a realistic
+        sales volume.
+    - title: Receive and distribute the ornaments
+      description: Allow time for production and shipping, then hand out orders or sell the remaining ornaments at your event.
 status:
-  lifecycle: "active"
-  first_verified_at: "2026-12-16"
-  last_verified_at: "2026-12-16"
+  lifecycle: active
+  first_verified_at: '2026-12-16'
+  last_verified_at: '2026-12-16'
   next_review_at: null
   inactive_since: null
   inactive_reason: null
 verification:
-  level: "partially-verified"
-  review_status: "current"
-  completeness: "standard"
-  first_researched_at: "2026-12-16"
-  reviewed_by: "FRD editorial research"
+  level: partially-verified
+  review_status: current
+  completeness: standard
+  first_researched_at: '2026-12-16'
+  reviewed_by: FRD editorial research
   verified_by: null
   sources:
-    - id: "src_000225"
-      title: "Nonprofit fundraising ornaments"
-      status: "current"
+    - id: src_000225
+      title: Nonprofit fundraising ornaments
+      status: current
       supports:
-        - path: "classification"
-          status: "current"
+        - path: classification
+          status: current
           notes: null
-        - path: "content"
-          status: "current"
+        - path: content
+          status: current
           notes: null
-        - path: "programs.custom-ornament-fundraising.summary"
-          status: "current"
+        - path: programs.custom-ornament-fundraising.summary
+          status: current
           notes: null
-        - path: "programs.custom-ornament-fundraising.requirements"
-          status: "current"
+        - path: programs.custom-ornament-fundraising.requirements
+          status: current
           notes: null
-      notes: "Documents annual nonprofit ornament fundraising and the 250-piece minimum."
-      type: "official-provider"
-      url: "https://beacondesign.com/industry-specific-ornaments/custom-non-profit-organization-ornaments/"
-      checked_at: "2026-12-16"
-    - id: "src_000226"
-      title: "Custom ornament creation and FAQ"
-      status: "current"
+      notes: Documents annual nonprofit ornament fundraising and the 250-piece minimum.
+      type: official-provider
+      url: https://beacondesign.com/industry-specific-ornaments/custom-non-profit-organization-ornaments/
+      checked_at: '2026-12-16'
+    - id: src_000226
+      title: Custom ornament creation and FAQ
+      status: current
       supports:
-        - path: "identity.contact"
-          status: "current"
+        - path: identity.contact
+          status: current
           notes: null
-        - path: "geography"
-          status: "current"
+        - path: geography
+          status: current
           notes: null
-        - path: "programs.custom-ornament-fundraising.requirements"
-          status: "current"
+        - path: programs.custom-ornament-fundraising.requirements
+          status: current
           notes: null
-        - path: "programs.custom-ornament-fundraising.timing"
-          status: "current"
+        - path: programs.custom-ornament-fundraising.timing
+          status: current
           notes: null
-        - path: "programs.custom-ornament-fundraising.economics"
-          status: "current"
+        - path: programs.custom-ornament-fundraising.economics
+          status: current
           notes: null
-      notes: "Documents custom manufacturing, contact details, revisions, quantities and typical production."
-      type: "official-provider"
-      url: "https://beacondesign.com/custom-ornaments-creation/"
-      checked_at: "2026-12-16"
-    - id: "src_000227"
-      title: "Custom design options and estimated prices"
-      status: "current"
+      notes: Documents custom manufacturing, contact details, revisions, quantities and typical production.
+      type: official-provider
+      url: https://beacondesign.com/custom-ornaments-creation/
+      checked_at: '2026-12-16'
+    - id: src_000227
+      title: Custom design options and estimated prices
+      status: current
       supports:
-        - path: "programs.custom-ornament-fundraising.economics"
-          status: "current"
+        - path: programs.custom-ornament-fundraising.economics
+          status: current
           notes: null
-        - path: "programs.custom-ornament-fundraising.timing"
-          status: "current"
+        - path: programs.custom-ornament-fundraising.timing
+          status: current
           notes: null
-      notes: "Published planning range and design timing."
-      type: "official-provider"
-      url: "https://beacondesign.com/design-options/"
-      checked_at: "2026-12-16"
-    - id: "src_000228"
-      title: "Terms of sale"
-      status: "current"
+      notes: Published planning range and design timing.
+      type: official-provider
+      url: https://beacondesign.com/design-options/
+      checked_at: '2026-12-16'
+    - id: src_000228
+      title: Terms of sale
+      status: current
       supports:
-        - path: "programs.custom-ornament-fundraising.logistics"
-          status: "current"
+        - path: programs.custom-ornament-fundraising.logistics
+          status: current
           notes: null
-        - path: "programs.custom-ornament-fundraising.requirements"
-          status: "current"
+        - path: programs.custom-ornament-fundraising.requirements
+          status: current
           notes: null
-      notes: "Freight terms, damage reporting and approved custom-product return restrictions."
-      type: "official-provider"
-      url: "https://beacondesign.com/terms-of-sale/"
-      checked_at: "2026-12-16"
-    - id: "src_000229"
-      title: "Wholesale registration requirements"
-      status: "current"
+      notes: Freight terms, damage reporting and approved custom-product return restrictions.
+      type: official-provider
+      url: https://beacondesign.com/terms-of-sale/
+      checked_at: '2026-12-16'
+    - id: src_000229
+      title: Wholesale registration requirements
+      status: current
       supports:
-        - path: "programs.custom-ornament-fundraising.requirements"
-          status: "current"
+        - path: programs.custom-ornament-fundraising.requirements
+          status: current
           notes: null
-      notes: "Wholesale registration is for businesses and organizations."
-      type: "official-provider"
-      url: "https://beacondesign.com/register/"
-      checked_at: "2026-12-16"
+      notes: Wholesale registration is for businesses and organizations.
+      type: official-provider
+      url: https://beacondesign.com/register/
+      checked_at: '2026-12-16'
 provenance:
   discovered_via:
-    - "editorial-research"
+    - editorial-research
   intake_origins:
-    - "internal-research"
+    - internal-research
   legacy:
     listed: false
     name: null
     url: null
 commercial_research:
-  affiliate_status: "unknown"
+  affiliate_status: unknown
   affiliate_program_url: null
   affiliate_network: null
   commission_structure: null
@@ -251,8 +286,8 @@ commercial_research:
   approved_destination_url: null
   internal_notes: null
 affiliation:
-  type: "none"
+  type: none
   disclosure_required: false
 editorial:
   featured: false
-  profile_layout: "hybrid"
+  profile_layout: hybrid

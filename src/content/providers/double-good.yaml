@@ -37,31 +37,75 @@ programs:
     summary: "Participants create and share online Pop-Up Stores while Double Good handles payments, popcorn fulfillment, and direct shipping."
     economics_mode: "program-specific"
     economics:
-      status: "not-researched"
-      arrangements: []
-      notes: []
+      status: "known"
+      arrangements:
+        - type: "upfront-cost"
+          value:
+            kind: "amount"
+            amount: 0
+            currency: "USD"
+          basis: "Launching a Double Good virtual popcorn fundraiser"
+          conditions: []
+          caveats: []
+        - type: "product-sale-profit"
+          value:
+            kind: "percentage"
+            percent: 50
+          basis: "Every dollar of eligible popcorn sales"
+          conditions:
+            - "Applies across standard 4-day, 7-day, and Bonus Day windows."
+          caveats: []
+      notes:
+        - "Double Good charges no upfront fees, subscription costs, or minimum sales thresholds to keep the 50% profit share."
     requirements:
-      status: "not-researched"
-      legal_status: []
+      status: "known"
+      legal_status: ["school-or-education", "nonprofit", "other"]
       age_range: null
       grade_range: null
-      participation_requirements: []
+      participation_requirements:
+        - "Organizer must complete identity verification and configure a payout method in the Double Good app Payout Manager."
       minimum_group_size: null
       minimum_order: null
       minimum_sales: null
       other_restrictions: []
-      editorial_summary: null
+      editorial_summary: "Open to schools, youth teams, clubs, and community organizations; no minimum sales or group size published, but organizer identity verification is required for payout."
     timing:
-      status: "not-researched"
-      setup_lead_time: null
-      campaign_duration: null
-      fulfillment_time: null
-      funds_available_time: null
-      payout_time: null
-      notes: []
+      status: "known"
+      setup_lead_time:
+        typical:
+          value: 10
+          unit: "minutes"
+      campaign_duration:
+        minimum:
+          value: 4
+          unit: "days"
+        maximum:
+          value: 7
+          unit: "days"
+      fulfillment_time:
+        minimum:
+          value: 1
+          unit: "weeks"
+        maximum:
+          value: 2
+          unit: "weeks"
+      funds_available_time:
+        typical:
+          value: 1
+          unit: "weeks"
+      payout_time:
+        minimum:
+          value: 1
+          unit: "weeks"
+        maximum:
+          value: 3
+          unit: "weeks"
+      notes:
+        - "Standard campaigns run 4 or 7 days (with optional 48-hour Bonus Days). Payout processing starts about 1 week after close: direct deposit clears in 1–2 weeks and mailed checks arrive in 2–3 weeks."
     logistics:
-      status: "not-researched"
-      notes: []
+      status: "known"
+      notes:
+        - "Supporters order online through participant Pop-Up Stores; Double Good pops and ships all orders directly to supporters."
 geography:
   scope: ["us-nationwide"]
   countries: ["US"]
@@ -80,26 +124,43 @@ content:
 status:
   lifecycle: "active"
   first_verified_at: "2026-08-29"
-  last_verified_at: "2026-08-29"
+  last_verified_at: "2026-12-17"
   next_review_at: null
   inactive_since: null
   inactive_reason: null
 verification:
   level: "verified"
   review_status: "current"
-  completeness: "unassessed"
-  first_researched_at: null
+  completeness: "anchor-quality"
+  first_researched_at: "2026-12-17"
   reviewed_by: null
   verified_by: null
   sources:
     - id: "src_000004"
       type: "official-program-page"
       url: "https://www.doublegood.com/youth-organizations"
-      checked_at: "2026-08-29"
-      title: null
+      checked_at: "2026-12-17"
+      title: "Double Good Youth Organizations Fundraising"
       status: "current"
-      supports: []
-      notes: "Documents online Pop-Up Stores, schools and youth groups, nationwide sharing, no inventory handling, and direct shipping."
+      supports:
+        - path: "programs.0.economics"
+          status: "current"
+          notes: "50% profit share, $0 upfront cost, no sales minimums."
+        - path: "programs.0.timing"
+          status: "current"
+          notes: "4- or 7-day campaigns and 1–3 week payout timelines."
+      notes: "Documents online Pop-Up Stores, 50% profit, schools and youth groups, nationwide sharing, no inventory handling, and direct shipping."
+    - id: "src_000206"
+      type: "terms-or-fees"
+      url: "https://www.doublegood.com/terms-and-conditions"
+      checked_at: "2026-12-17"
+      title: "Double Good Terms and Conditions"
+      status: "current"
+      supports:
+        - path: "programs.0.requirements"
+          status: "current"
+          notes: "Organizer verification and Payout Manager requirements."
+      notes: "Official terms governing eligibility, payout verification, and order fulfillment."
 provenance:
   discovered_via: ["web-research", "editorial-research"]
   intake_origins: []

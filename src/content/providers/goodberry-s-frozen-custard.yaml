@@ -37,11 +37,11 @@ programs:
     products_services: []
     channels:
       - in-person
-    online_ordering: null
+    online_ordering: false
     fulfillment:
       - varies
-    inventory_model: unknown
-    upfront_cost: unknown
+    inventory_model: not-applicable
+    upfront_cost: none
     ease_to_raise: null
     summary: Goodberry's Spirit Nights. Coordinated with individual local Goodberry's stand.
     local_discovery:
@@ -75,6 +75,21 @@ programs:
             - Not publicly specified.
           caveats:
             - Terms are from the November 26 research snapshot; confirm your format and location before booking.
+        - type: upfront-cost
+          value:
+            kind: amount
+            amount: 0
+            currency: USD
+          basis: Hosting a Goodberry's Spirit Night
+          conditions: []
+          caveats: []
+        - type: restaurant-give-back
+          value:
+            kind: percentage
+            percent: 20
+          basis: Qualifying Spirit Night sales (Mon–Wed)
+          conditions: []
+          caveats: []
       notes: []
     requirements:
       status: known
@@ -92,7 +107,10 @@ programs:
       editorial_summary: Local schools; PTOs; Youth groups; Nonprofits
     timing:
       status: known
-      setup_lead_time: null
+      setup_lead_time:
+        minimum:
+          value: 2
+          unit: weeks
       campaign_duration: null
       fulfillment_time: null
       funds_available_time: null
@@ -115,10 +133,14 @@ geography:
   states:
     - NC
   regions: []
-  notes: Central/Eastern NC Triangle region (primarily Wake, Durham, Orange counties + select NC/international). Research reports Wake County presence; this does not certify all stores participate.
+  notes: >-
+    Central/Eastern NC Triangle region (primarily Wake, Durham, Orange counties + select NC/international). Research
+    reports Wake County presence; this does not certify all stores participate.
 content:
   summary: Goodberry's Spirit Nights. Coordinated with individual local Goodberry's stand.
-  how_it_works: Request the provider's approval using its application or local contact process. Scheduled evening coordinated directly via Community Involvement portal.
+  how_it_works: >-
+    Request the provider's approval using its application or local contact process. Scheduled evening coordinated
+    directly via Community Involvement portal.
   best_for: []
   considerations:
     - Coordinated with individual local Goodberry's stand.
@@ -127,7 +149,7 @@ content:
 status:
   lifecycle: active
   first_verified_at: '2026-11-26'
-  last_verified_at: '2026-11-26'
+  last_verified_at: '2026-12-17'
   next_review_at: null
   inactive_since: null
   inactive_reason: null

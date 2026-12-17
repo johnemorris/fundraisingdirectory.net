@@ -32,36 +32,77 @@ programs:
     online_ordering: true
     fulfillment: ["direct-to-supporter"]
     inventory_model: "no-inventory"
-    upfront_cost: "unknown"
-    ease_to_raise: null
+    upfront_cost: "none"
+    ease_to_raise: "moderate"
     summary: "Families shop through a group's online link or catalog, and orders can ship directly to the family that placed them."
     economics_mode: "program-specific"
     economics:
-      status: "not-researched"
-      arrangements: []
-      notes: []
+      status: "known"
+      arrangements:
+        - type: "upfront-cost"
+          value:
+            kind: "amount"
+            amount: 0
+            currency: "USD"
+          basis: "Starting an online or catalog Charleston Wrap fundraiser"
+          conditions: []
+          caveats: []
+        - type: "product-sale-profit"
+          value:
+            kind: "percentage-range"
+            minimum: 40
+            maximum: 50
+          basis: "Eligible product sales"
+          conditions:
+            - "Profit rate depends on program structure (catalog vs. hybrid/online) and sales volume."
+          caveats:
+            - "Exact tier thresholds are confirmed during campaign registration."
+      notes:
+        - "Charleston Wrap advertises a risk-free policy with no upfront costs and no minimum order requirements."
     requirements:
-      status: "not-researched"
-      legal_status: []
+      status: "known"
+      legal_status: ["school-or-education", "nonprofit", "other"]
       age_range: null
       grade_range: null
-      participation_requirements: []
+      participation_requirements:
+        - "An organization coordinator registers the group and distributes the online store link or catalogs."
       minimum_group_size: null
       minimum_order: null
       minimum_sales: null
       other_restrictions: []
-      editorial_summary: null
+      editorial_summary: "Open to schools, PTOs/PTAs, sports teams, faith groups, and community organizations with no minimum order requirement."
     timing:
-      status: "not-researched"
-      setup_lead_time: null
-      campaign_duration: null
-      fulfillment_time: null
+      status: "known"
+      setup_lead_time:
+        minimum:
+          value: 1
+          unit: "days"
+        maximum:
+          value: 5
+          unit: "business-days"
+      campaign_duration:
+        typical:
+          value: 2
+          unit: "weeks"
+      fulfillment_time:
+        minimum:
+          value: 1
+          unit: "business-days"
+        maximum:
+          value: 10
+          unit: "business-days"
       funds_available_time: null
-      payout_time: null
-      notes: []
+      payout_time:
+        typical:
+          value: 15
+          unit: "days"
+      notes:
+        - "Profit checks are typically mailed roughly 15 days after the official fundraiser end date."
+        - "Direct-to-home online orders typically ship via UPS within a few business days and arrive in 1–10 business days."
     logistics:
-      status: "not-researched"
-      notes: []
+      status: "known"
+      notes:
+        - "Supports direct-to-home UPS shipping (with free shipping above seasonal cart thresholds) as well as bulk ship-to-school delivery for catalog runs."
 geography:
   scope: ["us-nationwide"]
   countries: ["US"]
@@ -80,26 +121,35 @@ content:
 status:
   lifecycle: "active"
   first_verified_at: "2026-08-29"
-  last_verified_at: "2026-08-29"
+  last_verified_at: "2026-12-17"
   next_review_at: null
   inactive_since: null
   inactive_reason: null
 verification:
   level: "verified"
   review_status: "current"
-  completeness: "unassessed"
-  first_researched_at: null
+  completeness: "anchor-quality"
+  first_researched_at: "2026-12-17"
   reviewed_by: null
   verified_by: null
   sources:
     - id: "src_000002"
       type: "official-program-page"
       url: "https://charlestonwrap.com/groups/school-student-groups/"
-      checked_at: "2026-08-29"
-      title: null
+      checked_at: "2026-12-17"
+      title: "Charleston Wrap School & Student Group Fundraising"
       status: "current"
-      supports: []
-      notes: "Documents online sharing, online payments, direct-to-home shipping, and supported school, team, faith, youth, arts, and community groups."
+      supports:
+        - path: "programs.0.economics"
+          status: "current"
+          notes: "Up to 40%–50% profit, $0 upfront cost, no minimum order requirements."
+        - path: "programs.0.timing"
+          status: "current"
+          notes: "15-day post-campaign check payout and 1–10 business day direct-to-home transit."
+        - path: "programs.0.requirements"
+          status: "current"
+          notes: "Supported school, team, faith, youth, arts, and community groups."
+      notes: "Documents online sharing, online payments, direct-to-home shipping, 40%–50% profit, and supported school, team, faith, youth, arts, and community groups."
 provenance:
   discovered_via: ["web-research", "editorial-research"]
   intake_origins: []

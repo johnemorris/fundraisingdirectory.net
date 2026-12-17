@@ -1,0 +1,4451 @@
+{
+  "generatedAt": "2026-12-17",
+  "authorizationNote": "PREPARATION ONLY — Do not send emails or contact providers without owner authorization.",
+  "totalProvidersRequiringOutreach": 90,
+  "p1Count": 32,
+  "p2Count": 58,
+  "providers": [
+    {
+      "slug": "booster",
+      "name": "Booster",
+      "website": "https://www.choosebooster.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "events-activities",
+        "pledge-athon",
+        "direct-donations",
+        "product-sales"
+      ],
+      "priority": "P1",
+      "missingHighImpactKeys": [
+        "platform-fee",
+        "processing-fee",
+        "proceeds-profit",
+        "minimum-commitment",
+        "payout-timing"
+      ],
+      "missingOtherKeys": [
+        "setup-lead-time",
+        "fulfillment-time",
+        "online-ordering"
+      ],
+      "unansweredQuestions": [
+        "What platform fee percentage or flat fee (if any) applies to standard campaigns?",
+        "What payment or credit-card processing fees apply, and can donors cover them?",
+        "What percentage or dollar amount of qualifying sales does the fundraising group receive?",
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
+        "How and when are fundraising proceeds paid out after the event or campaign closes?",
+        "How far in advance must an organization apply or schedule an event?",
+        "What is the typical shipping or production timeline after orders close?",
+        "Can supporters place qualifying orders online or via mobile app using a promo code?"
+      ],
+      "whyItMatters": [
+        "Organizers must know how much of each dollar raised is retained by the platform.",
+        "Processing fees directly affect net campaign proceeds.",
+        "Prospective organizers need expected net proceeds to compare fundraising ROI across providers.",
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
+        "Groups plan tournament deposits and school budgets around payout schedules.",
+        "Coordinators need lead-time visibility to meet school calendar deadlines.",
+        "Organizers must coordinate supporter delivery expectations.",
+        "Online ordering expands reach beyond in-person attendees."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://boosterthon.com/",
+          "checked_at": "2026-12-17",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "american-pride-xpress-carwash",
+      "name": "American Pride Xpress Carwash",
+      "website": "https://www.americanpridexpress.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "product-sales"
+      ],
+      "priority": "P1",
+      "missingHighImpactKeys": [
+        "proceeds-profit",
+        "upfront-cost",
+        "minimum-commitment",
+        "payout-timing"
+      ],
+      "missingOtherKeys": [
+        "setup-lead-time",
+        "fulfillment-time",
+        "online-ordering",
+        "inventory-model",
+        "financial-conditions"
+      ],
+      "unansweredQuestions": [
+        "What percentage or dollar amount of qualifying sales does the fundraising group receive?",
+        "Is there any upfront cost, deposit, or starter fee required to launch a fundraiser?",
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
+        "How and when are fundraising proceeds paid out after the event or campaign closes?",
+        "How far in advance must an organization apply or schedule an event?",
+        "What is the typical shipping or production timeline after orders close?",
+        "Can supporters place qualifying orders online or via mobile app using a promo code?"
+      ],
+      "whyItMatters": [
+        "Prospective organizers need expected net proceeds to compare fundraising ROI across providers.",
+        "Schools and volunteer groups need to know out-of-pocket risk before committing.",
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
+        "Groups plan tournament deposits and school budgets around payout schedules.",
+        "Coordinators need lead-time visibility to meet school calendar deadlines.",
+        "Organizers must coordinate supporter delivery expectations.",
+        "Online ordering expands reach beyond in-person attendees."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://www.americanpridexpress.com/",
+          "checked_at": "2026-11-26",
+          "status": "current"
+        },
+        {
+          "url": "https://americanpridexpress.com/about-us/fundraising/",
+          "checked_at": "2026-11-28",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "brixx",
+      "name": "Brixx Wood Fired Pizza + Craft Bar",
+      "website": "https://brixxpizza.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "restaurant-business-partnerships"
+      ],
+      "priority": "P1",
+      "missingHighImpactKeys": [
+        "proceeds-profit",
+        "upfront-cost",
+        "minimum-commitment",
+        "payout-timing"
+      ],
+      "missingOtherKeys": [
+        "setup-lead-time",
+        "online-ordering"
+      ],
+      "unansweredQuestions": [
+        "What percentage or dollar amount of qualifying sales does the fundraising group receive?",
+        "Is there any upfront cost, deposit, or starter fee required to launch a fundraiser?",
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
+        "How and when are fundraising proceeds paid out after the event or campaign closes?",
+        "How far in advance must an organization apply or schedule an event?",
+        "Can supporters place qualifying orders online or via mobile app using a promo code?"
+      ],
+      "whyItMatters": [
+        "Prospective organizers need expected net proceeds to compare fundraising ROI across providers.",
+        "Schools and volunteer groups need to know out-of-pocket risk before committing.",
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
+        "Groups plan tournament deposits and school budgets around payout schedules.",
+        "Coordinators need lead-time visibility to meet school calendar deadlines.",
+        "Online ordering expands reach beyond in-person attendees."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://brixxpizza.com/our-community/",
+          "checked_at": "2026-12-01",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "buds-tavern",
+      "name": "Bud’s Tavern",
+      "website": "https://www.budstavernnc.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "restaurant-business-partnerships"
+      ],
+      "priority": "P1",
+      "missingHighImpactKeys": [
+        "proceeds-profit",
+        "upfront-cost",
+        "minimum-commitment",
+        "payout-timing"
+      ],
+      "missingOtherKeys": [
+        "setup-lead-time",
+        "online-ordering",
+        "financial-conditions"
+      ],
+      "unansweredQuestions": [
+        "What percentage or dollar amount of qualifying sales does the fundraising group receive?",
+        "Is there any upfront cost, deposit, or starter fee required to launch a fundraiser?",
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
+        "How and when are fundraising proceeds paid out after the event or campaign closes?",
+        "How far in advance must an organization apply or schedule an event?",
+        "Can supporters place qualifying orders online or via mobile app using a promo code?"
+      ],
+      "whyItMatters": [
+        "Prospective organizers need expected net proceeds to compare fundraising ROI across providers.",
+        "Schools and volunteer groups need to know out-of-pocket risk before committing.",
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
+        "Groups plan tournament deposits and school budgets around payout schedules.",
+        "Coordinators need lead-time visibility to meet school calendar deadlines.",
+        "Online ordering expands reach beyond in-person attendees."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://www.budstavernnc.com/services-6",
+          "checked_at": "2026-12-01",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "bumble-brews",
+      "name": "Bumble Brews Play Cafe",
+      "website": "https://www.bumblebrewsplaycafe.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "events-activities"
+      ],
+      "priority": "P1",
+      "missingHighImpactKeys": [
+        "proceeds-profit",
+        "upfront-cost",
+        "minimum-commitment",
+        "payout-timing"
+      ],
+      "missingOtherKeys": [
+        "setup-lead-time",
+        "online-ordering",
+        "financial-conditions"
+      ],
+      "unansweredQuestions": [
+        "What percentage or dollar amount of qualifying sales does the fundraising group receive?",
+        "Is there any upfront cost, deposit, or starter fee required to launch a fundraiser?",
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
+        "How and when are fundraising proceeds paid out after the event or campaign closes?",
+        "How far in advance must an organization apply or schedule an event?",
+        "Can supporters place qualifying orders online or via mobile app using a promo code?"
+      ],
+      "whyItMatters": [
+        "Prospective organizers need expected net proceeds to compare fundraising ROI across providers.",
+        "Schools and volunteer groups need to know out-of-pocket risk before committing.",
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
+        "Groups plan tournament deposits and school budgets around payout schedules.",
+        "Coordinators need lead-time visibility to meet school calendar deadlines.",
+        "Online ordering expands reach beyond in-person attendees."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://www.bumblebrewsplaycafe.com/uploads/b/77c2a9e0-685d-11ee-8a80-59368a75ef5b/NewCorporate%20Events%202.pdf",
+          "checked_at": "2026-12-01",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "carolina-car-wash",
+      "name": "Carolina Car Wash and Detail",
+      "website": "https://www.carolinacarwashanddetail.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "product-sales"
+      ],
+      "priority": "P1",
+      "missingHighImpactKeys": [
+        "proceeds-profit",
+        "upfront-cost",
+        "minimum-commitment",
+        "payout-timing"
+      ],
+      "missingOtherKeys": [
+        "setup-lead-time",
+        "fulfillment-time",
+        "online-ordering",
+        "inventory-model",
+        "financial-conditions"
+      ],
+      "unansweredQuestions": [
+        "What percentage or dollar amount of qualifying sales does the fundraising group receive?",
+        "Is there any upfront cost, deposit, or starter fee required to launch a fundraiser?",
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
+        "How and when are fundraising proceeds paid out after the event or campaign closes?",
+        "How far in advance must an organization apply or schedule an event?",
+        "What is the typical shipping or production timeline after orders close?",
+        "Can supporters place qualifying orders online or via mobile app using a promo code?"
+      ],
+      "whyItMatters": [
+        "Prospective organizers need expected net proceeds to compare fundraising ROI across providers.",
+        "Schools and volunteer groups need to know out-of-pocket risk before committing.",
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
+        "Groups plan tournament deposits and school budgets around payout schedules.",
+        "Coordinators need lead-time visibility to meet school calendar deadlines.",
+        "Organizers must coordinate supporter delivery expectations.",
+        "Online ordering expands reach beyond in-person attendees."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://www.carolinacarwashanddetail.com/fundraising",
+          "checked_at": "2026-12-01",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "chick-fil-a",
+      "name": "Chick-fil-A",
+      "website": "https://www.chick-fil-a.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "restaurant-business-partnerships"
+      ],
+      "priority": "P1",
+      "missingHighImpactKeys": [
+        "proceeds-profit",
+        "upfront-cost",
+        "minimum-commitment",
+        "payout-timing"
+      ],
+      "missingOtherKeys": [
+        "setup-lead-time",
+        "online-ordering",
+        "financial-conditions"
+      ],
+      "unansweredQuestions": [
+        "What percentage or dollar amount of qualifying sales does the fundraising group receive?",
+        "Is there any upfront cost, deposit, or starter fee required to launch a fundraiser?",
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
+        "How and when are fundraising proceeds paid out after the event or campaign closes?",
+        "How far in advance must an organization apply or schedule an event?",
+        "Can supporters place qualifying orders online or via mobile app using a promo code?"
+      ],
+      "whyItMatters": [
+        "Prospective organizers need expected net proceeds to compare fundraising ROI across providers.",
+        "Schools and volunteer groups need to know out-of-pocket risk before committing.",
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
+        "Groups plan tournament deposits and school budgets around payout schedules.",
+        "Coordinators need lead-time visibility to meet school calendar deadlines.",
+        "Online ordering expands reach beyond in-person attendees."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://www.chick-fil-a.com/",
+          "checked_at": "2026-11-26",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "durham-bulls",
+      "name": "Durham Bulls / Bull City Hospitality",
+      "website": "https://www.milb.com/durham",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "events-activities"
+      ],
+      "priority": "P1",
+      "missingHighImpactKeys": [
+        "proceeds-profit",
+        "upfront-cost",
+        "minimum-commitment",
+        "payout-timing"
+      ],
+      "missingOtherKeys": [
+        "setup-lead-time",
+        "online-ordering",
+        "financial-conditions"
+      ],
+      "unansweredQuestions": [
+        "What percentage or dollar amount of qualifying sales does the fundraising group receive?",
+        "Is there any upfront cost, deposit, or starter fee required to launch a fundraiser?",
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
+        "How and when are fundraising proceeds paid out after the event or campaign closes?",
+        "How far in advance must an organization apply or schedule an event?",
+        "Can supporters place qualifying orders online or via mobile app using a promo code?"
+      ],
+      "whyItMatters": [
+        "Prospective organizers need expected net proceeds to compare fundraising ROI across providers.",
+        "Schools and volunteer groups need to know out-of-pocket risk before committing.",
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
+        "Groups plan tournament deposits and school budgets around payout schedules.",
+        "Coordinators need lead-time visibility to meet school calendar deadlines.",
+        "Online ordering expands reach beyond in-person attendees."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://www.milb.com/durham/ballpark/non-profit-fundraising",
+          "checked_at": "2026-12-01",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "fundraising-com",
+      "name": "Fundraising.com",
+      "website": "https://fundraising.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "product-sales",
+        "direct-donations"
+      ],
+      "priority": "P1",
+      "missingHighImpactKeys": [
+        "platform-fee",
+        "processing-fee",
+        "minimum-commitment",
+        "payout-timing"
+      ],
+      "missingOtherKeys": [
+        "setup-lead-time"
+      ],
+      "unansweredQuestions": [
+        "What platform fee percentage or flat fee (if any) applies to standard campaigns?",
+        "What payment or credit-card processing fees apply, and can donors cover them?",
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
+        "How and when are fundraising proceeds paid out after the event or campaign closes?",
+        "How far in advance must an organization apply or schedule an event?"
+      ],
+      "whyItMatters": [
+        "Organizers must know how much of each dollar raised is retained by the platform.",
+        "Processing fees directly affect net campaign proceeds.",
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
+        "Groups plan tournament deposits and school budgets around payout schedules.",
+        "Coordinators need lead-time visibility to meet school calendar deadlines."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://fundraising.com/",
+          "checked_at": "2026-08-24",
+          "status": "current"
+        },
+        {
+          "url": "https://fundraising.com/direct-sale",
+          "checked_at": "2026-08-24",
+          "status": "current"
+        },
+        {
+          "url": "https://fundraising.com/order-taker-program",
+          "checked_at": "2026-08-24",
+          "status": "current"
+        },
+        {
+          "url": "https://fundraising.com/online-fundraiser-store",
+          "checked_at": "2026-08-24",
+          "status": "current"
+        },
+        {
+          "url": "https://fundraising.com/online-fundraising-platform",
+          "checked_at": "2026-08-24",
+          "status": "current"
+        },
+        {
+          "url": "https://fundraising.com/online-fundraising/products",
+          "checked_at": "2026-08-24",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "galaxy-fun-park",
+      "name": "Galaxy Fun Park",
+      "website": "https://galaxyfunpark.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "events-activities"
+      ],
+      "priority": "P1",
+      "missingHighImpactKeys": [
+        "proceeds-profit",
+        "upfront-cost",
+        "minimum-commitment",
+        "payout-timing"
+      ],
+      "missingOtherKeys": [
+        "setup-lead-time",
+        "online-ordering"
+      ],
+      "unansweredQuestions": [
+        "What percentage or dollar amount of qualifying sales does the fundraising group receive?",
+        "Is there any upfront cost, deposit, or starter fee required to launch a fundraiser?",
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
+        "How and when are fundraising proceeds paid out after the event or campaign closes?",
+        "How far in advance must an organization apply or schedule an event?",
+        "Can supporters place qualifying orders online or via mobile app using a promo code?"
+      ],
+      "whyItMatters": [
+        "Prospective organizers need expected net proceeds to compare fundraising ROI across providers.",
+        "Schools and volunteer groups need to know out-of-pocket risk before committing.",
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
+        "Groups plan tournament deposits and school budgets around payout schedules.",
+        "Coordinators need lead-time visibility to meet school calendar deadlines.",
+        "Online ordering expands reach beyond in-person attendees."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://galaxyfunpark.com/group-outings/fundraising-events/",
+          "checked_at": "2026-12-01",
+          "status": "current"
+        },
+        {
+          "url": "https://galaxyfunpark.com/group-outings/",
+          "checked_at": "2026-12-01",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "hangry-joes",
+      "name": "Hangry Joe’s Hot Chicken & Wings",
+      "website": "https://hangryjoesdurham.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "restaurant-business-partnerships"
+      ],
+      "priority": "P1",
+      "missingHighImpactKeys": [
+        "proceeds-profit",
+        "upfront-cost",
+        "minimum-commitment",
+        "payout-timing"
+      ],
+      "missingOtherKeys": [
+        "setup-lead-time",
+        "online-ordering"
+      ],
+      "unansweredQuestions": [
+        "What percentage or dollar amount of qualifying sales does the fundraising group receive?",
+        "Is there any upfront cost, deposit, or starter fee required to launch a fundraiser?",
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
+        "How and when are fundraising proceeds paid out after the event or campaign closes?",
+        "How far in advance must an organization apply or schedule an event?",
+        "Can supporters place qualifying orders online or via mobile app using a promo code?"
+      ],
+      "whyItMatters": [
+        "Prospective organizers need expected net proceeds to compare fundraising ROI across providers.",
+        "Schools and volunteer groups need to know out-of-pocket risk before committing.",
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
+        "Groups plan tournament deposits and school budgets around payout schedules.",
+        "Coordinators need lead-time visibility to meet school calendar deadlines.",
+        "Online ordering expands reach beyond in-person attendees."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://hangryjoesdurham.com/fundraising",
+          "checked_at": "2026-12-01",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "jenis",
+      "name": "Jeni’s Splendid Ice Creams",
+      "website": "https://jenis.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "restaurant-business-partnerships"
+      ],
+      "priority": "P1",
+      "missingHighImpactKeys": [
+        "proceeds-profit",
+        "upfront-cost",
+        "minimum-commitment",
+        "payout-timing"
+      ],
+      "missingOtherKeys": [
+        "setup-lead-time",
+        "online-ordering"
+      ],
+      "unansweredQuestions": [
+        "What percentage or dollar amount of qualifying sales does the fundraising group receive?",
+        "Is there any upfront cost, deposit, or starter fee required to launch a fundraiser?",
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
+        "How and when are fundraising proceeds paid out after the event or campaign closes?",
+        "How far in advance must an organization apply or schedule an event?",
+        "Can supporters place qualifying orders online or via mobile app using a promo code?"
+      ],
+      "whyItMatters": [
+        "Prospective organizers need expected net proceeds to compare fundraising ROI across providers.",
+        "Schools and volunteer groups need to know out-of-pocket risk before committing.",
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
+        "Groups plan tournament deposits and school budgets around payout schedules.",
+        "Coordinators need lead-time visibility to meet school calendar deadlines.",
+        "Online ordering expands reach beyond in-person attendees."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://fundraising.jenis.com/",
+          "checked_at": "2026-12-01",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "jeremiah-s-italian-ice",
+      "name": "Jeremiah's Italian Ice",
+      "website": "https://jeremiahsice.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "restaurant-business-partnerships"
+      ],
+      "priority": "P1",
+      "missingHighImpactKeys": [
+        "proceeds-profit",
+        "upfront-cost",
+        "minimum-commitment",
+        "payout-timing"
+      ],
+      "missingOtherKeys": [
+        "setup-lead-time",
+        "online-ordering"
+      ],
+      "unansweredQuestions": [
+        "What percentage or dollar amount of qualifying sales does the fundraising group receive?",
+        "Is there any upfront cost, deposit, or starter fee required to launch a fundraiser?",
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
+        "How and when are fundraising proceeds paid out after the event or campaign closes?",
+        "How far in advance must an organization apply or schedule an event?",
+        "Can supporters place qualifying orders online or via mobile app using a promo code?"
+      ],
+      "whyItMatters": [
+        "Prospective organizers need expected net proceeds to compare fundraising ROI across providers.",
+        "Schools and volunteer groups need to know out-of-pocket risk before committing.",
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
+        "Groups plan tournament deposits and school budgets around payout schedules.",
+        "Coordinators need lead-time visibility to meet school calendar deadlines.",
+        "Online ordering expands reach beyond in-person attendees."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://www.jeremiahsice.com/fundraising",
+          "checked_at": "2026-11-26",
+          "status": "needs-recheck"
+        },
+        {
+          "url": "https://jeremiahsice.com/community-fundraising/",
+          "checked_at": "2026-11-28",
+          "status": "current"
+        },
+        {
+          "url": "https://jeremiahsice.com/community-fundraising/",
+          "checked_at": "2026-12-01",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "nc-fun-services",
+      "name": "North Carolina Fun Services",
+      "website": "https://funservicesnc.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "product-sales"
+      ],
+      "priority": "P1",
+      "missingHighImpactKeys": [
+        "proceeds-profit",
+        "upfront-cost",
+        "minimum-commitment",
+        "payout-timing"
+      ],
+      "missingOtherKeys": [
+        "setup-lead-time",
+        "fulfillment-time",
+        "online-ordering",
+        "inventory-model",
+        "financial-conditions"
+      ],
+      "unansweredQuestions": [
+        "What percentage or dollar amount of qualifying sales does the fundraising group receive?",
+        "Is there any upfront cost, deposit, or starter fee required to launch a fundraiser?",
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
+        "How and when are fundraising proceeds paid out after the event or campaign closes?",
+        "How far in advance must an organization apply or schedule an event?",
+        "What is the typical shipping or production timeline after orders close?",
+        "Can supporters place qualifying orders online or via mobile app using a promo code?"
+      ],
+      "whyItMatters": [
+        "Prospective organizers need expected net proceeds to compare fundraising ROI across providers.",
+        "Schools and volunteer groups need to know out-of-pocket risk before committing.",
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
+        "Groups plan tournament deposits and school budgets around payout schedules.",
+        "Coordinators need lead-time visibility to meet school calendar deadlines.",
+        "Organizers must coordinate supporter delivery expectations.",
+        "Online ordering expands reach beyond in-person attendees."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://funservicesnc.com/",
+          "checked_at": "2026-12-01",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "quickies-car-wash",
+      "name": "Quickies Car Wash",
+      "website": "https://carwashquickies.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "product-sales"
+      ],
+      "priority": "P1",
+      "missingHighImpactKeys": [
+        "proceeds-profit",
+        "upfront-cost",
+        "minimum-commitment",
+        "payout-timing"
+      ],
+      "missingOtherKeys": [
+        "setup-lead-time",
+        "fulfillment-time",
+        "online-ordering",
+        "inventory-model"
+      ],
+      "unansweredQuestions": [
+        "What percentage or dollar amount of qualifying sales does the fundraising group receive?",
+        "Is there any upfront cost, deposit, or starter fee required to launch a fundraiser?",
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
+        "How and when are fundraising proceeds paid out after the event or campaign closes?",
+        "How far in advance must an organization apply or schedule an event?",
+        "What is the typical shipping or production timeline after orders close?",
+        "Can supporters place qualifying orders online or via mobile app using a promo code?"
+      ],
+      "whyItMatters": [
+        "Prospective organizers need expected net proceeds to compare fundraising ROI across providers.",
+        "Schools and volunteer groups need to know out-of-pocket risk before committing.",
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
+        "Groups plan tournament deposits and school budgets around payout schedules.",
+        "Coordinators need lead-time visibility to meet school calendar deadlines.",
+        "Organizers must coordinate supporter delivery expectations.",
+        "Online ordering expands reach beyond in-person attendees."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://carwashquickies.com/fundraising/",
+          "checked_at": "2026-12-01",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "smithfield-s-chicken-n-bar-b-q",
+      "name": "Smithfield's Chicken 'N Bar-B-Q",
+      "website": "https://www.scnbnc.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "restaurant-business-partnerships"
+      ],
+      "priority": "P1",
+      "missingHighImpactKeys": [
+        "proceeds-profit",
+        "upfront-cost",
+        "minimum-commitment",
+        "payout-timing"
+      ],
+      "missingOtherKeys": [
+        "setup-lead-time",
+        "online-ordering"
+      ],
+      "unansweredQuestions": [
+        "What percentage or dollar amount of qualifying sales does the fundraising group receive?",
+        "Is there any upfront cost, deposit, or starter fee required to launch a fundraiser?",
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
+        "How and when are fundraising proceeds paid out after the event or campaign closes?",
+        "How far in advance must an organization apply or schedule an event?",
+        "Can supporters place qualifying orders online or via mobile app using a promo code?"
+      ],
+      "whyItMatters": [
+        "Prospective organizers need expected net proceeds to compare fundraising ROI across providers.",
+        "Schools and volunteer groups need to know out-of-pocket risk before committing.",
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
+        "Groups plan tournament deposits and school budgets around payout schedules.",
+        "Coordinators need lead-time visibility to meet school calendar deadlines.",
+        "Online ordering expands reach beyond in-person attendees."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://www.scnbnc.com/",
+          "checked_at": "2026-11-26",
+          "status": "current"
+        },
+        {
+          "url": "https://www.scnbnc.com/fundraising/",
+          "checked_at": "2026-11-28",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "barnes-and-noble",
+      "name": "Barnes & Noble",
+      "website": "https://www.barnesandnoble.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "events-activities"
+      ],
+      "priority": "P1",
+      "missingHighImpactKeys": [
+        "proceeds-profit",
+        "minimum-commitment",
+        "payout-timing"
+      ],
+      "missingOtherKeys": [],
+      "unansweredQuestions": [
+        "What percentage or dollar amount of qualifying sales does the fundraising group receive?",
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
+        "How and when are fundraising proceeds paid out after the event or campaign closes?"
+      ],
+      "whyItMatters": [
+        "Prospective organizers need expected net proceeds to compare fundraising ROI across providers.",
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
+        "Groups plan tournament deposits and school budgets around payout schedules."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://www.barnesandnoble.com/",
+          "checked_at": "2026-11-26",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "biscuitville",
+      "name": "Biscuitville",
+      "website": "https://biscuitville.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "in-kind-resource-fundraising"
+      ],
+      "priority": "P1",
+      "missingHighImpactKeys": [
+        "proceeds-profit",
+        "upfront-cost",
+        "minimum-commitment"
+      ],
+      "missingOtherKeys": [
+        "setup-lead-time",
+        "fulfillment-time",
+        "inventory-model"
+      ],
+      "unansweredQuestions": [
+        "What percentage or dollar amount of qualifying sales does the fundraising group receive?",
+        "Is there any upfront cost, deposit, or starter fee required to launch a fundraiser?",
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
+        "How far in advance must an organization apply or schedule an event?",
+        "What is the typical shipping or production timeline after orders close?"
+      ],
+      "whyItMatters": [
+        "Prospective organizers need expected net proceeds to compare fundraising ROI across providers.",
+        "Schools and volunteer groups need to know out-of-pocket risk before committing.",
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
+        "Coordinators need lead-time visibility to meet school calendar deadlines.",
+        "Organizers must coordinate supporter delivery expectations."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://biscuitville.com/",
+          "checked_at": "2026-11-26",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "bojangles",
+      "name": "Bojangles",
+      "website": "https://www.bojangles.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "restaurant-business-partnerships",
+        "product-sales"
+      ],
+      "priority": "P1",
+      "missingHighImpactKeys": [
+        "proceeds-profit",
+        "minimum-commitment",
+        "payout-timing"
+      ],
+      "missingOtherKeys": [
+        "fulfillment-time",
+        "online-ordering",
+        "financial-conditions"
+      ],
+      "unansweredQuestions": [
+        "What percentage or dollar amount of qualifying sales does the fundraising group receive?",
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
+        "How and when are fundraising proceeds paid out after the event or campaign closes?",
+        "What is the typical shipping or production timeline after orders close?",
+        "Can supporters place qualifying orders online or via mobile app using a promo code?"
+      ],
+      "whyItMatters": [
+        "Prospective organizers need expected net proceeds to compare fundraising ROI across providers.",
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
+        "Groups plan tournament deposits and school budgets around payout schedules.",
+        "Organizers must coordinate supporter delivery expectations.",
+        "Online ordering expands reach beyond in-person attendees."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://www.bojangles.com/",
+          "checked_at": "2026-11-26",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "culver-s",
+      "name": "Culver's",
+      "website": "https://www.culvers.com/locator",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "restaurant-business-partnerships"
+      ],
+      "priority": "P1",
+      "missingHighImpactKeys": [
+        "proceeds-profit",
+        "minimum-commitment",
+        "payout-timing"
+      ],
+      "missingOtherKeys": [
+        "setup-lead-time",
+        "online-ordering"
+      ],
+      "unansweredQuestions": [
+        "What percentage or dollar amount of qualifying sales does the fundraising group receive?",
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
+        "How and when are fundraising proceeds paid out after the event or campaign closes?",
+        "How far in advance must an organization apply or schedule an event?",
+        "Can supporters place qualifying orders online or via mobile app using a promo code?"
+      ],
+      "whyItMatters": [
+        "Prospective organizers need expected net proceeds to compare fundraising ROI across providers.",
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
+        "Groups plan tournament deposits and school budgets around payout schedules.",
+        "Coordinators need lead-time visibility to meet school calendar deadlines.",
+        "Online ordering expands reach beyond in-person attendees."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://www.culvers.com/locator",
+          "checked_at": "2026-11-26",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "give-inkind",
+      "name": "Give InKind",
+      "website": "https://www.giveinkind.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "in-kind-resource-fundraising",
+        "direct-donations"
+      ],
+      "priority": "P1",
+      "missingHighImpactKeys": [
+        "processing-fee",
+        "minimum-commitment",
+        "payout-timing"
+      ],
+      "missingOtherKeys": [],
+      "unansweredQuestions": [
+        "What payment or credit-card processing fees apply, and can donors cover them?",
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
+        "How and when are fundraising proceeds paid out after the event or campaign closes?"
+      ],
+      "whyItMatters": [
+        "Processing fees directly affect net campaign proceeds.",
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
+        "Groups plan tournament deposits and school budgets around payout schedules."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://www.giveinkind.com/how-inkind-works",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://www.giveinkind.com/faq",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://help.giveinkind.com/en/articles/4044399-is-there-a-fee-for-using-give-inkind",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "maple-view",
+      "name": "Maple View Farm Ice Cream",
+      "website": "https://mapleviewfarm.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "in-kind-resource-fundraising"
+      ],
+      "priority": "P1",
+      "missingHighImpactKeys": [
+        "proceeds-profit",
+        "upfront-cost",
+        "minimum-commitment"
+      ],
+      "missingOtherKeys": [
+        "setup-lead-time",
+        "fulfillment-time",
+        "inventory-model"
+      ],
+      "unansweredQuestions": [
+        "What percentage or dollar amount of qualifying sales does the fundraising group receive?",
+        "Is there any upfront cost, deposit, or starter fee required to launch a fundraiser?",
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
+        "How far in advance must an organization apply or schedule an event?",
+        "What is the typical shipping or production timeline after orders close?"
+      ],
+      "whyItMatters": [
+        "Prospective organizers need expected net proceeds to compare fundraising ROI across providers.",
+        "Schools and volunteer groups need to know out-of-pocket risk before committing.",
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
+        "Coordinators need lead-time visibility to meet school calendar deadlines.",
+        "Organizers must coordinate supporter delivery expectations."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://mapleviewfarm.com/home/sample-page-2/ice-cream/",
+          "checked_at": "2026-12-01",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "onecause",
+      "name": "OneCause",
+      "website": "https://www.onecause.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "direct-donations",
+        "peer-to-peer",
+        "events-activities",
+        "auctions"
+      ],
+      "priority": "P1",
+      "missingHighImpactKeys": [
+        "processing-fee",
+        "minimum-commitment",
+        "payout-timing"
+      ],
+      "missingOtherKeys": [
+        "setup-lead-time",
+        "fulfillment-time",
+        "online-ordering"
+      ],
+      "unansweredQuestions": [
+        "What payment or credit-card processing fees apply, and can donors cover them?",
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
+        "How and when are fundraising proceeds paid out after the event or campaign closes?",
+        "How far in advance must an organization apply or schedule an event?",
+        "What is the typical shipping or production timeline after orders close?",
+        "Can supporters place qualifying orders online or via mobile app using a promo code?"
+      ],
+      "whyItMatters": [
+        "Processing fees directly affect net campaign proceeds.",
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
+        "Groups plan tournament deposits and school budgets around payout schedules.",
+        "Coordinators need lead-time visibility to meet school calendar deadlines.",
+        "Organizers must coordinate supporter delivery expectations.",
+        "Online ordering expands reach beyond in-person attendees."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://www.onecause.com/solutions/fundraising-platform/",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://www.onecause.com/plans/",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://www.onecause.com/general/user-terms/",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "publix",
+      "name": "Publix",
+      "website": "https://www.publix.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "everyday-passive-fundraising"
+      ],
+      "priority": "P1",
+      "missingHighImpactKeys": [
+        "proceeds-profit",
+        "minimum-commitment",
+        "payout-timing"
+      ],
+      "missingOtherKeys": [
+        "setup-lead-time",
+        "online-ordering"
+      ],
+      "unansweredQuestions": [
+        "What percentage or dollar amount of qualifying sales does the fundraising group receive?",
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
+        "How and when are fundraising proceeds paid out after the event or campaign closes?",
+        "How far in advance must an organization apply or schedule an event?",
+        "Can supporters place qualifying orders online or via mobile app using a promo code?"
+      ],
+      "whyItMatters": [
+        "Prospective organizers need expected net proceeds to compare fundraising ROI across providers.",
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
+        "Groups plan tournament deposits and school budgets around payout schedules.",
+        "Coordinators need lead-time visibility to meet school calendar deadlines.",
+        "Online ordering expands reach beyond in-person attendees."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://www.publix.com/partners",
+          "checked_at": "2026-11-26",
+          "status": "needs-recheck"
+        },
+        {
+          "url": "https://corporate.publix.com/about-publix/publix-faq/-/media/CD9820B7C63D4659943B89A43F653537.ashx",
+          "checked_at": "2026-11-28",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "quail-ridge",
+      "name": "Quail Ridge Books",
+      "website": "https://quailridgebooks.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "in-kind-resource-fundraising"
+      ],
+      "priority": "P1",
+      "missingHighImpactKeys": [
+        "proceeds-profit",
+        "upfront-cost",
+        "minimum-commitment"
+      ],
+      "missingOtherKeys": [
+        "setup-lead-time",
+        "fulfillment-time",
+        "inventory-model"
+      ],
+      "unansweredQuestions": [
+        "What percentage or dollar amount of qualifying sales does the fundraising group receive?",
+        "Is there any upfront cost, deposit, or starter fee required to launch a fundraiser?",
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
+        "How far in advance must an organization apply or schedule an event?",
+        "What is the typical shipping or production timeline after orders close?"
+      ],
+      "whyItMatters": [
+        "Prospective organizers need expected net proceeds to compare fundraising ROI across providers.",
+        "Schools and volunteer groups need to know out-of-pocket risk before committing.",
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
+        "Coordinators need lead-time visibility to meet school calendar deadlines.",
+        "Organizers must coordinate supporter delivery expectations."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://quailridgebooks.com/donations",
+          "checked_at": "2026-12-01",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "sky-zone",
+      "name": "Sky Zone",
+      "website": "https://www.skyzone.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "events-activities"
+      ],
+      "priority": "P1",
+      "missingHighImpactKeys": [
+        "proceeds-profit",
+        "minimum-commitment",
+        "payout-timing"
+      ],
+      "missingOtherKeys": [
+        "setup-lead-time",
+        "online-ordering"
+      ],
+      "unansweredQuestions": [
+        "What percentage or dollar amount of qualifying sales does the fundraising group receive?",
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
+        "How and when are fundraising proceeds paid out after the event or campaign closes?",
+        "How far in advance must an organization apply or schedule an event?",
+        "Can supporters place qualifying orders online or via mobile app using a promo code?"
+      ],
+      "whyItMatters": [
+        "Prospective organizers need expected net proceeds to compare fundraising ROI across providers.",
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
+        "Groups plan tournament deposits and school budgets around payout schedules.",
+        "Coordinators need lead-time visibility to meet school calendar deadlines.",
+        "Online ordering expands reach beyond in-person attendees."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://www.skyzone.com/",
+          "checked_at": "2026-11-26",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "urban-air-adventure-park",
+      "name": "Urban Air Adventure Park",
+      "website": "https://www.urbanair.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "events-activities",
+        "in-kind-resource-fundraising"
+      ],
+      "priority": "P1",
+      "missingHighImpactKeys": [
+        "proceeds-profit",
+        "minimum-commitment",
+        "payout-timing"
+      ],
+      "missingOtherKeys": [
+        "setup-lead-time",
+        "fulfillment-time",
+        "online-ordering"
+      ],
+      "unansweredQuestions": [
+        "What percentage or dollar amount of qualifying sales does the fundraising group receive?",
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
+        "How and when are fundraising proceeds paid out after the event or campaign closes?",
+        "How far in advance must an organization apply or schedule an event?",
+        "What is the typical shipping or production timeline after orders close?",
+        "Can supporters place qualifying orders online or via mobile app using a promo code?"
+      ],
+      "whyItMatters": [
+        "Prospective organizers need expected net proceeds to compare fundraising ROI across providers.",
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
+        "Groups plan tournament deposits and school budgets around payout schedules.",
+        "Coordinators need lead-time visibility to meet school calendar deadlines.",
+        "Organizers must coordinate supporter delivery expectations.",
+        "Online ordering expands reach beyond in-person attendees."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://www.urbanair.com/",
+          "checked_at": "2026-11-26",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "dick-s-sporting-goods",
+      "name": "Dick's Sporting Goods",
+      "website": "https://www.dickssportinggoods.com/s/community-programs",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "in-kind-resource-fundraising"
+      ],
+      "priority": "P1",
+      "missingHighImpactKeys": [
+        "proceeds-profit",
+        "minimum-commitment"
+      ],
+      "missingOtherKeys": [
+        "fulfillment-time"
+      ],
+      "unansweredQuestions": [
+        "What percentage or dollar amount of qualifying sales does the fundraising group receive?",
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
+        "What is the typical shipping or production timeline after orders close?"
+      ],
+      "whyItMatters": [
+        "Prospective organizers need expected net proceeds to compare fundraising ROI across providers.",
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
+        "Organizers must coordinate supporter delivery expectations."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://www.dickssportinggoods.com/s/community-programs",
+          "checked_at": "2026-11-26",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "double-the-donation",
+      "name": "Double the Donation",
+      "website": "https://doublethedonation.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "giving-matching",
+        "sponsorships"
+      ],
+      "priority": "P1",
+      "missingHighImpactKeys": [
+        "processing-fee",
+        "minimum-commitment"
+      ],
+      "missingOtherKeys": [],
+      "unansweredQuestions": [
+        "What payment or credit-card processing fees apply, and can donors cover them?",
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?"
+      ],
+      "whyItMatters": [
+        "Processing fees directly affect net campaign proceeds.",
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://doublethedonation.com/pricing/",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://doublethedonation.com/product/",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://doublethedonation.com/our-tools-faq/",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "graham-pelton",
+      "name": "Graham-Pelton",
+      "website": "https://grahampelton.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "direct-donations"
+      ],
+      "priority": "P1",
+      "missingHighImpactKeys": [
+        "processing-fee",
+        "payout-timing"
+      ],
+      "missingOtherKeys": [
+        "setup-lead-time",
+        "fulfillment-time"
+      ],
+      "unansweredQuestions": [
+        "What payment or credit-card processing fees apply, and can donors cover them?",
+        "How and when are fundraising proceeds paid out after the event or campaign closes?",
+        "How far in advance must an organization apply or schedule an event?",
+        "What is the typical shipping or production timeline after orders close?"
+      ],
+      "whyItMatters": [
+        "Processing fees directly affect net campaign proceeds.",
+        "Groups plan tournament deposits and school budgets around payout schedules.",
+        "Coordinators need lead-time visibility to meet school calendar deadlines.",
+        "Organizers must coordinate supporter delivery expectations."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://grahampelton.com/",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://grahampelton.com/llm-info/",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://grahampelton.com/contact/",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "noodles-and-company",
+      "name": "Noodles & Company",
+      "website": "https://www.noodles.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "restaurant-business-partnerships"
+      ],
+      "priority": "P1",
+      "missingHighImpactKeys": [
+        "proceeds-profit",
+        "minimum-commitment"
+      ],
+      "missingOtherKeys": [],
+      "unansweredQuestions": [
+        "What percentage or dollar amount of qualifying sales does the fundraising group receive?",
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?"
+      ],
+      "whyItMatters": [
+        "Prospective organizers need expected net proceeds to compare fundraising ROI across providers.",
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://www.noodles.com/",
+          "checked_at": "2026-11-26",
+          "status": "needs-recheck"
+        },
+        {
+          "url": "https://www.noodles.com/fundraising/",
+          "checked_at": "2026-11-28",
+          "status": "current"
+        },
+        {
+          "url": "https://groupraise.zendesk.com/hc/en-us/articles/18672471657235-Noodles-for-a-Cause-Fundraising-Campaigns-FAQ",
+          "checked_at": "2026-12-01",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "snap-raise",
+      "name": "Snap! Raise",
+      "website": "https://www.snapraise.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "crowdfunding",
+        "direct-donations"
+      ],
+      "priority": "P1",
+      "missingHighImpactKeys": [
+        "platform-fee",
+        "processing-fee"
+      ],
+      "missingOtherKeys": [
+        "setup-lead-time"
+      ],
+      "unansweredQuestions": [
+        "What platform fee percentage or flat fee (if any) applies to standard campaigns?",
+        "What payment or credit-card processing fees apply, and can donors cover them?",
+        "How far in advance must an organization apply or schedule an event?"
+      ],
+      "whyItMatters": [
+        "Organizers must know how much of each dollar raised is retained by the platform.",
+        "Processing fees directly affect net campaign proceeds.",
+        "Coordinators need lead-time visibility to meet school calendar deadlines."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://www.snapraise.com/engage/team-club-fundraising/",
+          "checked_at": "2026-12-17",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "alpaca-chicken",
+      "name": "Alpaca Chicken",
+      "website": "https://www.alpacachicken.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "restaurant-business-partnerships"
+      ],
+      "priority": "P2",
+      "missingHighImpactKeys": [
+        "minimum-commitment",
+        "payout-timing"
+      ],
+      "missingOtherKeys": [
+        "setup-lead-time",
+        "online-ordering"
+      ],
+      "unansweredQuestions": [
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
+        "How and when are fundraising proceeds paid out after the event or campaign closes?",
+        "How far in advance must an organization apply or schedule an event?",
+        "Can supporters place qualifying orders online or via mobile app using a promo code?"
+      ],
+      "whyItMatters": [
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
+        "Groups plan tournament deposits and school budgets around payout schedules.",
+        "Coordinators need lead-time visibility to meet school calendar deadlines.",
+        "Online ordering expands reach beyond in-person attendees."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://www.alpacachicken.com/donations/",
+          "checked_at": "2026-12-01",
+          "status": "current"
+        },
+        {
+          "url": "https://alpacachicken.force4good.com/apply",
+          "checked_at": "2026-12-01",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "autobell-car-wash",
+      "name": "Autobell Car Wash",
+      "website": "https://www.autobell.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "product-sales"
+      ],
+      "priority": "P2",
+      "missingHighImpactKeys": [
+        "minimum-commitment",
+        "payout-timing"
+      ],
+      "missingOtherKeys": [
+        "setup-lead-time",
+        "fulfillment-time"
+      ],
+      "unansweredQuestions": [
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
+        "How and when are fundraising proceeds paid out after the event or campaign closes?",
+        "How far in advance must an organization apply or schedule an event?",
+        "What is the typical shipping or production timeline after orders close?"
+      ],
+      "whyItMatters": [
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
+        "Groups plan tournament deposits and school budgets around payout schedules.",
+        "Coordinators need lead-time visibility to meet school calendar deadlines.",
+        "Organizers must coordinate supporter delivery expectations."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://www.autobell.com/",
+          "checked_at": "2026-11-26",
+          "status": "current"
+        },
+        {
+          "url": "https://www.autobell.com/fundraising/",
+          "checked_at": "2026-11-28",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "blaze-pizza",
+      "name": "Blaze Pizza",
+      "website": "https://www.blazepizza.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "restaurant-business-partnerships"
+      ],
+      "priority": "P2",
+      "missingHighImpactKeys": [
+        "minimum-commitment",
+        "payout-timing"
+      ],
+      "missingOtherKeys": [
+        "setup-lead-time"
+      ],
+      "unansweredQuestions": [
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
+        "How and when are fundraising proceeds paid out after the event or campaign closes?",
+        "How far in advance must an organization apply or schedule an event?"
+      ],
+      "whyItMatters": [
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
+        "Groups plan tournament deposits and school budgets around payout schedules.",
+        "Coordinators need lead-time visibility to meet school calendar deadlines."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://www.blazepizza.com/",
+          "checked_at": "2026-11-26",
+          "status": "current"
+        },
+        {
+          "url": "https://www.blazepizza.com/fundraising",
+          "checked_at": "2026-12-01",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "california-pizza-kitchen",
+      "name": "California Pizza Kitchen",
+      "website": "https://www.cpk.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "restaurant-business-partnerships"
+      ],
+      "priority": "P2",
+      "missingHighImpactKeys": [
+        "minimum-commitment",
+        "payout-timing"
+      ],
+      "missingOtherKeys": [],
+      "unansweredQuestions": [
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
+        "How and when are fundraising proceeds paid out after the event or campaign closes?"
+      ],
+      "whyItMatters": [
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
+        "Groups plan tournament deposits and school budgets around payout schedules."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://www.cpk.com/",
+          "checked_at": "2026-11-26",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "dave-and-buster-s",
+      "name": "Dave & Buster's",
+      "website": "https://www.daveandbusters.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "product-sales",
+        "events-activities"
+      ],
+      "priority": "P2",
+      "missingHighImpactKeys": [
+        "minimum-commitment",
+        "payout-timing"
+      ],
+      "missingOtherKeys": [
+        "setup-lead-time",
+        "fulfillment-time"
+      ],
+      "unansweredQuestions": [
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
+        "How and when are fundraising proceeds paid out after the event or campaign closes?",
+        "How far in advance must an organization apply or schedule an event?",
+        "What is the typical shipping or production timeline after orders close?"
+      ],
+      "whyItMatters": [
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
+        "Groups plan tournament deposits and school budgets around payout schedules.",
+        "Coordinators need lead-time visibility to meet school calendar deadlines.",
+        "Organizers must coordinate supporter delivery expectations."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://www.daveandbusters.com/",
+          "checked_at": "2026-11-26",
+          "status": "current"
+        },
+        {
+          "url": "https://groupraise.zendesk.com/hc/en-us/articles/32739376014355-Dave-Buster-s-Fundraising-Campaigns-FAQ",
+          "checked_at": "2026-12-01",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "freddy-s-frozen-custard-and-steakburgers",
+      "name": "Freddy's Frozen Custard & Steakburgers",
+      "website": "https://freddys.force4good.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "restaurant-business-partnerships"
+      ],
+      "priority": "P2",
+      "missingHighImpactKeys": [
+        "minimum-commitment",
+        "payout-timing"
+      ],
+      "missingOtherKeys": [],
+      "unansweredQuestions": [
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
+        "How and when are fundraising proceeds paid out after the event or campaign closes?"
+      ],
+      "whyItMatters": [
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
+        "Groups plan tournament deposits and school budgets around payout schedules."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://freddys.force4good.com/",
+          "checked_at": "2026-11-26",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "fundraise-up",
+      "name": "Fundraise Up",
+      "website": "https://fundraiseup.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "direct-donations",
+        "crowdfunding",
+        "peer-to-peer",
+        "events-activities",
+        "giving-matching"
+      ],
+      "priority": "P2",
+      "missingHighImpactKeys": [
+        "minimum-commitment",
+        "payout-timing"
+      ],
+      "missingOtherKeys": [
+        "setup-lead-time",
+        "online-ordering"
+      ],
+      "unansweredQuestions": [
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
+        "How and when are fundraising proceeds paid out after the event or campaign closes?",
+        "How far in advance must an organization apply or schedule an event?",
+        "Can supporters place qualifying orders online or via mobile app using a promo code?"
+      ],
+      "whyItMatters": [
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
+        "Groups plan tournament deposits and school budgets around payout schedules.",
+        "Coordinators need lead-time visibility to meet school calendar deadlines.",
+        "Online ordering expands reach beyond in-person attendees."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://fundraiseup.com/pricing/",
+          "checked_at": "2026-11-18",
+          "status": "current"
+        },
+        {
+          "url": "https://fundraiseup.com/docs/transaction-costs/",
+          "checked_at": "2026-11-18",
+          "status": "current"
+        },
+        {
+          "url": "https://fundraiseup.com/terms/",
+          "checked_at": "2026-11-18",
+          "status": "current"
+        },
+        {
+          "url": "https://fundraiseup.com/blog/introducing-ai-coach/",
+          "checked_at": "2026-11-18",
+          "status": "current"
+        },
+        {
+          "url": "https://fundraiseup.com/features/peer-to-peer-fundraising/",
+          "checked_at": "2026-11-18",
+          "status": "current"
+        },
+        {
+          "url": "https://fundraiseup.com/docs/set-up-p2p-campaign/",
+          "checked_at": "2026-11-18",
+          "status": "current"
+        },
+        {
+          "url": "https://fundraiseup.com/docs/changelog/p2p-fundraiser-consent-tributes-team-admins/",
+          "checked_at": "2026-11-18",
+          "status": "current"
+        },
+        {
+          "url": "https://fundraiseup.com/docs/changelog/p2p-fundraise-on-behalf-of-organizations/",
+          "checked_at": "2026-11-18",
+          "status": "current"
+        },
+        {
+          "url": "https://fundraiseup.com/docs/gift-cart/",
+          "checked_at": "2026-11-18",
+          "status": "current"
+        },
+        {
+          "url": "https://fundraiseup.com/docs/changelog/custom-field-values-for-gifts/",
+          "checked_at": "2026-11-18",
+          "status": "current"
+        },
+        {
+          "url": "https://fundraiseup.com/docs/changelog/faq-block-in-gift-cart/",
+          "checked_at": "2026-11-18",
+          "status": "current"
+        },
+        {
+          "url": "https://fundraiseup.com/docs/changelog/edit-gifts-on-own-dashboard-page/",
+          "checked_at": "2026-11-18",
+          "status": "current"
+        },
+        {
+          "url": "https://fundraiseup.com/docs/mobile-app/",
+          "checked_at": "2026-11-18",
+          "status": "current"
+        },
+        {
+          "url": "https://fundraiseup.com/blog/in-person-giving-available-in-uk-with-gift-aid/",
+          "checked_at": "2026-11-18",
+          "status": "current"
+        },
+        {
+          "url": "https://fundraiseup.com/docs/changelog/tap-to-donate-and-giving-station-in-the-uk/",
+          "checked_at": "2026-11-18",
+          "status": "current"
+        },
+        {
+          "url": "https://fundraiseup.com/docs/changelog/in-person-giving-hide-supporter-details/",
+          "checked_at": "2026-11-18",
+          "status": "current"
+        },
+        {
+          "url": "https://fundraiseup.com/docs/cookies/",
+          "checked_at": "2026-11-18",
+          "status": "current"
+        },
+        {
+          "url": "https://fundraiseup.com/docs/changelog/donor-portal-cookie-consent/",
+          "checked_at": "2026-11-18",
+          "status": "current"
+        },
+        {
+          "url": "https://fundraiseup.com/docs/changelog/ramadan-giving/",
+          "checked_at": "2026-11-26",
+          "status": "current"
+        },
+        {
+          "url": "https://fundraiseup.com/docs/changelog/daily-gift-end-dates-in-gift-cart/",
+          "checked_at": "2026-11-26",
+          "status": "current"
+        },
+        {
+          "url": "https://fundraiseup.com/docs/changelog/ai-coach-for-p2p-fundraisers/",
+          "checked_at": "2026-11-26",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "giving-bean",
+      "name": "Giving Bean",
+      "website": "https://givingbean.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "product-sales"
+      ],
+      "priority": "P2",
+      "missingHighImpactKeys": [
+        "minimum-commitment",
+        "payout-timing"
+      ],
+      "missingOtherKeys": [
+        "setup-lead-time"
+      ],
+      "unansweredQuestions": [
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
+        "How and when are fundraising proceeds paid out after the event or campaign closes?",
+        "How far in advance must an organization apply or schedule an event?"
+      ],
+      "whyItMatters": [
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
+        "Groups plan tournament deposits and school budgets around payout schedules.",
+        "Coordinators need lead-time visibility to meet school calendar deadlines."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://givingbean.com/webstore-fundraising/",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://givingbean.com/faqs/",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "goodberry-s-frozen-custard",
+      "name": "Goodberry's Frozen Custard",
+      "website": "https://www.goodberrys.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "restaurant-business-partnerships"
+      ],
+      "priority": "P2",
+      "missingHighImpactKeys": [
+        "minimum-commitment",
+        "payout-timing"
+      ],
+      "missingOtherKeys": [],
+      "unansweredQuestions": [
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
+        "How and when are fundraising proceeds paid out after the event or campaign closes?"
+      ],
+      "whyItMatters": [
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
+        "Groups plan tournament deposits and school budgets around payout schedules."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://www.goodberrys.com/",
+          "checked_at": "2026-11-26",
+          "status": "current"
+        },
+        {
+          "url": "https://www.goodberrys.com/community-involvement/",
+          "checked_at": "2026-11-28",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "jason-s-deli",
+      "name": "Jason's Deli",
+      "website": "https://fundraising.jasonsdeli.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "restaurant-business-partnerships"
+      ],
+      "priority": "P2",
+      "missingHighImpactKeys": [
+        "minimum-commitment",
+        "payout-timing"
+      ],
+      "missingOtherKeys": [
+        "setup-lead-time",
+        "online-ordering"
+      ],
+      "unansweredQuestions": [
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
+        "How and when are fundraising proceeds paid out after the event or campaign closes?",
+        "How far in advance must an organization apply or schedule an event?",
+        "Can supporters place qualifying orders online or via mobile app using a promo code?"
+      ],
+      "whyItMatters": [
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
+        "Groups plan tournament deposits and school budgets around payout schedules.",
+        "Coordinators need lead-time visibility to meet school calendar deadlines.",
+        "Online ordering expands reach beyond in-person attendees."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://fundraising.jasonsdeli.com/",
+          "checked_at": "2026-11-26",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "kona-ice",
+      "name": "Kona Ice",
+      "website": "https://www.kona-ice.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "events-activities",
+        "product-sales"
+      ],
+      "priority": "P2",
+      "missingHighImpactKeys": [
+        "minimum-commitment",
+        "payout-timing"
+      ],
+      "missingOtherKeys": [
+        "setup-lead-time",
+        "fulfillment-time"
+      ],
+      "unansweredQuestions": [
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
+        "How and when are fundraising proceeds paid out after the event or campaign closes?",
+        "How far in advance must an organization apply or schedule an event?",
+        "What is the typical shipping or production timeline after orders close?"
+      ],
+      "whyItMatters": [
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
+        "Groups plan tournament deposits and school budgets around payout schedules.",
+        "Coordinators need lead-time visibility to meet school calendar deadlines.",
+        "Organizers must coordinate supporter delivery expectations."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://www.kona-ice.com/",
+          "checked_at": "2026-11-26",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "krispy-kreme-fundraising",
+      "name": "Krispy Kreme Fundraising",
+      "website": "https://www.krispykreme.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "product-sales"
+      ],
+      "priority": "P2",
+      "missingHighImpactKeys": [
+        "minimum-commitment",
+        "payout-timing"
+      ],
+      "missingOtherKeys": [
+        "fulfillment-time"
+      ],
+      "unansweredQuestions": [
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
+        "How and when are fundraising proceeds paid out after the event or campaign closes?",
+        "What is the typical shipping or production timeline after orders close?"
+      ],
+      "whyItMatters": [
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
+        "Groups plan tournament deposits and school budgets around payout schedules.",
+        "Organizers must coordinate supporter delivery expectations."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://www.krispykreme.com/fundraising/home",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://www.krispykreme.com/fundraising/pre-sell-order",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://www.krispykreme.com/fundraising/one-day-sale-order",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://www.krispykreme.com/fundraising/digital-dozens",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "pledge-it",
+      "name": "Pledge It",
+      "website": "https://www.pledgeit.org/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "direct-donations",
+        "crowdfunding",
+        "peer-to-peer",
+        "events-activities",
+        "auctions",
+        "pledge-athon",
+        "sponsorships",
+        "giving-matching"
+      ],
+      "priority": "P2",
+      "missingHighImpactKeys": [
+        "minimum-commitment",
+        "payout-timing"
+      ],
+      "missingOtherKeys": [
+        "setup-lead-time",
+        "online-ordering"
+      ],
+      "unansweredQuestions": [
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
+        "How and when are fundraising proceeds paid out after the event or campaign closes?",
+        "How far in advance must an organization apply or schedule an event?",
+        "Can supporters place qualifying orders online or via mobile app using a promo code?"
+      ],
+      "whyItMatters": [
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
+        "Groups plan tournament deposits and school budgets around payout schedules.",
+        "Coordinators need lead-time visibility to meet school calendar deadlines.",
+        "Online ordering expands reach beyond in-person attendees."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://www.pledgeit.org/pricing",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://www.pledgeit.org/solutions/peer-to-peer",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://www.pledgeit.org/power-ups/sponsorships",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://www.pledgeit.org/platform/payments-security",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://www.pledgeit.org/terms-of-service",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "savers-fundrive",
+      "name": "Savers FUNDrive",
+      "website": "https://fundrive.savers.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "collection-reuse-fundraising",
+        "in-kind-resource-fundraising"
+      ],
+      "priority": "P2",
+      "missingHighImpactKeys": [
+        "minimum-commitment",
+        "payout-timing"
+      ],
+      "missingOtherKeys": [
+        "setup-lead-time",
+        "fulfillment-time"
+      ],
+      "unansweredQuestions": [
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
+        "How and when are fundraising proceeds paid out after the event or campaign closes?",
+        "How far in advance must an organization apply or schedule an event?",
+        "What is the typical shipping or production timeline after orders close?"
+      ],
+      "whyItMatters": [
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
+        "Groups plan tournament deposits and school budgets around payout schedules.",
+        "Coordinators need lead-time visibility to meet school calendar deadlines.",
+        "Organizers must coordinate supporter delivery expectations."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://fundrive.savers.com/Home/Faq",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://fundrive.savers.com/Content/PhilosophyAndGuidelines",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "shake-shack",
+      "name": "Shake Shack",
+      "website": "https://shakeshack.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "restaurant-business-partnerships"
+      ],
+      "priority": "P2",
+      "missingHighImpactKeys": [
+        "minimum-commitment",
+        "payout-timing"
+      ],
+      "missingOtherKeys": [],
+      "unansweredQuestions": [
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
+        "How and when are fundraising proceeds paid out after the event or campaign closes?"
+      ],
+      "whyItMatters": [
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
+        "Groups plan tournament deposits and school budgets around payout schedules."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://shakeshack.com/fundraising",
+          "checked_at": "2026-12-01",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "stars-and-strikes",
+      "name": "Stars and Strikes",
+      "website": "https://www.starsandstrikes.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "events-activities",
+        "product-sales"
+      ],
+      "priority": "P2",
+      "missingHighImpactKeys": [
+        "minimum-commitment",
+        "payout-timing"
+      ],
+      "missingOtherKeys": [
+        "fulfillment-time",
+        "online-ordering"
+      ],
+      "unansweredQuestions": [
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
+        "How and when are fundraising proceeds paid out after the event or campaign closes?",
+        "What is the typical shipping or production timeline after orders close?",
+        "Can supporters place qualifying orders online or via mobile app using a promo code?"
+      ],
+      "whyItMatters": [
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
+        "Groups plan tournament deposits and school budgets around payout schedules.",
+        "Organizers must coordinate supporter delivery expectations.",
+        "Online ordering expands reach beyond in-person attendees."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://www.starsandstrikes.com/",
+          "checked_at": "2026-11-26",
+          "status": "current"
+        },
+        {
+          "url": "https://starsandstrikes.com/events/fundraisers/",
+          "checked_at": "2026-11-28",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "streamlabs-charity",
+      "name": "Streamlabs Charity",
+      "website": "https://streamlabscharity.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "direct-donations",
+        "peer-to-peer",
+        "events-activities"
+      ],
+      "priority": "P2",
+      "missingHighImpactKeys": [
+        "minimum-commitment",
+        "payout-timing"
+      ],
+      "missingOtherKeys": [
+        "online-ordering"
+      ],
+      "unansweredQuestions": [
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
+        "How and when are fundraising proceeds paid out after the event or campaign closes?",
+        "Can supporters place qualifying orders online or via mobile app using a promo code?"
+      ],
+      "whyItMatters": [
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
+        "Groups plan tournament deposits and school budgets around payout schedules.",
+        "Online ordering expands reach beyond in-person attendees."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://support.streamlabs.com/hc/en-us/articles/1260800840970-How-to-Create-a-Streamlabs-Charity-Profile",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://support.streamlabs.com/hc/en-us/articles/1260800841090-How-to-Start-a-Charity-Fundraising-Campaign",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://support.streamlabs.com/hc/en-us/articles/4413170327067-How-to-Start-a-Live-Stream-for-Charity",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://support.streamlabs.com/hc/en-us/articles/1260800791989-How-to-Export-Data-as-a-Charity",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://support.streamlabs.com/hc/en-us/articles/40564944768539-Important-Update-for-Streamlabs-Charity-Users-Changes-in-Light-of-California-Assembly-Bill-488",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "supportnow",
+      "name": "SupportNow",
+      "website": "https://www.supportnow.org/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "in-kind-resource-fundraising",
+        "crowdfunding",
+        "direct-donations"
+      ],
+      "priority": "P2",
+      "missingHighImpactKeys": [
+        "minimum-commitment",
+        "payout-timing"
+      ],
+      "missingOtherKeys": [
+        "fulfillment-time"
+      ],
+      "unansweredQuestions": [
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
+        "How and when are fundraising proceeds paid out after the event or campaign closes?",
+        "What is the typical shipping or production timeline after orders close?"
+      ],
+      "whyItMatters": [
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
+        "Groups plan tournament deposits and school budgets around payout schedules.",
+        "Organizers must coordinate supporter delivery expectations."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://www.supportnow.org/",
+          "checked_at": "2026-10-14",
+          "status": "current"
+        },
+        {
+          "url": "https://www.supportnow.org/medical-fundraising",
+          "checked_at": "2026-10-14",
+          "status": "current"
+        },
+        {
+          "url": "https://www.supportnow.org/meals",
+          "checked_at": "2026-10-14",
+          "status": "current"
+        },
+        {
+          "url": "https://www.supportnow.org/terms_of_service",
+          "checked_at": "2026-10-14",
+          "status": "current"
+        },
+        {
+          "url": "https://www.supportnow.org/pricing",
+          "checked_at": "2026-10-14",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "texas-roadhouse",
+      "name": "Texas Roadhouse",
+      "website": "https://www.texasroadhouse.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "product-sales",
+        "restaurant-business-partnerships"
+      ],
+      "priority": "P2",
+      "missingHighImpactKeys": [
+        "minimum-commitment",
+        "payout-timing"
+      ],
+      "missingOtherKeys": [
+        "setup-lead-time",
+        "fulfillment-time",
+        "online-ordering"
+      ],
+      "unansweredQuestions": [
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
+        "How and when are fundraising proceeds paid out after the event or campaign closes?",
+        "How far in advance must an organization apply or schedule an event?",
+        "What is the typical shipping or production timeline after orders close?",
+        "Can supporters place qualifying orders online or via mobile app using a promo code?"
+      ],
+      "whyItMatters": [
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
+        "Groups plan tournament deposits and school budgets around payout schedules.",
+        "Coordinators need lead-time visibility to meet school calendar deadlines.",
+        "Organizers must coordinate supporter delivery expectations.",
+        "Online ordering expands reach beyond in-person attendees."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://www.texasroadhouse.com/",
+          "checked_at": "2026-11-26",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "tidal-wave-auto-spa",
+      "name": "Tidal Wave Auto Spa",
+      "website": "https://www.tidalwaveautospa.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "product-sales"
+      ],
+      "priority": "P2",
+      "missingHighImpactKeys": [
+        "minimum-commitment",
+        "payout-timing"
+      ],
+      "missingOtherKeys": [
+        "fulfillment-time"
+      ],
+      "unansweredQuestions": [
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
+        "How and when are fundraising proceeds paid out after the event or campaign closes?",
+        "What is the typical shipping or production timeline after orders close?"
+      ],
+      "whyItMatters": [
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
+        "Groups plan tournament deposits and school budgets around payout schedules.",
+        "Organizers must coordinate supporter delivery expectations."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://www.tidalwaveautospa.com/",
+          "checked_at": "2026-11-26",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "yougivegoods",
+      "name": "YouGiveGoods",
+      "website": "https://yougivegoods.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "in-kind-resource-fundraising"
+      ],
+      "priority": "P2",
+      "missingHighImpactKeys": [
+        "minimum-commitment",
+        "payout-timing"
+      ],
+      "missingOtherKeys": [
+        "setup-lead-time",
+        "fulfillment-time"
+      ],
+      "unansweredQuestions": [
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
+        "How and when are fundraising proceeds paid out after the event or campaign closes?",
+        "How far in advance must an organization apply or schedule an event?",
+        "What is the typical shipping or production timeline after orders close?"
+      ],
+      "whyItMatters": [
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
+        "Groups plan tournament deposits and school budgets around payout schedules.",
+        "Coordinators need lead-time visibility to meet school calendar deadlines.",
+        "Organizers must coordinate supporter delivery expectations."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://yougivegoods.com/",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://yougivegoods.com/starting-a-goodsdrive",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://yougivegoods.com/individuals",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://yougivegoods.com/terms-of-use",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "zaxby-s",
+      "name": "Zaxby's",
+      "website": "https://www.zaxbys.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "restaurant-business-partnerships"
+      ],
+      "priority": "P2",
+      "missingHighImpactKeys": [
+        "minimum-commitment",
+        "payout-timing"
+      ],
+      "missingOtherKeys": [
+        "online-ordering"
+      ],
+      "unansweredQuestions": [
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
+        "How and when are fundraising proceeds paid out after the event or campaign closes?",
+        "Can supporters place qualifying orders online or via mobile app using a promo code?"
+      ],
+      "whyItMatters": [
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
+        "Groups plan tournament deposits and school budgets around payout schedules.",
+        "Online ordering expands reach beyond in-person attendees."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://www.zaxbys.com/",
+          "checked_at": "2026-11-26",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "beacon-design",
+      "name": "Beacon Design",
+      "website": "https://beacondesign.com/",
+      "contact": {
+        "email": "info@beacondesign.com",
+        "phone": "800-521-5001",
+        "notes": null
+      },
+      "methods": [
+        "product-sales"
+      ],
+      "priority": "P2",
+      "missingHighImpactKeys": [
+        "payout-timing"
+      ],
+      "missingOtherKeys": [
+        "online-ordering"
+      ],
+      "unansweredQuestions": [
+        "How and when are fundraising proceeds paid out after the event or campaign closes?",
+        "Can supporters place qualifying orders online or via mobile app using a promo code?"
+      ],
+      "whyItMatters": [
+        "Groups plan tournament deposits and school budgets around payout schedules.",
+        "Online ordering expands reach beyond in-person attendees."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://beacondesign.com/industry-specific-ornaments/custom-non-profit-organization-ornaments/",
+          "checked_at": "2026-12-16",
+          "status": "current"
+        },
+        {
+          "url": "https://beacondesign.com/custom-ornaments-creation/",
+          "checked_at": "2026-12-16",
+          "status": "current"
+        },
+        {
+          "url": "https://beacondesign.com/design-options/",
+          "checked_at": "2026-12-16",
+          "status": "current"
+        },
+        {
+          "url": "https://beacondesign.com/terms-of-sale/",
+          "checked_at": "2026-12-16",
+          "status": "current"
+        },
+        {
+          "url": "https://beacondesign.com/register/",
+          "checked_at": "2026-12-16",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "box-tops-for-education",
+      "name": "Box Tops for Education",
+      "website": "https://boxtops4education.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "everyday-passive-fundraising"
+      ],
+      "priority": "P2",
+      "missingHighImpactKeys": [
+        "minimum-commitment"
+      ],
+      "missingOtherKeys": [
+        "online-ordering"
+      ],
+      "unansweredQuestions": [
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
+        "Can supporters place qualifying orders online or via mobile app using a promo code?"
+      ],
+      "whyItMatters": [
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
+        "Online ordering expands reach beyond in-person attendees."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://boxtops4education.com/official-rules",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://boxtops4education.com/How-To-Earn",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://boxtops4education.com/enroll",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "cars-vehicle-donation",
+      "name": "CARS",
+      "website": "https://careasy.org/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "in-kind-resource-fundraising",
+        "collection-reuse-fundraising"
+      ],
+      "priority": "P2",
+      "missingHighImpactKeys": [
+        "minimum-commitment"
+      ],
+      "missingOtherKeys": [],
+      "unansweredQuestions": [
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?"
+      ],
+      "whyItMatters": [
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://careasy.org/services",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://partner-faq.careasy.org/partners-faq",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "charleston-wrap",
+      "name": "Charleston Wrap",
+      "website": "https://charlestonwrap.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "product-sales"
+      ],
+      "priority": "P2",
+      "missingHighImpactKeys": [
+        "minimum-commitment"
+      ],
+      "missingOtherKeys": [],
+      "unansweredQuestions": [
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?"
+      ],
+      "whyItMatters": [
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://charlestonwrap.com/groups/school-student-groups/",
+          "checked_at": "2026-12-17",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "chuck-e-cheese",
+      "name": "Chuck E. Cheese",
+      "website": "https://www.chuckecheese.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "events-activities"
+      ],
+      "priority": "P2",
+      "missingHighImpactKeys": [
+        "minimum-commitment"
+      ],
+      "missingOtherKeys": [],
+      "unansweredQuestions": [
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?"
+      ],
+      "whyItMatters": [
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://www.chuckecheese.com/",
+          "checked_at": "2026-11-26",
+          "status": "current"
+        },
+        {
+          "url": "https://groupraise.zendesk.com/hc/en-us/articles/53291562463891-Chuck-E-Cheese-Fundraising-Campaigns-FAQ",
+          "checked_at": "2026-12-01",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "donorbox",
+      "name": "Donorbox",
+      "website": "https://donorbox.org/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "direct-donations",
+        "crowdfunding",
+        "peer-to-peer",
+        "events-activities"
+      ],
+      "priority": "P2",
+      "missingHighImpactKeys": [
+        "minimum-commitment"
+      ],
+      "missingOtherKeys": [
+        "online-ordering"
+      ],
+      "unansweredQuestions": [
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
+        "Can supporters place qualifying orders online or via mobile app using a promo code?"
+      ],
+      "whyItMatters": [
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
+        "Online ordering expands reach beyond in-person attendees."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://donorbox.org/pricing",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://donorbox.org/explore/fundraising-for-nonprofits",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://donorbox.org/nonprofit-blog/get-started-with-donorbox",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "donorschoose",
+      "name": "DonorsChoose",
+      "website": "https://www.donorschoose.org/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "crowdfunding",
+        "direct-donations"
+      ],
+      "priority": "P2",
+      "missingHighImpactKeys": [
+        "payout-timing"
+      ],
+      "missingOtherKeys": [],
+      "unansweredQuestions": [
+        "How and when are fundraising proceeds paid out after the event or campaign closes?"
+      ],
+      "whyItMatters": [
+        "Groups plan tournament deposits and school budgets around payout schedules."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://www.donorschoose.org/about",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://www.donorschoose.org/teachers",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://www.donorschoose.org/about/finance.html",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "double-good",
+      "name": "Double Good",
+      "website": "https://www.doublegood.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "product-sales"
+      ],
+      "priority": "P2",
+      "missingHighImpactKeys": [
+        "minimum-commitment"
+      ],
+      "missingOtherKeys": [],
+      "unansweredQuestions": [
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?"
+      ],
+      "whyItMatters": [
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://www.doublegood.com/youth-organizations",
+          "checked_at": "2026-12-17",
+          "status": "current"
+        },
+        {
+          "url": "https://www.doublegood.com/terms-and-conditions",
+          "checked_at": "2026-12-17",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "dutch-mill-bulbs",
+      "name": "Dutch Mill Bulbs",
+      "website": "https://dutchmillbulbs.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "product-sales"
+      ],
+      "priority": "P2",
+      "missingHighImpactKeys": [
+        "minimum-commitment"
+      ],
+      "missingOtherKeys": [
+        "setup-lead-time",
+        "fulfillment-time"
+      ],
+      "unansweredQuestions": [
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
+        "How far in advance must an organization apply or schedule an event?",
+        "What is the typical shipping or production timeline after orders close?"
+      ],
+      "whyItMatters": [
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
+        "Coordinators need lead-time visibility to meet school calendar deadlines.",
+        "Organizers must coordinate supporter delivery expectations."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://dutchmillbulbs.com/",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://dutchmillbulbs.com/how-to-fundraise/",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://dutchmillbulbs.com/terms-of-use/",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "eteamsponsor",
+      "name": "eTeamSponsor",
+      "website": "https://www.eteamsponsor.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "direct-donations",
+        "crowdfunding",
+        "peer-to-peer",
+        "events-activities",
+        "sponsorships"
+      ],
+      "priority": "P2",
+      "missingHighImpactKeys": [
+        "minimum-commitment"
+      ],
+      "missingOtherKeys": [
+        "online-ordering"
+      ],
+      "unansweredQuestions": [
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
+        "Can supporters place qualifying orders online or via mobile app using a promo code?"
+      ],
+      "whyItMatters": [
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
+        "Online ordering expands reach beyond in-person attendees."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://www.eteamsponsor.com/",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://www.eteamsponsor.com/faqs/",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://www.eteamsponsor.com/why-eteamsponsor/",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "every-org",
+      "name": "Every.org",
+      "website": "https://www.every.org/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "direct-donations",
+        "peer-to-peer",
+        "giving-matching"
+      ],
+      "priority": "P2",
+      "missingHighImpactKeys": [
+        "minimum-commitment"
+      ],
+      "missingOtherKeys": [
+        "setup-lead-time"
+      ],
+      "unansweredQuestions": [
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
+        "How far in advance must an organization apply or schedule an event?"
+      ],
+      "whyItMatters": [
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
+        "Coordinators need lead-time visibility to meet school calendar deadlines."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://www.every.org/nonprofits",
+          "checked_at": "2026-10-14",
+          "status": "current"
+        },
+        {
+          "url": "https://www.every.org/pricing",
+          "checked_at": "2026-10-14",
+          "status": "current"
+        },
+        {
+          "url": "https://blog.every.org/every-org-launches-ira-giving-for-nonprofits-and-donors/",
+          "checked_at": "2026-10-14",
+          "status": "current"
+        },
+        {
+          "url": "https://support.every.org/hc/en-us/articles/39785326747283-How-do-I-add-a-matching-campaign",
+          "checked_at": "2026-10-14",
+          "status": "current"
+        },
+        {
+          "url": "https://blog.every.org/every-org-partners-with-teleskope-to-enable-employee-giving-and-matching-programs/",
+          "checked_at": "2026-10-14",
+          "status": "current"
+        },
+        {
+          "url": "https://support.every.org/hc/en-us/articles/1500005442421-How-do-I-get-my-donation-matched-by-my-company",
+          "checked_at": "2026-10-14",
+          "status": "current"
+        },
+        {
+          "url": "https://www.every.org/terms",
+          "checked_at": "2026-10-14",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "fundingfactory",
+      "name": "FundingFactory",
+      "website": "https://www.fundingfactory.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "collection-reuse-fundraising",
+        "in-kind-resource-fundraising"
+      ],
+      "priority": "P2",
+      "missingHighImpactKeys": [
+        "payout-timing"
+      ],
+      "missingOtherKeys": [
+        "setup-lead-time",
+        "fulfillment-time"
+      ],
+      "unansweredQuestions": [
+        "How and when are fundraising proceeds paid out after the event or campaign closes?",
+        "How far in advance must an organization apply or schedule an event?",
+        "What is the typical shipping or production timeline after orders close?"
+      ],
+      "whyItMatters": [
+        "Groups plan tournament deposits and school budgets around payout schedules.",
+        "Coordinators need lead-time visibility to meet school calendar deadlines.",
+        "Organizers must coordinate supporter delivery expectations."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://www.fundingfactory.com/",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://www.fundingfactory.com/terms.aspx",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://www.fundingfactory.com/qualifying-list-detail.aspx",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://www.fundingfactory.com/about.aspx",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "funds2orgs",
+      "name": "Funds2Orgs",
+      "website": "https://funds2orgs.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "collection-reuse-fundraising",
+        "in-kind-resource-fundraising"
+      ],
+      "priority": "P2",
+      "missingHighImpactKeys": [
+        "minimum-commitment"
+      ],
+      "missingOtherKeys": [
+        "setup-lead-time",
+        "fulfillment-time"
+      ],
+      "unansweredQuestions": [
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
+        "How far in advance must an organization apply or schedule an event?",
+        "What is the typical shipping or production timeline after orders close?"
+      ],
+      "whyItMatters": [
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
+        "Coordinators need lead-time visibility to meet school calendar deadlines.",
+        "Organizers must coordinate supporter delivery expectations."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://funds2orgs.com/funds2orgs-faq/",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://funds2orgs.com/school-shoe-drive/",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "givebutter",
+      "name": "Givebutter",
+      "website": "https://givebutter.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "direct-donations",
+        "crowdfunding",
+        "peer-to-peer",
+        "events-activities",
+        "auctions"
+      ],
+      "priority": "P2",
+      "missingHighImpactKeys": [
+        "minimum-commitment"
+      ],
+      "missingOtherKeys": [
+        "setup-lead-time",
+        "online-ordering"
+      ],
+      "unansweredQuestions": [
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
+        "How far in advance must an organization apply or schedule an event?",
+        "Can supporters place qualifying orders online or via mobile app using a promo code?"
+      ],
+      "whyItMatters": [
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
+        "Coordinators need lead-time visibility to meet school calendar deadlines.",
+        "Online ordering expands reach beyond in-person attendees."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://help.givebutter.com/en/articles/1726586-what-is-givebutter-and-how-does-it-work",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://help.givebutter.com/en/articles/1512762-givebutter-standard-pricing-explained",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://help.givebutter.com/en/articles/125627-how-to-create-a-campaign-to-start-raising-funds",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://help.givebutter.com/en/articles/1761146-how-to-withdraw-funds",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://help.givebutter.com/en/articles/10401823-how-to-add-your-bank-account-and-payout-information-with-stripe-connect",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://help.givebutter.com/en/articles/1726542-supported-countries-and-currencies-on-givebutter",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://help.givebutter.com/en/articles/1726576-who-can-use-givebutter-and-what-can-i-raise-money-for",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://help.givebutter.com/en/articles/3270211-how-to-manage-your-fundraising-page",
+          "checked_at": "2026-11-18",
+          "status": "current"
+        },
+        {
+          "url": "https://help.givebutter.com/en/articles/7668929-how-to-use-registration-fundraising",
+          "checked_at": "2026-11-18",
+          "status": "current"
+        },
+        {
+          "url": "https://help.givebutter.com/en/articles/17234450-how-to-manage-your-event-tickets",
+          "checked_at": "2026-11-18",
+          "status": "current"
+        },
+        {
+          "url": "https://help.givebutter.com/en/articles/15891040-how-to-connect-an-ai-assistant-to-your-account",
+          "checked_at": "2026-11-18",
+          "status": "current"
+        },
+        {
+          "url": "https://help.givebutter.com/en/articles/8421352-givebutter-gives-back-giving-tuesday",
+          "checked_at": "2026-11-26",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "groupraise",
+      "name": "GroupRaise",
+      "website": "https://www.groupraise.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "restaurant-business-partnerships"
+      ],
+      "priority": "P2",
+      "missingHighImpactKeys": [
+        "minimum-commitment"
+      ],
+      "missingOtherKeys": [
+        "online-ordering"
+      ],
+      "unansweredQuestions": [
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
+        "Can supporters place qualifying orders online or via mobile app using a promo code?"
+      ],
+      "whyItMatters": [
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
+        "Online ordering expands reach beyond in-person attendees."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://www.groupraise.com/",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://groupraise.zendesk.com/hc/en-us/articles/230917367-What-is-a-GroupRaise-meal",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://groupraise.zendesk.com/hc/en-us/articles/360001798208-General-Guidelines-to-Organizing-an-Event-Through-GroupRaise",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "help-hope-live",
+      "name": "Help Hope Live",
+      "website": "https://helphopelive.org/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "direct-donations",
+        "crowdfunding",
+        "events-activities",
+        "giving-matching"
+      ],
+      "priority": "P2",
+      "missingHighImpactKeys": [
+        "payout-timing"
+      ],
+      "missingOtherKeys": [
+        "setup-lead-time",
+        "online-ordering"
+      ],
+      "unansweredQuestions": [
+        "How and when are fundraising proceeds paid out after the event or campaign closes?",
+        "How far in advance must an organization apply or schedule an event?",
+        "Can supporters place qualifying orders online or via mobile app using a promo code?"
+      ],
+      "whyItMatters": [
+        "Groups plan tournament deposits and school budgets around payout schedules.",
+        "Coordinators need lead-time visibility to meet school calendar deadlines.",
+        "Online ordering expands reach beyond in-person attendees."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://helphopelive.org/about/faqs/",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://helphopelive.org/get-started/request-help/",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://helphopelive.org/we-reduced-our-admin-fee/",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://helphopelive.org/what-is-a-501c3/",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "instrumentl",
+      "name": "Instrumentl",
+      "website": "https://www.instrumentl.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "grant-seeking"
+      ],
+      "priority": "P2",
+      "missingHighImpactKeys": [
+        "payout-timing"
+      ],
+      "missingOtherKeys": [],
+      "unansweredQuestions": [
+        "How and when are fundraising proceeds paid out after the event or campaign closes?"
+      ],
+      "whyItMatters": [
+        "Groups plan tournament deposits and school budgets around payout schedules."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://www.instrumentl.com/pricing",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://www.instrumentl.com/solutions/nonprofits",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://help.instrumentl.com/en/articles/3723776-which-kinds-of-funding-opportunities-does-instrumentl-have",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "kendra-scott",
+      "name": "Kendra Scott",
+      "website": "https://www.kendrascott.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "restaurant-business-partnerships"
+      ],
+      "priority": "P2",
+      "missingHighImpactKeys": [
+        "minimum-commitment"
+      ],
+      "missingOtherKeys": [
+        "setup-lead-time"
+      ],
+      "unansweredQuestions": [
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
+        "How far in advance must an organization apply or schedule an event?"
+      ],
+      "whyItMatters": [
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
+        "Coordinators need lead-time visibility to meet school calendar deadlines."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://www.kendrascott.com/",
+          "checked_at": "2026-11-26",
+          "status": "current"
+        },
+        {
+          "url": "https://kendrascott.submittable.com/",
+          "checked_at": "2026-11-28",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "little-caesars-fundraising",
+      "name": "Little Caesars Fundraising",
+      "website": "https://fundraising.littlecaesars.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "product-sales"
+      ],
+      "priority": "P2",
+      "missingHighImpactKeys": [
+        "minimum-commitment"
+      ],
+      "missingOtherKeys": [
+        "setup-lead-time",
+        "fulfillment-time"
+      ],
+      "unansweredQuestions": [
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
+        "How far in advance must an organization apply or schedule an event?",
+        "What is the typical shipping or production timeline after orders close?"
+      ],
+      "whyItMatters": [
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
+        "Coordinators need lead-time visibility to meet school calendar deadlines.",
+        "Organizers must coordinate supporter delivery expectations."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://fundraising.littlecaesars.com/how-it-works",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://fundraising.littlecaesars.com/fundraiser-info?referralsource=we-are-teachers",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://www.fundraising.littlecaesars.com/about-us",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://fundraising.littlecaesars.com/products/316",
+          "checked_at": "2026-12-01",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "lowes-foods",
+      "name": "Lowes Foods",
+      "website": "https://www.lowesfoods.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "everyday-passive-fundraising",
+        "product-sales"
+      ],
+      "priority": "P2",
+      "missingHighImpactKeys": [
+        "payout-timing"
+      ],
+      "missingOtherKeys": [
+        "setup-lead-time",
+        "fulfillment-time",
+        "online-ordering"
+      ],
+      "unansweredQuestions": [
+        "How and when are fundraising proceeds paid out after the event or campaign closes?",
+        "How far in advance must an organization apply or schedule an event?",
+        "What is the typical shipping or production timeline after orders close?",
+        "Can supporters place qualifying orders online or via mobile app using a promo code?"
+      ],
+      "whyItMatters": [
+        "Groups plan tournament deposits and school budgets around payout schedules.",
+        "Coordinators need lead-time visibility to meet school calendar deadlines.",
+        "Organizers must coordinate supporter delivery expectations.",
+        "Online ordering expands reach beyond in-person attendees."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://www.lowesfoods.com/",
+          "checked_at": "2026-11-26",
+          "status": "needs-recheck"
+        },
+        {
+          "url": "https://support.lowesfoods.com/hc/en-us/articles/21967916722189-What-is-Club-Cash",
+          "checked_at": "2026-11-28",
+          "status": "current"
+        },
+        {
+          "url": "https://www.lowesfoods.com/cart2class",
+          "checked_at": "2026-11-28",
+          "status": "current"
+        },
+        {
+          "url": "https://support.lowesfoods.com/hc/en-us/articles/21967981102605-How-do-I-get-started",
+          "checked_at": "2026-11-28",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "mod-pizza",
+      "name": "MOD Pizza",
+      "website": "https://modpizza.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "restaurant-business-partnerships"
+      ],
+      "priority": "P2",
+      "missingHighImpactKeys": [
+        "minimum-commitment"
+      ],
+      "missingOtherKeys": [
+        "setup-lead-time"
+      ],
+      "unansweredQuestions": [
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
+        "How far in advance must an organization apply or schedule an event?"
+      ],
+      "whyItMatters": [
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
+        "Coordinators need lead-time visibility to meet school calendar deadlines."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://modpizza.com/",
+          "checked_at": "2026-11-26",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "morris-press-cookbooks",
+      "name": "Morris Press Cookbooks",
+      "website": "https://www.morriscookbooks.com/",
+      "contact": {
+        "email": null,
+        "phone": "800-445-6621",
+        "notes": "Toll-free phone 800-445-6621 verified on morriscookbooks.com."
+      },
+      "methods": [
+        "product-sales"
+      ],
+      "priority": "P2",
+      "missingHighImpactKeys": [
+        "payout-timing"
+      ],
+      "missingOtherKeys": [
+        "setup-lead-time"
+      ],
+      "unansweredQuestions": [
+        "How and when are fundraising proceeds paid out after the event or campaign closes?",
+        "How far in advance must an organization apply or schedule an event?"
+      ],
+      "whyItMatters": [
+        "Groups plan tournament deposits and school budgets around payout schedules.",
+        "Coordinators need lead-time visibility to meet school calendar deadlines."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://www.morriscookbooks.com/fundraising/fundraiser-keepsake-cookbooks.cfm",
+          "checked_at": "2026-12-15",
+          "status": "current"
+        },
+        {
+          "url": "https://www.morriscookbooks.com/dc/PriceList.pdf",
+          "checked_at": "2026-12-15",
+          "status": "current"
+        },
+        {
+          "url": "https://www.morriscookbooks.com/ordering/ordering-terms.cfm",
+          "checked_at": "2026-12-15",
+          "status": "current"
+        },
+        {
+          "url": "https://www.morriscookbooks.com/ordering/production-shipping.cfm",
+          "checked_at": "2026-12-15",
+          "status": "current"
+        },
+        {
+          "url": "https://www.morriscookbooks.com/ordering/no-risk-guarantee.cfm",
+          "checked_at": "2026-12-15",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "nothing-bundt-cakes",
+      "name": "Nothing Bundt Cakes",
+      "website": "https://www.nothingbundtcakes.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "product-sales"
+      ],
+      "priority": "P2",
+      "missingHighImpactKeys": [
+        "payout-timing"
+      ],
+      "missingOtherKeys": [
+        "setup-lead-time",
+        "fulfillment-time"
+      ],
+      "unansweredQuestions": [
+        "How and when are fundraising proceeds paid out after the event or campaign closes?",
+        "How far in advance must an organization apply or schedule an event?",
+        "What is the typical shipping or production timeline after orders close?"
+      ],
+      "whyItMatters": [
+        "Groups plan tournament deposits and school budgets around payout schedules.",
+        "Coordinators need lead-time visibility to meet school calendar deadlines.",
+        "Organizers must coordinate supporter delivery expectations."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://www.nothingbundtcakes.com/",
+          "checked_at": "2026-11-26",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "panda-express",
+      "name": "Panda Express",
+      "website": "https://community.pandaexpress.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "restaurant-business-partnerships"
+      ],
+      "priority": "P2",
+      "missingHighImpactKeys": [
+        "minimum-commitment"
+      ],
+      "missingOtherKeys": [
+        "setup-lead-time"
+      ],
+      "unansweredQuestions": [
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
+        "How far in advance must an organization apply or schedule an event?"
+      ],
+      "whyItMatters": [
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
+        "Coordinators need lead-time visibility to meet school calendar deadlines."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://community.pandaexpress.com/",
+          "checked_at": "2026-11-26",
+          "status": "current"
+        },
+        {
+          "url": "https://community.pandaexpress.com/fundraisers",
+          "checked_at": "2026-11-28",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "patronicity",
+      "name": "Patronicity",
+      "website": "https://www.patronicity.com/home",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "crowdfunding",
+        "grant-seeking",
+        "giving-matching"
+      ],
+      "priority": "P2",
+      "missingHighImpactKeys": [
+        "payout-timing"
+      ],
+      "missingOtherKeys": [
+        "setup-lead-time"
+      ],
+      "unansweredQuestions": [
+        "How and when are fundraising proceeds paid out after the event or campaign closes?",
+        "How far in advance must an organization apply or schedule an event?"
+      ],
+      "whyItMatters": [
+        "Groups plan tournament deposits and school budgets around payout schedules.",
+        "Coordinators need lead-time visibility to meet school calendar deadlines."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://www.patronicity.com/about-us",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://impact.patronicity.com/crowdfunding",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://www.patronicity.com/home",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://www.patronicity.com/faq",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "raiseright",
+      "name": "RaiseRight",
+      "website": "https://www.raiseright.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "everyday-passive-fundraising",
+        "restaurant-business-partnerships"
+      ],
+      "priority": "P2",
+      "missingHighImpactKeys": [
+        "minimum-commitment"
+      ],
+      "missingOtherKeys": [],
+      "unansweredQuestions": [
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?"
+      ],
+      "whyItMatters": [
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://www.raiseright.com/resources/organization/starting-a-new-program/",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://www.raiseright.com/how-it-works/gift-card-fundraising",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://www.raiseright.com/how-it-works/shop-online",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://www.raiseright.com/hubfs/Flyer_RaiseRightOverview_2026.pdf",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://support.raiseright.com/hc/en-us/articles/44381442013075-Organization-earnings-payout-timelines",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "raising-cane-s",
+      "name": "Raising Cane's",
+      "website": "https://www.raisingcanescommunity.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "restaurant-business-partnerships"
+      ],
+      "priority": "P2",
+      "missingHighImpactKeys": [
+        "minimum-commitment"
+      ],
+      "missingOtherKeys": [],
+      "unansweredQuestions": [
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?"
+      ],
+      "whyItMatters": [
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://www.raisingcanescommunity.com/",
+          "checked_at": "2026-11-26",
+          "status": "current"
+        },
+        {
+          "url": "https://raisingcanes.com/fundraiser/",
+          "checked_at": "2026-12-01",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "read-a-thon",
+      "name": "Read-A-Thon",
+      "website": "https://www.read-a-thon.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "pledge-athon",
+        "peer-to-peer",
+        "events-activities"
+      ],
+      "priority": "P2",
+      "missingHighImpactKeys": [
+        "minimum-commitment"
+      ],
+      "missingOtherKeys": [
+        "online-ordering"
+      ],
+      "unansweredQuestions": [
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
+        "Can supporters place qualifying orders online or via mobile app using a promo code?"
+      ],
+      "whyItMatters": [
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
+        "Online ordering expands reach beyond in-person attendees."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://www.read-a-thon.com/info/landing_page/",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://www.read-a-thon.com/info/faqs",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://www.read-a-thon.com/terms.php",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "red-robin",
+      "name": "Red Robin",
+      "website": "https://www.redrobin.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "restaurant-business-partnerships",
+        "product-sales"
+      ],
+      "priority": "P2",
+      "missingHighImpactKeys": [
+        "payout-timing"
+      ],
+      "missingOtherKeys": [
+        "setup-lead-time",
+        "fulfillment-time"
+      ],
+      "unansweredQuestions": [
+        "How and when are fundraising proceeds paid out after the event or campaign closes?",
+        "How far in advance must an organization apply or schedule an event?",
+        "What is the typical shipping or production timeline after orders close?"
+      ],
+      "whyItMatters": [
+        "Groups plan tournament deposits and school budgets around payout schedules.",
+        "Coordinators need lead-time visibility to meet school calendar deadlines.",
+        "Organizers must coordinate supporter delivery expectations."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://www.redrobin.com/",
+          "checked_at": "2026-11-26",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "seedosity",
+      "name": "Seedosity",
+      "website": "https://seedosity.com/",
+      "contact": {
+        "email": "support@seedosity.com",
+        "phone": null,
+        "notes": "Official support email published on seedosity.com and seedosity.com/terms."
+      },
+      "methods": [
+        "crowdfunding"
+      ],
+      "priority": "P2",
+      "missingHighImpactKeys": [
+        "payout-timing"
+      ],
+      "missingOtherKeys": [
+        "setup-lead-time"
+      ],
+      "unansweredQuestions": [
+        "How and when are fundraising proceeds paid out after the event or campaign closes?",
+        "How far in advance must an organization apply or schedule an event?"
+      ],
+      "whyItMatters": [
+        "Groups plan tournament deposits and school budgets around payout schedules.",
+        "Coordinators need lead-time visibility to meet school calendar deadlines."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://seedosity.com/",
+          "checked_at": "2026-12-16",
+          "status": "current"
+        },
+        {
+          "url": "https://seedosity.com/terms",
+          "checked_at": "2026-12-16",
+          "status": "current"
+        },
+        {
+          "url": "https://seedosity.com/",
+          "checked_at": "2026-12-16",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "square-1-art",
+      "name": "Square 1 Art",
+      "website": "https://www.square1art.com/",
+      "contact": {
+        "email": null,
+        "phone": "1-888-332-3294",
+        "notes": "Toll-free customer support 1-888-332-3294 (M-F 9AM-5PM EST) verified on square1art.com."
+      },
+      "methods": [
+        "product-sales"
+      ],
+      "priority": "P2",
+      "missingHighImpactKeys": [
+        "minimum-commitment"
+      ],
+      "missingOtherKeys": [
+        "setup-lead-time"
+      ],
+      "unansweredQuestions": [
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
+        "How far in advance must an organization apply or schedule an event?"
+      ],
+      "whyItMatters": [
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
+        "Coordinators need lead-time visibility to meet school calendar deadlines."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://www.square1art.com/",
+          "checked_at": "2026-12-15",
+          "status": "current"
+        },
+        {
+          "url": "https://www.square1art.com/plan-a-fundraiser/",
+          "checked_at": "2026-12-15",
+          "status": "current"
+        },
+        {
+          "url": "https://www.square1art.com/free-product-program/",
+          "checked_at": "2026-12-15",
+          "status": "current"
+        },
+        {
+          "url": "https://www.square1art.com/free-product-program-tile-wall/",
+          "checked_at": "2026-12-15",
+          "status": "current"
+        },
+        {
+          "url": "https://www.square1art.com/virtual-program/",
+          "checked_at": "2026-12-15",
+          "status": "current"
+        },
+        {
+          "url": "https://www.square1art.com/terms-of-use/",
+          "checked_at": "2026-12-15",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "tiltify",
+      "name": "Tiltify",
+      "website": "https://tiltify.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "direct-donations",
+        "crowdfunding",
+        "peer-to-peer",
+        "events-activities",
+        "giving-matching"
+      ],
+      "priority": "P2",
+      "missingHighImpactKeys": [
+        "minimum-commitment"
+      ],
+      "missingOtherKeys": [
+        "online-ordering"
+      ],
+      "unansweredQuestions": [
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
+        "Can supporters place qualifying orders online or via mobile app using a promo code?"
+      ],
+      "whyItMatters": [
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
+        "Online ordering expands reach beyond in-person attendees."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://info.tiltify.com/support/solutions/articles/43000015876-what-is-tiltify-",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://info.tiltify.com/support/solutions/articles/43000711613-what-features-does-tiltify-offer-that-can-impact-my-fundraising-campaign-",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://info.tiltify.com/support/solutions/articles/43000045885-what-are-the-fees-",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://info.tiltify.com/support/solutions/articles/43000008124-how-do-i-sign-my-organization-up-for-tiltify-",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://info.tiltify.com/support/solutions/articles/43000735715",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://info.tiltify.com/support/solutions/articles/43000736446-supported-countries-on-tiltify-personal",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "tom-pollard-designs",
+      "name": "Tom Pollard Designs",
+      "website": "https://tompollarddesigns.com/",
+      "contact": {
+        "email": "info@tompollarddesigns.com",
+        "phone": "800-231-4788",
+        "notes": null
+      },
+      "methods": [
+        "product-sales"
+      ],
+      "priority": "P2",
+      "missingHighImpactKeys": [
+        "payout-timing"
+      ],
+      "missingOtherKeys": [],
+      "unansweredQuestions": [
+        "How and when are fundraising proceeds paid out after the event or campaign closes?"
+      ],
+      "whyItMatters": [
+        "Groups plan tournament deposits and school budgets around payout schedules."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://tompollarddesigns.com/fundraising/",
+          "checked_at": "2026-12-16",
+          "status": "current"
+        },
+        {
+          "url": "https://tompollarddesigns.com/ornament-pricing/",
+          "checked_at": "2026-12-16",
+          "status": "current"
+        },
+        {
+          "url": "https://tompollarddesigns.com/faq/custom-ornament-faq/",
+          "checked_at": "2026-12-16",
+          "status": "current"
+        },
+        {
+          "url": "https://tompollarddesigns.com/rush-order-charges/",
+          "checked_at": "2026-12-16",
+          "status": "current"
+        },
+        {
+          "url": "https://tompollarddesigns.com/help-selling-your-custom-ornaments/",
+          "checked_at": "2026-12-16",
+          "status": "current"
+        },
+        {
+          "url": "https://tompollarddesigns.com/fundraising/mascot-ornament-fundraiser/",
+          "checked_at": "2026-12-16",
+          "status": "current"
+        },
+        {
+          "url": "https://tompollarddesigns.com/faq/mascot-ornament-fundraiser-faq/",
+          "checked_at": "2026-12-16",
+          "status": "current"
+        },
+        {
+          "url": "https://tompollarddesigns.com/fundraising/collectible-ornament-fundraiser/",
+          "checked_at": "2026-12-16",
+          "status": "current"
+        },
+        {
+          "url": "https://tompollarddesigns.com/contact/",
+          "checked_at": "2026-12-16",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "waggle",
+      "name": "Waggle",
+      "website": "https://www.waggle.org/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "crowdfunding",
+        "peer-to-peer",
+        "giving-matching",
+        "sponsorships"
+      ],
+      "priority": "P2",
+      "missingHighImpactKeys": [
+        "minimum-commitment"
+      ],
+      "missingOtherKeys": [
+        "setup-lead-time"
+      ],
+      "unansweredQuestions": [
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
+        "How far in advance must an organization apply or schedule an event?"
+      ],
+      "whyItMatters": [
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
+        "Coordinators need lead-time visibility to meet school calendar deadlines."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://www.waggle.org/about-us/how-we-work",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://support.waggle.org/hc/en-us/articles/44255793446164-Does-Waggle-take-a-fee-from-donations",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://support.waggle.org/hc/en-us/articles/50075583215124-What-Happens-After-My-Pet-s-Campaign-Closes",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://support.waggle.org/hc/en-us/articles/31713562952852-How-does-BILL-work",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://support.waggle.org/hc/en-us/articles/360033474531-Does-my-veterinarian-need-to-partner-with-Waggle",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://support.waggle.org/hc/en-us/articles/360033479551-Does-my-full-donation-really-go-to-the-pet-s-care",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "worlds-finest-chocolate",
+      "name": "World's Finest Chocolate",
+      "website": "https://worldsfinestchocolate.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "product-sales"
+      ],
+      "priority": "P2",
+      "missingHighImpactKeys": [
+        "payout-timing"
+      ],
+      "missingOtherKeys": [],
+      "unansweredQuestions": [
+        "How and when are fundraising proceeds paid out after the event or campaign closes?"
+      ],
+      "whyItMatters": [
+        "Groups plan tournament deposits and school budgets around payout schedules."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://worldsfinestchocolate.com/fundraising/how-it-works",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://worldsfinestchocolate.com/fundraising",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://worldsfinestchocolate.com/faq",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://worldsfinestchocolate.com/blog/fundraiser-with-no-upfront-cost",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "zeffy",
+      "name": "Zeffy",
+      "website": "https://www.zeffy.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "direct-donations",
+        "crowdfunding",
+        "peer-to-peer",
+        "events-activities",
+        "auctions"
+      ],
+      "priority": "P2",
+      "missingHighImpactKeys": [
+        "minimum-commitment"
+      ],
+      "missingOtherKeys": [
+        "setup-lead-time",
+        "online-ordering"
+      ],
+      "unansweredQuestions": [
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
+        "How far in advance must an organization apply or schedule an event?",
+        "Can supporters place qualifying orders online or via mobile app using a promo code?"
+      ],
+      "whyItMatters": [
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
+        "Coordinators need lead-time visibility to meet school calendar deadlines.",
+        "Online ordering expands reach beyond in-person attendees."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://www.zeffy.com/",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://support.zeffy.com/is-my-organization-eligible-to-use-zeffy-8m24r",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://support.zeffy.com/zeffy-payouts-schedules-amounts-and-reports-ajuec",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        }
+      ]
+    }
+  ]
+}

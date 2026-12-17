@@ -41,9 +41,11 @@ programs:
     fulfillment:
       - varies
     inventory_model: unknown
-    upfront_cost: unknown
+    upfront_cost: varies
     ease_to_raise: null
-    summary: Raleigh publishes Spirit Night terms; other parks, including Apex, require separate confirmation. The Raleigh terms are not inherited by other parks.
+    summary: >-
+      Raleigh publishes Spirit Night terms; other parks, including Apex, require separate confirmation. The Raleigh
+      terms are not inherited by other parks.
     local_discovery:
       participation_model: franchise-location-verified
       program_status: location-dependent
@@ -57,14 +59,24 @@ programs:
         time_blocks: []
         notes: Raleigh offers Monday–Thursday Open Jump hours. Ask other parks about their own availability.
       seasonal_notes: Year-round
-      participation_notes: Confirmed 20% Spirit Night policy at Sky Zone Raleigh; Sky Zone Apex terms must be confirmed directly with apex_Events@skyzone.com.
+      participation_notes: >-
+        Confirmed 20% Spirit Night policy at Sky Zone Raleigh; Sky Zone Apex terms must be confirmed directly with
+        apex_Events@skyzone.com.
       source_ids:
         - src_500035
       research_id: wc_035
     economics_mode: program-specific
     economics:
-      status: researched-unknown
-      arrangements: []
+      status: known
+      arrangements:
+        - type: upfront-cost
+          value:
+            kind: variable
+            description: $0 to host Spirit Nights; voucher resale options vary by park
+          basis: Selected Sky Zone fundraising format
+          conditions: []
+          caveats:
+            - Exact rate ($3–$7/jumper or 25%–35% tiered) varies by franchise park.
       notes: []
     requirements:
       status: known
@@ -78,7 +90,9 @@ programs:
       minimum_order: null
       minimum_sales: null
       other_restrictions:
-        - Confirmed 20% Spirit Night policy at Sky Zone Raleigh; Sky Zone Apex terms must be confirmed directly with apex_Events@skyzone.com.
+        - >-
+          Confirmed 20% Spirit Night policy at Sky Zone Raleigh; Sky Zone Apex terms must be confirmed directly with
+          apex_Events@skyzone.com.
       editorial_summary: Schools; Churches; Sports teams; Nonprofits
     timing:
       status: known
@@ -94,7 +108,9 @@ programs:
     logistics:
       status: known
       notes:
-        - Confirmed 20% Spirit Night policy at Sky Zone Raleigh; Sky Zone Apex terms must be confirmed directly with apex_Events@skyzone.com.
+        - >-
+          Confirmed 20% Spirit Night policy at Sky Zone Raleigh; Sky Zone Apex terms must be confirmed directly with
+          apex_Events@skyzone.com.
     outcomes:
       - cash
 geography:
@@ -104,19 +120,27 @@ geography:
     - US
   states: []
   regions: []
-  notes: Franchise-dependent (confirmed at Raleigh; Apex handles custom group events). Research reports Wake County presence; this does not certify all stores participate.
+  notes: >-
+    Franchise-dependent (confirmed at Raleigh; Apex handles custom group events). Research reports Wake County presence;
+    this does not certify all stores participate.
 content:
-  summary: Raleigh publishes Spirit Night terms; other parks, including Apex, require separate confirmation. The Raleigh terms are not inherited by other parks.
-  how_it_works: Request the provider's approval using its application or local contact process. Monday through Thursday during regular Open Jump hours (Raleigh).
+  summary: >-
+    Raleigh publishes Spirit Night terms; other parks, including Apex, require separate confirmation. The Raleigh terms
+    are not inherited by other parks.
+  how_it_works: >-
+    Request the provider's approval using its application or local contact process. Monday through Thursday during
+    regular Open Jump hours (Raleigh).
   best_for: []
   considerations:
-    - Confirmed 20% Spirit Night policy at Sky Zone Raleigh; Sky Zone Apex terms must be confirmed directly with apex_Events@skyzone.com.
+    - >-
+      Confirmed 20% Spirit Night policy at Sky Zone Raleigh; Sky Zone Apex terms must be confirmed directly with
+      apex_Events@skyzone.com.
     - Not published.
     - 'Seasonal availability: Year-round'
 status:
   lifecycle: active
   first_verified_at: '2026-11-26'
-  last_verified_at: '2026-11-26'
+  last_verified_at: '2026-12-17'
   next_review_at: null
   inactive_since: null
   inactive_reason: null

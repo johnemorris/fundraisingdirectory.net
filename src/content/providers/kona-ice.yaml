@@ -38,11 +38,11 @@ programs:
     products_services: []
     channels:
       - in-person
-    online_ordering: null
+    online_ordering: false
     fulfillment:
       - varies
-    inventory_model: unknown
-    upfront_cost: unknown
+    inventory_model: not-applicable
+    upfront_cost: none
     ease_to_raise: null
     summary: Event-Day Giveback. Territory-exclusive mobile truck operators; must book territory matching event ZIP code.
     local_discovery:
@@ -75,6 +75,22 @@ programs:
             - Set by local territory operator.
           caveats:
             - Confirm current written terms and location availability.
+        - type: upfront-cost
+          value:
+            kind: amount
+            amount: 0
+            currency: USD
+          basis: Booking a Kona Ice giveback truck event
+          conditions: []
+          caveats: []
+        - type: proceeds
+          value:
+            kind: percentage-range
+            minimum: 10
+            maximum: 25
+          basis: Gross event sales (varies by franchise location and sales tier)
+          conditions: []
+          caveats: []
       notes: []
     requirements:
       status: known
@@ -115,11 +131,11 @@ programs:
     products_services: []
     channels:
       - in-person
-    online_ordering: null
+    online_ordering: false
     fulfillment:
       - varies
-    inventory_model: unknown
-    upfront_cost: unknown
+    inventory_model: not-applicable
+    upfront_cost: none
     ease_to_raise: null
     summary: Pre-Paid Kona Cards. Territory-exclusive mobile truck operators; must book territory matching event ZIP code.
     local_discovery:
@@ -152,6 +168,14 @@ programs:
             - Set by local territory operator.
           caveats:
             - Confirm current written terms and location availability.
+        - type: upfront-cost
+          value:
+            kind: amount
+            amount: 0
+            currency: USD
+          basis: Booking a Kona Ice giveback truck event
+          conditions: []
+          caveats: []
       notes: []
     requirements:
       status: known
@@ -191,10 +215,16 @@ geography:
     - US
   states: []
   regions: []
-  notes: US ZIP-matched local franchise territories. Research reports Wake County presence; this does not certify all stores participate.
+  notes: >-
+    US ZIP-matched local franchise territories. Research reports Wake County presence; this does not certify all stores
+    participate.
 content:
-  summary: Kona Ice Event-Day Giveback & Pre-Paid Kona Cards. Territory-exclusive mobile truck operators; must book territory matching event ZIP code.
-  how_it_works: Request the provider's approval using its application or local contact process. Weather/outdoor-event dependent; book territory manager in advance.
+  summary: >-
+    Kona Ice Event-Day Giveback & Pre-Paid Kona Cards. Territory-exclusive mobile truck operators; must book territory
+    matching event ZIP code.
+  how_it_works: >-
+    Request the provider's approval using its application or local contact process. Weather/outdoor-event dependent;
+    book territory manager in advance.
   best_for: []
   considerations:
     - Territory-exclusive mobile truck operators; must book territory matching event ZIP code.
@@ -203,7 +233,7 @@ content:
 status:
   lifecycle: active
   first_verified_at: '2026-11-26'
-  last_verified_at: '2026-11-26'
+  last_verified_at: '2026-12-17'
   next_review_at: null
   inactive_since: null
   inactive_reason: null

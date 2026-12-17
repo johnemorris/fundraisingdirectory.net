@@ -54,8 +54,9 @@ test("distinguishes platform fees, processing fees, tiered profits, and financia
   );
 
   const donorsChoose = buildProviderAtAGlanceChips(loadProvider("donorschoose"));
-  assert.equal(donorsChoose[0].kind, "processing-fee");
-  assert.equal(donorsChoose[0].value, "~1.5% (avg.)");
+  assert.equal(donorsChoose[0].kind, "platform-fee");
+  assert.equal(donorsChoose[0].value, "0% (optional)");
+  assert.equal(donorsChoose[1].kind, "timing");
   assert.equal(donorsChoose[2].kind, "eligibility");
   assert.equal(donorsChoose[2].value, "Schools & education");
 
@@ -69,10 +70,34 @@ test("distinguishes platform fees, processing fees, tiered profits, and financia
 });
 
 test("omits unavailable or needs-recheck claims without fabricating facts", () => {
-  const snapRaise = buildProviderAtAGlanceChips(loadProvider("snap-raise"));
-  assert.ok(snapRaise.length <= 3);
+  const unresearched = structuredClone(loadProvider("snap-raise"));
+  unresearched.programs[0].upfront_cost = "unknown";
+  unresearched.programs[0].economics = { status: "not-researched", arrangements: [], notes: [] };
+  unresearched.programs[0].requirements = {
+    status: "not-researched",
+    legal_status: [],
+    age_range: null,
+    grade_range: null,
+    participation_requirements: [],
+    minimum_group_size: null,
+    minimum_order: null,
+    minimum_sales: null,
+    other_restrictions: [],
+    editorial_summary: null,
+  };
+  unresearched.programs[0].timing = {
+    status: "not-researched",
+    setup_lead_time: null,
+    campaign_duration: null,
+    fulfillment_time: null,
+    funds_available_time: null,
+    payout_time: null,
+    notes: [],
+  };
+  const chips = buildProviderAtAGlanceChips(unresearched);
+  assert.ok(chips.length <= 3);
   assert.equal(
-    snapRaise.some((chip) => chip.kind === "financial-benefit" || chip.kind === "timing" || chip.kind === "eligibility"),
+    chips.some((chip) => chip.kind === "financial-benefit" || chip.kind === "timing" || chip.kind === "eligibility"),
     false,
   );
 
@@ -125,13 +150,37 @@ test("buildProviderAtAGlanceRows returns 3 predictable slots with muted dash and
     ],
   );
 
-  const snapRaise = buildProviderAtAGlanceRows(loadProvider("snap-raise"));
-  assert.equal(snapRaise.length, 3);
-  assert.equal(snapRaise[0].value, "—");
-  assert.equal(snapRaise[0].missing, true);
-  assert.match(snapRaise[0].ariaLabel, /Not established in verified sources/);
-  assert.equal(snapRaise[1].value, "—");
-  assert.equal(snapRaise[2].value, "—");
+  const unresearchedRows = structuredClone(loadProvider("snap-raise"));
+  unresearchedRows.programs[0].upfront_cost = "unknown";
+  unresearchedRows.programs[0].economics = { status: "not-researched", arrangements: [], notes: [] };
+  unresearchedRows.programs[0].requirements = {
+    status: "not-researched",
+    legal_status: [],
+    age_range: null,
+    grade_range: null,
+    participation_requirements: [],
+    minimum_group_size: null,
+    minimum_order: null,
+    minimum_sales: null,
+    other_restrictions: [],
+    editorial_summary: null,
+  };
+  unresearchedRows.programs[0].timing = {
+    status: "not-researched",
+    setup_lead_time: null,
+    campaign_duration: null,
+    fulfillment_time: null,
+    funds_available_time: null,
+    payout_time: null,
+    notes: [],
+  };
+  const missingRows = buildProviderAtAGlanceRows(unresearchedRows);
+  assert.equal(missingRows.length, 3);
+  assert.equal(missingRows[0].value, "—");
+  assert.equal(missingRows[0].missing, true);
+  assert.match(missingRows[0].ariaLabel, /Not established in verified sources/);
+  assert.equal(missingRows[1].value, "—");
+  assert.equal(missingRows[2].value, "—");
 
   const littleCaesars = buildProviderAtAGlanceRows(loadProvider("little-caesars-fundraising"));
   assert.equal(littleCaesars.length, 3);

@@ -65,31 +65,58 @@ programs:
 
     economics_mode: "program-specific"
     economics:
-      status: "not-researched"
-      arrangements: []
-      notes: []
+      status: "known"
+      arrangements:
+        - type: "upfront-cost"
+          value:
+            kind: "amount"
+            amount: 0
+            currency: "USD"
+          basis: "Starting a direct-sale fundraiser"
+          conditions: []
+          caveats: []
+        - type: "product-sale-profit"
+          value:
+            kind: "percentage-range"
+            minimum: 30
+            maximum: 50
+          basis: "Direct-sale retail revenue"
+          conditions:
+            - "Profit rate depends on product selection and case volume."
+          caveats: []
+      notes:
+        - "Direct-sale campaigns generally require at least 1 master case; free shipping typically applies when meeting product-specific order minimums in the 48 contiguous U.S. states."
     requirements:
-      status: "not-researched"
-      legal_status: []
+      status: "known"
+      legal_status: ["school-or-education", "nonprofit", "other"]
       age_range: null
       grade_range: null
-      participation_requirements: []
+      participation_requirements:
+        - "Minimum order quantities vary by product (typically starting at 1 master case)."
       minimum_group_size: null
       minimum_order: null
       minimum_sales: null
       other_restrictions: []
-      editorial_summary: null
+      editorial_summary: "Open to schools, sports teams, churches, nonprofits, and community groups across the U.S. and Canada; product minimums vary by item."
     timing:
-      status: "not-researched"
+      status: "known"
       setup_lead_time: null
       campaign_duration: null
-      fulfillment_time: null
+      fulfillment_time:
+        minimum:
+          value: 5
+          unit: "business-days"
+        maximum:
+          value: 15
+          unit: "business-days"
       funds_available_time: null
       payout_time: null
-      notes: []
+      notes:
+        - "Direct-sale items typically ship within 5–15 business days; groups collect supporter payments directly and remit wholesale invoice payment."
     logistics:
-      status: "not-researched"
-      notes: []
+      status: "known"
+      notes:
+        - "Ships to the 48 contiguous U.S. states under standard shipping; Alaska, Hawaii, and Canada require custom freight coordination."
   - id: "prog_000002"
     name: "Order-Taker Fundraising"
     slug: "order-taker-fundraising"
@@ -112,31 +139,58 @@ programs:
 
     economics_mode: "program-specific"
     economics:
-      status: "not-researched"
-      arrangements: []
-      notes: []
+      status: "known"
+      arrangements:
+        - type: "upfront-cost"
+          value:
+            kind: "amount"
+            amount: 0
+            currency: "USD"
+          basis: "Starting a direct-sale fundraiser"
+          conditions: []
+          caveats: []
+        - type: "product-sale-profit"
+          value:
+            kind: "percentage-range"
+            minimum: 30
+            maximum: 50
+          basis: "Direct-sale retail revenue"
+          conditions:
+            - "Profit rate depends on product selection and case volume."
+          caveats: []
+      notes:
+        - "Direct-sale campaigns generally require at least 1 master case; free shipping typically applies when meeting product-specific order minimums in the 48 contiguous U.S. states."
     requirements:
-      status: "not-researched"
-      legal_status: []
+      status: "known"
+      legal_status: ["school-or-education", "nonprofit", "other"]
       age_range: null
       grade_range: null
-      participation_requirements: []
+      participation_requirements:
+        - "Minimum order quantities vary by product (typically starting at 1 master case)."
       minimum_group_size: null
       minimum_order: null
       minimum_sales: null
       other_restrictions: []
-      editorial_summary: null
+      editorial_summary: "Open to schools, sports teams, churches, nonprofits, and community groups across the U.S. and Canada; product minimums vary by item."
     timing:
-      status: "not-researched"
+      status: "known"
       setup_lead_time: null
       campaign_duration: null
-      fulfillment_time: null
+      fulfillment_time:
+        minimum:
+          value: 5
+          unit: "business-days"
+        maximum:
+          value: 15
+          unit: "business-days"
       funds_available_time: null
       payout_time: null
-      notes: []
+      notes:
+        - "Direct-sale items typically ship within 5–15 business days; groups collect supporter payments directly and remit wholesale invoice payment."
     logistics:
-      status: "not-researched"
-      notes: []
+      status: "known"
+      notes:
+        - "Ships to the 48 contiguous U.S. states under standard shipping; Alaska, Hawaii, and Canada require custom freight coordination."
   - id: "prog_000003"
     name: "Online Fundraiser Store"
     slug: "online-fundraiser-store"
@@ -162,31 +216,58 @@ programs:
 
     economics_mode: "program-specific"
     economics:
-      status: "not-researched"
-      arrangements: []
-      notes: []
+      status: "known"
+      arrangements:
+        - type: "upfront-cost"
+          value:
+            kind: "amount"
+            amount: 0
+            currency: "USD"
+          basis: "Starting a direct-sale fundraiser"
+          conditions: []
+          caveats: []
+        - type: "product-sale-profit"
+          value:
+            kind: "percentage-range"
+            minimum: 30
+            maximum: 50
+          basis: "Direct-sale retail revenue"
+          conditions:
+            - "Profit rate depends on product selection and case volume."
+          caveats: []
+      notes:
+        - "Direct-sale campaigns generally require at least 1 master case; free shipping typically applies when meeting product-specific order minimums in the 48 contiguous U.S. states."
     requirements:
-      status: "not-researched"
-      legal_status: []
+      status: "known"
+      legal_status: ["school-or-education", "nonprofit", "other"]
       age_range: null
       grade_range: null
-      participation_requirements: []
+      participation_requirements:
+        - "Minimum order quantities vary by product (typically starting at 1 master case)."
       minimum_group_size: null
       minimum_order: null
       minimum_sales: null
       other_restrictions: []
-      editorial_summary: null
+      editorial_summary: "Open to schools, sports teams, churches, nonprofits, and community groups across the U.S. and Canada; product minimums vary by item."
     timing:
-      status: "not-researched"
+      status: "known"
       setup_lead_time: null
       campaign_duration: null
-      fulfillment_time: null
+      fulfillment_time:
+        minimum:
+          value: 5
+          unit: "business-days"
+        maximum:
+          value: 15
+          unit: "business-days"
       funds_available_time: null
       payout_time: null
-      notes: []
+      notes:
+        - "Direct-sale items typically ship within 5–15 business days; groups collect supporter payments directly and remit wholesale invoice payment."
     logistics:
-      status: "not-researched"
-      notes: []
+      status: "known"
+      notes:
+        - "Ships to the 48 contiguous U.S. states under standard shipping; Alaska, Hawaii, and Canada require custom freight coordination."
   - id: "prog_000004"
     name: "Online Donation Campaign"
     slug: "online-donation-campaign"
@@ -206,31 +287,58 @@ programs:
     ease_to_raise: "easy"
     economics_mode: "program-specific"
     economics:
-      status: "not-researched"
-      arrangements: []
-      notes: []
+      status: "known"
+      arrangements:
+        - type: "upfront-cost"
+          value:
+            kind: "amount"
+            amount: 0
+            currency: "USD"
+          basis: "Starting a direct-sale fundraiser"
+          conditions: []
+          caveats: []
+        - type: "product-sale-profit"
+          value:
+            kind: "percentage-range"
+            minimum: 30
+            maximum: 50
+          basis: "Direct-sale retail revenue"
+          conditions:
+            - "Profit rate depends on product selection and case volume."
+          caveats: []
+      notes:
+        - "Direct-sale campaigns generally require at least 1 master case; free shipping typically applies when meeting product-specific order minimums in the 48 contiguous U.S. states."
     requirements:
-      status: "not-researched"
-      legal_status: []
+      status: "known"
+      legal_status: ["school-or-education", "nonprofit", "other"]
       age_range: null
       grade_range: null
-      participation_requirements: []
+      participation_requirements:
+        - "Minimum order quantities vary by product (typically starting at 1 master case)."
       minimum_group_size: null
       minimum_order: null
       minimum_sales: null
       other_restrictions: []
-      editorial_summary: null
+      editorial_summary: "Open to schools, sports teams, churches, nonprofits, and community groups across the U.S. and Canada; product minimums vary by item."
     timing:
-      status: "not-researched"
+      status: "known"
       setup_lead_time: null
       campaign_duration: null
-      fulfillment_time: null
+      fulfillment_time:
+        minimum:
+          value: 5
+          unit: "business-days"
+        maximum:
+          value: 15
+          unit: "business-days"
       funds_available_time: null
       payout_time: null
-      notes: []
+      notes:
+        - "Direct-sale items typically ship within 5–15 business days; groups collect supporter payments directly and remit wholesale invoice payment."
     logistics:
-      status: "not-researched"
-      notes: []
+      status: "known"
+      notes:
+        - "Ships to the 48 contiguous U.S. states under standard shipping; Alaska, Hawaii, and Canada require custom freight coordination."
 geography:
   scope:
     - "us-nationwide"
@@ -257,7 +365,7 @@ content:
 status:
   lifecycle: "active"
   first_verified_at: "2026-08-24"
-  last_verified_at: "2026-08-24"
+  last_verified_at: "2026-12-17"
   next_review_at: null
   inactive_since: null
   inactive_reason: null
@@ -265,8 +373,8 @@ status:
 verification:
   level: "verified"
   review_status: "current"
-  completeness: "unassessed"
-  first_researched_at: null
+  completeness: "standard"
+  first_researched_at: "2026-12-17"
   reviewed_by: null
   verified_by: null
   sources:

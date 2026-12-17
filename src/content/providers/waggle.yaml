@@ -57,6 +57,16 @@ economics:
       basis: "Creating a reviewed pet medical campaign"
       conditions: []
       caveats: []
+    - type: "platform-fee"
+      value:
+        kind: "percentage-range"
+        minimum: 10
+        maximum: 15
+      basis: "Donor-paid Waggle fee added at checkout (10% rescue, 15% pet guardian)"
+      conditions:
+        - "Added at checkout rather than deducted from the base donation"
+      caveats:
+        - "Covers platform operations, team support, and card processing"
     - type: "processing-fee"
       value:
         kind: "percentage"

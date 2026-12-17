@@ -86,6 +86,14 @@ programs:
           basis: "Launching and selling through a Bonfire campaign"
           conditions: []
           caveats: []
+        - type: "platform-fee"
+          value:
+            kind: "percentage"
+            percent: 0
+          basis: "Launching and selling custom merchandise on Bonfire"
+          conditions: []
+          caveats:
+            - "Optional additional cash contributions carry an 8% processing fee."
         - type: "product-sale-profit"
           value:
             kind: "variable"

@@ -37,13 +37,15 @@ programs:
     products_services: []
     channels:
       - in-person
-    online_ordering: null
+    online_ordering: true
     fulfillment:
       - varies
-    inventory_model: unknown
-    upfront_cost: unknown
+    inventory_model: not-applicable
+    upfront_cost: none
     ease_to_raise: null
-    summary: Barnes & Noble Bookfairs. Coordinated with local Store/Community Relations Manager; excludes gift cards, memberships, textbooks, magazines, NOOK/electronics, Starbucks cafe.
+    summary: >-
+      Barnes & Noble Bookfairs. Coordinated with local Store/Community Relations Manager; excludes gift cards,
+      memberships, textbooks, magazines, NOOK/electronics, Starbucks cafe.
     local_discovery:
       participation_model: corporate-standardized
       program_status: confirmed
@@ -57,7 +59,9 @@ programs:
         time_blocks: []
         notes: Reserve at least 8 weeks in advance.
       seasonal_notes: Year-round (popular during fall/holiday and spring reading months)
-      participation_notes: Coordinated with local Store/Community Relations Manager; excludes gift cards, memberships, textbooks, magazines, NOOK/electronics, Starbucks cafe.
+      participation_notes: >-
+        Coordinated with local Store/Community Relations Manager; excludes gift cards, memberships, textbooks,
+        magazines, NOOK/electronics, Starbucks cafe.
       source_ids:
         - src_500028
       research_id: wc_028
@@ -68,12 +72,22 @@ programs:
         - type: other
           value:
             kind: variable
-            description: Percentage of net proceeds from in-store and 5-day post-event online Bookfair ID sales; paid via B&N gift cards or check.
+            description: >-
+              Percentage of net proceeds from in-store and 5-day post-event online Bookfair ID sales; paid via B&N gift
+              cards or check.
           basis: Program-specific qualifying activity described by the provider
           conditions:
             - Agreements finalized at least 1 month prior.
           caveats:
             - Terms are from the November 26 research snapshot; confirm your format and location before booking.
+        - type: upfront-cost
+          value:
+            kind: amount
+            amount: 0
+            currency: USD
+          basis: Hosting a Barnes & Noble Bookfair
+          conditions: []
+          caveats: []
       notes: []
     requirements:
       status: known
@@ -87,14 +101,19 @@ programs:
       minimum_order: null
       minimum_sales: null
       other_restrictions:
-        - Coordinated with local Store/Community Relations Manager; excludes gift cards, memberships, textbooks, magazines, NOOK/electronics, Starbucks cafe.
+        - >-
+          Coordinated with local Store/Community Relations Manager; excludes gift cards, memberships, textbooks,
+          magazines, NOOK/electronics, Starbucks cafe.
       editorial_summary: Pre-K–12 schools (public and private); 501(c)(3) literacy, arts, humane, and community service nonprofits
     timing:
       status: known
       notes:
         - Reserve at least 8 weeks in advance.
         - Year-round (popular during fall/holiday and spring reading months)
-      setup_lead_time: null
+      setup_lead_time:
+        minimum:
+          value: 8
+          unit: weeks
       campaign_duration: null
       fulfillment_time: null
       funds_available_time: null
@@ -103,7 +122,9 @@ programs:
     logistics:
       status: known
       notes:
-        - Coordinated with local Store/Community Relations Manager; excludes gift cards, memberships, textbooks, magazines, NOOK/electronics, Starbucks cafe.
+        - >-
+          Coordinated with local Store/Community Relations Manager; excludes gift cards, memberships, textbooks,
+          magazines, NOOK/electronics, Starbucks cafe.
     outcomes:
       - cash
 geography:
@@ -113,19 +134,25 @@ geography:
     - US
   states: []
   regions: []
-  notes: US stores + bn.com online (select state exclusions for online). Research reports Wake County presence; this does not certify all stores participate.
+  notes: >-
+    US stores + bn.com online (select state exclusions for online). Research reports Wake County presence; this does not
+    certify all stores participate.
 content:
-  summary: Barnes & Noble Bookfairs. Coordinated with local Store/Community Relations Manager; excludes gift cards, memberships, textbooks, magazines, NOOK/electronics, Starbucks cafe.
+  summary: >-
+    Barnes & Noble Bookfairs. Coordinated with local Store/Community Relations Manager; excludes gift cards,
+    memberships, textbooks, magazines, NOOK/electronics, Starbucks cafe.
   how_it_works: Request the provider's approval using its application or local contact process. Reserve at least 8 weeks in advance.
   best_for: []
   considerations:
-    - Coordinated with local Store/Community Relations Manager; excludes gift cards, memberships, textbooks, magazines, NOOK/electronics, Starbucks cafe.
+    - >-
+      Coordinated with local Store/Community Relations Manager; excludes gift cards, memberships, textbooks, magazines,
+      NOOK/electronics, Starbucks cafe.
     - Agreements finalized at least 1 month prior.
     - 'Seasonal availability: Year-round (popular during fall/holiday and spring reading months)'
 status:
   lifecycle: active
   first_verified_at: '2026-11-26'
-  last_verified_at: '2026-11-26'
+  last_verified_at: '2026-12-17'
   next_review_at: null
   inactive_since: null
   inactive_reason: null

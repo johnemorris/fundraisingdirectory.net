@@ -79,6 +79,22 @@ programs:
           basis: "TeamFunder campaign"
           conditions: []
           caveats: []
+        - type: "platform-fee"
+          value:
+            kind: "variable"
+            description: "Up to 20% of funds raised (organization starts at 80% share)"
+          basis: "TeamFunder revenue-share campaign"
+          conditions: []
+          caveats:
+            - "Enterprise FundRaker uses an upfront license fee with 100% kept by the organization."
+        - type: "processing-fee"
+          value:
+            kind: "percentage"
+            percent: 0
+          basis: "Separate credit-card processing fee deducted from organization share"
+          conditions: []
+          caveats:
+            - "Payment processing is covered within eTeamSponsor's revenue share; optional Donor Lift may be offered at checkout."
         - type: "revenue-share"
           value:
             kind: "variable"

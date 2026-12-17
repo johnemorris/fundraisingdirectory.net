@@ -35,13 +35,15 @@ programs:
     products_services: []
     channels:
       - in-person
-    online_ordering: null
+    online_ordering: true
     fulfillment:
       - varies
-    inventory_model: unknown
-    upfront_cost: unknown
+    inventory_model: not-applicable
+    upfront_cost: none
     ease_to_raise: null
-    summary: Approved fundraising days benefit the organization from eligible attendee sales, including qualifying catering orders.
+    summary: >-
+      Approved fundraising days benefit the organization from eligible attendee sales, including qualifying catering
+      orders.
     local_discovery:
       participation_model: regional-store-network
       program_status: confirmed
@@ -55,7 +57,9 @@ programs:
         time_blocks: []
         notes: Request chosen store/date using official page; agree to requirements.
       seasonal_notes: Confirm available dates, seasonal slots and lead times with the operator.
-      participation_notes: Corporate program verification does not establish participation at every storefront. Check 30 days after event; local acceptance not established.
+      participation_notes: >-
+        Corporate program verification does not establish participation at every storefront. Check 30 days after event;
+        local acceptance not established.
       source_ids:
         - src_591145
       research_id: december-2026:piada
@@ -72,6 +76,30 @@ programs:
             - Check 30 days after event; local acceptance not established.
           caveats:
             - Obtain written terms and exact location approval.
+        - type: upfront-cost
+          value:
+            kind: amount
+            amount: 0
+            currency: USD
+          basis: Hosting a Piada Fundraising Day
+          conditions: []
+          caveats: []
+        - type: restaurant-give-back
+          value:
+            kind: percentage
+            percent: 20
+          basis: Qualifying event sales
+          conditions:
+            - Minimum $150 in total event sales required to qualify for payout.
+          caveats: []
+        - type: minimum-sales
+          value:
+            kind: amount
+            amount: 150
+            currency: USD
+          basis: Minimum total event sales to issue payout check
+          conditions: []
+          caveats: []
       notes: []
     requirements:
       status: known
@@ -82,7 +110,10 @@ programs:
         - 501(c)(3); able to bring 50 supporters living within five miles, with promotional plan.
       minimum_group_size: null
       minimum_order: null
-      minimum_sales: null
+      minimum_sales:
+        kind: amount
+        amount: 150
+        currency: USD
       other_restrictions:
         - Check 30 days after event; local acceptance not established.
       editorial_summary: 501(c)(3); able to bring 50 supporters living within five miles, with promotional plan.
@@ -94,7 +125,13 @@ programs:
       campaign_duration: null
       fulfillment_time: null
       funds_available_time: null
-      payout_time: null
+      payout_time:
+        minimum:
+          value: 4
+          unit: weeks
+        maximum:
+          value: 6
+          unit: weeks
       payout_schedules: []
     logistics:
       status: known
@@ -112,7 +149,9 @@ geography:
   regions: []
   notes: Researched North Carolina program coverage only; store and territory availability require confirmation.
 content:
-  summary: Approved fundraising days benefit the organization from eligible attendee sales, including qualifying catering orders.
+  summary: >-
+    Approved fundraising days benefit the organization from eligible attendee sales, including qualifying catering
+    orders.
   how_it_works: Request chosen store/date using official page; agree to requirements.
   best_for: []
   considerations:
@@ -120,7 +159,7 @@ content:
 status:
   lifecycle: active
   first_verified_at: '2026-12-01'
-  last_verified_at: '2026-12-01'
+  last_verified_at: '2026-12-17'
   next_review_at: null
   inactive_since: null
   inactive_reason: null
@@ -141,8 +180,12 @@ verification:
       supports:
         - path: programs
           status: current
-          notes: 20% associated sales, catering included; $150 minimum; check 30 days post-event. 501(c)(3), 50 supporters, supporters within five miles and promotion plan requested.
-      notes: 20% associated sales, catering included; $150 minimum; check 30 days post-event. 501(c)(3), 50 supporters, supporters within five miles and promotion plan requested.
+          notes: >-
+            20% associated sales, catering included; $150 minimum; check 30 days post-event. 501(c)(3), 50 supporters,
+            supporters within five miles and promotion plan requested.
+      notes: >-
+        20% associated sales, catering included; $150 minimum; check 30 days post-event. 501(c)(3), 50 supporters,
+        supporters within five miles and promotion plan requested.
 provenance:
   discovered_via:
     - editorial-research

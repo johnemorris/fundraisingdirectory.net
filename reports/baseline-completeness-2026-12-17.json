@@ -1,0 +1,772 @@
+{
+  "generatedAt": "2026-12-17",
+  "totalActiveProviders": 105,
+  "totalActivePrograms": 145,
+  "comparisonAttributesPerProvider": 25,
+  "totalCells": 2625,
+  "originalBaseline": {
+    "known": 1517,
+    "unavailable": 603,
+    "notApplicable": 505,
+    "applicable": 2120,
+    "completenessPct": 71.56
+  },
+  "dispositionBreakdown": {
+    "verified-populated": 1500,
+    "existing-evidence-not-incorporated": 141,
+    "incorrectly-extracted-or-mapped": 40,
+    "conflicting-or-outdated-evidence": 11,
+    "applicable-but-missing": 353,
+    "not-applicable": 471,
+    "not-publicly-disclosed": 66,
+    "research-incomplete": 43
+  },
+  "correctedDenominatorEstimate": {
+    "applicableCells": 2154,
+    "verifiedPopulated": 1500,
+    "verifiedCompletenessPct": 69.64,
+    "researchDispositionCoveragePct": 72.7
+  },
+  "bySection": {
+    "Pricing and financial terms": {
+      "known": 135,
+      "unavailable": 244,
+      "notApplicable": 146
+    },
+    "Timing and operations": {
+      "known": 255,
+      "unavailable": 234,
+      "notApplicable": 36
+    },
+    "Eligibility and requirements": {
+      "known": 217,
+      "unavailable": 0,
+      "notApplicable": 203
+    },
+    "Fundraising methods": {
+      "known": 254,
+      "unavailable": 0,
+      "notApplicable": 61
+    },
+    "Detailed program information": {
+      "known": 154,
+      "unavailable": 125,
+      "notApplicable": 36
+    },
+    "Restrictions and exceptions": {
+      "known": 187,
+      "unavailable": 0,
+      "notApplicable": 23
+    },
+    "Sources and verification": {
+      "known": 315,
+      "unavailable": 0,
+      "notApplicable": 0
+    }
+  },
+  "byAttribute": {
+    "platform-fee": {
+      "known": 21,
+      "unavailable": 33,
+      "notApplicable": 51,
+      "dispositions": {
+        "verified-populated": 21,
+        "not-applicable": 51,
+        "not-publicly-disclosed": 12,
+        "applicable-but-missing": 16,
+        "research-incomplete": 5
+      }
+    },
+    "processing-fee": {
+      "known": 22,
+      "unavailable": 33,
+      "notApplicable": 50,
+      "dispositions": {
+        "verified-populated": 22,
+        "not-applicable": 50,
+        "not-publicly-disclosed": 12,
+        "applicable-but-missing": 15,
+        "research-incomplete": 5,
+        "existing-evidence-not-incorporated": 1
+      }
+    },
+    "proceeds-profit": {
+      "known": 28,
+      "unavailable": 52,
+      "notApplicable": 25,
+      "dispositions": {
+        "not-applicable": 25,
+        "applicable-but-missing": 35,
+        "not-publicly-disclosed": 12,
+        "verified-populated": 25,
+        "research-incomplete": 5,
+        "conflicting-or-outdated-evidence": 3
+      }
+    },
+    "upfront-cost": {
+      "known": 53,
+      "unavailable": 52,
+      "notApplicable": 0,
+      "dispositions": {
+        "verified-populated": 53,
+        "applicable-but-missing": 37,
+        "not-publicly-disclosed": 12,
+        "research-incomplete": 3
+      }
+    },
+    "minimum-commitment": {
+      "known": 11,
+      "unavailable": 74,
+      "notApplicable": 20,
+      "dispositions": {
+        "not-applicable": 20,
+        "applicable-but-missing": 52,
+        "not-publicly-disclosed": 10,
+        "verified-populated": 9,
+        "research-incomplete": 5,
+        "existing-evidence-not-incorporated": 7,
+        "conflicting-or-outdated-evidence": 2
+      }
+    },
+    "setup-lead-time": {
+      "known": 19,
+      "unavailable": 84,
+      "notApplicable": 2,
+      "dispositions": {
+        "verified-populated": 19,
+        "applicable-but-missing": 36,
+        "existing-evidence-not-incorporated": 39,
+        "research-incomplete": 6,
+        "not-applicable": 2,
+        "not-publicly-disclosed": 3
+      }
+    },
+    "payout-timing": {
+      "known": 23,
+      "unavailable": 80,
+      "notApplicable": 2,
+      "dispositions": {
+        "verified-populated": 21,
+        "applicable-but-missing": 38,
+        "existing-evidence-not-incorporated": 32,
+        "research-incomplete": 6,
+        "not-applicable": 2,
+        "not-publicly-disclosed": 4,
+        "conflicting-or-outdated-evidence": 2
+      }
+    },
+    "fulfillment-time": {
+      "known": 9,
+      "unavailable": 70,
+      "notApplicable": 26,
+      "dispositions": {
+        "not-applicable": 26,
+        "existing-evidence-not-incorporated": 42,
+        "applicable-but-missing": 21,
+        "research-incomplete": 6,
+        "verified-populated": 9,
+        "not-publicly-disclosed": 1
+      }
+    },
+    "fulfillment-method": {
+      "known": 99,
+      "unavailable": 0,
+      "notApplicable": 6,
+      "dispositions": {
+        "verified-populated": 99,
+        "not-applicable": 6
+      }
+    },
+    "channels": {
+      "known": 105,
+      "unavailable": 0,
+      "notApplicable": 0,
+      "dispositions": {
+        "verified-populated": 105
+      }
+    },
+    "legal-status": {
+      "known": 105,
+      "unavailable": 0,
+      "notApplicable": 0,
+      "dispositions": {
+        "verified-populated": 95,
+        "incorrectly-extracted-or-mapped": 6,
+        "conflicting-or-outdated-evidence": 4
+      }
+    },
+    "age-grade": {
+      "known": 6,
+      "unavailable": 0,
+      "notApplicable": 99,
+      "dispositions": {
+        "not-applicable": 93,
+        "incorrectly-extracted-or-mapped": 6,
+        "verified-populated": 6
+      }
+    },
+    "group-size": {
+      "known": 1,
+      "unavailable": 0,
+      "notApplicable": 104,
+      "dispositions": {
+        "not-applicable": 98,
+        "incorrectly-extracted-or-mapped": 6,
+        "verified-populated": 1
+      }
+    },
+    "geography": {
+      "known": 105,
+      "unavailable": 0,
+      "notApplicable": 0,
+      "dispositions": {
+        "verified-populated": 105
+      }
+    },
+    "approaches": {
+      "known": 105,
+      "unavailable": 0,
+      "notApplicable": 0,
+      "dispositions": {
+        "verified-populated": 105
+      }
+    },
+    "products-services": {
+      "known": 44,
+      "unavailable": 0,
+      "notApplicable": 61,
+      "dispositions": {
+        "verified-populated": 44,
+        "not-applicable": 61
+      }
+    },
+    "program-count": {
+      "known": 105,
+      "unavailable": 0,
+      "notApplicable": 0,
+      "dispositions": {
+        "verified-populated": 105
+      }
+    },
+    "program-summary": {
+      "known": 105,
+      "unavailable": 0,
+      "notApplicable": 0,
+      "dispositions": {
+        "verified-populated": 105
+      }
+    },
+    "online-ordering": {
+      "known": 28,
+      "unavailable": 77,
+      "notApplicable": 0,
+      "dispositions": {
+        "existing-evidence-not-incorporated": 20,
+        "applicable-but-missing": 55,
+        "verified-populated": 28,
+        "research-incomplete": 2
+      }
+    },
+    "inventory-model": {
+      "known": 21,
+      "unavailable": 48,
+      "notApplicable": 36,
+      "dispositions": {
+        "not-applicable": 36,
+        "applicable-but-missing": 48,
+        "verified-populated": 21
+      }
+    },
+    "financial-conditions": {
+      "known": 87,
+      "unavailable": 0,
+      "notApplicable": 18,
+      "dispositions": {
+        "not-applicable": 1,
+        "verified-populated": 87,
+        "incorrectly-extracted-or-mapped": 17
+      }
+    },
+    "participation-restrictions": {
+      "known": 100,
+      "unavailable": 0,
+      "notApplicable": 5,
+      "dispositions": {
+        "verified-populated": 100,
+        "incorrectly-extracted-or-mapped": 5
+      }
+    },
+    "verification-status": {
+      "known": 105,
+      "unavailable": 0,
+      "notApplicable": 0,
+      "dispositions": {
+        "verified-populated": 105
+      }
+    },
+    "last-verified": {
+      "known": 105,
+      "unavailable": 0,
+      "notApplicable": 0,
+      "dispositions": {
+        "verified-populated": 105
+      }
+    },
+    "sources": {
+      "known": 105,
+      "unavailable": 0,
+      "notApplicable": 0,
+      "dispositions": {
+        "verified-populated": 105
+      }
+    }
+  },
+  "byMethod": {
+    "pledge-athon": {
+      "providers": 5,
+      "known": 80,
+      "unavailable": 19,
+      "notApplicable": 26
+    },
+    "peer-to-peer": {
+      "providers": 15,
+      "known": 255,
+      "unavailable": 43,
+      "notApplicable": 77
+    },
+    "crowdfunding": {
+      "providers": 20,
+      "known": 339,
+      "unavailable": 64,
+      "notApplicable": 97
+    },
+    "restaurant-business-partnerships": {
+      "providers": 31,
+      "known": 392,
+      "unavailable": 237,
+      "notApplicable": 146
+    },
+    "product-sales": {
+      "providers": 31,
+      "known": 463,
+      "unavailable": 190,
+      "notApplicable": 122
+    },
+    "events-activities": {
+      "providers": 25,
+      "known": 371,
+      "unavailable": 134,
+      "notApplicable": 120
+    },
+    "direct-donations": {
+      "providers": 23,
+      "known": 383,
+      "unavailable": 88,
+      "notApplicable": 104
+    },
+    "auctions": {
+      "providers": 5,
+      "known": 83,
+      "unavailable": 15,
+      "notApplicable": 27
+    },
+    "in-kind-resource-fundraising": {
+      "providers": 12,
+      "known": 172,
+      "unavailable": 67,
+      "notApplicable": 61
+    },
+    "everyday-passive-fundraising": {
+      "providers": 6,
+      "known": 100,
+      "unavailable": 24,
+      "notApplicable": 26
+    },
+    "collection-reuse-fundraising": {
+      "providers": 4,
+      "known": 59,
+      "unavailable": 14,
+      "notApplicable": 27
+    },
+    "giving-matching": {
+      "providers": 9,
+      "known": 147,
+      "unavailable": 29,
+      "notApplicable": 49
+    },
+    "sponsorships": {
+      "providers": 4,
+      "known": 63,
+      "unavailable": 14,
+      "notApplicable": 23
+    },
+    "grant-seeking": {
+      "providers": 3,
+      "known": 48,
+      "unavailable": 6,
+      "notApplicable": 21
+    }
+  },
+  "lowestCompletenessProviders": [
+    {
+      "slug": "american-pride-xpress-carwash",
+      "name": "American Pride Xpress Carwash",
+      "methods": [
+        "product-sales"
+      ],
+      "programs": 1,
+      "completeness": "standard",
+      "known": 11,
+      "unavailable": 10,
+      "notApplicable": 4,
+      "verifiedCompletenessPct": 52.4,
+      "researchIncompleteCount": 0
+    },
+    {
+      "slug": "bojangles",
+      "name": "Bojangles",
+      "methods": [
+        "restaurant-business-partnerships",
+        "product-sales"
+      ],
+      "programs": 2,
+      "completeness": "standard",
+      "known": 11,
+      "unavailable": 10,
+      "notApplicable": 4,
+      "verifiedCompletenessPct": 52.4,
+      "researchIncompleteCount": 0
+    },
+    {
+      "slug": "buds-tavern",
+      "name": "Bud’s Tavern",
+      "methods": [
+        "restaurant-business-partnerships"
+      ],
+      "programs": 1,
+      "completeness": "standard",
+      "known": 11,
+      "unavailable": 10,
+      "notApplicable": 4,
+      "verifiedCompletenessPct": 52.4,
+      "researchIncompleteCount": 0
+    },
+    {
+      "slug": "carolina-car-wash",
+      "name": "Carolina Car Wash and Detail",
+      "methods": [
+        "product-sales"
+      ],
+      "programs": 1,
+      "completeness": "standard",
+      "known": 11,
+      "unavailable": 10,
+      "notApplicable": 4,
+      "verifiedCompletenessPct": 52.4,
+      "researchIncompleteCount": 0
+    },
+    {
+      "slug": "chick-fil-a",
+      "name": "Chick-fil-A",
+      "methods": [
+        "restaurant-business-partnerships"
+      ],
+      "programs": 1,
+      "completeness": "standard",
+      "known": 11,
+      "unavailable": 10,
+      "notApplicable": 4,
+      "verifiedCompletenessPct": 52.4,
+      "researchIncompleteCount": 0
+    },
+    {
+      "slug": "culver-s",
+      "name": "Culver's",
+      "methods": [
+        "restaurant-business-partnerships"
+      ],
+      "programs": 1,
+      "completeness": "standard",
+      "known": 11,
+      "unavailable": 10,
+      "notApplicable": 4,
+      "verifiedCompletenessPct": 52.4,
+      "researchIncompleteCount": 0
+    },
+    {
+      "slug": "nc-fun-services",
+      "name": "North Carolina Fun Services",
+      "methods": [
+        "product-sales"
+      ],
+      "programs": 1,
+      "completeness": "standard",
+      "known": 11,
+      "unavailable": 10,
+      "notApplicable": 4,
+      "verifiedCompletenessPct": 52.4,
+      "researchIncompleteCount": 0
+    },
+    {
+      "slug": "texas-roadhouse",
+      "name": "Texas Roadhouse",
+      "methods": [
+        "product-sales",
+        "restaurant-business-partnerships"
+      ],
+      "programs": 2,
+      "completeness": "standard",
+      "known": 11,
+      "unavailable": 10,
+      "notApplicable": 4,
+      "verifiedCompletenessPct": 52.4,
+      "researchIncompleteCount": 0
+    },
+    {
+      "slug": "zaxby-s",
+      "name": "Zaxby's",
+      "methods": [
+        "restaurant-business-partnerships"
+      ],
+      "programs": 1,
+      "completeness": "standard",
+      "known": 11,
+      "unavailable": 10,
+      "notApplicable": 4,
+      "verifiedCompletenessPct": 52.4,
+      "researchIncompleteCount": 0
+    },
+    {
+      "slug": "dave-and-buster-s",
+      "name": "Dave & Buster's",
+      "methods": [
+        "product-sales",
+        "events-activities"
+      ],
+      "programs": 3,
+      "completeness": "standard",
+      "known": 12,
+      "unavailable": 10,
+      "notApplicable": 3,
+      "verifiedCompletenessPct": 54.5,
+      "researchIncompleteCount": 0
+    },
+    {
+      "slug": "kona-ice",
+      "name": "Kona Ice",
+      "methods": [
+        "events-activities",
+        "product-sales"
+      ],
+      "programs": 2,
+      "completeness": "standard",
+      "known": 12,
+      "unavailable": 10,
+      "notApplicable": 3,
+      "verifiedCompletenessPct": 54.5,
+      "researchIncompleteCount": 0
+    },
+    {
+      "slug": "stars-and-strikes",
+      "name": "Stars and Strikes",
+      "methods": [
+        "events-activities",
+        "product-sales"
+      ],
+      "programs": 3,
+      "completeness": "standard",
+      "known": 12,
+      "unavailable": 10,
+      "notApplicable": 3,
+      "verifiedCompletenessPct": 54.5,
+      "researchIncompleteCount": 0
+    },
+    {
+      "slug": "urban-air-adventure-park",
+      "name": "Urban Air Adventure Park",
+      "methods": [
+        "events-activities",
+        "in-kind-resource-fundraising"
+      ],
+      "programs": 2,
+      "completeness": "standard",
+      "known": 12,
+      "unavailable": 10,
+      "notApplicable": 3,
+      "verifiedCompletenessPct": 54.5,
+      "researchIncompleteCount": 0
+    },
+    {
+      "slug": "booster",
+      "name": "Booster",
+      "methods": [
+        "events-activities",
+        "pledge-athon",
+        "direct-donations",
+        "product-sales"
+      ],
+      "programs": 1,
+      "completeness": "unassessed",
+      "known": 11,
+      "unavailable": 9,
+      "notApplicable": 5,
+      "verifiedCompletenessPct": 55,
+      "researchIncompleteCount": 9
+    },
+    {
+      "slug": "snap-raise",
+      "name": "Snap! Raise",
+      "methods": [
+        "crowdfunding",
+        "direct-donations"
+      ],
+      "programs": 1,
+      "completeness": "unassessed",
+      "known": 11,
+      "unavailable": 9,
+      "notApplicable": 5,
+      "verifiedCompletenessPct": 55,
+      "researchIncompleteCount": 9
+    },
+    {
+      "slug": "bumble-brews",
+      "name": "Bumble Brews Play Cafe",
+      "methods": [
+        "events-activities"
+      ],
+      "programs": 1,
+      "completeness": "standard",
+      "known": 11,
+      "unavailable": 8,
+      "notApplicable": 6,
+      "verifiedCompletenessPct": 57.9,
+      "researchIncompleteCount": 0
+    },
+    {
+      "slug": "durham-bulls",
+      "name": "Durham Bulls / Bull City Hospitality",
+      "methods": [
+        "events-activities"
+      ],
+      "programs": 1,
+      "completeness": "standard",
+      "known": 11,
+      "unavailable": 8,
+      "notApplicable": 6,
+      "verifiedCompletenessPct": 57.9,
+      "researchIncompleteCount": 0
+    },
+    {
+      "slug": "sky-zone",
+      "name": "Sky Zone",
+      "methods": [
+        "events-activities"
+      ],
+      "programs": 1,
+      "completeness": "standard",
+      "known": 11,
+      "unavailable": 8,
+      "notApplicable": 6,
+      "verifiedCompletenessPct": 57.9,
+      "researchIncompleteCount": 0
+    },
+    {
+      "slug": "alpaca-chicken",
+      "name": "Alpaca Chicken",
+      "methods": [
+        "restaurant-business-partnerships"
+      ],
+      "programs": 1,
+      "completeness": "standard",
+      "known": 12,
+      "unavailable": 8,
+      "notApplicable": 5,
+      "verifiedCompletenessPct": 60,
+      "researchIncompleteCount": 0
+    },
+    {
+      "slug": "autobell-car-wash",
+      "name": "Autobell Car Wash",
+      "methods": [
+        "product-sales"
+      ],
+      "programs": 1,
+      "completeness": "standard",
+      "known": 12,
+      "unavailable": 8,
+      "notApplicable": 5,
+      "verifiedCompletenessPct": 60,
+      "researchIncompleteCount": 0
+    },
+    {
+      "slug": "biscuitville",
+      "name": "Biscuitville",
+      "methods": [
+        "in-kind-resource-fundraising"
+      ],
+      "programs": 1,
+      "completeness": "standard",
+      "known": 12,
+      "unavailable": 8,
+      "notApplicable": 5,
+      "verifiedCompletenessPct": 60,
+      "researchIncompleteCount": 0
+    },
+    {
+      "slug": "blaze-pizza",
+      "name": "Blaze Pizza",
+      "methods": [
+        "restaurant-business-partnerships"
+      ],
+      "programs": 1,
+      "completeness": "standard",
+      "known": 12,
+      "unavailable": 8,
+      "notApplicable": 5,
+      "verifiedCompletenessPct": 60,
+      "researchIncompleteCount": 0
+    },
+    {
+      "slug": "brixx",
+      "name": "Brixx Wood Fired Pizza + Craft Bar",
+      "methods": [
+        "restaurant-business-partnerships"
+      ],
+      "programs": 1,
+      "completeness": "standard",
+      "known": 12,
+      "unavailable": 8,
+      "notApplicable": 5,
+      "verifiedCompletenessPct": 60,
+      "researchIncompleteCount": 0
+    },
+    {
+      "slug": "buffalo-wild-wings",
+      "name": "Buffalo Wild Wings",
+      "methods": [
+        "restaurant-business-partnerships"
+      ],
+      "programs": 1,
+      "completeness": "standard",
+      "known": 12,
+      "unavailable": 8,
+      "notApplicable": 5,
+      "verifiedCompletenessPct": 60,
+      "researchIncompleteCount": 0
+    },
+    {
+      "slug": "california-pizza-kitchen",
+      "name": "California Pizza Kitchen",
+      "methods": [
+        "restaurant-business-partnerships"
+      ],
+      "programs": 1,
+      "completeness": "standard",
+      "known": 12,
+      "unavailable": 8,
+      "notApplicable": 5,
+      "verifiedCompletenessPct": 60,
+      "researchIncompleteCount": 0
+    }
+  ]
+}

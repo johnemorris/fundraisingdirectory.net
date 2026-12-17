@@ -43,8 +43,8 @@ programs:
     online_ordering: null
     fulfillment:
       - varies
-    inventory_model: unknown
-    upfront_cost: unknown
+    inventory_model: not-applicable
+    upfront_cost: none
     ease_to_raise: null
     summary: Spirit Nights. Alcohol excluded from 15% Spirit Night calculation.
     local_discovery:
@@ -84,6 +84,13 @@ programs:
             - Contact (678) 965-5707 or web form to book.
           caveats:
             - Confirm current written terms and location availability.
+        - type: proceeds
+          value:
+            kind: percentage
+            percent: 15
+          basis: 15% back on Spirit Nights (Mon–Fri, excl. alcohol); 50% margin ($5 profit per $10 game card)
+          conditions: []
+          caveats: []
       notes: []
     requirements:
       status: known
@@ -101,7 +108,10 @@ programs:
       editorial_summary: Qualified nonprofits; Schools; Booster clubs; Sports teams; Scout groups; Churches
     timing:
       status: known
-      setup_lead_time: null
+      setup_lead_time:
+        minimum:
+          value: 3
+          unit: days
       campaign_duration: null
       fulfillment_time: null
       funds_available_time: null
@@ -127,8 +137,8 @@ programs:
     online_ordering: null
     fulfillment:
       - varies
-    inventory_model: unknown
-    upfront_cost: unknown
+    inventory_model: upfront-inventory
+    upfront_cost: required
     ease_to_raise: null
     summary: Arcade Game Card Fundraising. Alcohol excluded from 15% Spirit Night calculation.
     local_discovery:
@@ -142,7 +152,9 @@ programs:
         booking: required
         days: []
         time_blocks: []
-        notes: Arrange the card order with the fundraising team. The published format permits arcade-card redemption anytime, with no expiration; confirm current conditions.
+        notes: >-
+          Arrange the card order with the fundraising team. The published format permits arcade-card redemption anytime,
+          with no expiration; confirm current conditions.
       seasonal_notes: Year-round
       participation_notes: Alcohol excluded from 15% Spirit Night calculation.
       source_ids:
@@ -156,7 +168,9 @@ programs:
         - type: other
           value:
             kind: variable
-            description: '$10 arcade game cards purchased at $5 for resale: 50% gross profit before organizer expenses. Research reports no expiration.'
+            description: >-
+              $10 arcade game cards purchased at $5 for resale: 50% gross profit before organizer expenses. Research
+              reports no expiration.
           basis: Program-specific qualifying activity
           conditions:
             - Contact (678) 965-5707 or web form to book.
@@ -204,8 +218,8 @@ programs:
     online_ordering: null
     fulfillment:
       - varies
-    inventory_model: unknown
-    upfront_cost: unknown
+    inventory_model: upfront-inventory
+    upfront_cost: required
     ease_to_raise: null
     summary: Bowling Package Fundraising. Alcohol excluded from 15% Spirit Night calculation.
     local_discovery:
@@ -219,7 +233,9 @@ programs:
         booking: required
         days: []
         time_blocks: []
-        notes: Confirm package time and lane availability; final headcount is due three days before the event. Spirit Night weekday rules are not applied to this format.
+        notes: >-
+          Confirm package time and lane availability; final headcount is due three days before the event. Spirit Night
+          weekday rules are not applied to this format.
       seasonal_notes: Year-round
       participation_notes: Alcohol excluded from 15% Spirit Night calculation.
       source_ids:
@@ -267,7 +283,9 @@ programs:
     logistics:
       status: known
       notes:
-        - Resell tickets for an approved bowling package; organizer proceeds depend on the resale price and agreed package cost.
+        - >-
+          Resell tickets for an approved bowling package; organizer proceeds depend on the resale price and agreed
+          package cost.
     outcomes:
       - cash
 geography:
@@ -289,7 +307,7 @@ content:
 status:
   lifecycle: active
   first_verified_at: '2026-11-26'
-  last_verified_at: '2026-11-26'
+  last_verified_at: '2026-12-17'
   next_review_at: null
   inactive_since: null
   inactive_reason: null

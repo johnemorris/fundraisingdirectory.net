@@ -69,6 +69,14 @@ economics:
       basis: "Launching and running a fundraising page"
       conditions: []
       caveats: []
+    - type: "platform-fee"
+      value:
+        kind: "percentage"
+        percent: 0
+      basis: "Launching and running a Custom Ink Fundraising page"
+      conditions: []
+      caveats:
+        - "Production and platform costs are built into the base product cost for merchandise."
     - type: "product-sale-profit"
       value:
         kind: "variable"

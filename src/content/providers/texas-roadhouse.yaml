@@ -41,10 +41,12 @@ programs:
     online_ordering: null
     fulfillment:
       - varies
-    inventory_model: unknown
-    upfront_cost: unknown
+    inventory_model: varies
+    upfront_cost: varies
     ease_to_raise: null
-    summary: Gift Card Fundraising. Availability, percentage, and program format are controlled by each store's Managing Partner / Local Store Marketer.
+    summary: >-
+      Gift Card Fundraising. Availability, percentage, and program format are controlled by each store's Managing
+      Partner / Local Store Marketer.
     local_discovery:
       participation_model: franchise-location-verified
       program_status: location-dependent
@@ -58,14 +60,25 @@ programs:
         time_blocks: []
         notes: Must coordinate directly with Local Store Marketer in advance.
       seasonal_notes: Year-round (gift card sales peak pre-holidays)
-      participation_notes: Availability, percentage, and program format are controlled by each store's Managing Partner / Local Store Marketer.
+      participation_notes: >-
+        Availability, percentage, and program format are controlled by each store's Managing Partner / Local Store
+        Marketer.
       source_ids:
         - src_500013
       research_id: wc_013
     economics_mode: program-specific
     economics:
-      status: researched-unknown
-      arrangements: []
+      status: known
+      arrangements:
+        - type: restaurant-give-back
+          value:
+            kind: percentage-range
+            minimum: 10
+            maximum: 15
+          basis: Typical Dine to Donate qualifying sales
+          conditions: []
+          caveats:
+            - Exact rate and gift-card/roll resale terms are set by each local Managing Partner.
       notes: []
     requirements:
       status: known
@@ -79,7 +92,9 @@ programs:
       minimum_order: null
       minimum_sales: null
       other_restrictions:
-        - Availability, percentage, and program format are controlled by each store's Managing Partner / Local Store Marketer.
+        - >-
+          Availability, percentage, and program format are controlled by each store's Managing Partner / Local Store
+          Marketer.
       editorial_summary: Schools; Sports teams; Local nonprofits
     timing:
       status: known
@@ -95,7 +110,9 @@ programs:
     logistics:
       status: known
       notes:
-        - Availability, percentage, and program format are controlled by each store's Managing Partner / Local Store Marketer.
+        - >-
+          Availability, percentage, and program format are controlled by each store's Managing Partner / Local Store
+          Marketer.
     outcomes:
       - cash
   - id: prog_510131
@@ -109,10 +126,12 @@ programs:
     online_ordering: null
     fulfillment:
       - varies
-    inventory_model: unknown
-    upfront_cost: unknown
+    inventory_model: not-applicable
+    upfront_cost: none
     ease_to_raise: null
-    summary: Dine to Donate. Availability, percentage, and program format are controlled by each store's Managing Partner / Local Store Marketer.
+    summary: >-
+      Dine to Donate. Availability, percentage, and program format are controlled by each store's Managing Partner /
+      Local Store Marketer.
     local_discovery:
       participation_model: franchise-location-verified
       program_status: location-dependent
@@ -126,7 +145,9 @@ programs:
         time_blocks: []
         notes: Must coordinate directly with Local Store Marketer in advance.
       seasonal_notes: Year-round (gift card sales peak pre-holidays)
-      participation_notes: Availability, percentage, and program format are controlled by each store's Managing Partner / Local Store Marketer.
+      participation_notes: >-
+        Availability, percentage, and program format are controlled by each store's Managing Partner / Local Store
+        Marketer.
       source_ids:
         - src_500013
       research_id: wc_013
@@ -147,7 +168,9 @@ programs:
       minimum_order: null
       minimum_sales: null
       other_restrictions:
-        - Availability, percentage, and program format are controlled by each store's Managing Partner / Local Store Marketer.
+        - >-
+          Availability, percentage, and program format are controlled by each store's Managing Partner / Local Store
+          Marketer.
       editorial_summary: Schools; Sports teams; Local nonprofits
     timing:
       status: known
@@ -163,7 +186,9 @@ programs:
     logistics:
       status: known
       notes:
-        - Availability, percentage, and program format are controlled by each store's Managing Partner / Local Store Marketer.
+        - >-
+          Availability, percentage, and program format are controlled by each store's Managing Partner / Local Store
+          Marketer.
     outcomes:
       - cash
 geography:
@@ -173,19 +198,27 @@ geography:
     - US
   states: []
   regions: []
-  notes: US participating Texas Roadhouse locations (managed locally). Research reports Wake County presence; this does not certify all stores participate.
+  notes: >-
+    US participating Texas Roadhouse locations (managed locally). Research reports Wake County presence; this does not
+    certify all stores participate.
 content:
-  summary: Gift Card Fundraising & Dine to Donate. Availability, percentage, and program format are controlled by each store's Managing Partner / Local Store Marketer.
-  how_it_works: Request the provider's approval using its application or local contact process. Must coordinate directly with Local Store Marketer in advance.
+  summary: >-
+    Gift Card Fundraising & Dine to Donate. Availability, percentage, and program format are controlled by each store's
+    Managing Partner / Local Store Marketer.
+  how_it_works: >-
+    Request the provider's approval using its application or local contact process. Must coordinate directly with Local
+    Store Marketer in advance.
   best_for: []
   considerations:
-    - Availability, percentage, and program format are controlled by each store's Managing Partner / Local Store Marketer.
+    - >-
+      Availability, percentage, and program format are controlled by each store's Managing Partner / Local Store
+      Marketer.
     - Set by local store.
     - 'Seasonal availability: Year-round (gift card sales peak pre-holidays)'
 status:
   lifecycle: active
   first_verified_at: '2026-11-26'
-  last_verified_at: '2026-11-26'
+  last_verified_at: '2026-12-17'
   next_review_at: null
   inactive_since: null
   inactive_reason: null

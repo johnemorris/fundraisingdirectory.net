@@ -59,7 +59,9 @@ programs:
         time_blocks: []
         notes: School enrollment and supporter linking are required; consult current program terms.
       seasonal_notes: Confirm the current earning term and school listing; annual re-linking is not assumed.
-      participation_notes: Select up to three participating schools through Fresh Rewards. Schools not listed must apply; current earning periods and payout conditions need confirmation.
+      participation_notes: >-
+        Select up to three participating schools through Fresh Rewards. Schools not listed must apply; current earning
+        periods and payout conditions need confirmation.
       source_ids:
         - src_500031
         - src_591032
@@ -71,13 +73,31 @@ programs:
         - type: other
           value:
             kind: variable
-            description: Share of a school reward pool advertised as up to $250,000, based on linked purchases of Brown Bag products; no fixed earning rate is stated.
+            description: >-
+              Share of a school reward pool advertised as up to $250,000, based on linked purchases of Brown Bag
+              products; no fixed earning rate is stated.
           basis: Qualifying linked grocery purchases, not a gift-card discount
           conditions:
             - School must be enrolled
             - Supporter links up to three participating schools
           caveats:
             - Current payout threshold and schedule are not established by the current overview.
+        - type: proceeds
+          value:
+            kind: variable
+            description: Proportional share of up to $250,000 annual Cart 2 Class pool based on private-brand purchases
+          basis: Linked Fresh Rewards store-brand purchases
+          conditions:
+            - Minimum $25 threshold per payout check.
+          caveats: []
+        - type: minimum-payout
+          value:
+            kind: amount
+            amount: 25
+            currency: USD
+          basis: Minimum Cart 2 Class payout check
+          conditions: []
+          caveats: []
       notes: []
     requirements:
       status: known
@@ -123,7 +143,9 @@ programs:
     inventory_model: preorder
     upfront_cost: required
     ease_to_raise: null
-    summary: Approved groups buy Lowes Foods gift cards at a discount and resell at face value; this is a purchase/resale program, not a grocery-spend donation percentage.
+    summary: >-
+      Approved groups buy Lowes Foods gift cards at a discount and resell at face value; this is a purchase/resale
+      program, not a grocery-spend donation percentage.
     local_discovery:
       participation_model: corporate-standardized
       program_status: confirmed
@@ -135,7 +157,9 @@ programs:
         booking: required
         days: []
         time_blocks: []
-        notes: Account approval and gift-card order required; new accounts prepay the first order. This is not an event reservation.
+        notes: >-
+          Account approval and gift-card order required; new accounts prepay the first order. This is not an event
+          reservation.
       seasonal_notes: Gift cards can be ordered year-round; account and current redemption terms apply.
       participation_notes: Local stores support shopping/redemption; the fundraising agreement is with the Club Cash program.
       source_ids:
@@ -188,10 +212,16 @@ geography:
   states:
     - NC
   regions: []
-  notes: Carolinas & Virginia (Lowes Foods footprint). Research reports Wake County presence; this does not certify all stores participate.
+  notes: >-
+    Carolinas & Virginia (Lowes Foods footprint). Research reports Wake County presence; this does not certify all
+    stores participate.
 content:
-  summary: Lowes Foods offers school-linked Cart 2 Class grocery rewards and separate Club Cash gift-card resale. Eligibility and payment rules depend on the format.
-  how_it_works: For Cart 2 Class, enroll the school and link supporters’ Fresh Rewards cards. For Club Cash, obtain account approval, purchase discounted gift cards and resell at face value. Confirm current terms for the chosen format.
+  summary: >-
+    Lowes Foods offers school-linked Cart 2 Class grocery rewards and separate Club Cash gift-card resale. Eligibility
+    and payment rules depend on the format.
+  how_it_works: >-
+    For Cart 2 Class, enroll the school and link supporters’ Fresh Rewards cards. For Club Cash, obtain account
+    approval, purchase discounted gift cards and resell at face value. Confirm current terms for the chosen format.
   best_for: []
   considerations:
     - School listing and Fresh Rewards linking are required for Cart 2 Class.
@@ -200,7 +230,7 @@ content:
 status:
   lifecycle: active
   first_verified_at: '2026-11-26'
-  last_verified_at: '2026-11-26'
+  last_verified_at: '2026-12-17'
   next_review_at: null
   inactive_since: null
   inactive_reason: null

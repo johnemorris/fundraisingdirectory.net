@@ -38,10 +38,12 @@ programs:
     online_ordering: null
     fulfillment:
       - varies
-    inventory_model: unknown
-    upfront_cost: unknown
+    inventory_model: not-applicable
+    upfront_cost: none
     ease_to_raise: null
-    summary: 'Community Youth Sports Sponsorships & Shop Days (Versaic Portal): in-kind support; not an open cash give-back event.'
+    summary: >-
+      Community Youth Sports Sponsorships & Shop Days (Versaic Portal): in-kind support; not an open cash give-back
+      event.
     local_discovery:
       participation_model: corporate-standardized
       program_status: in-kind-only
@@ -72,6 +74,14 @@ programs:
             - Youth sports mission required.
           caveats:
             - Terms are from the November 26 research snapshot; confirm your format and location before booking.
+        - type: upfront-cost
+          value:
+            kind: amount
+            amount: 0
+            currency: USD
+          basis: Applying for Dick's Sporting Goods community sponsorship/shop day
+          conditions: []
+          caveats: []
       notes: []
     requirements:
       status: known
@@ -92,7 +102,13 @@ programs:
       notes:
         - Monthly review; up to 60-day decision timeline; apply 2–3 months before season.
         - Year-round (aligns with spring/fall sports seasons)
-      setup_lead_time: null
+      setup_lead_time:
+        minimum:
+          value: 2
+          unit: months
+        maximum:
+          value: 3
+          unit: months
       campaign_duration: null
       fulfillment_time: null
       funds_available_time: null
@@ -111,10 +127,14 @@ geography:
     - US
   states: []
   regions: []
-  notes: US communities with Dick's Sporting Goods stores. Research reports Wake County presence; this does not certify all stores participate.
+  notes: >-
+    US communities with Dick's Sporting Goods stores. Research reports Wake County presence; this does not certify all
+    stores participate.
 content:
   summary: 'Community Youth Sports Sponsorships & Shop Days (Versaic Portal): in-kind support; not an open cash give-back event.'
-  how_it_works: Request the provider's approval using its application or local contact process. Monthly review; up to 60-day decision timeline; apply 2–3 months before season.
+  how_it_works: >-
+    Request the provider's approval using its application or local contact process. Monthly review; up to 60-day
+    decision timeline; apply 2–3 months before season.
   best_for: []
   considerations:
     - Sports-related requests under $25,000 only; larger Sports Matter grants are invitation-only.
@@ -123,7 +143,7 @@ content:
 status:
   lifecycle: active
   first_verified_at: '2026-11-26'
-  last_verified_at: '2026-11-26'
+  last_verified_at: '2026-12-17'
   next_review_at: null
   inactive_since: null
   inactive_reason: null

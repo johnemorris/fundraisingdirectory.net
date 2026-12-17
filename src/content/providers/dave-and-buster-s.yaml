@@ -39,13 +39,15 @@ programs:
     products_services: []
     channels:
       - in-person
-    online_ordering: null
+    online_ordering: true
     fulfillment:
       - varies
-    inventory_model: unknown
-    upfront_cost: unknown
+    inventory_model: no-inventory
+    upfront_cost: none
     ease_to_raise: null
-    summary: Power Card Fundraising. Spirit Nights coordinated with local store Special Events department (typically Mon/Tue/Thu); Power Card campaigns often via GroupRaise.
+    summary: >-
+      Power Card Fundraising. Spirit Nights coordinated with local store Special Events department (typically
+      Mon/Tue/Thu); Power Card campaigns often via GroupRaise.
     local_discovery:
       participation_model: corporate-standardized
       program_status: confirmed
@@ -59,7 +61,9 @@ programs:
         time_blocks: []
         notes: Spirit Nights typically Mon, Tue, or Thu.
       seasonal_notes: Year-round
-      participation_notes: Spirit Nights coordinated with local store Special Events department (typically Mon/Tue/Thu); Power Card campaigns often via GroupRaise.
+      participation_notes: >-
+        Spirit Nights coordinated with local store Special Events department (typically Mon/Tue/Thu); Power Card
+        campaigns often via GroupRaise.
       source_ids:
         - src_500034
       research_id: wc_034
@@ -70,12 +74,30 @@ programs:
         - type: other
           value:
             kind: variable
-            description: 50% profit on $10 or $20 Power Card sales; research reports no expiration and waived activation fees. Confirm campaign terms.
+            description: >-
+              50% profit on $10 or $20 Power Card sales; research reports no expiration and waived activation fees.
+              Confirm campaign terms.
           basis: Program-specific qualifying activity
           conditions:
             - Varies by campaign format.
           caveats:
             - Confirm current written terms and location availability.
+        - type: upfront-cost
+          value:
+            kind: amount
+            amount: 0
+            currency: USD
+          basis: Hosting a Dave & Buster's fundraiser
+          conditions: []
+          caveats: []
+        - type: product-sale-profit
+          value:
+            kind: percentage
+            percent: 50
+          basis: 50% of each $20 Power Card sold through the campaign page
+          conditions: []
+          caveats:
+            - Card/check processing fees may apply depending on partner platform.
       notes: []
     requirements:
       status: known
@@ -89,7 +111,9 @@ programs:
       minimum_order: null
       minimum_sales: null
       other_restrictions:
-        - Spirit Nights coordinated with local store Special Events department (typically Mon/Tue/Thu); Power Card campaigns often via GroupRaise.
+        - >-
+          Spirit Nights coordinated with local store Special Events department (typically Mon/Tue/Thu); Power Card
+          campaigns often via GroupRaise.
       editorial_summary: Schools; PTOs; Sports teams; Nonprofits
     timing:
       status: known
@@ -105,7 +129,9 @@ programs:
     logistics:
       status: known
       notes:
-        - Spirit Nights coordinated with local store Special Events department (typically Mon/Tue/Thu); Power Card campaigns often via GroupRaise.
+        - >-
+          Spirit Nights coordinated with local store Special Events department (typically Mon/Tue/Thu); Power Card
+          campaigns often via GroupRaise.
     outcomes:
       - cash
   - id: prog_510341
@@ -116,13 +142,15 @@ programs:
     products_services: []
     channels:
       - in-person
-    online_ordering: null
+    online_ordering: true
     fulfillment:
       - varies
-    inventory_model: unknown
-    upfront_cost: unknown
+    inventory_model: no-inventory
+    upfront_cost: none
     ease_to_raise: null
-    summary: Spirit Nights. Spirit Nights coordinated with local store Special Events department (typically Mon/Tue/Thu); Power Card campaigns often via GroupRaise.
+    summary: >-
+      Spirit Nights. Spirit Nights coordinated with local store Special Events department (typically Mon/Tue/Thu); Power
+      Card campaigns often via GroupRaise.
     local_discovery:
       participation_model: corporate-standardized
       program_status: confirmed
@@ -136,7 +164,9 @@ programs:
         time_blocks: []
         notes: Spirit Nights typically Mon, Tue, or Thu.
       seasonal_notes: Year-round
-      participation_notes: Spirit Nights coordinated with local store Special Events department (typically Mon/Tue/Thu); Power Card campaigns often via GroupRaise.
+      participation_notes: >-
+        Spirit Nights coordinated with local store Special Events department (typically Mon/Tue/Thu); Power Card
+        campaigns often via GroupRaise.
       source_ids:
         - src_500034
       research_id: wc_034
@@ -153,6 +183,14 @@ programs:
             - Varies by campaign format.
           caveats:
             - Confirm current written terms and location availability.
+        - type: upfront-cost
+          value:
+            kind: amount
+            amount: 0
+            currency: USD
+          basis: Hosting a Dave & Buster's fundraiser
+          conditions: []
+          caveats: []
       notes: []
     requirements:
       status: known
@@ -166,7 +204,9 @@ programs:
       minimum_order: null
       minimum_sales: null
       other_restrictions:
-        - Spirit Nights coordinated with local store Special Events department (typically Mon/Tue/Thu); Power Card campaigns often via GroupRaise.
+        - >-
+          Spirit Nights coordinated with local store Special Events department (typically Mon/Tue/Thu); Power Card
+          campaigns often via GroupRaise.
       editorial_summary: Schools; PTOs; Sports teams; Nonprofits
     timing:
       status: known
@@ -182,7 +222,9 @@ programs:
     logistics:
       status: known
       notes:
-        - Spirit Nights coordinated with local store Special Events department (typically Mon/Tue/Thu); Power Card campaigns often via GroupRaise.
+        - >-
+          Spirit Nights coordinated with local store Special Events department (typically Mon/Tue/Thu); Power Card
+          campaigns often via GroupRaise.
     outcomes:
       - cash
   - id: prog_590048
@@ -193,13 +235,15 @@ programs:
     products_services: []
     channels:
       - online
-    online_ordering: null
+    online_ordering: true
     fulfillment:
       - varies
-    inventory_model: unknown
-    upfront_cost: unknown
+    inventory_model: no-inventory
+    upfront_cost: none
     ease_to_raise: null
-    summary: $20 cards; 80–100 chips depending on redemption location, activation waived, 50% organization proceeds; confirm deductions and redemption.
+    summary: >-
+      $20 cards; 80–100 chips depending on redemption location, activation waived, 50% organization proceeds; confirm
+      deductions and redemption.
     local_discovery:
       participation_model: corporate-standardized
       program_status: confirmed
@@ -223,11 +267,21 @@ programs:
         - type: other
           value:
             kind: variable
-            description: $20 cards; 80–100 chips depending on redemption location, activation waived, 50% organization proceeds; confirm deductions and redemption.
+            description: >-
+              $20 cards; 80–100 chips depending on redemption location, activation waived, 50% organization proceeds;
+              confirm deductions and redemption.
           basis: Qualified organization benefit, not publisher commission
           conditions: []
           caveats:
             - Confirm current eligibility, location and fulfillment restrictions.
+        - type: upfront-cost
+          value:
+            kind: amount
+            amount: 0
+            currency: USD
+          basis: Hosting a Dave & Buster's fundraiser
+          conditions: []
+          caveats: []
       notes: []
     requirements:
       status: known
@@ -241,7 +295,9 @@ programs:
       minimum_order: null
       minimum_sales: null
       other_restrictions:
-        - Spirit Nights coordinated with local store Special Events department (typically Mon/Tue/Thu); Power Card campaigns often via GroupRaise.
+        - >-
+          Spirit Nights coordinated with local store Special Events department (typically Mon/Tue/Thu); Power Card
+          campaigns often via GroupRaise.
       editorial_summary: Schools; PTOs; Sports teams; Nonprofits
     timing:
       status: known
@@ -257,7 +313,9 @@ programs:
     logistics:
       status: known
       notes:
-        - Spirit Nights coordinated with local store Special Events department (typically Mon/Tue/Thu); Power Card campaigns often via GroupRaise.
+        - >-
+          Spirit Nights coordinated with local store Special Events department (typically Mon/Tue/Thu); Power Card
+          campaigns often via GroupRaise.
     outcomes:
       - cash
 geography:
@@ -267,19 +325,27 @@ geography:
     - US
   states: []
   regions: []
-  notes: US Dave & Buster's locations (Power Cards usable nationwide). Research reports Wake County presence; this does not certify all stores participate.
+  notes: >-
+    US Dave & Buster's locations (Power Cards usable nationwide). Research reports Wake County presence; this does not
+    certify all stores participate.
 content:
-  summary: Power Card Fundraising Campaigns & Spirit Nights. Spirit Nights coordinated with local store Special Events department (typically Mon/Tue/Thu); Power Card campaigns often via GroupRaise.
-  how_it_works: Request the provider's approval using its application or local contact process. Spirit Nights typically Mon, Tue, or Thu.
+  summary: >-
+    Power Card Fundraising Campaigns & Spirit Nights. Spirit Nights coordinated with local store Special Events
+    department (typically Mon/Tue/Thu); Power Card campaigns often via GroupRaise.
+  how_it_works: >-
+    Request the provider's approval using its application or local contact process. Spirit Nights typically Mon, Tue, or
+    Thu.
   best_for: []
   considerations:
-    - Spirit Nights coordinated with local store Special Events department (typically Mon/Tue/Thu); Power Card campaigns often via GroupRaise.
+    - >-
+      Spirit Nights coordinated with local store Special Events department (typically Mon/Tue/Thu); Power Card campaigns
+      often via GroupRaise.
     - Varies by campaign format.
     - 'Seasonal availability: Year-round'
 status:
   lifecycle: active
   first_verified_at: '2026-11-26'
-  last_verified_at: '2026-11-26'
+  last_verified_at: '2026-12-17'
   next_review_at: null
   inactive_since: null
   inactive_reason: null
@@ -311,8 +377,12 @@ verification:
       supports:
         - path: programs
           status: current
-          notes: $20 cards; 80–100 chips depending on redemption location, activation waived, 50% organization proceeds; confirm deductions and redemption.
-      notes: $20 cards; 80–100 chips depending on redemption location, activation waived, 50% organization proceeds; confirm deductions and redemption.
+          notes: >-
+            $20 cards; 80–100 chips depending on redemption location, activation waived, 50% organization proceeds;
+            confirm deductions and redemption.
+      notes: >-
+        $20 cards; 80–100 chips depending on redemption location, activation waived, 50% organization proceeds; confirm
+        deductions and redemption.
 provenance:
   discovered_via:
     - editorial-research

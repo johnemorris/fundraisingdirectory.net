@@ -12,6 +12,17 @@ import {
   RESEARCH_STATE_COPY,
 } from "./providerPresentation.ts";
 import { formatProviderLabel } from "./providerLabels.ts";
+import {
+  FULFILLMENT_METHOD_APPLICABLE_METHODS,
+  FULFILLMENT_TIME_APPLICABLE_METHODS,
+  INVENTORY_MODEL_APPLICABLE_METHODS,
+  isPureInKindProvider,
+  MINIMUM_COMMITMENT_APPLICABLE_METHODS,
+  ONLINE_ORDERING_APPLICABLE_METHODS,
+  PLATFORM_FEE_APPLICABLE_METHODS,
+  PROCEEDS_PROFIT_APPLICABLE_METHODS,
+  PROCESSING_FEE_APPLICABLE_METHODS,
+} from "./methodApplicability.ts";
 
 export const COMPARISON_FIELDS = [
   "Approaches",
@@ -190,23 +201,14 @@ export const COMPARISON_SECTIONS: readonly ComparisonSectionDef[] = [
   },
 ];
 
-const PLATFORM_FEE_METHODS = new Set([
-  "crowdfunding",
-  "direct-donations",
-  "peer-to-peer",
-  "pledge-athon",
-  "events-activities",
-  "auctions",
-  "grant-seeking",
-]);
-
-const PRODUCT_OR_SALES_METHODS = new Set([
-  "product-sales",
-  "restaurant-business-partnerships",
-  "everyday-passive-fundraising",
-  "collection-reuse-fundraising",
-  "in-kind-resource-fundraising",
-]);
+const PLATFORM_FEE_METHODS = new Set<string>(PLATFORM_FEE_APPLICABLE_METHODS);
+const PROCESSING_FEE_METHODS = new Set<string>(PROCESSING_FEE_APPLICABLE_METHODS);
+const PROCEEDS_PROFIT_METHODS = new Set<string>(PROCEEDS_PROFIT_APPLICABLE_METHODS);
+const MINIMUM_COMMITMENT_METHODS = new Set<string>(MINIMUM_COMMITMENT_APPLICABLE_METHODS);
+const FULFILLMENT_TIME_METHODS = new Set<string>(FULFILLMENT_TIME_APPLICABLE_METHODS);
+const FULFILLMENT_METHOD_METHODS = new Set<string>(FULFILLMENT_METHOD_APPLICABLE_METHODS);
+const ONLINE_ORDERING_METHODS = new Set<string>(ONLINE_ORDERING_APPLICABLE_METHODS);
+const INVENTORY_MODEL_METHODS = new Set<string>(INVENTORY_MODEL_APPLICABLE_METHODS);
 
 const unavailableCell = (qualifier?: string): ComparisonCell => ({
   value: "Unavailable",
@@ -220,6 +222,12 @@ const notApplicableCell = (qualifier?: string): ComparisonCell => ({
   state: "not-applicable",
 });
 
+function researchGapQualifier(states: readonly string[]): string | undefined {
+  if (states.includes("not-researched")) return "Research incomplete";
+  if (states.includes("researched-unknown")) return "Not publicly disclosed in official sources";
+  return undefined;
+}
+
 function summarizeArrangements(
   provider: CanonicalProvider,
   types: readonly string[],
@@ -232,15 +240,22 @@ function summarizeArrangements(
   const entries: Array<{ programName: string; value: string; qualifier?: string }> = [];
   let sawKnown = false;
   let sawNotApplicable = false;
+  const gapStates: string[] = [];
 
   for (const program of provider.programs) {
     const economics = resolveProgramEconomics(provider, program, { includeExpired: true });
-    if (!economics) continue;
+    if (!economics) {
+      gapStates.push("not-researched");
+      continue;
+    }
     if (economics.status === "not-applicable") {
       sawNotApplicable = true;
       continue;
     }
-    if (economics.status !== "known") continue;
+    if (economics.status !== "known") {
+      gapStates.push(economics.status);
+      continue;
+    }
     sawKnown = true;
 
     const matching = economics.arrangements.filter((item) => types.includes(item.type));
@@ -256,13 +271,13 @@ function summarizeArrangements(
   }
 
   if (entries.length === 0) {
-    if (sawNotApplicable && !sawKnown) {
+    if (sawNotApplicable && !sawKnown && gapStates.length === 0) {
       return notApplicableCell();
     }
-    if (sawKnown && options.applicableIfMissing === false) {
+    if (options.applicableIfMissing === false) {
       return notApplicableCell(options.notApplicableReason);
     }
-    return unavailableCell();
+    return unavailableCell(researchGapQualifier(gapStates));
   }
 
   if (entries.length === 1) {
@@ -295,7 +310,7 @@ function summarizeUpfront(provider: CanonicalProvider): ComparisonCell {
   const knownCosts = [...new Set(provider.programs.map((p) => p.upfront_cost))].filter(
     (c) => c !== "unknown",
   );
-  if (knownCosts.length === 0) return unavailableCell();
+  if (knownCosts.length === 0) return unavailableCell(fromEcon.qualifier);
   if (knownCosts.every((c) => c === "not-applicable")) return notApplicableCell();
 
   const nonNa = knownCosts.filter((c) => c !== "not-applicable");
@@ -311,7 +326,7 @@ function summarizeUpfront(provider: CanonicalProvider): ComparisonCell {
 }
 
 function summarizeMinimum(provider: CanonicalProvider): ComparisonCell {
-  const fromEcon = summarizeArrangements(provider, ["minimum-order", "minimum-sales"], {
+  const fromEcon = summarizeArrangements(provider, ["minimum-order", "minimum-sales", "minimum-payout"], {
     applicableIfMissing: true,
     numeric: true,
   });
@@ -320,13 +335,17 @@ function summarizeMinimum(provider: CanonicalProvider): ComparisonCell {
   const reqThresholds: string[] = [];
   let sawKnown = false;
   let sawNotApplicable = false;
+  const gapStates: string[] = [];
 
   for (const program of provider.programs) {
     if (program.requirements.status === "not-applicable") {
       sawNotApplicable = true;
       continue;
     }
-    if (program.requirements.status !== "known") continue;
+    if (program.requirements.status !== "known") {
+      gapStates.push(program.requirements.status);
+      continue;
+    }
     sawKnown = true;
     if (program.requirements.minimum_order) {
       reqThresholds.push(`${program.name}: ${formatEconomicValue(program.requirements.minimum_order)} min. order`);
@@ -345,27 +364,33 @@ function summarizeMinimum(provider: CanonicalProvider): ComparisonCell {
     };
   }
 
-  if (sawNotApplicable && !sawKnown) return notApplicableCell();
-  const isPlatformOnly = provider.classification.methods.every((m) => PLATFORM_FEE_METHODS.has(m));
-  if (isPlatformOnly && sawKnown) return notApplicableCell("No minimum order published");
-  return unavailableCell();
+  if (sawNotApplicable && !sawKnown && gapStates.length === 0) return notApplicableCell();
+  const usesMinimum = provider.classification.methods.some((m) => MINIMUM_COMMITMENT_METHODS.has(m));
+  if (!usesMinimum && sawKnown && fromEcon.qualifier === undefined) {
+    return notApplicableCell("No minimum order published");
+  }
+  return unavailableCell(researchGapQualifier(gapStates) ?? fromEcon.qualifier);
 }
 
 function summarizeTimingField(
   provider: CanonicalProvider,
   picker: (program: CanonicalProgram) => string | null,
-  options: { allowNotApplicable?: boolean } = {},
+  options: { allowNotApplicable?: boolean; notApplicableReason?: string } = {},
 ): ComparisonCell {
   const values: string[] = [];
   let sawKnown = false;
   let sawNotApplicable = false;
+  const gapStates: string[] = [];
 
   for (const program of provider.programs) {
     if (program.timing.status === "not-applicable") {
       sawNotApplicable = true;
       continue;
     }
-    if (program.timing.status !== "known") continue;
+    if (program.timing.status !== "known") {
+      gapStates.push(program.timing.status);
+      continue;
+    }
     sawKnown = true;
     const formatted = picker(program);
     if (formatted) values.push(formatted);
@@ -374,16 +399,16 @@ function summarizeTimingField(
   if (values.length > 0) {
     const unique = [...new Set(values)];
     return {
-      value: unique.length === 1 ? unique[0] : unique[0],
+      value: unique[0],
       bullets: unique.length > 1 ? unique : undefined,
       state: "known",
       emphasis: "numeric",
     };
   }
 
-  if (sawNotApplicable && !sawKnown) return notApplicableCell();
-  if (options.allowNotApplicable && sawKnown) return notApplicableCell();
-  return unavailableCell();
+  if (sawNotApplicable && !sawKnown && gapStates.length === 0) return notApplicableCell();
+  if (options.allowNotApplicable && sawKnown) return notApplicableCell(options.notApplicableReason);
+  return unavailableCell(researchGapQualifier(gapStates));
 }
 
 export interface StructuredComparisonRecord {
@@ -396,8 +421,31 @@ export interface StructuredComparisonRecord {
 export function structuredComparisonRecord(provider: CanonicalProvider): StructuredComparisonRecord {
   const methods = provider.classification.methods;
   const usesPlatformFee = methods.some((m) => PLATFORM_FEE_METHODS.has(m));
-  const usesProductOrSales = methods.some((m) => PRODUCT_OR_SALES_METHODS.has(m));
+  const usesProcessingFee = methods.some((m) => PROCESSING_FEE_METHODS.has(m));
+  const isDigitalDonationPlatform = methods.some((m) => PLATFORM_FEE_METHODS.has(m));
+  const usesProceedsProfit =
+    methods.some((m) =>
+      ["product-sales", "restaurant-business-partnerships", "everyday-passive-fundraising", "collection-reuse-fundraising", "in-kind-resource-fundraising"].includes(m),
+    ) ||
+    (!isDigitalDonationPlatform && methods.includes("events-activities"));
+  const usesFulfillmentTime = methods.some((m) => FULFILLMENT_TIME_METHODS.has(m));
+  const usesFulfillmentMethod = methods.some((m) => FULFILLMENT_METHOD_METHODS.has(m));
+  const usesOnlineOrdering = methods.some((m) => ONLINE_ORDERING_METHODS.has(m));
+  const usesInventoryModel = methods.some((m) => INVENTORY_MODEL_METHODS.has(m));
+  const pureInKind = isPureInKindProvider(provider);
   const isVerified = hasVerifiedResearchSources(provider.verification);
+
+  const reqGapStates = provider.programs
+    .map((p) => p.requirements.status)
+    .filter((s) => s !== "known" && s !== "not-applicable");
+  const anyReqKnown = provider.programs.some((p) => p.requirements.status === "known");
+
+  const econGapStates = provider.programs
+    .map((p) => resolveProgramEconomics(provider, p, { includeExpired: true })?.status ?? "not-researched")
+    .filter((s) => s !== "known" && s !== "not-applicable");
+  const anyEconKnown = provider.programs.some(
+    (p) => resolveProgramEconomics(provider, p, { includeExpired: true })?.status === "known",
+  );
 
   // Pricing & Financial Terms
   const platformFee = summarizeArrangements(provider, ["platform-fee"], {
@@ -406,7 +454,7 @@ export function structuredComparisonRecord(provider: CanonicalProvider): Structu
     numeric: true,
   });
   const processingFee = summarizeArrangements(provider, ["processing-fee", "transaction-fee"], {
-    applicableIfMissing: usesPlatformFee,
+    applicableIfMissing: usesProcessingFee,
     notApplicableReason: "No separate processing fee documented",
     numeric: true,
   });
@@ -421,7 +469,7 @@ export function structuredComparisonRecord(provider: CanonicalProvider): Structu
       "fixed-payout",
     ],
     {
-      applicableIfMissing: usesProductOrSales,
+      applicableIfMissing: usesProceedsProfit,
       notApplicableReason: "Donation-based; no product profit split",
       numeric: true,
     },
@@ -431,18 +479,28 @@ export function structuredComparisonRecord(provider: CanonicalProvider): Structu
 
   // Timing & Operations
   const setupLeadTime = summarizeTimingField(provider, (p) => formatDuration(p.timing.setup_lead_time));
-  const payoutTiming = summarizeTimingField(provider, (p) => {
-    const direct = formatDuration(p.timing.payout_time) ?? formatDuration(p.timing.funds_available_time);
-    if (direct) return direct;
-    if ((p.timing.payout_schedules?.length ?? 0) > 0) {
-      return formatPayoutSchedule(p.timing.payout_schedules[0]);
-    }
-    return null;
-  });
+  const payoutTiming = summarizeTimingField(
+    provider,
+    (p) => {
+      const direct = formatDuration(p.timing.payout_time) ?? formatDuration(p.timing.funds_available_time);
+      if (direct) return direct;
+      if ((p.timing.payout_schedules?.length ?? 0) > 0) {
+        return formatPayoutSchedule(p.timing.payout_schedules[0]);
+      }
+      return null;
+    },
+    {
+      allowNotApplicable: pureInKind,
+      notApplicableReason: "In-kind goods/supplies; no cash payout",
+    },
+  );
   const fulfillmentTime = summarizeTimingField(
     provider,
     (p) => formatDuration(p.timing.fulfillment_time),
-    { allowNotApplicable: !usesProductOrSales },
+    {
+      allowNotApplicable: !usesFulfillmentTime,
+      notApplicableReason: "No physical product fulfillment",
+    },
   );
 
   const fulfillmentValues = [
@@ -452,7 +510,9 @@ export function structuredComparisonRecord(provider: CanonicalProvider): Structu
   ];
   const fulfillmentMethod: ComparisonCell =
     fulfillmentValues.length === 0
-      ? unavailableCell()
+      ? usesFulfillmentMethod
+        ? unavailableCell()
+        : notApplicableCell("Digital / no physical fulfillment")
       : fulfillmentValues.every((f) => f === "not-applicable")
         ? notApplicableCell()
         : {
@@ -478,8 +538,9 @@ export function structuredComparisonRecord(provider: CanonicalProvider): Structu
       ),
     ),
   ];
-  const legalStatusCell: ComparisonCell =
-    legalStatuses.length > 0
+  const legalStatusCell: ComparisonCell = !anyReqKnown
+    ? unavailableCell(researchGapQualifier(reqGapStates))
+    : legalStatuses.length > 0
       ? { value: legalStatuses.map(formatLegalStatus).join(", "), state: "known" }
       : {
           value: provider.classification.organizations.map(formatProviderLabel).join(" · "),
@@ -494,16 +555,18 @@ export function structuredComparisonRecord(provider: CanonicalProvider): Structu
       formatAgeRange(p.requirements.age_range),
     ])
     .filter((v): v is string => Boolean(v));
-  const ageGradeCell: ComparisonCell =
-    ageGradeValues.length > 0
+  const ageGradeCell: ComparisonCell = !anyReqKnown
+    ? unavailableCell(researchGapQualifier(reqGapStates))
+    : ageGradeValues.length > 0
       ? { value: [...new Set(ageGradeValues)].join(" · "), state: "known" }
       : notApplicableCell("No age or grade restriction documented");
 
   const groupSizes = provider.programs
     .filter((p) => p.requirements.status === "known" && p.requirements.minimum_group_size !== null)
     .map((p) => `${p.requirements.minimum_group_size}+ participants`);
-  const groupSizeCell: ComparisonCell =
-    groupSizes.length > 0
+  const groupSizeCell: ComparisonCell = !anyReqKnown
+    ? unavailableCell(researchGapQualifier(reqGapStates))
+    : groupSizes.length > 0
       ? { value: [...new Set(groupSizes)].join(" · "), state: "known", emphasis: "numeric" }
       : notApplicableCell("No minimum group size documented");
 
@@ -550,7 +613,9 @@ export function structuredComparisonRecord(provider: CanonicalProvider): Structu
   ];
   const onlineOrderingCell: ComparisonCell =
     onlineValues.length === 0
-      ? unavailableCell()
+      ? usesOnlineOrdering
+        ? unavailableCell()
+        : notApplicableCell("Not an order-based program")
       : onlineValues.length === 2
         ? { value: "Varies by program", state: "known" }
         : { value: onlineValues[0] ? "Available" : "Not available", state: "known" };
@@ -560,7 +625,9 @@ export function structuredComparisonRecord(provider: CanonicalProvider): Structu
   ];
   const inventoryCell: ComparisonCell =
     inventoryValues.length === 0
-      ? unavailableCell()
+      ? usesInventoryModel
+        ? unavailableCell()
+        : notApplicableCell("No product inventory")
       : inventoryValues.every((v) => v === "not-applicable")
         ? notApplicableCell()
         : {
@@ -581,8 +648,9 @@ export function structuredComparisonRecord(provider: CanonicalProvider): Structu
       }),
     ),
   ];
-  const financialConditionsCell: ComparisonCell =
-    finConditions.length > 0
+  const financialConditionsCell: ComparisonCell = !anyEconKnown
+    ? unavailableCell(researchGapQualifier(econGapStates))
+    : finConditions.length > 0
       ? { value: `${finConditions.length} documented condition(s)`, bullets: finConditions.slice(0, 4), state: "known" }
       : notApplicableCell("No special conditions documented");
 
@@ -595,8 +663,9 @@ export function structuredComparisonRecord(provider: CanonicalProvider): Structu
       ),
     ),
   ];
-  const participationRestrictionsCell: ComparisonCell =
-    partRestrictions.length > 0
+  const participationRestrictionsCell: ComparisonCell = !anyReqKnown
+    ? unavailableCell(researchGapQualifier(reqGapStates))
+    : partRestrictions.length > 0
       ? {
           value: `${partRestrictions.length} documented requirement(s)`,
           bullets: partRestrictions.slice(0, 4),

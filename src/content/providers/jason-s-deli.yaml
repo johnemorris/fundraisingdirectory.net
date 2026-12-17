@@ -40,10 +40,12 @@ programs:
     online_ordering: null
     fulfillment:
       - varies
-    inventory_model: unknown
-    upfront_cost: unknown
+    inventory_model: not-applicable
+    upfront_cost: none
     ease_to_raise: null
-    summary: Jason's Deli Spirit Nights & Fundraisers. Location-specific format and rate; delivery/catering excluded unless School Delivery Night is booked; no parking-lot flyering.
+    summary: >-
+      Jason's Deli Spirit Nights & Fundraisers. Location-specific format and rate; delivery/catering excluded unless
+      School Delivery Night is booked; no parking-lot flyering.
     local_discovery:
       participation_model: corporate-standardized
       program_status: confirmed
@@ -57,7 +59,9 @@ programs:
         time_blocks: []
         notes: Advance booking via DonationScout portal; applicant 18+.
       seasonal_notes: Year-round
-      participation_notes: Location-specific format and rate; delivery/catering excluded unless School Delivery Night is booked; no parking-lot flyering.
+      participation_notes: >-
+        Location-specific format and rate; delivery/catering excluded unless School Delivery Night is booked; no
+        parking-lot flyering.
       source_ids:
         - src_500011
       research_id: wc_011
@@ -74,6 +78,22 @@ programs:
             - Some locations require $250 minimum sales; valid Tax ID required.
           caveats:
             - Terms are from the November 26 research snapshot; confirm your format and location before booking.
+        - type: upfront-cost
+          value:
+            kind: amount
+            amount: 0
+            currency: USD
+          basis: Hosting a Jason's Deli community fundraiser night
+          conditions: []
+          caveats: []
+        - type: restaurant-give-back
+          value:
+            kind: percentage-range
+            minimum: 15
+            maximum: 20
+          basis: Qualifying event sales (varies by location)
+          conditions: []
+          caveats: []
       notes: []
     requirements:
       status: known
@@ -87,7 +107,9 @@ programs:
       minimum_order: null
       minimum_sales: null
       other_restrictions:
-        - Location-specific format and rate; delivery/catering excluded unless School Delivery Night is booked; no parking-lot flyering.
+        - >-
+          Location-specific format and rate; delivery/catering excluded unless School Delivery Night is booked; no
+          parking-lot flyering.
       editorial_summary: Schools; Nonprofits; Community organizations with valid Tax ID
     timing:
       status: known
@@ -103,7 +125,9 @@ programs:
     logistics:
       status: known
       notes:
-        - Location-specific format and rate; delivery/catering excluded unless School Delivery Night is booked; no parking-lot flyering.
+        - >-
+          Location-specific format and rate; delivery/catering excluded unless School Delivery Night is booked; no
+          parking-lot flyering.
     outcomes:
       - cash
 geography:
@@ -113,19 +137,27 @@ geography:
     - US
   states: []
   regions: []
-  notes: US participating Jason's Deli locations. Research reports Wake County presence; this does not certify all stores participate.
+  notes: >-
+    US participating Jason's Deli locations. Research reports Wake County presence; this does not certify all stores
+    participate.
 content:
-  summary: Jason's Deli Spirit Nights & Fundraisers. Location-specific format and rate; delivery/catering excluded unless School Delivery Night is booked; no parking-lot flyering.
-  how_it_works: Request the provider's approval using its application or local contact process. Advance booking via DonationScout portal; applicant 18+.
+  summary: >-
+    Jason's Deli Spirit Nights & Fundraisers. Location-specific format and rate; delivery/catering excluded unless
+    School Delivery Night is booked; no parking-lot flyering.
+  how_it_works: >-
+    Request the provider's approval using its application or local contact process. Advance booking via DonationScout
+    portal; applicant 18+.
   best_for: []
   considerations:
-    - Location-specific format and rate; delivery/catering excluded unless School Delivery Night is booked; no parking-lot flyering.
+    - >-
+      Location-specific format and rate; delivery/catering excluded unless School Delivery Night is booked; no
+      parking-lot flyering.
     - Some locations require $250 minimum sales; valid Tax ID required.
     - 'Seasonal availability: Year-round'
 status:
   lifecycle: active
   first_verified_at: '2026-11-26'
-  last_verified_at: '2026-11-26'
+  last_verified_at: '2026-12-17'
   next_review_at: null
   inactive_since: null
   inactive_reason: null

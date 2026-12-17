@@ -42,8 +42,8 @@ programs:
     online_ordering: null
     fulfillment:
       - varies
-    inventory_model: unknown
-    upfront_cost: unknown
+    inventory_model: not-applicable
+    upfront_cost: none
     ease_to_raise: null
     summary: Spirit Nights. Local park schedules Spirit Nights on select weeknights; confirm local park participation.
     local_discovery:
@@ -76,6 +76,14 @@ programs:
             - Tax-exempt ID for donation requests.
           caveats:
             - Confirm current written terms and location availability.
+        - type: upfront-cost
+          value:
+            kind: amount
+            amount: 0
+            currency: USD
+          basis: Hosting an Urban Air FUNdraiser
+          conditions: []
+          caveats: []
       notes: []
     requirements:
       status: known
@@ -119,8 +127,8 @@ programs:
     online_ordering: null
     fulfillment:
       - varies
-    inventory_model: unknown
-    upfront_cost: unknown
+    inventory_model: not-applicable
+    upfront_cost: none
     ease_to_raise: null
     summary: Approved in-kind pass donations; not a cash fundraiser.
     local_discovery:
@@ -153,6 +161,14 @@ programs:
             - Tax-exempt ID for donation requests.
           caveats:
             - Confirm current written terms and location availability.
+        - type: upfront-cost
+          value:
+            kind: amount
+            amount: 0
+            currency: USD
+          basis: Hosting an Urban Air FUNdraiser
+          conditions: []
+          caveats: []
       notes: []
     requirements:
       status: known
@@ -192,10 +208,16 @@ geography:
     - US
   states: []
   regions: []
-  notes: US participating Urban Air parks. Research reports Wake County presence; this does not certify all stores participate.
+  notes: >-
+    US participating Urban Air parks. Research reports Wake County presence; this does not certify all stores
+    participate.
 content:
-  summary: Urban Air Spirit Nights & Charitable Donations. Local park schedules Spirit Nights on select weeknights; confirm local park participation.
-  how_it_works: Request the provider's approval using its application or local contact process. Select weeknights; donation requests require 30+ days advance submission.
+  summary: >-
+    Urban Air Spirit Nights & Charitable Donations. Local park schedules Spirit Nights on select weeknights; confirm
+    local park participation.
+  how_it_works: >-
+    Request the provider's approval using its application or local contact process. Select weeknights; donation requests
+    require 30+ days advance submission.
   best_for: []
   considerations:
     - Local park schedules Spirit Nights on select weeknights; confirm local park participation.
@@ -204,7 +226,7 @@ content:
 status:
   lifecycle: active
   first_verified_at: '2026-11-26'
-  last_verified_at: '2026-11-26'
+  last_verified_at: '2026-12-17'
   next_review_at: null
   inactive_since: null
   inactive_reason: null

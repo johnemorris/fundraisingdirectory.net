@@ -41,8 +41,8 @@ programs:
     online_ordering: null
     fulfillment:
       - varies
-    inventory_model: unknown
-    upfront_cost: unknown
+    inventory_model: not-applicable
+    upfront_cost: none
     ease_to_raise: null
     summary: Zaxby's Spirit Nights. Independently owned and operated franchises; participation and terms set per store.
     local_discovery:
@@ -64,8 +64,24 @@ programs:
       research_id: wc_019
     economics_mode: program-specific
     economics:
-      status: researched-unknown
-      arrangements: []
+      status: known
+      arrangements:
+        - type: upfront-cost
+          value:
+            kind: amount
+            amount: 0
+            currency: USD
+          basis: Hosting a Zaxby's Spirit Night
+          conditions: []
+          caveats: []
+        - type: restaurant-give-back
+          value:
+            kind: percentage
+            percent: 10
+          basis: Typical Spirit Night net sales (varies by franchise operator)
+          conditions: []
+          caveats:
+            - Franchise operators set local terms, days, and advance notice.
       notes: []
     requirements:
       status: known
@@ -86,7 +102,10 @@ programs:
       notes:
         - Typically slower weeknights (Mon/Tue 5–8 p.m.); must mention organization at register/drive-thru.
         - Year-round
-      setup_lead_time: null
+      setup_lead_time:
+        minimum:
+          value: 30
+          unit: days
       campaign_duration: null
       fulfillment_time: null
       funds_available_time: null
@@ -105,10 +124,14 @@ geography:
     - US
   states: []
   regions: []
-  notes: Southeastern / US Zaxby's locations. Research reports Wake County presence; this does not certify all stores participate.
+  notes: >-
+    Southeastern / US Zaxby's locations. Research reports Wake County presence; this does not certify all stores
+    participate.
 content:
   summary: Zaxby's Spirit Nights. Independently owned and operated franchises; participation and terms set per store.
-  how_it_works: Request the provider's approval using its application or local contact process. Typically slower weeknights (Mon/Tue 5–8 p.m.); must mention organization at register/drive-thru.
+  how_it_works: >-
+    Request the provider's approval using its application or local contact process. Typically slower weeknights (Mon/Tue
+    5–8 p.m.); must mention organization at register/drive-thru.
   best_for: []
   considerations:
     - Independently owned and operated franchises; participation and terms set per store.
@@ -117,7 +140,7 @@ content:
 status:
   lifecycle: active
   first_verified_at: '2026-11-26'
-  last_verified_at: '2026-11-26'
+  last_verified_at: '2026-12-17'
   next_review_at: null
   inactive_since: null
   inactive_reason: null

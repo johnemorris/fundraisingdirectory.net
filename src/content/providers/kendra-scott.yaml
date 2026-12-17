@@ -35,13 +35,15 @@ programs:
     products_services: []
     channels:
       - in-person
-    online_ordering: null
+    online_ordering: true
     fulfillment:
       - varies
-    inventory_model: unknown
-    upfront_cost: unknown
+    inventory_model: not-applicable
+    upfront_cost: none
     ease_to_raise: null
-    summary: Kendra Gives Back. In-store at participating boutiques or 48-hour online code; excludes engagement rings, hats/accessories, boots, blankets, curated collections.
+    summary: >-
+      Kendra Gives Back. In-store at participating boutiques or 48-hour online code; excludes engagement rings,
+      hats/accessories, boots, blankets, curated collections.
     local_discovery:
       participation_model: corporate-standardized
       program_status: confirmed
@@ -55,7 +57,10 @@ programs:
         time_blocks: []
         notes: Apply via Submittable at least 30 days in advance; limit 1 Kendra Gives Back event per organization per year.
       seasonal_notes: Year-round
-      participation_notes: In-store at participating boutiques or 48-hour online code; excludes engagement rings, hats/accessories, boots, blankets, curated collections. Current supplied Submittable portal is labeled DEMO; confirm the request process with the boutique.
+      participation_notes: >-
+        In-store at participating boutiques or 48-hour online code; excludes engagement rings, hats/accessories, boots,
+        blankets, curated collections. Current supplied Submittable portal is labeled DEMO; confirm the request process
+        with the boutique.
       source_ids:
         - src_500027
       research_id: wc_027
@@ -72,6 +77,22 @@ programs:
             - 501(c)(3) status required.
           caveats:
             - Terms are from the November 26 research snapshot; confirm your format and location before booking.
+        - type: upfront-cost
+          value:
+            kind: amount
+            amount: 0
+            currency: USD
+          basis: Hosting a Kendra Gives Back event
+          conditions: []
+          caveats: []
+        - type: restaurant-give-back
+          value:
+            kind: percentage
+            percent: 20
+          basis: Qualifying in-store and 48-hour online code purchases
+          conditions:
+            - Check must be cashed within 6 months of event date.
+          caveats: []
       notes: []
     requirements:
       status: known
@@ -79,21 +100,30 @@ programs:
       age_range: null
       grade_range: null
       participation_requirements:
-        - Registered 501(c)(3) nonprofits aligned with women/youth empowerment (Health & Wellness, Education, Entrepreneurship); excludes political or single-faith groups
+        - >-
+          Registered 501(c)(3) nonprofits aligned with women/youth empowerment (Health & Wellness, Education,
+          Entrepreneurship); excludes political or single-faith groups
         - 501(c)(3) status required.
       minimum_group_size: null
       minimum_order: null
       minimum_sales: null
       other_restrictions:
-        - In-store at participating boutiques or 48-hour online code; excludes engagement rings, hats/accessories, boots, blankets, curated collections.
-      editorial_summary: Registered 501(c)(3) nonprofits aligned with women/youth empowerment (Health & Wellness, Education, Entrepreneurship); excludes political or single-faith groups
+        - >-
+          In-store at participating boutiques or 48-hour online code; excludes engagement rings, hats/accessories,
+          boots, blankets, curated collections.
+      editorial_summary: >-
+        Registered 501(c)(3) nonprofits aligned with women/youth empowerment (Health & Wellness, Education,
+        Entrepreneurship); excludes political or single-faith groups
     timing:
       status: known
       setup_lead_time: null
       campaign_duration: null
       fulfillment_time: null
       funds_available_time: null
-      payout_time: null
+      payout_time:
+        maximum:
+          value: 6
+          unit: weeks
       payout_schedules: []
       notes:
         - Apply via Submittable at least 30 days in advance; limit 1 Kendra Gives Back event per organization per year.
@@ -101,7 +131,9 @@ programs:
     logistics:
       status: known
       notes:
-        - In-store at participating boutiques or 48-hour online code; excludes engagement rings, hats/accessories, boots, blankets, curated collections.
+        - >-
+          In-store at participating boutiques or 48-hour online code; excludes engagement rings, hats/accessories,
+          boots, blankets, curated collections.
     outcomes:
       - cash
 geography:
@@ -111,19 +143,27 @@ geography:
     - US
   states: []
   regions: []
-  notes: US retail stores + kendrascott.com online code. Research reports Wake County presence; this does not certify all stores participate.
+  notes: >-
+    US retail stores + kendrascott.com online code. Research reports Wake County presence; this does not certify all
+    stores participate.
 content:
-  summary: Kendra Gives Back. In-store at participating boutiques or 48-hour online code; excludes engagement rings, hats/accessories, boots, blankets, curated collections.
-  how_it_works: Request the provider's approval using its application or local contact process. Apply via Submittable at least 30 days in advance; limit 1 Kendra Gives Back event per organization per year.
+  summary: >-
+    Kendra Gives Back. In-store at participating boutiques or 48-hour online code; excludes engagement rings,
+    hats/accessories, boots, blankets, curated collections.
+  how_it_works: >-
+    Request the provider's approval using its application or local contact process. Apply via Submittable at least 30
+    days in advance; limit 1 Kendra Gives Back event per organization per year.
   best_for: []
   considerations:
-    - In-store at participating boutiques or 48-hour online code; excludes engagement rings, hats/accessories, boots, blankets, curated collections.
+    - >-
+      In-store at participating boutiques or 48-hour online code; excludes engagement rings, hats/accessories, boots,
+      blankets, curated collections.
     - 501(c)(3) status required.
     - 'Seasonal availability: Year-round'
 status:
   lifecycle: active
   first_verified_at: '2026-11-26'
-  last_verified_at: '2026-11-26'
+  last_verified_at: '2026-12-17'
   next_review_at: null
   inactive_since: null
   inactive_reason: null
@@ -155,8 +195,12 @@ verification:
       supports:
         - path: programs
           status: current
-          notes: Do not assume this is a live production intake. Contact the North Hills boutique to confirm the current request process.
-      notes: Do not assume this is a live production intake. Contact the North Hills boutique to confirm the current request process.
+          notes: >-
+            Do not assume this is a live production intake. Contact the North Hills boutique to confirm the current
+            request process.
+      notes: >-
+        Do not assume this is a live production intake. Contact the North Hills boutique to confirm the current request
+        process.
 provenance:
   discovered_via:
     - editorial-research

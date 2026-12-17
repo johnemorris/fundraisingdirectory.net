@@ -51,6 +51,14 @@ programs:
           basis: "Starting or managing a GoFundMe fundraiser"
           conditions: []
           caveats: []
+        - type: "platform-fee"
+          value:
+            kind: "percentage"
+            percent: 0
+          basis: "Personal and charity GoFundMe campaigns"
+          conditions:
+            - "GoFundMe is supported by optional donor contributions."
+          caveats: []
         - type: "transaction-fee"
           value:
             kind: "variable"
@@ -77,13 +85,27 @@ programs:
         - "CaringBridge supplies the health-journal surface; donations displayed there are processed through the integrated GoFundMe fundraiser."
       editorial_summary: "Individuals and organizations may create eligible fundraisers where GoFundMe operates; exact transfer and verification rules depend on location and fundraiser type."
     timing:
-      status: "not-researched"
-      setup_lead_time: null
-      campaign_duration: null
+      status: "known"
+      setup_lead_time:
+        typical:
+          value: 10
+          unit: "minutes"
+      campaign_duration:
+        open_ended: true
       fulfillment_time: null
-      funds_available_time: null
-      payout_time: null
-      notes: []
+      funds_available_time:
+        maximum:
+          value: 5
+          unit: "business-days"
+      payout_time:
+        minimum:
+          value: 2
+          unit: "business-days"
+        maximum:
+          value: 5
+          unit: "business-days"
+      notes:
+        - "Individual donations take up to 5 business days to process; once a transfer is initiated, bank deposits arrive in 2–5 business days. Initial bank/identity verification can take up to 7 business days."
     logistics:
       status: "known"
       notes:

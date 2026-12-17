@@ -35,13 +35,15 @@ programs:
     products_services: []
     channels:
       - in-person
-    online_ordering: null
+    online_ordering: true
     fulfillment:
       - varies
-    inventory_model: unknown
-    upfront_cost: unknown
+    inventory_model: not-applicable
+    upfront_cost: none
     ease_to_raise: null
-    summary: Eligible nonprofits can request Donation Days for a share of qualifying orders; selected-store approval and written delivery eligibility are required.
+    summary: >-
+      Eligible nonprofits can request Donation Days for a share of qualifying orders; selected-store approval and
+      written delivery eligibility are required.
     local_discovery:
       participation_model: regional-store-network
       program_status: confirmed
@@ -55,7 +57,10 @@ programs:
         time_blocks: []
         notes: Apply at least two weeks ahead; supply EIN and accurate legal name; ask about threshold/payment form.
       seasonal_notes: Confirm available dates, seasonal slots and lead times with the operator.
-      participation_notes: Corporate program verification does not establish participation at every storefront. $100 donation threshold; card rather than check below threshold. Page conflicts on app delivery; obtain written terms, do not promise delivery credit.
+      participation_notes: >-
+        Corporate program verification does not establish participation at every storefront. $100 donation threshold;
+        card rather than check below threshold. Page conflicts on app delivery; obtain written terms, do not promise
+        delivery credit.
       source_ids:
         - src_591146
       research_id: december-2026:shake-shack
@@ -73,6 +78,22 @@ programs:
             - Page conflicts on app delivery; obtain written terms, do not promise delivery credit.
           caveats:
             - Obtain written terms and exact location approval.
+        - type: upfront-cost
+          value:
+            kind: amount
+            amount: 0
+            currency: USD
+          basis: Hosting a Shake Shack Donation Day
+          conditions: []
+          caveats: []
+        - type: restaurant-give-back
+          value:
+            kind: percentage
+            percent: 25
+          basis: Qualifying in-store, Shack App, and web event sales
+          conditions:
+            - Limited to 501(c)(3) nonprofits.
+          caveats: []
       notes: []
     requirements:
       status: known
@@ -92,7 +113,10 @@ programs:
       status: known
       notes:
         - Apply at least two weeks ahead; supply EIN and accurate legal name; ask about threshold/payment form.
-      setup_lead_time: null
+      setup_lead_time:
+        minimum:
+          value: 2
+          unit: weeks
       campaign_duration: null
       fulfillment_time: null
       funds_available_time: null
@@ -115,7 +139,9 @@ geography:
   regions: []
   notes: Researched North Carolina program coverage only; store and territory availability require confirmation.
 content:
-  summary: Eligible nonprofits can request Donation Days for a share of qualifying orders; selected-store approval and written delivery eligibility are required.
+  summary: >-
+    Eligible nonprofits can request Donation Days for a share of qualifying orders; selected-store approval and written
+    delivery eligibility are required.
   how_it_works: Apply at least two weeks ahead; supply EIN and accurate legal name; ask about threshold/payment form.
   best_for: []
   considerations:
@@ -124,7 +150,7 @@ content:
 status:
   lifecycle: active
   first_verified_at: '2026-12-01'
-  last_verified_at: '2026-12-01'
+  last_verified_at: '2026-12-17'
   next_review_at: null
   inactive_since: null
   inactive_reason: null
@@ -145,8 +171,12 @@ verification:
       supports:
         - path: programs
           status: current
-          notes: 25% Donation Days; apply two weeks ahead, 501(c)(3) required; $100 donation threshold, donation card instead below threshold. FAQ excludes delivery despite earlier page delivery language.
-      notes: 25% Donation Days; apply two weeks ahead, 501(c)(3) required; $100 donation threshold, donation card instead below threshold. FAQ excludes delivery despite earlier page delivery language.
+          notes: >-
+            25% Donation Days; apply two weeks ahead, 501(c)(3) required; $100 donation threshold, donation card instead
+            below threshold. FAQ excludes delivery despite earlier page delivery language.
+      notes: >-
+        25% Donation Days; apply two weeks ahead, 501(c)(3) required; $100 donation threshold, donation card instead
+        below threshold. FAQ excludes delivery despite earlier page delivery language.
 provenance:
   discovered_via:
     - editorial-research

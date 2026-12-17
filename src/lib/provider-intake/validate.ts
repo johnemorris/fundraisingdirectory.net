@@ -1,4 +1,6 @@
 import { providerSchema } from "../../data/providerSchema.ts";
+import { structuredComparisonRecord } from "../../data/providerComparison.ts";
+import { ATTRIBUTE_APPLICABILITY_RULES } from "../../data/methodApplicability.ts";
 import { ACTIVITY_SUBTYPES } from "../../data/taxonomies/fundraising-dimensions.ts";
 import { intakeRecordSchema } from "./schema.ts";
 import type { ValidationIssue } from "./types.ts";
@@ -150,5 +152,44 @@ export function validateCanonicalCandidate(candidate: unknown): ValidationIssue[
       seenClaims.add(claim.path);
     });
   });
+
+  if (result.data.verification.completeness === "unassessed") {
+    issues.push(issue(
+      "publish",
+      "warning",
+      "unassessed-completeness",
+      "verification.completeness",
+      "Provider completeness is unassessed; complete the Provider Data Quality Standard checklist before final publication.",
+    ));
+  }
+
+  result.data.programs.forEach((program, idx) => {
+    const econStatus = program.economics_mode === "inherit-provider"
+      ? result.data.economics?.status
+      : program.economics?.status;
+    if (econStatus === "not-researched") {
+      issues.push(issue("publish", "warning", "unresearched-economics", `programs.${idx}.economics.status`, "Program economics have not been researched."));
+    }
+    if (program.requirements.status === "not-researched") {
+      issues.push(issue("publish", "warning", "unresearched-requirements", `programs.${idx}.requirements.status`, "Program requirements have not been researched."));
+    }
+    if (program.timing.status === "not-researched") {
+      issues.push(issue("publish", "warning", "unresearched-timing", `programs.${idx}.timing.status`, "Program timing has not been researched."));
+    }
+  });
+
+  const comparison = structuredComparisonRecord(result.data);
+  for (const rule of ATTRIBUTE_APPLICABILITY_RULES) {
+    if (rule.requirementTier === "required" && comparison.cells[rule.key]?.state === "unavailable") {
+      issues.push(issue(
+        "publish",
+        "warning",
+        "missing-required-comparison-attribute",
+        `comparison.${rule.key}`,
+        `Required comparison attribute "${rule.label}" is unavailable; document verified value or confirm researched-unknown for outreach.`,
+      ));
+    }
+  }
+
   return issues;
 }

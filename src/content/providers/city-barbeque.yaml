@@ -35,13 +35,15 @@ programs:
     products_services: []
     channels:
       - in-person
-    online_ordering: null
+    online_ordering: true
     fulfillment:
       - varies
-    inventory_model: unknown
-    upfront_cost: unknown
+    inventory_model: not-applicable
+    upfront_cost: none
     ease_to_raise: null
-    summary: Approved community fundraisers return a share of associated sales to the organization; confirm exclusions and minimums with the selected restaurant.
+    summary: >-
+      Approved community fundraisers return a share of associated sales to the organization; confirm exclusions and
+      minimums with the selected restaurant.
     local_discovery:
       participation_model: regional-store-network
       program_status: confirmed
@@ -56,7 +58,9 @@ programs:
         time_blocks: []
         notes: Apply through the official linked portal for the chosen restaurant and request written requirements.
       seasonal_notes: Confirm available dates, seasonal slots and lead times with the operator.
-      participation_notes: Corporate program verification does not establish participation at every storefront. Portal did not render a participating-store selector; rates are program-level only.
+      participation_notes: >-
+        Corporate program verification does not establish participation at every storefront. Portal did not render a
+        participating-store selector; rates are program-level only.
       source_ids:
         - src_591132
       research_id: december-2026:city-barbeque
@@ -73,6 +77,30 @@ programs:
             - Portal did not render a participating-store selector; rates are program-level only.
           caveats:
             - Obtain written terms and exact location approval.
+        - type: upfront-cost
+          value:
+            kind: amount
+            amount: 0
+            currency: USD
+          basis: Hosting a City Barbeque fundraiser
+          conditions: []
+          caveats: []
+        - type: restaurant-give-back
+          value:
+            kind: percentage
+            percent: 20
+          basis: Qualifying food, beverage, and bottled sauce sales
+          conditions:
+            - Minimum $300 in eligible sales ($100 minimum payout check).
+          caveats: []
+        - type: minimum-sales
+          value:
+            kind: amount
+            amount: 300
+            currency: USD
+          basis: Minimum eligible event sales
+          conditions: []
+          caveats: []
       notes: []
     requirements:
       status: known
@@ -83,7 +111,10 @@ programs:
         - Nonprofits and community groups; exact approval criteria require application.
       minimum_group_size: null
       minimum_order: null
-      minimum_sales: null
+      minimum_sales:
+        kind: amount
+        amount: 300
+        currency: USD
       other_restrictions:
         - Portal did not render a participating-store selector; rates are program-level only.
       editorial_summary: Nonprofits and community groups; exact approval criteria require application.
@@ -95,7 +126,10 @@ programs:
       campaign_duration: null
       fulfillment_time: null
       funds_available_time: null
-      payout_time: null
+      payout_time:
+        maximum:
+          value: 3
+          unit: weeks
       payout_schedules: []
     logistics:
       status: known
@@ -113,7 +147,9 @@ geography:
   regions: []
   notes: Researched North Carolina program coverage only; store and territory availability require confirmation.
 content:
-  summary: Approved community fundraisers return a share of associated sales to the organization; confirm exclusions and minimums with the selected restaurant.
+  summary: >-
+    Approved community fundraisers return a share of associated sales to the organization; confirm exclusions and
+    minimums with the selected restaurant.
   how_it_works: Apply through the official linked portal for the chosen restaurant and request written requirements.
   best_for: []
   considerations:
@@ -121,7 +157,7 @@ content:
 status:
   lifecycle: active
   first_verified_at: '2026-12-01'
-  last_verified_at: '2026-12-01'
+  last_verified_at: '2026-12-17'
   next_review_at: null
   inactive_since: null
   inactive_reason: null

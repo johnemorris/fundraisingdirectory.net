@@ -38,13 +38,15 @@ programs:
     products_services: []
     channels:
       - in-person
-    online_ordering: null
+    online_ordering: true
     fulfillment:
       - varies
-    inventory_model: unknown
-    upfront_cost: unknown
+    inventory_model: not-applicable
+    upfront_cost: none
     ease_to_raise: null
-    summary: Panda Express Neighborhood Fundraisers & Virtual Community Fundraisers. Single-location approval for Neighborhood Fundraiser; gift cards and School Lunch orders excluded; no on-site/parking-lot flyering.
+    summary: >-
+      Panda Express Neighborhood Fundraisers & Virtual Community Fundraisers. Single-location approval for Neighborhood
+      Fundraiser; gift cards and School Lunch orders excluded; no on-site/parking-lot flyering.
     local_discovery:
       participation_model: corporate-standardized
       program_status: confirmed
@@ -58,7 +60,9 @@ programs:
         time_blocks: []
         notes: Must use official Panda Express flyers; no media press releases without prior written approval.
       seasonal_notes: Year-round
-      participation_notes: Single-location approval for Neighborhood Fundraiser; gift cards and School Lunch orders excluded; no on-site/parking-lot flyering.
+      participation_notes: >-
+        Single-location approval for Neighborhood Fundraiser; gift cards and School Lunch orders excluded; no
+        on-site/parking-lot flyering.
       source_ids:
         - src_500003
         - src_591003
@@ -70,12 +74,31 @@ programs:
         - type: other
           value:
             kind: variable
-            description: 20% of qualifying pre-tax sales; $100 minimum qualifying sales. Confirm participating restaurant and exclusions.
+            description: >-
+              20% of qualifying pre-tax sales; $100 minimum qualifying sales. Confirm participating restaurant and
+              exclusions.
           basis: Program-specific qualifying activity described by the provider
           conditions:
             - $100 pre-tax sales (Neighborhood) or $150 pre-tax sales (Virtual).
           caveats:
             - Terms are from the November 26 research snapshot; confirm your format and location before booking.
+        - type: upfront-cost
+          value:
+            kind: amount
+            amount: 0
+            currency: USD
+          basis: Hosting a Panda Express fundraiser
+          conditions: []
+          caveats: []
+        - type: restaurant-give-back
+          value:
+            kind: percentage-range
+            minimum: 20
+            maximum: 28
+          basis: 20% for in-store neighborhood fundraisers; 28% for virtual community fundraisers
+          conditions:
+            - Third-party delivery apps are excluded.
+          caveats: []
       notes: []
     requirements:
       status: known
@@ -89,7 +112,9 @@ programs:
       minimum_order: null
       minimum_sales: null
       other_restrictions:
-        - Single-location approval for Neighborhood Fundraiser; gift cards and School Lunch orders excluded; no on-site/parking-lot flyering.
+        - >-
+          Single-location approval for Neighborhood Fundraiser; gift cards and School Lunch orders excluded; no
+          on-site/parking-lot flyering.
       editorial_summary: K-12 schools; PTAs/PTOs; Youth sports teams; Libraries; 501(c)(3) nonprofits; University student groups
     timing:
       status: known
@@ -100,12 +125,20 @@ programs:
       campaign_duration: null
       fulfillment_time: null
       funds_available_time: null
-      payout_time: null
+      payout_time:
+        minimum:
+          value: 3
+          unit: weeks
+        maximum:
+          value: 4
+          unit: weeks
       payout_schedules: []
     logistics:
       status: known
       notes:
-        - Single-location approval for Neighborhood Fundraiser; gift cards and School Lunch orders excluded; no on-site/parking-lot flyering.
+        - >-
+          Single-location approval for Neighborhood Fundraiser; gift cards and School Lunch orders excluded; no
+          on-site/parking-lot flyering.
     outcomes:
       - cash
   - id: prog_500007
@@ -122,7 +155,9 @@ programs:
     inventory_model: not-applicable
     upfront_cost: unknown
     ease_to_raise: null
-    summary: A nationwide online-order fundraising event at participating Panda Express restaurants; does not establish a nearby participating store.
+    summary: >-
+      A nationwide online-order fundraising event at participating Panda Express restaurants; does not establish a
+      nearby participating store.
     local_discovery:
       participation_model: corporate-standardized
       program_status: confirmed
@@ -136,7 +171,9 @@ programs:
         time_blocks: []
         notes: Must use official Panda Express flyers; no media press releases without prior written approval.
       seasonal_notes: Year-round
-      participation_notes: Single-location approval for Neighborhood Fundraiser; gift cards and School Lunch orders excluded; no on-site/parking-lot flyering.
+      participation_notes: >-
+        Single-location approval for Neighborhood Fundraiser; gift cards and School Lunch orders excluded; no
+        on-site/parking-lot flyering.
       source_ids:
         - src_500003
         - src_591003
@@ -148,7 +185,9 @@ programs:
         - type: other
           value:
             kind: variable
-            description: 28% of qualifying pre-tax online orders; $150 minimum qualifying sales. Gift cards and School Lunch orders excluded.
+            description: >-
+              28% of qualifying pre-tax online orders; $150 minimum qualifying sales. Gift cards and School Lunch orders
+              excluded.
           basis: Program-specific qualifying activity described by the provider
           conditions:
             - $100 pre-tax sales (Neighborhood) or $150 pre-tax sales (Virtual).
@@ -167,7 +206,9 @@ programs:
       minimum_order: null
       minimum_sales: null
       other_restrictions:
-        - Single-location approval for Neighborhood Fundraiser; gift cards and School Lunch orders excluded; no on-site/parking-lot flyering.
+        - >-
+          Single-location approval for Neighborhood Fundraiser; gift cards and School Lunch orders excluded; no
+          on-site/parking-lot flyering.
       editorial_summary: K-12 schools; PTAs/PTOs; Youth sports teams; Libraries; 501(c)(3) nonprofits; University student groups
     timing:
       status: known
@@ -183,7 +224,9 @@ programs:
     logistics:
       status: known
       notes:
-        - Single-location approval for Neighborhood Fundraiser; gift cards and School Lunch orders excluded; no on-site/parking-lot flyering.
+        - >-
+          Single-location approval for Neighborhood Fundraiser; gift cards and School Lunch orders excluded; no
+          on-site/parking-lot flyering.
     outcomes:
       - cash
 geography:
@@ -193,19 +236,27 @@ geography:
     - US
   states: []
   regions: []
-  notes: US and Canada participating locations (Virtual Fundraiser works nationwide online). Research reports Wake County presence; this does not certify all stores participate.
+  notes: >-
+    US and Canada participating locations (Virtual Fundraiser works nationwide online). Research reports Wake County
+    presence; this does not certify all stores participate.
 content:
-  summary: Panda Express Neighborhood Fundraisers & Virtual Community Fundraisers. Single-location approval for Neighborhood Fundraiser; gift cards and School Lunch orders excluded; no on-site/parking-lot flyering.
-  how_it_works: Request the provider's approval using its application or local contact process. Must use official Panda Express flyers; no media press releases without prior written approval.
+  summary: >-
+    Panda Express Neighborhood Fundraisers & Virtual Community Fundraisers. Single-location approval for Neighborhood
+    Fundraiser; gift cards and School Lunch orders excluded; no on-site/parking-lot flyering.
+  how_it_works: >-
+    Request the provider's approval using its application or local contact process. Must use official Panda Express
+    flyers; no media press releases without prior written approval.
   best_for: []
   considerations:
-    - Single-location approval for Neighborhood Fundraiser; gift cards and School Lunch orders excluded; no on-site/parking-lot flyering.
+    - >-
+      Single-location approval for Neighborhood Fundraiser; gift cards and School Lunch orders excluded; no
+      on-site/parking-lot flyering.
     - $100 pre-tax sales (Neighborhood) or $150 pre-tax sales (Virtual).
     - 'Seasonal availability: Year-round'
 status:
   lifecycle: active
   first_verified_at: '2026-11-26'
-  last_verified_at: '2026-11-26'
+  last_verified_at: '2026-12-17'
   next_review_at: null
   inactive_since: null
   inactive_reason: null
@@ -237,7 +288,9 @@ verification:
       supports:
         - path: programs
           status: current
-          notes: Ordinary 20% Neighborhood and 28% Virtual formats reviewed; no third-party publisher or Ambassador compensation terms established.
+          notes: >-
+            Ordinary 20% Neighborhood and 28% Virtual formats reviewed; no third-party publisher or Ambassador
+            compensation terms established.
       notes: This does not establish a referral boost, publisher eligibility or commission.
 provenance:
   discovered_via:
@@ -257,7 +310,11 @@ commercial_research:
   eligibility_requirements: null
   checked_at: '2026-11-28'
   approved_destination_url: null
-  internal_notes: Primary fundraiser overview, public FAQ and legal link reviewed. No public primary terms establish the inventory’s Community Ambassador claim, third-party publisher eligibility, compensation, attribution or a referral boost. Ordinary fundraiser proceeds go to the approved organization and do not establish directory commission. No enrollment, outreach or commercial link added.
+  internal_notes: >-
+    Primary fundraiser overview, public FAQ and legal link reviewed. No public primary terms establish the inventory’s
+    Community Ambassador claim, third-party publisher eligibility, compensation, attribution or a referral boost.
+    Ordinary fundraiser proceeds go to the approved organization and do not establish directory commission. No
+    enrollment, outreach or commercial link added.
 affiliation:
   type: none
   disclosure_required: false

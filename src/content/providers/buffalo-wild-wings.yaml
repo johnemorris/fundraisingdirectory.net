@@ -38,13 +38,15 @@ programs:
     products_services: []
     channels:
       - in-person
-    online_ordering: null
+    online_ordering: false
     fulfillment:
       - varies
-    inventory_model: unknown
-    upfront_cost: unknown
+    inventory_model: not-applicable
+    upfront_cost: none
     ease_to_raise: null
-    summary: Eat Wings, Raise Funds (EWRF). Franchise participation and exact rate vary by location; excludes tax, gratuity, alcohol, and discounts.
+    summary: >-
+      Eat Wings, Raise Funds (EWRF). Franchise participation and exact rate vary by location; excludes tax, gratuity,
+      alcohol, and discounts.
     local_discovery:
       participation_model: corporate-standardized
       program_status: confirmed
@@ -69,12 +71,40 @@ programs:
         - type: other
           value:
             kind: variable
-            description: 15%–20% of qualifying pre-tax food and non-alcoholic beverage sales; check arrives 3–5 weeks post-event ($15 check reissue fee may apply).
+            description: >-
+              15%–20% of qualifying pre-tax food and non-alcoholic beverage sales; check arrives 3–5 weeks post-event
+              ($15 check reissue fee may apply).
           basis: Program-specific qualifying activity described by the provider
           conditions:
             - Many locations require $300 minimum pre-tax sales; W-9/501(c)(3) may be required.
           caveats:
             - Terms are from the November 26 research snapshot; confirm your format and location before booking.
+        - type: upfront-cost
+          value:
+            kind: amount
+            amount: 0
+            currency: USD
+          basis: Hosting an Eat Wings, Raise Funds event
+          conditions: []
+          caveats: []
+        - type: restaurant-give-back
+          value:
+            kind: percentage-range
+            minimum: 15
+            maximum: 20
+          basis: Net food and non-alcoholic sales
+          conditions:
+            - Supporter must present physical or digital ticket; minimum $300 net sales required.
+          caveats:
+            - Exact rate may vary by franchise location.
+        - type: minimum-sales
+          value:
+            kind: amount
+            amount: 300
+            currency: USD
+          basis: Minimum net event sales to issue a donation check
+          conditions: []
+          caveats: []
       notes: []
     requirements:
       status: known
@@ -86,7 +116,10 @@ programs:
         - Many locations require $300 minimum pre-tax sales; W-9/501(c)(3) may be required.
       minimum_group_size: null
       minimum_order: null
-      minimum_sales: null
+      minimum_sales:
+        kind: amount
+        amount: 300
+        currency: USD
       other_restrictions:
         - Franchise participation and exact rate vary by location; excludes tax, gratuity, alcohol, and discounts.
       editorial_summary: Schools; Sports teams; 501(c)(3) nonprofits; Community groups
@@ -95,11 +128,23 @@ programs:
       notes:
         - Recommend 2–4 weeks advance booking; strictly no flyering on or near restaurant property.
         - Year-round
-      setup_lead_time: null
+      setup_lead_time:
+        minimum:
+          value: 2
+          unit: weeks
+        maximum:
+          value: 4
+          unit: weeks
       campaign_duration: null
       fulfillment_time: null
       funds_available_time: null
-      payout_time: null
+      payout_time:
+        minimum:
+          value: 3
+          unit: weeks
+        maximum:
+          value: 5
+          unit: weeks
       payout_schedules: []
     logistics:
       status: known
@@ -114,10 +159,16 @@ geography:
     - US
   states: []
   regions: []
-  notes: US participating Buffalo Wild Wings locations. Research reports Wake County presence; this does not certify all stores participate.
+  notes: >-
+    US participating Buffalo Wild Wings locations. Research reports Wake County presence; this does not certify all
+    stores participate.
 content:
-  summary: Eat Wings, Raise Funds (EWRF). Franchise participation and exact rate vary by location; excludes tax, gratuity, alcohol, and discounts.
-  how_it_works: Request the provider's approval using its application or local contact process. Recommend 2–4 weeks advance booking; strictly no flyering on or near restaurant property.
+  summary: >-
+    Eat Wings, Raise Funds (EWRF). Franchise participation and exact rate vary by location; excludes tax, gratuity,
+    alcohol, and discounts.
+  how_it_works: >-
+    Request the provider's approval using its application or local contact process. Recommend 2–4 weeks advance booking;
+    strictly no flyering on or near restaurant property.
   best_for: []
   considerations:
     - Franchise participation and exact rate vary by location; excludes tax, gratuity, alcohol, and discounts.
@@ -126,7 +177,7 @@ content:
 status:
   lifecycle: active
   first_verified_at: '2026-11-26'
-  last_verified_at: '2026-11-26'
+  last_verified_at: '2026-12-17'
   next_review_at: null
   inactive_since: null
   inactive_reason: null

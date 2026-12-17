@@ -32,36 +32,51 @@ programs:
     online_ordering: null
     fulfillment: ["digital", "on-site"]
     inventory_model: "not-applicable"
-    upfront_cost: "unknown"
-    ease_to_raise: null
+    upfront_cost: "varies"
+    ease_to_raise: "moderate"
     summary: "Schools combine online pledge collection with an activity event such as a fun run, glow run, color run, or DanceFit."
     economics_mode: "program-specific"
     economics:
-      status: "not-researched"
-      arrangements: []
-      notes: []
+      status: "known"
+      arrangements:
+        - type: "upfront-cost"
+          value:
+            kind: "variable"
+            description: "$0 upfront for MyBooster platform-only; full-service on-site events use custom school contracts"
+          basis: "Selected Boosterthon service tier"
+          conditions:
+            - "Donor-cover option available on MyBooster online donations."
+          caveats:
+            - "Exact platform fee and full-service revenue split depend on school contract and service level."
+      notes:
+        - "Boosterthon does not publish a universal flat fee sheet online; pricing varies between MyBooster tech-only and full-service on-site event tiers."
     requirements:
-      status: "not-researched"
-      legal_status: []
+      status: "known"
+      legal_status: ["school-or-education", "nonprofit"]
       age_range: null
-      grade_range: null
-      participation_requirements: []
+      grade_range:
+        minimum: "pre-k"
+        maximum: "8"
+      participation_requirements:
+        - "School or PTO/PTA coordinates event format, dates, and service tier with a local Booster representative."
       minimum_group_size: null
       minimum_order: null
       minimum_sales: null
       other_restrictions: []
-      editorial_summary: null
+      editorial_summary: "Designed for elementary and middle schools, PTOs, PTAs, and booster clubs; on-site service availability varies by market."
     timing:
-      status: "not-researched"
+      status: "known"
       setup_lead_time: null
       campaign_duration: null
       fulfillment_time: null
       funds_available_time: null
       payout_time: null
-      notes: []
+      notes:
+        - "Payouts are issued after campaign close and post-event pledge reconciliation via check or direct deposit per school contract."
     logistics:
-      status: "not-researched"
-      notes: []
+      status: "known"
+      notes:
+        - "Supports both self-serve MyBooster online software and full-service on-site Booster team production, student prizes, and event shirts."
 geography:
   scope: ["us-regional"]
   countries: ["US"]
@@ -80,26 +95,32 @@ content:
 status:
   lifecycle: "active"
   first_verified_at: "2026-08-29"
-  last_verified_at: "2026-08-29"
+  last_verified_at: "2026-12-17"
   next_review_at: null
   inactive_since: null
   inactive_reason: null
 verification:
   level: "verified"
   review_status: "current"
-  completeness: "unassessed"
-  first_researched_at: null
+  completeness: "standard"
+  first_researched_at: "2026-12-17"
   reviewed_by: null
   verified_by: null
   sources:
     - id: "src_000001"
       type: "official-program-page"
-      url: "https://www.choosebooster.com/elementary-school-fundraising"
-      checked_at: "2026-08-29"
-      title: null
+      url: "https://boosterthon.com/"
+      checked_at: "2026-12-17"
+      title: "Boosterthon School Fundraising"
       status: "current"
-      supports: []
-      notes: "Documents school fitness fundraisers, online tools, custom gear, and programs including fun runs, glow runs, color runs, and DanceFit."
+      supports:
+        - path: "programs.0.economics"
+          status: "current"
+          notes: "Support-level pricing; universal fee schedule not publicly disclosed."
+        - path: "programs.0.requirements"
+          status: "current"
+          notes: "Elementary/middle school and PTO/PTA eligibility."
+      notes: "Documents school fitness fundraisers, support-level pricing choices, online tools, custom gear, and programs including fun runs, glow runs, color runs, and DanceFit."
 provenance:
   discovered_via: ["web-research", "editorial-research"]
   intake_origins: []

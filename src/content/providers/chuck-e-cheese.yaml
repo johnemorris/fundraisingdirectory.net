@@ -36,13 +36,15 @@ programs:
     products_services: []
     channels:
       - in-person
-    online_ordering: null
+    online_ordering: false
     fulfillment:
       - varies
-    inventory_model: unknown
-    upfront_cost: unknown
+    inventory_model: not-applicable
+    upfront_cost: none
     ease_to_raise: null
-    summary: Chuck E. Cheese FUNdraising Nights. Online carryout/delivery counts only via chuckecheese.com when 'School or Organization Fundraiser' item is added to cart for the designated store.
+    summary: >-
+      Chuck E. Cheese FUNdraising Nights. Online carryout/delivery counts only via chuckecheese.com when 'School or
+      Organization Fundraiser' item is added to cart for the designated store.
     local_discovery:
       participation_model: corporate-standardized
       program_status: confirmed
@@ -56,7 +58,9 @@ programs:
         time_blocks: []
         notes: Book at least 21 days in advance; Mon–Fri 3–9 p.m.; max 1 event/month per school; date changes 7+ days out.
       seasonal_notes: Year-round
-      participation_notes: Online carryout/delivery counts only via chuckecheese.com when 'School or Organization Fundraiser' item is added to cart for the designated store.
+      participation_notes: >-
+        Online carryout/delivery counts only via chuckecheese.com when 'School or Organization Fundraiser' item is added
+        to cart for the designated store.
       source_ids:
         - src_500033
       research_id: wc_033
@@ -73,6 +77,22 @@ programs:
             - $250 minimum event sales; 75+ student/member group size.
           caveats:
             - Terms are from the November 26 research snapshot; confirm your format and location before booking.
+        - type: upfront-cost
+          value:
+            kind: amount
+            amount: 0
+            currency: USD
+          basis: Hosting a Chuck E. Cheese fundraising event
+          conditions: []
+          caveats: []
+        - type: restaurant-give-back
+          value:
+            kind: percentage
+            percent: 20
+          basis: Up to 20% of event sales (food, drinks, merchandise, play points)
+          conditions:
+            - Typically requires $250 minimum event sales.
+          caveats: []
       notes: []
     requirements:
       status: known
@@ -80,29 +100,43 @@ programs:
       age_range: null
       grade_range: null
       participation_requirements:
-        - Nonprofit public/private preschools, elementary schools, children's nonprofits (75+ students/members; W-9 may be required)
+        - >-
+          Nonprofit public/private preschools, elementary schools, children's nonprofits (75+ students/members; W-9 may
+          be required)
         - $250 minimum event sales; 75+ student/member group size.
       minimum_group_size: null
       minimum_order: null
       minimum_sales: null
       other_restrictions:
-        - Online carryout/delivery counts only via chuckecheese.com when 'School or Organization Fundraiser' item is added to cart for the designated store.
-      editorial_summary: Nonprofit public/private preschools, elementary schools, children's nonprofits (75+ students/members; W-9 may be required)
+        - >-
+          Online carryout/delivery counts only via chuckecheese.com when 'School or Organization Fundraiser' item is
+          added to cart for the designated store.
+      editorial_summary: >-
+        Nonprofit public/private preschools, elementary schools, children's nonprofits (75+ students/members; W-9 may be
+        required)
     timing:
       status: known
       notes:
         - Book at least 21 days in advance; Mon–Fri 3–9 p.m.; max 1 event/month per school; date changes 7+ days out.
         - Year-round
-      setup_lead_time: null
+      setup_lead_time:
+        minimum:
+          value: 21
+          unit: days
       campaign_duration: null
       fulfillment_time: null
       funds_available_time: null
-      payout_time: null
+      payout_time:
+        typical:
+          value: 28
+          unit: business-days
       payout_schedules: []
     logistics:
       status: known
       notes:
-        - Online carryout/delivery counts only via chuckecheese.com when 'School or Organization Fundraiser' item is added to cart for the designated store.
+        - >-
+          Online carryout/delivery counts only via chuckecheese.com when 'School or Organization Fundraiser' item is
+          added to cart for the designated store.
     outcomes:
       - cash
   - id: prog_590049
@@ -113,13 +147,15 @@ programs:
     products_services: []
     channels:
       - online
-    online_ordering: null
+    online_ordering: false
     fulfillment:
       - varies
-    inventory_model: unknown
-    upfront_cost: unknown
+    inventory_model: not-applicable
+    upfront_cost: none
     ease_to_raise: null
-    summary: $25 digital passes with 60 points and 20% organization proceeds before processing deductions; redemption/participating-location restrictions apply.
+    summary: >-
+      $25 digital passes with 60 points and 20% organization proceeds before processing deductions;
+      redemption/participating-location restrictions apply.
     local_discovery:
       participation_model: corporate-standardized
       program_status: confirmed
@@ -143,11 +179,21 @@ programs:
         - type: other
           value:
             kind: variable
-            description: $25 digital passes with 60 points and 20% organization proceeds before processing deductions; redemption/participating-location restrictions apply.
+            description: >-
+              $25 digital passes with 60 points and 20% organization proceeds before processing deductions;
+              redemption/participating-location restrictions apply.
           basis: Qualified organization benefit, not publisher commission
           conditions: []
           caveats:
             - Confirm current eligibility, location and fulfillment restrictions.
+        - type: upfront-cost
+          value:
+            kind: amount
+            amount: 0
+            currency: USD
+          basis: Hosting a Chuck E. Cheese fundraising event
+          conditions: []
+          caveats: []
       notes: []
     requirements:
       status: known
@@ -155,29 +201,43 @@ programs:
       age_range: null
       grade_range: null
       participation_requirements:
-        - Nonprofit public/private preschools, elementary schools, children's nonprofits (75+ students/members; W-9 may be required)
+        - >-
+          Nonprofit public/private preschools, elementary schools, children's nonprofits (75+ students/members; W-9 may
+          be required)
         - $250 minimum event sales; 75+ student/member group size.
       minimum_group_size: null
       minimum_order: null
       minimum_sales: null
       other_restrictions:
-        - Online carryout/delivery counts only via chuckecheese.com when 'School or Organization Fundraiser' item is added to cart for the designated store.
-      editorial_summary: Nonprofit public/private preschools, elementary schools, children's nonprofits (75+ students/members; W-9 may be required)
+        - >-
+          Online carryout/delivery counts only via chuckecheese.com when 'School or Organization Fundraiser' item is
+          added to cart for the designated store.
+      editorial_summary: >-
+        Nonprofit public/private preschools, elementary schools, children's nonprofits (75+ students/members; W-9 may be
+        required)
     timing:
       status: known
       notes:
         - Book at least 21 days in advance; Mon–Fri 3–9 p.m.; max 1 event/month per school; date changes 7+ days out.
         - Year-round
-      setup_lead_time: null
+      setup_lead_time:
+        minimum:
+          value: 21
+          unit: days
       campaign_duration: null
       fulfillment_time: null
       funds_available_time: null
-      payout_time: null
+      payout_time:
+        typical:
+          value: 28
+          unit: business-days
       payout_schedules: []
     logistics:
       status: known
       notes:
-        - Online carryout/delivery counts only via chuckecheese.com when 'School or Organization Fundraiser' item is added to cart for the designated store.
+        - >-
+          Online carryout/delivery counts only via chuckecheese.com when 'School or Organization Fundraiser' item is
+          added to cart for the designated store.
     outcomes:
       - cash
 geography:
@@ -187,19 +247,27 @@ geography:
     - US
   states: []
   regions: []
-  notes: US participating Chuck E. Cheese locations. Research reports Wake County presence; this does not certify all stores participate.
+  notes: >-
+    US participating Chuck E. Cheese locations. Research reports Wake County presence; this does not certify all stores
+    participate.
 content:
-  summary: Chuck E. Cheese FUNdraising Nights. Online carryout/delivery counts only via chuckecheese.com when 'School or Organization Fundraiser' item is added to cart for the designated store.
-  how_it_works: Request the provider's approval using its application or local contact process. Book at least 21 days in advance; Mon–Fri 3–9 p.m.; max 1 event/month per school; date changes 7+ days out.
+  summary: >-
+    Chuck E. Cheese FUNdraising Nights. Online carryout/delivery counts only via chuckecheese.com when 'School or
+    Organization Fundraiser' item is added to cart for the designated store.
+  how_it_works: >-
+    Request the provider's approval using its application or local contact process. Book at least 21 days in advance;
+    Mon–Fri 3–9 p.m.; max 1 event/month per school; date changes 7+ days out.
   best_for: []
   considerations:
-    - Online carryout/delivery counts only via chuckecheese.com when 'School or Organization Fundraiser' item is added to cart for the designated store.
+    - >-
+      Online carryout/delivery counts only via chuckecheese.com when 'School or Organization Fundraiser' item is added
+      to cart for the designated store.
     - $250 minimum event sales; 75+ student/member group size.
     - 'Seasonal availability: Year-round'
 status:
   lifecycle: active
   first_verified_at: '2026-11-26'
-  last_verified_at: '2026-11-26'
+  last_verified_at: '2026-12-17'
   next_review_at: null
   inactive_since: null
   inactive_reason: null
@@ -231,8 +299,12 @@ verification:
       supports:
         - path: programs
           status: current
-          notes: $25 digital passes with 60 points and 20% organization proceeds before processing deductions; redemption/participating-location restrictions apply.
-      notes: $25 digital passes with 60 points and 20% organization proceeds before processing deductions; redemption/participating-location restrictions apply.
+          notes: >-
+            $25 digital passes with 60 points and 20% organization proceeds before processing deductions;
+            redemption/participating-location restrictions apply.
+      notes: >-
+        $25 digital passes with 60 points and 20% organization proceeds before processing deductions;
+        redemption/participating-location restrictions apply.
 provenance:
   discovered_via:
     - editorial-research

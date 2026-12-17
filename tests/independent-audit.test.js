@@ -60,9 +60,11 @@ test("comparison preserves conditional program economics, missing terms and sour
   assert.match(good.fields[3].join(" "), /\$0\.30/);
   assert.doesNotMatch(good.fields[2].join(" "), /2\.9%/);
   assert.match(good.fields[9].join(" "), /checked 2026-/);
-  const weak = comparisonRecord(await readProvider("fundraising-com"));
+  const weakProvider = structuredClone(await readProvider("fundraising-com"));
+  weakProvider.programs[0].economics = { status: "not-researched", arrangements: [], notes: [] };
+  const weak = comparisonRecord(weakProvider);
   assert.match(weak.fields[2].join(" "), /Not yet researched/);
-  assert.doesNotMatch(weak.fields[2].join(" "), /0%|\$0/);
+  assert.doesNotMatch(weak.fields[2][0], /0%|\$0/);
 });
 
 test("comparison selection deduplicates, validates and caps shared URL state at four", () => {

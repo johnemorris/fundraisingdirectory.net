@@ -38,11 +38,11 @@ programs:
     products_services: []
     channels:
       - in-person
-    online_ordering: null
+    online_ordering: true
     fulfillment:
       - varies
-    inventory_model: unknown
-    upfront_cost: unknown
+    inventory_model: not-applicable
+    upfront_cost: none
     ease_to_raise: null
     summary: MOD Pizza Community Fundraisers. Excludes tax, gift cards, retail, alcohol, refunds, and third-party delivery.
     local_discovery:
@@ -69,12 +69,31 @@ programs:
         - type: other
           value:
             kind: variable
-            description: 20% standard (up to 25% on select promotions) of net eligible food and beverage sales; check mailed 4–6 weeks post-event.
+            description: >-
+              20% standard (up to 25% on select promotions) of net eligible food and beverage sales; check mailed 4–6
+              weeks post-event.
           basis: Program-specific qualifying activity described by the provider
           conditions:
             - Applicant must be 18+ and authorized by organization.
           caveats:
             - Terms are from the November 26 research snapshot; confirm your format and location before booking.
+        - type: upfront-cost
+          value:
+            kind: amount
+            amount: 0
+            currency: USD
+          basis: Hosting a MOD Pizza fundraiser
+          conditions: []
+          caveats: []
+        - type: restaurant-give-back
+          value:
+            kind: percentage-range
+            minimum: 20
+            maximum: 25
+          basis: Net eligible food and beverage sales (in-store, modpizza.com, MOD App)
+          conditions:
+            - Excludes third-party delivery apps and gift cards.
+          caveats: []
       notes: []
     requirements:
       status: known
@@ -99,7 +118,13 @@ programs:
       campaign_duration: null
       fulfillment_time: null
       funds_available_time: null
-      payout_time: null
+      payout_time:
+        minimum:
+          value: 4
+          unit: weeks
+        maximum:
+          value: 6
+          unit: weeks
       payout_schedules: []
     logistics:
       status: known
@@ -114,10 +139,14 @@ geography:
     - US
   states: []
   regions: []
-  notes: US participating MOD Pizza restaurants. Research reports Wake County presence; this does not certify all stores participate.
+  notes: >-
+    US participating MOD Pizza restaurants. Research reports Wake County presence; this does not certify all stores
+    participate.
 content:
   summary: MOD Pizza Community Fundraisers. Excludes tax, gift cards, retail, alcohol, refunds, and third-party delivery.
-  how_it_works: Request the provider's approval using its application or local contact process. Strictly prohibits flyering in or immediately adjacent to restaurant.
+  how_it_works: >-
+    Request the provider's approval using its application or local contact process. Strictly prohibits flyering in or
+    immediately adjacent to restaurant.
   best_for: []
   considerations:
     - Excludes tax, gift cards, retail, alcohol, refunds, and third-party delivery.
@@ -126,7 +155,7 @@ content:
 status:
   lifecycle: active
   first_verified_at: '2026-11-26'
-  last_verified_at: '2026-11-26'
+  last_verified_at: '2026-12-17'
   next_review_at: null
   inactive_since: null
   inactive_reason: null
