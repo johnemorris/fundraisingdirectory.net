@@ -1,0 +1,32 @@
+{
+  "generatedAt": "2026-12-17T17:09:21.592Z",
+  "durationMs": 1815,
+  "firstRun": false,
+  "activeProvidersCovered": 105,
+  "fundraisingProgramsCovered": 145,
+  "uniqueSourceUrlsDiscovered": 313,
+  "sourcesChecked": 15,
+  "countsByClassification": {
+    "baseline-established": 0,
+    "unchanged": 12,
+    "potential-content-change": 0,
+    "redirected": 0,
+    "temporarily-inaccessible": 0,
+    "broken-source": 0,
+    "manual-review-required": 3,
+    "unsupported-content-format": 0
+  },
+  "outstandingReviewItems": 100,
+  "newlyDetectedReviewItems": 0,
+  "resolvedReviewItems": 0,
+  "countsByPriority": {
+    "P1": 1,
+    "P2": 99,
+    "P3": 0
+  },
+  "providersLackingMonitorableSources": [],
+  "recommendedActions": [
+    "Review 1 P1 item(s) affecting financial terms, eligibility, or broken critical sources.",
+    "Schedule 99 P2 item(s) (redirects, access restrictions, or unsupported formats) in weekly maintenance."
+  ]
+}

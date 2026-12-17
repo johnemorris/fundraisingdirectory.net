@@ -167,6 +167,6 @@ The canonical schema (`src/data/providerSchema.ts`) already supports:
 - **Verification method / source type:** `verification.sources[].type`
 - **Verification status:** `verification.sources[].status` and `verification.sources[].supports[].status` (`current | stale | disputed | needs-recheck`)
 
-To support upcoming automated source monitoring without duplicating metadata:
-1. **HTTP / Content Change Tracking (future optional fields on `providerSourceSchema`):** Add optional `last_http_status`, `content_hash`, and `etag` so automated checks can detect 404/redirect/content drift without falsely updating `status.last_verified_at`.
-2. **Separation of Check vs. Factual Re-Verification:** Automated runners may update `sources[].checked_at` and flag `status: "needs-recheck"` when a page changes, but only human/editorial verification may update `status.last_verified_at`.
+To support automated source monitoring without duplicating metadata:
+1. **Implemented Workflow (`npm run providers:monitor`):** Automated checks are documented in [PROVIDER-SOURCE-MONITORING.md](file:///Users/mojo/repos/projects/fundraisingdirectory.net/docs/PROVIDER-SOURCE-MONITORING.md) and persist fingerprints, `ETag`/`Last-Modified`, and check timestamps in `reports/monitoring/source-monitor-state.json`.
+2. **Separation of Check vs. Factual Re-Verification:** Automated runners never modify `status.last_verified_at` or `src/content/providers/*.yaml`. Only manual verification after reviewing `reports/monitoring/manual-review-queue.md` updates `status.last_verified_at`.

@@ -295,8 +295,9 @@ const records = Astro.props.providers.map(({ data }) => structuredComparisonReco
   :global(.compare-table-wrap thead th) { position: sticky; top: 0; z-index: 2; background: var(--surface-alternate); color: var(--ink); font-weight: 700; vertical-align: middle; }
   :global(.compare-table-wrap thead th.compare-provider-th) { padding: 0.65rem 0.75rem 0.5rem; }
   :global(.compare-provider-header) { display: flex; flex-direction: column; align-items: center; gap: 0.35rem; min-height: 5.75rem; text-align: center; }
-  :global(.compare-provider-logo) { display: flex; align-items: center; justify-content: center; width: 100%; height: 2.35rem; }
-  :global(.compare-provider-logo .brand-logo) { height: 2.25rem; width: auto; max-width: 7.5rem; padding: 0.2rem 0.45rem; }
+  :global(.compare-provider-logo) { display: flex; align-items: center; justify-content: center; width: 100%; height: 2.5rem; }
+  :global(.compare-provider-logo .brand-logo),
+  :global(.compare-provider-logo .brand-logo[data-logo-size][data-logo-shape][data-logo-state]) { width: auto; min-width: 3.5rem; max-width: 8rem; height: 2.35rem; padding: 0.25rem 0.5rem; }
   :global(.compare-provider-logo img), :global(.compare-provider-logo svg) { max-width: 7rem; max-height: 1.85rem; width: auto; height: auto; object-fit: contain; }
   :global(.compare-provider-name) { color: var(--ink); font-weight: 700; font-size: 0.88rem; line-height: 1.25; text-decoration: none; }
   :global(.compare-provider-name:hover) { text-decoration: underline; }

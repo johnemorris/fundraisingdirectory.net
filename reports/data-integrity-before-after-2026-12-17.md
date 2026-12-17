@@ -3,7 +3,7 @@
 - **Active providers audited:** 105
 - **Active fundraising programs audited:** 145
 - **Unassessed providers remaining:** 0 (down from 5)
-- **Providers queued for outreach:** 90
+- **Providers queued for outreach:** 93
 
 ## Completeness Comparison
 
@@ -11,17 +11,17 @@
 |---|---:|---:|---:|---:|---:|
 | Original Baseline | 1517 | 603 | 505 | 2120 | **71.56%** |
 | Corrected Baseline (Applicability Fixed) | 1517 | 523 | 585 | 2040 | **74.36%** |
-| Final Enriched State | 1681 | 341 | 603 | 2022 | **83.14%** |
+| Final Enriched State | 1681 | 349 | 595 | 2030 | **82.81%** |
 
-- **Improvement vs. Original Baseline:** +11.58 percentage points
-- **Improvement vs. Corrected Baseline:** +8.78 percentage points (+164 verified populated cells)
-- **Research Disposition Coverage:** **87.69%**
+- **Improvement vs. Original Baseline:** +11.25 percentage points
+- **Improvement vs. Corrected Baseline:** +8.45 percentage points (+164 verified populated cells)
+- **Research Disposition Coverage:** **87.39%**
 
 ## Completeness by Comparison Section
 
 | Section | Known | Unavailable | Not Applicable | Verified Completeness |
 |---|---:|---:|---:|---:|
-| Pricing and financial terms | 218 | 128 | 179 | 63.0% |
+| Pricing and financial terms | 218 | 136 | 171 | 61.6% |
 | Timing and operations | 295 | 157 | 73 | 65.3% |
 | Eligibility and requirements | 218 | 0 | 202 | 100.0% |
 | Fundraising methods | 254 | 0 | 61 | 100.0% |
@@ -36,23 +36,23 @@
 | `restaurant-business-partnerships` | 31 | 467 | 99 | 209 | 82.5% |
 | `product-sales` | 31 | 530 | 115 | 130 | 82.2% |
 | `events-activities` | 25 | 402 | 91 | 132 | 81.5% |
-| `direct-donations` | 23 | 407 | 67 | 101 | 85.9% |
-| `crowdfunding` | 20 | 355 | 42 | 103 | 89.4% |
-| `peer-to-peer` | 15 | 263 | 38 | 74 | 87.4% |
+| `direct-donations` | 23 | 407 | 71 | 97 | 85.1% |
+| `crowdfunding` | 20 | 355 | 47 | 98 | 88.3% |
+| `peer-to-peer` | 15 | 263 | 39 | 73 | 87.1% |
 | `in-kind-resource-fundraising` | 12 | 176 | 48 | 76 | 78.6% |
 | `giving-matching` | 9 | 150 | 22 | 53 | 87.2% |
 | `everyday-passive-fundraising` | 6 | 105 | 14 | 31 | 88.2% |
-| `pledge-athon` | 5 | 87 | 16 | 22 | 84.5% |
+| `pledge-athon` | 5 | 87 | 17 | 21 | 83.7% |
 | `auctions` | 5 | 84 | 18 | 23 | 82.4% |
 | `collection-reuse-fundraising` | 4 | 60 | 11 | 29 | 84.5% |
 | `sponsorships` | 4 | 66 | 10 | 24 | 86.8% |
-| `grant-seeking` | 3 | 48 | 3 | 24 | 94.1% |
+| `grant-seeking` | 3 | 48 | 5 | 22 | 90.6% |
 
 ## Highest-Impact Remaining Gaps
 
 | Attribute | Known | Unavailable | Not Applicable |
 |---|---:|---:|---:|
-| `minimum-commitment` | 22 | 75 | 8 |
+| `minimum-commitment` | 22 | 83 | 0 |
 | `setup-lead-time` | 38 | 65 | 2 |
 | `payout-timing` | 39 | 60 | 6 |
 | `online-ordering` | 48 | 41 | 16 |

@@ -18,40 +18,40 @@
   },
   "finalMetrics": {
     "known": 1681,
-    "unavailable": 341,
-    "notApplicable": 603,
-    "applicable": 2022,
-    "verifiedCompletenessPct": 83.14,
-    "researchedUnknownCells": 92,
-    "unresolvedMissingCells": 249,
-    "researchDispositionCoveragePct": 87.69
+    "unavailable": 349,
+    "notApplicable": 595,
+    "applicable": 2030,
+    "verifiedCompletenessPct": 82.81,
+    "researchedUnknownCells": 93,
+    "unresolvedMissingCells": 256,
+    "researchDispositionCoveragePct": 87.39
   },
   "improvements": {
-    "vsOriginalBaselinePctPoints": 11.58,
-    "vsCorrectedBaselinePctPoints": 8.78,
+    "vsOriginalBaselinePctPoints": 11.25,
+    "vsCorrectedBaselinePctPoints": 8.45,
     "netNewlyPopulatedCells": 164,
-    "unavailableReduction": 262,
+    "unavailableReduction": 254,
     "unassessedProvidersRemaining": 0,
-    "providersRequiringOutreach": 90
+    "providersRequiringOutreach": 93
   },
   "byMethod": {
     "pledge-athon": {
       "providers": 5,
       "known": 87,
-      "unavailable": 16,
-      "notApplicable": 22
+      "unavailable": 17,
+      "notApplicable": 21
     },
     "peer-to-peer": {
       "providers": 15,
       "known": 263,
-      "unavailable": 38,
-      "notApplicable": 74
+      "unavailable": 39,
+      "notApplicable": 73
     },
     "crowdfunding": {
       "providers": 20,
       "known": 355,
-      "unavailable": 42,
-      "notApplicable": 103
+      "unavailable": 47,
+      "notApplicable": 98
     },
     "restaurant-business-partnerships": {
       "providers": 31,
@@ -74,8 +74,8 @@
     "direct-donations": {
       "providers": 23,
       "known": 407,
-      "unavailable": 67,
-      "notApplicable": 101
+      "unavailable": 71,
+      "notApplicable": 97
     },
     "auctions": {
       "providers": 5,
@@ -116,15 +116,15 @@
     "grant-seeking": {
       "providers": 3,
       "known": 48,
-      "unavailable": 3,
-      "notApplicable": 24
+      "unavailable": 5,
+      "notApplicable": 22
     }
   },
   "bySection": {
     "Pricing and financial terms": {
       "known": 218,
-      "unavailable": 128,
-      "notApplicable": 179
+      "unavailable": 136,
+      "notApplicable": 171
     },
     "Timing and operations": {
       "known": 295,
@@ -180,8 +180,8 @@
     },
     "minimum-commitment": {
       "known": 22,
-      "unavailable": 75,
-      "notApplicable": 8
+      "unavailable": 83,
+      "notApplicable": 0
     },
     "setup-lead-time": {
       "known": 38,
@@ -287,9 +287,9 @@
   "highestImpactRemainingGaps": [
     {
       "key": "minimum-commitment",
-      "unavailable": 75,
+      "unavailable": 83,
       "known": 22,
-      "notApplicable": 8
+      "notApplicable": 0
     },
     {
       "key": "setup-lead-time",
@@ -638,6 +638,17 @@
       "completenessPct": 75
     },
     {
+      "slug": "graham-pelton",
+      "name": "Graham-Pelton",
+      "methods": [
+        "direct-donations"
+      ],
+      "known": 16,
+      "unavailable": 5,
+      "notApplicable": 4,
+      "completenessPct": 76.2
+    },
+    {
       "slug": "alpaca-chicken",
       "name": "Alpaca Chicken",
       "methods": [
@@ -696,6 +707,18 @@
       "completenessPct": 78.9
     },
     {
+      "slug": "snap-raise",
+      "name": "Snap! Raise",
+      "methods": [
+        "crowdfunding",
+        "direct-donations"
+      ],
+      "known": 15,
+      "unavailable": 4,
+      "notApplicable": 6,
+      "completenessPct": 78.9
+    },
+    {
       "slug": "autobell-car-wash",
       "name": "Autobell Car Wash",
       "methods": [
@@ -712,17 +735,6 @@
       "methods": [
         "product-sales",
         "events-activities"
-      ],
-      "known": 16,
-      "unavailable": 4,
-      "notApplicable": 5,
-      "completenessPct": 80
-    },
-    {
-      "slug": "graham-pelton",
-      "name": "Graham-Pelton",
-      "methods": [
-        "direct-donations"
       ],
       "known": 16,
       "unavailable": 4,
@@ -843,18 +855,6 @@
       "completenessPct": 83.3
     },
     {
-      "slug": "snap-raise",
-      "name": "Snap! Raise",
-      "methods": [
-        "crowdfunding",
-        "direct-donations"
-      ],
-      "known": 15,
-      "unavailable": 3,
-      "notApplicable": 7,
-      "completenessPct": 83.3
-    },
-    {
       "slug": "zaxby-s",
       "name": "Zaxby's",
       "methods": [
@@ -883,6 +883,17 @@
       "methods": [
         "restaurant-business-partnerships",
         "product-sales"
+      ],
+      "known": 16,
+      "unavailable": 3,
+      "notApplicable": 6,
+      "completenessPct": 84.2
+    },
+    {
+      "slug": "seedosity",
+      "name": "Seedosity",
+      "methods": [
+        "crowdfunding"
       ],
       "known": 16,
       "unavailable": 3,
@@ -1083,6 +1094,17 @@
       "completenessPct": 88.9
     },
     {
+      "slug": "instrumentl",
+      "name": "Instrumentl",
+      "methods": [
+        "grant-seeking"
+      ],
+      "known": 16,
+      "unavailable": 2,
+      "notApplicable": 7,
+      "completenessPct": 88.9
+    },
+    {
       "slug": "kendra-scott",
       "name": "Kendra Scott",
       "methods": [
@@ -1120,17 +1142,6 @@
       "name": "Panda Express",
       "methods": [
         "restaurant-business-partnerships"
-      ],
-      "known": 16,
-      "unavailable": 2,
-      "notApplicable": 7,
-      "completenessPct": 88.9
-    },
-    {
-      "slug": "seedosity",
-      "name": "Seedosity",
-      "methods": [
-        "crowdfunding"
       ],
       "known": 16,
       "unavailable": 2,
@@ -1241,6 +1252,18 @@
       "completenessPct": 90
     },
     {
+      "slug": "donorschoose",
+      "name": "DonorsChoose",
+      "methods": [
+        "crowdfunding",
+        "direct-donations"
+      ],
+      "known": 18,
+      "unavailable": 2,
+      "notApplicable": 5,
+      "completenessPct": 90
+    },
+    {
       "slug": "tiltify",
       "name": "Tiltify",
       "methods": [
@@ -1330,6 +1353,17 @@
       "completenessPct": 91.3
     },
     {
+      "slug": "grantstation",
+      "name": "GrantStation",
+      "methods": [
+        "grant-seeking"
+      ],
+      "known": 15,
+      "unavailable": 1,
+      "notApplicable": 9,
+      "completenessPct": 93.8
+    },
+    {
       "slug": "cars-vehicle-donation",
       "name": "CARS",
       "methods": [
@@ -1342,15 +1376,17 @@
       "completenessPct": 94.1
     },
     {
-      "slug": "instrumentl",
-      "name": "Instrumentl",
+      "slug": "99pledges",
+      "name": "99Pledges",
       "methods": [
-        "grant-seeking"
+        "pledge-athon",
+        "peer-to-peer",
+        "crowdfunding"
       ],
-      "known": 16,
+      "known": 17,
       "unavailable": 1,
-      "notApplicable": 8,
-      "completenessPct": 94.1
+      "notApplicable": 7,
+      "completenessPct": 94.4
     },
     {
       "slug": "chuck-e-cheese",
@@ -1397,18 +1433,6 @@
       "completenessPct": 94.4
     },
     {
-      "slug": "donorschoose",
-      "name": "DonorsChoose",
-      "methods": [
-        "crowdfunding",
-        "direct-donations"
-      ],
-      "known": 18,
-      "unavailable": 1,
-      "notApplicable": 6,
-      "completenessPct": 94.7
-    },
-    {
       "slug": "globalgiving",
       "name": "GlobalGiving",
       "methods": [
@@ -1416,6 +1440,18 @@
         "crowdfunding",
         "peer-to-peer",
         "giving-matching"
+      ],
+      "known": 18,
+      "unavailable": 1,
+      "notApplicable": 6,
+      "completenessPct": 94.7
+    },
+    {
+      "slug": "gofundme",
+      "name": "GoFundMe",
+      "methods": [
+        "crowdfunding",
+        "direct-donations"
       ],
       "known": 18,
       "unavailable": 1,
@@ -1526,19 +1562,6 @@
       "completenessPct": 95.8
     },
     {
-      "slug": "99pledges",
-      "name": "99Pledges",
-      "methods": [
-        "pledge-athon",
-        "peer-to-peer",
-        "crowdfunding"
-      ],
-      "known": 17,
-      "unavailable": 0,
-      "notApplicable": 8,
-      "completenessPct": 100
-    },
-    {
       "slug": "buffalo-wild-wings",
       "name": "Buffalo Wild Wings",
       "methods": [
@@ -1559,29 +1582,6 @@
       "known": 18,
       "unavailable": 0,
       "notApplicable": 7,
-      "completenessPct": 100
-    },
-    {
-      "slug": "gofundme",
-      "name": "GoFundMe",
-      "methods": [
-        "crowdfunding",
-        "direct-donations"
-      ],
-      "known": 18,
-      "unavailable": 0,
-      "notApplicable": 7,
-      "completenessPct": 100
-    },
-    {
-      "slug": "grantstation",
-      "name": "GrantStation",
-      "methods": [
-        "grant-seeking"
-      ],
-      "known": 15,
-      "unavailable": 0,
-      "notApplicable": 10,
       "completenessPct": 100
     },
     {
