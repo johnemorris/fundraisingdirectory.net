@@ -58,14 +58,7 @@ const isVerified = hasVerifiedResearchSources(verification);
         <div class="at-a-glance-row" data-slot={row.slot}>
           <dt>{row.label}</dt>
           <dd class:list={[{ "is-missing": row.missing }]} title={row.missing ? row.ariaLabel : undefined}>
-            {row.missing ? (
-              <>
-                <span aria-hidden="true">—</span>
-                <span class="sr-only">{row.ariaLabel}</span>
-              </>
-            ) : (
-              row.value
-            )}
+            {row.value}
           </dd>
         </div>
       ))}
