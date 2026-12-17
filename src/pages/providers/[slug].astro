@@ -136,7 +136,7 @@ const sharedEconomicsRows = provider.data.economics?.status === "known"
             <div class="external-cta-group">
               <a class="button button-primary provider-visit-link" href={outboundUrl} target="_blank" rel={outboundRel} aria-label={`Visit ${identity.name} website (opens in a new tab)`} data-analytics-provider-outbound data-provider-id={provider.data.meta.id} data-provider-slug={identity.slug} data-placement="profile_top">Visit Provider <span aria-hidden="true">↗</span></a>
               <span class="external-note">Opens the provider's website. FundraisingDirectory.net is independent and is not the provider.</span>
-              <span class="verified-date">Last verified {formatDate(status.last_verified_at)}</span>
+              <span class="verified-date">Last reviewed {status.last_verified_at ? formatDate(status.last_verified_at) : "Pending review"}</span>
             </div>
           </div>
           {affiliation.disclosure_required && <p class="affiliate-disclosure">FundraisingDirectory.net may receive compensation if you visit or use this provider through certain links.</p>}
@@ -258,7 +258,7 @@ const sharedEconomicsRows = provider.data.economics?.status === "known"
         </div>
       </details>
 
-      <footer class="provider-disclaimer"><strong>Independent directory notice:</strong> FundraisingDirectory.net is an information and discovery resource. Unless explicitly disclosed, it is not affiliated with, endorsed by, or responsible for listed fundraising providers. Organizations are responsible for evaluating providers and conducting their own transactions.</footer>
+      <footer class="provider-disclaimer"><strong>Independent directory notice:</strong> Fundraising terms may change. Confirm current details with the provider. FundraisingDirectory.net is an information and discovery resource and is not affiliated with, endorsed by, or responsible for listed fundraising providers unless explicitly disclosed.</footer>
         </>
       )}
     </article>

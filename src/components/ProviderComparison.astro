@@ -13,7 +13,8 @@ const records = Astro.props.providers.map(({ data }) => structuredComparisonReco
     </div>
     <button type="button" class="button compare-collapse-button" data-compare-collapse>Collapse comparison</button>
   </div>
-  <p class="compare-panel-note">Platform fees, processing fees, and product profits describe different economic models. Unavailable means a term could not be verified; Not applicable means the attribute does not apply.</p>
+  <p class="compare-panel-note">Platform fees, processing fees, and product profits describe different economic models. Not disclosed indicates information that was not publicly available in the official sources reviewed. Pending verification indicates research is in progress, and Contact provider indicates custom or location-specific terms.</p>
+  <p class="compare-disclaimer">Fundraising terms may change. Confirm current details with the provider.</p>
   <div class="compare-sections" data-compare-sections></div>
   <noscript><p>Comparison requires JavaScript. Each provider profile includes program financial terms and source links.</p></noscript>
   <script type="application/json" data-comparison-records set:html={JSON.stringify({ records, sections: COMPARISON_SECTIONS }).replaceAll("<", "\\u003c")} />
@@ -46,7 +47,7 @@ const records = Astro.props.providers.map(({ data }) => structuredComparisonReco
 
     const renderCell = (td: HTMLTableCellElement, cell: ComparisonCell | undefined) => {
       if (!cell) {
-        td.textContent = "Unavailable";
+        td.textContent = "Pending verification";
         td.classList.add("is-unavailable");
         return;
       }
@@ -109,13 +110,22 @@ const records = Astro.props.providers.map(({ data }) => structuredComparisonReco
       if (chosen.length < 2) return;
 
       sections.forEach((section) => {
+        const visibleRows = section.rows.filter((row) =>
+          chosen.some((record) => record.cells[row.key]?.state !== "not-applicable"),
+        );
+        if (visibleRows.length === 0) return;
+
+        const hasKnownCell = visibleRows.some((row) =>
+          chosen.some((record) => record.cells[row.key]?.state === "known"),
+        );
+
         const details = document.createElement("details");
         details.className = "compare-section";
         details.dataset.compareSection = section.id;
-        details.open = openState.get(section.id) ?? section.defaultOpen;
+        details.open = openState.get(section.id) ?? (hasKnownCell ? section.defaultOpen : false);
 
         const summary = document.createElement("summary");
-        summary.textContent = section.title;
+        summary.textContent = hasKnownCell ? section.title : `${section.title} (no verified details)`;
         details.append(summary);
 
         const wrap = document.createElement("div");
@@ -138,14 +148,19 @@ const records = Astro.props.providers.map(({ data }) => structuredComparisonReco
           const a = document.createElement("a");
           a.href = record.href;
           a.textContent = record.name;
-          th.append(cloneBrandLogo(record.slug), a);
+          const reviewed = document.createElement("small");
+          reviewed.className = "compare-provider-reviewed";
+          reviewed.textContent = record.lastReviewedAt
+            ? `Last reviewed ${record.lastReviewedAt}`
+            : "Pending review";
+          th.append(cloneBrandLogo(record.slug), a, reviewed);
           headRow.append(th);
         });
         thead.append(headRow);
         table.append(thead);
 
         const tbody = document.createElement("tbody");
-        section.rows.forEach((row) => {
+        visibleRows.forEach((row) => {
           const tr = document.createElement("tr");
           const th = document.createElement("th");
           th.scope = "row";

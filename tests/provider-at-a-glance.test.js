@@ -228,7 +228,7 @@ test("structured comparison schema aligns 7 sections and distinguishes known, un
 
   const snapRaise = structuredComparisonRecord(loadProvider("snap-raise"));
   assert.equal(snapRaise.cells["platform-fee"].state, "unavailable");
-  assert.equal(snapRaise.cells["platform-fee"].value, "Unavailable");
+  assert.equal(snapRaise.cells["platform-fee"].value, "Contact provider");
 
   const gaps = collectProviderComparisonDataGaps([loadProvider("99pledges"), loadProvider("snap-raise")]);
   assert.ok(gaps.some((entry) => entry.slug === "snap-raise" && entry.missingAttributes.length > 0));

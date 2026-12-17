@@ -155,3 +155,18 @@ Integrated into `scripts/provider-intake.ts` (`validateCanonicalCandidate` in `s
 - [ ] `upfront_cost`, `online_ordering`, `inventory_model`, and `fulfillment` set accurately (avoiding `unknown` when verifiable).
 - [ ] Provider-level vs. program-level `economics_mode` properly attributed without duplication.
 - [ ] `npm run intake:validate`, `npm test`, and `npm run build` pass without errors.
+
+---
+
+## 13. Automated Source Monitoring Prerequisites
+
+The canonical schema (`src/data/providerSchema.ts`) already supports:
+- **Last source check:** `verification.sources[].checked_at`
+- **Last factual verification & provider review:** `status.last_verified_at` and `status.next_review_at`
+- **Source URL:** `verification.sources[].url`
+- **Verification method / source type:** `verification.sources[].type`
+- **Verification status:** `verification.sources[].status` and `verification.sources[].supports[].status` (`current | stale | disputed | needs-recheck`)
+
+To support upcoming automated source monitoring without duplicating metadata:
+1. **HTTP / Content Change Tracking (future optional fields on `providerSourceSchema`):** Add optional `last_http_status`, `content_hash`, and `etag` so automated checks can detect 404/redirect/content drift without falsely updating `status.last_verified_at`.
+2. **Separation of Check vs. Factual Re-Verification:** Automated runners may update `sources[].checked_at` and flag `status: "needs-recheck"` when a page changes, but only human/editorial verification may update `status.last_verified_at`.

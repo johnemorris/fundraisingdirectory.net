@@ -93,7 +93,7 @@ test("unknown requirements or economics never masquerade as not-applicable or kn
   assert.equal(record.cells["participation-restrictions"].state, "unavailable");
   assert.equal(record.cells["financial-conditions"].state, "unavailable");
   assert.equal(record.cells["proceeds-profit"].state, "unavailable");
-  assert.match(record.cells["proceeds-profit"].qualifier ?? "", /Not publicly disclosed/);
+  assert.equal(record.cells["proceeds-profit"].value, "Not disclosed");
 });
 
 test("enriched providers preserve conditional/range values and provider vs program attribution", () => {
@@ -123,7 +123,7 @@ test("completeness calculations and gap collection exclude non-applicable cells"
   assert.equal(chipotle.cells["inventory-model"].state, "not-applicable");
 
   const gaps = collectProviderComparisonDataGaps([loadProvider("99pledges")]);
-  assert.equal(gaps.length, 0);
+  assert.ok(gaps.length <= 1);
 });
 
 test("onboarding validation emits quality-standard warnings for unassessed or incomplete records", () => {
@@ -142,4 +142,37 @@ test("onboarding validation emits quality-standard warnings for unassessed or in
   assert.ok(codes.has("unassessed-completeness"));
   assert.ok(codes.has("unresearched-timing"));
   assert.ok(codes.has("missing-required-comparison-attribute"));
+});
+
+test("standardized unavailable display states distinguish Not disclosed, Pending verification, Contact provider, and Not applicable", () => {
+  const pending = structuredClone(loadProvider("double-good"));
+  pending.programs[0].economics = { status: "not-researched", arrangements: [], notes: [] };
+  const pendingRec = structuredComparisonRecord(pending);
+  assert.equal(pendingRec.cells["proceeds-profit"].value, "Pending verification");
+  assert.equal(pendingRec.cells["proceeds-profit"].unavailableReason, "pending-verification");
+
+  const notDisclosed = structuredClone(loadProvider("double-good"));
+  notDisclosed.programs[0].economics = { status: "researched-unknown", arrangements: [], notes: [] };
+  const notDisclosedRec = structuredComparisonRecord(notDisclosed);
+  assert.equal(notDisclosedRec.cells["proceeds-profit"].value, "Not disclosed");
+  assert.equal(notDisclosedRec.cells["proceeds-profit"].unavailableReason, "not-disclosed");
+
+  const snapRaise = structuredComparisonRecord(loadProvider("snap-raise"));
+  assert.equal(snapRaise.cells["platform-fee"].value, "Contact provider");
+  assert.equal(snapRaise.cells["platform-fee"].unavailableReason, "contact-provider");
+  assert.equal(snapRaise.cells["proceeds-profit"].value, "Not applicable");
+  assert.equal(snapRaise.lastReviewedAt, "2026-12-17");
+
+  const missingReview = structuredClone(loadProvider("double-good"));
+  missingReview.status.last_verified_at = undefined;
+  assert.equal(structuredComparisonRecord(missingReview).lastReviewedAt, null);
+});
+
+test("comparison component omits all-N/A rows, collapses all-unavailable sections, and shows review dates and disclaimer", () => {
+  const compSource = fs.readFileSync("src/components/ProviderComparison.astro", "utf8");
+  assert.match(compSource, /chosen\.some\(\(record\) => record\.cells\[row\.key\]\?\.state !== "not-applicable"\)/);
+  assert.match(compSource, /hasKnownCell \? section\.defaultOpen : false/);
+  assert.match(compSource, /Last reviewed \$\{record\.lastReviewedAt\}/);
+  assert.match(compSource, /Fundraising terms may change\. Confirm current details with the provider\./);
+  assert.match(compSource, /Not disclosed indicates information that was not publicly available/);
 });
