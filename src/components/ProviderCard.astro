@@ -1,0 +1,104 @@
+---
+import type { CollectionEntry } from "astro:content";
+import BrandLogo from "./BrandLogo.astro";
+import ProviderAtAGlanceChips from "./ProviderAtAGlanceChips.astro";
+import { buildProviderAtAGlanceChips, type ProviderAtAGlanceChip } from "../data/providerAtAGlance";
+import { formatProviderLabel } from "../data/providerLabels";
+import { providerProfilePath } from "../data/providerLinks";
+import { hasVerifiedResearchSources } from "../data/providerPresentation";
+import { semanticClass, semanticToneClass } from "../data/semanticTaxonomy";
+import { buildProviderSearchText } from "../lib/providerSearch";
+
+interface Props {
+  provider: CollectionEntry<"providers">["data"];
+  atAGlanceChips?: ProviderAtAGlanceChip[];
+  interactiveTags?: boolean;
+  showCompare?: boolean;
+  showResearchStatus?: boolean;
+  showEaseBadge?: boolean;
+}
+
+const {
+  provider,
+  atAGlanceChips = buildProviderAtAGlanceChips(provider),
+  interactiveTags = true,
+  showCompare = true,
+  showResearchStatus = true,
+  showEaseBadge = true,
+} = Astro.props;
+
+const { identity, classification, content, programs, geography, verification } = provider;
+
+const easeRank = { easy: 1, moderate: 2, "hands-on": 3 } as const;
+const easeLabel = { easy: "Easy", moderate: "Moderate", "hands-on": "Hands-On" } as const;
+const ratedPrograms = programs.filter(
+  (program): program is typeof program & { ease_to_raise: keyof typeof easeRank } => program.ease_to_raise !== null,
+);
+const ease = [...ratedPrograms].sort((a, b) => easeRank[a.ease_to_raise] - easeRank[b.ease_to_raise])[0]?.ease_to_raise ?? null;
+const visibleOrganizations = classification.organizations.length <= 3 ? classification.organizations : [];
+---
+
+<article
+  class:list={["provider-card", semanticToneClass("method", classification.methods[0])]}
+  data-organizations={classification.organizations.join(",")}
+  data-methods={classification.methods.join(",")}
+  data-products={classification.products_services.join(",")}
+  data-search-text={buildProviderSearchText(provider)}
+>
+  <BrandLogo brandId={identity.brand_id} name={identity.name} />
+  <div class="provider-card-top">
+    <div>
+      {showResearchStatus && hasVerifiedResearchSources(verification) && (
+        <p class="provider-research"><span aria-hidden="true">✓</span> Sources checked</p>
+      )}
+      <h2><a class="provider-name-link" href={providerProfilePath(identity.slug)}>{identity.name}</a></h2>
+    </div>
+    {showEaseBadge && ease && (
+      <span class={`ease-badge ease-${ease}`}><span class="ease-dot" aria-hidden="true" />{easeLabel[ease]}</span>
+    )}
+  </div>
+  <p class="provider-summary">{content.summary}</p>
+  <div class="provider-at-a-glance">
+    <ProviderAtAGlanceChips chips={atAGlanceChips} />
+  </div>
+  <div class="provider-metadata">
+    <div class="tag-group">
+      <strong>Methods</strong>
+      <div class="tags">
+        {classification.methods.map((method) =>
+          interactiveTags ? (
+            <button class={semanticClass("method", method)} type="button" data-filter-kind="method" data-filter-value={method}>
+              {formatProviderLabel(method)}
+            </button>
+          ) : (
+            <span class={semanticClass("method", method)}>{formatProviderLabel(method)}</span>
+          ),
+        )}
+      </div>
+    </div>
+    {visibleOrganizations.length > 0 && (
+      <div class="tag-group">
+        <strong>Supported organizers</strong>
+        <div class="tags">
+          {classification.organizations.slice(0, 3).map((org) =>
+            interactiveTags ? (
+              <button class={semanticClass("group", org)} type="button" data-filter-kind="group" data-filter-value={org}>
+                {formatProviderLabel(org)}
+              </button>
+            ) : (
+              <span class={semanticClass("group", org)}>{formatProviderLabel(org)}</span>
+            ),
+          )}
+        </div>
+      </div>
+    )}
+  </div>
+  <div class="provider-card-footer">
+    <span>{geography.scope.map(formatProviderLabel).join(" · ")}</span>
+    {showCompare && (
+      <label class="compare-choice">
+        <input type="checkbox" data-compare-slug={identity.slug} /> Compare <span class="sr-only">{identity.name}</span>
+      </label>
+    )}
+  </div>
+</article>

@@ -93,8 +93,14 @@ test("surfaces eligibility restrictions and alternative operational facts", () =
   );
 });
 
-test("shared ProviderDirectory component renders ProviderAtAGlanceChips", () => {
+test("canonical ProviderCard is reused by ProviderDirectory and Finder serialization", () => {
+  const cardSource = fs.readFileSync("src/components/ProviderCard.astro", "utf8");
   const directorySource = fs.readFileSync("src/components/directory/ProviderDirectory.astro", "utf8");
-  assert.match(directorySource, /ProviderAtAGlanceChips/);
-  assert.match(directorySource, /buildProviderAtAGlanceChips/);
+  const finderSource = fs.readFileSync("src/data/finderProviders.ts", "utf8");
+
+  assert.match(cardSource, /ProviderAtAGlanceChips/);
+  assert.match(cardSource, /buildProviderAtAGlanceChips/);
+  assert.match(directorySource, /import ProviderCard from "\.\.\/\.\.\/components\/ProviderCard\.astro"/);
+  assert.doesNotMatch(directorySource, /<article class:list=\{\["provider-card"/);
+  assert.match(finderSource, /buildProviderAtAGlanceChips/);
 });

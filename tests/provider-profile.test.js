@@ -190,9 +190,13 @@ test("research verification status is independent of logo availability and omits
   assert.equal(hasVerifiedResearchSources({ ...beacon.verification, review_status: "stale" }), false);
   assert.equal(hasVerifiedResearchSources({ ...bricks.verification, sources: [] }), false);
 
-  const directorySource = await readFile("src/components/directory/ProviderDirectory.astro", "utf8");
+  const [directorySource, cardSource] = await Promise.all([
+    readFile("src/components/directory/ProviderDirectory.astro", "utf8"),
+    readFile("src/components/ProviderCard.astro", "utf8"),
+  ]);
   assert.doesNotMatch(directorySource, /Research in progress/);
-  assert.match(directorySource, /hasVerifiedResearchSources/);
+  assert.doesNotMatch(cardSource, /Research in progress/);
+  assert.match(cardSource, /hasVerifiedResearchSources/);
 });
 
 test("shared provider cards use CSS Grid subgrid alignment globally without directory-index flex override", async () => {

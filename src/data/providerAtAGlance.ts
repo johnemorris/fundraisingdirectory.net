@@ -35,6 +35,28 @@ export type ProviderChipIcon =
 
 export type ProviderChipTone = "teal" | "blue" | "purple" | "warm" | "neutral";
 
+export const AT_A_GLANCE_ICON_PATHS: Record<ProviderChipIcon, readonly string[]> = {
+  benefit: ["M3 17l6-6 4 4 7-7", "M14 8h6v6"],
+  fee: ["M4 5h16v14l-3-2-3 2-2-2-2 2-3-2-3 2V5Z", "M8 10h8", "M8 14h5"],
+  upfront: ["M12 2v20", "M17 6H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"],
+  minimum: ["M4 7l8-4 8 4-8 4-8-4Z", "M4 12l8 4 8-4", "M4 17l8 4 8-4"],
+  timing: ["M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Z", "M12 7v5l3 2"],
+  eligibility: ["M12 3l7 3v5c0 4.5-3 8.4-7 10-4-1.6-7-5.5-7-10V6l7-3Z", "M9.5 12l1.8 1.8 3.7-3.8"],
+  fulfillment: [
+    "M3 7h11v9H3V7Z",
+    "M14 10h4l3 3v3h-7v-6Z",
+    "M7.5 18.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z",
+    "M17.5 18.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z",
+  ],
+  geography: [
+    "M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Z",
+    "M3.6 9h16.8",
+    "M3.6 15h16.8",
+    "M12 3a14 14 0 0 1 0 18",
+    "M12 3a14 14 0 0 0 0 18",
+  ],
+};
+
 export interface ProviderAtAGlanceChip {
   kind: ProviderChipKind;
   icon: ProviderChipIcon;
@@ -391,7 +413,7 @@ export function buildProviderAtAGlanceChips(
   if (maxChips <= 0) return [];
 
   // Do not surface unverified, stale, disputed, or needs-recheck provider claims as verified facts.
-  if (!hasVerifiedResearchSources(provider.verification)) {
+  if (!provider.verification || !hasVerifiedResearchSources(provider.verification)) {
     return [];
   }
 

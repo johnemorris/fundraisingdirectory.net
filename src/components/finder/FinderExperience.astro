@@ -235,6 +235,7 @@ const providerJson = JSON.stringify(providers).replaceAll("<", "\\u003c");
   import { cloneBrandLogo } from "../../lib/brandLogo";
   import { rankMethodMatches, rankProviderMatches } from "../../lib/finderScoring.js";
   import { formatProviderLabel } from "../../data/providerLabels";
+  import { AT_A_GLANCE_ICON_PATHS, type ProviderAtAGlanceChip } from "../../data/providerAtAGlance";
 
   const form = document.querySelector<HTMLFormElement>("[data-finder-form]");
   const steps = Array.from(document.querySelectorAll<HTMLFieldSetElement>("[data-finder-step]"));
@@ -491,6 +492,42 @@ const providerJson = JSON.stringify(providers).replaceAll("<", "\\u003c");
       }
     }
 
+    const chipsBySlug = new Map<string, ProviderAtAGlanceChip[]>(
+      providers.map((provider) => [provider.identity.slug, provider.atAGlanceChips ?? []]),
+    );
+
+    const buildAtAGlanceList = (chips: ProviderAtAGlanceChip[]) => {
+      if (!chips.length) return null;
+      const list = element("ul", "at-a-glance-list finder-at-a-glance");
+      list.setAttribute("aria-label", "At-a-glance provider facts");
+      const svgNs = "http://www.w3.org/2000/svg";
+      chips.slice(0, 3).forEach((chip) => {
+        const li = element("li", `at-a-glance-chip tone-${chip.tone}`);
+        li.setAttribute("aria-label", chip.ariaLabel);
+        const svg = document.createElementNS(svgNs, "svg");
+        svg.setAttribute("class", "at-a-glance-icon");
+        svg.setAttribute("viewBox", "0 0 24 24");
+        svg.setAttribute("fill", "none");
+        svg.setAttribute("stroke", "currentColor");
+        svg.setAttribute("stroke-width", "1.8");
+        svg.setAttribute("stroke-linecap", "round");
+        svg.setAttribute("stroke-linejoin", "round");
+        svg.setAttribute("aria-hidden", "true");
+        (AT_A_GLANCE_ICON_PATHS[chip.icon] ?? []).forEach((d) => {
+          const path = document.createElementNS(svgNs, "path");
+          path.setAttribute("d", d);
+          svg.append(path);
+        });
+        const text = element("span", "at-a-glance-text");
+        const labelSpan = element("span", "at-a-glance-label", `${chip.label}:`);
+        const valueStrong = element("strong", "at-a-glance-value", chip.value);
+        text.append(labelSpan, " ", valueStrong);
+        li.append(svg, text);
+        list.append(li);
+      });
+      return list;
+    };
+
     matches.forEach((match) => {
       const item = element("li", "finder-provider-result");
       const cardLink = element("a", "finder-provider-card-link");
@@ -513,7 +550,10 @@ const providerJson = JSON.stringify(providers).replaceAll("<", "\\u003c");
         wrap.append(element("dt", undefined, term), element("dd", undefined, value));
         facts.append(wrap);
       });
-      cardLink.append(cloneBrandLogo(match.providerSlug), top, program, reasons, facts);
+      cardLink.append(cloneBrandLogo(match.providerSlug), top, program);
+      const atAGlanceList = buildAtAGlanceList(chipsBySlug.get(match.providerSlug) ?? []);
+      if (atAGlanceList) cardLink.append(atAGlanceList);
+      cardLink.append(reasons, facts);
       if (match.matchedConstraints.length) {
         const constraints = element("div", "finder-matched-constraints");
         match.matchedConstraints.forEach((value) => constraints.append(element("span", undefined, value)));

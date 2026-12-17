@@ -1,3 +1,5 @@
+@use "at-a-glance";
+
 .finder-experience {
   padding: 1.5rem 0 6rem;
   background:
@@ -637,6 +639,10 @@
     font-size: 0.78rem;
     font-weight: 400;
     line-height: 1.45;
+  }
+
+  .finder-at-a-glance {
+    margin-top: 0.75rem;
   }
 
   .finder-provider-facts {

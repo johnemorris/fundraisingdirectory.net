@@ -1,4 +1,5 @@
 import type { CanonicalProvider } from "./providerSchema.ts";
+import { buildProviderAtAGlanceChips } from "./providerAtAGlance.ts";
 import { providerProfilePath } from "./providerLinks.ts";
 
 /**
@@ -33,5 +34,6 @@ export function serializeFinderProvider(data: CanonicalProvider) {
       },
     })),
     geography: data.geography,
+    atAGlanceChips: buildProviderAtAGlanceChips(data),
   };
 }
