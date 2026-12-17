@@ -4096,7 +4096,12 @@
         "path": "/brands/brand-seedosity/primary.png",
         "width": 782,
         "height": 190,
-        "sha256": "eefc317542d751c6f17b473a00f330f2f35aa1ac42149f40fd7b4a8a056d9efc"
+        "sha256": "eefc317542d751c6f17b473a00f330f2f35aa1ac42149f40fd7b4a8a056d9efc",
+        "optimization": {
+          "method": "Official PNG wordmark retained unmodified",
+          "original_bytes": 59824,
+          "output_bytes": 59824
+        }
       }
     }
   ]
