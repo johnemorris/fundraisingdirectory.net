@@ -22,6 +22,7 @@ export async function GET() {
     "/providers/schools/",
     SITE_ROUTES.commemorativeKeepsakes,
     SITE_ROUTES.crowdfunding,
+    SITE_ROUTES.productSales,
     "/how-we-research/",
     SITE_ROUTES.wakeCounty,
     SITE_ROUTES.ideas,
@@ -40,7 +41,7 @@ export async function GET() {
 
   const urls = [...new Set(paths)]
     .map((path) => {
-      const lastmod = path === SITE_ROUTES.wakeCounty ? "2026-11-28" : path === SITE_ROUTES.commemorativeKeepsakes ? "2026-12-15" : path === SITE_ROUTES.crowdfunding ? "2026-12-17" : ["/providers/schools/", "/how-we-research/"].includes(path) ? "2026-11-20" : modifiedDates.get(path);
+      const lastmod = path === SITE_ROUTES.wakeCounty ? "2026-11-28" : path === SITE_ROUTES.commemorativeKeepsakes ? "2026-12-15" : [SITE_ROUTES.crowdfunding, SITE_ROUTES.productSales].includes(path) ? "2026-12-17" : ["/providers/schools/", "/how-we-research/"].includes(path) ? "2026-11-20" : modifiedDates.get(path);
       return `  <url><loc>${new URL(path, SITE_ROUTES.origin).href}</loc>${lastmod ? `<lastmod>${lastmod}</lastmod>` : ""}</url>`;
     })
     .join("\n");

@@ -1,4 +1,5 @@
 import { legacyRoutes } from "../src/data/legacyRoutes.js";
+import { resolveStandaloneMethodRedirect } from "../src/data/categoryRoutes.js";
 
 const legacyRouteLookup = new Map(
   legacyRoutes.flatMap((route) => {
@@ -23,6 +24,15 @@ export function resolveLegacyCanonicalPath(pathname) {
 async function serve(request, env) {
   const url = new URL(request.url);
   const pathname = url.pathname;
+
+  if (pathname === "/providers/" || pathname === "/providers") {
+    const canonicalCategoryPath = resolveStandaloneMethodRedirect(url.searchParams);
+    if (canonicalCategoryPath) {
+      url.pathname = canonicalCategoryPath;
+      url.search = "";
+      return Response.redirect(url.toString(), 301);
+    }
+  }
 
   const canonicalPath = resolveLegacyCanonicalPath(pathname);
 

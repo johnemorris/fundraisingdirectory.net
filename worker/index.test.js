@@ -196,3 +196,25 @@ test("staging prevents indexing on assets, redirects and 404s without changing p
   const replacement=await worker.fetch(new Request('https://staging.example/robots.txt'),{ASSETS:compressedAssets,STAGING_NOINDEX:'true'});
   assert.equal(replacement.headers.get('Content-Encoding'),null);assert.equal(replacement.headers.get('Content-Length'),null);assert.equal(replacement.headers.get('ETag'),null);
 });
+
+test("redirects standalone crowdfunding and product-sales query URLs without breaking combined filters", async () => {
+  for (const [query, target] of [
+    ["?method=crowdfunding", "https://fundraisingdirectory.net/fundraisers/crowdfunding/"],
+    ["?method=product-sales", "https://fundraisingdirectory.net/fundraisers/product-sales/"],
+  ]) {
+    const res = await worker.fetch(new Request(`https://fundraisingdirectory.net/providers/${query}`), { ASSETS: assets });
+    assert.equal(res.status, 301);
+    assert.equal(res.headers.get("location"), target);
+  }
+
+  for (const query of [
+    "?method=crowdfunding&group=schools",
+    "?method=product-sales&compare=bonfire",
+    "?method=events-activities",
+  ]) {
+    const res = await worker.fetch(new Request(`https://fundraisingdirectory.net/providers/${query}`), {
+      ASSETS: { fetch: async () => new Response("ok", { status: 200 }) },
+    });
+    assert.equal(res.status, 200);
+  }
+});
