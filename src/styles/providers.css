@@ -361,7 +361,9 @@
   inset: 0;
   content: "";
 }
-.provider-card button {
+.provider-card button,
+.provider-card .compare-choice,
+.provider-card a:not(.provider-name-link) {
   position: relative;
   z-index: 2;
 }
@@ -478,6 +480,18 @@ button.semantic-group:disabled {
   border-top: 1px solid var(--provider-border);
   color: var(--text-muted);
   font-size: 0.82rem;
+}
+.compare-choice {
+  display: inline-flex;
+  min-height: 2.75rem;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+}
+.compare-choice input {
+  width: 1.125rem;
+  height: 1.125rem;
+  cursor: pointer;
 }
 .directory-shell .button {
   display: inline-flex;

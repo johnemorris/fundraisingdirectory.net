@@ -100,7 +100,21 @@ test("canonical ProviderCard is reused by ProviderDirectory and Finder serializa
 
   assert.match(cardSource, /ProviderAtAGlanceChips/);
   assert.match(cardSource, /buildProviderAtAGlanceChips/);
+  assert.doesNotMatch(cardSource, /showResearchStatus/);
   assert.match(directorySource, /import ProviderCard from "\.\.\/\.\.\/components\/ProviderCard\.astro"/);
   assert.doesNotMatch(directorySource, /<article class:list=\{\["provider-card"/);
   assert.match(finderSource, /buildProviderAtAGlanceChips/);
+});
+
+test("Compare checkbox and label sit above stretched card overlay and research-in-progress labels are removed", () => {
+  const css = fs.readFileSync("src/styles/providers.css", "utf8");
+  const directorySource = fs.readFileSync("src/components/directory/ProviderDirectory.astro", "utf8");
+  const howWeResearch = fs.readFileSync("src/pages/how-we-research.astro", "utf8");
+
+  assert.match(css, /\.provider-name-link::after\s*\{[^}]*z-index:\s*1;/s);
+  assert.match(css, /\.provider-card\s+\.compare-choice[^{]*\{[^}]*position:\s*relative;\s*z-index:\s*2;/s);
+  assert.match(css, /\.compare-choice\s*\{[^}]*cursor:\s*pointer;/s);
+  assert.doesNotMatch(directorySource, /\.compare-choice\s*\{/);
+  assert.doesNotMatch(directorySource, /\.research-neutral/);
+  assert.doesNotMatch(howWeResearch, /Research-in-progress|Research in progress/i);
 });

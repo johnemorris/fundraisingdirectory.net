@@ -14,7 +14,6 @@ interface Props {
   atAGlanceChips?: ProviderAtAGlanceChip[];
   interactiveTags?: boolean;
   showCompare?: boolean;
-  showResearchStatus?: boolean;
   showEaseBadge?: boolean;
 }
 
@@ -23,7 +22,6 @@ const {
   atAGlanceChips = buildProviderAtAGlanceChips(provider),
   interactiveTags = true,
   showCompare = true,
-  showResearchStatus = true,
   showEaseBadge = true,
 } = Astro.props;
 
@@ -48,7 +46,7 @@ const visibleOrganizations = classification.organizations.length <= 3 ? classifi
   <BrandLogo brandId={identity.brand_id} name={identity.name} />
   <div class="provider-card-top">
     <div>
-      {showResearchStatus && hasVerifiedResearchSources(verification) && (
+      {hasVerifiedResearchSources(verification) && (
         <p class="provider-research"><span aria-hidden="true">✓</span> Sources checked</p>
       )}
       <h2><a class="provider-name-link" href={providerProfilePath(identity.slug)}>{identity.name}</a></h2>
