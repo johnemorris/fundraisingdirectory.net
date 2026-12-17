@@ -133,6 +133,23 @@ test("buildProviderAtAGlanceRows returns 3 predictable slots with muted dash and
   assert.match(littleCaesars[0].ariaLabel, /Not yet verified/);
 });
 
+test("consolidated comparison toolbar lives in directory/sticky toolbars and Copy comparison link is in results", () => {
+  const directorySource = fs.readFileSync("src/components/directory/ProviderDirectory.astro", "utf8");
+  const comparisonSource = fs.readFileSync("src/components/ProviderComparison.astro", "utf8");
+
+  assert.match(directorySource, /data-directory-compare-bar/);
+  assert.match(directorySource, /Compare selected \(0\/4\)/);
+  assert.match(directorySource, /data-compare-clear/);
+  assert.match(directorySource, /data-directory-compare-compact-host/);
+
+  assert.doesNotMatch(comparisonSource, /compare-controls\.has-selection/);
+  assert.doesNotMatch(comparisonSource, /Share selection/);
+  assert.match(comparisonSource, /data-compare-copy/);
+  assert.match(comparisonSource, /Copy comparison link/);
+  assert.match(comparisonSource, /openButton\.disabled\s*=\s*selected\.length\s*<\s*2/);
+  assert.match(comparisonSource, /clearButton\.disabled\s*=\s*selected\.length\s*===\s*0/);
+});
+
 test("Compare checkbox and label sit above stretched card overlay and research-in-progress labels are removed", () => {
   const css = fs.readFileSync("src/styles/providers.css", "utf8");
   const directorySource = fs.readFileSync("src/components/directory/ProviderDirectory.astro", "utf8");

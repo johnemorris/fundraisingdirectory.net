@@ -148,6 +148,13 @@ const breadcrumbs = schoolCategory
         <div class="active-filters" data-active-filters aria-label="Active filters"></div>
         <a href="/providers/" data-filter-reset hidden>Clear refinements</a>
       </div>
+      <div class="directory-compare-home" data-directory-compare-home>
+        <div class="directory-compare-bar" data-directory-compare-bar>
+          <button type="button" class="button button-primary compare-open-button" data-compare-open disabled>Compare selected (0/4)</button>
+          <button type="button" class="button compare-clear-button" data-compare-clear disabled>Clear selection</button>
+          <span class="sr-only" role="status" aria-live="polite" data-compare-status></span>
+        </div>
+      </div>
       {!commemorativeCategory && (
         <p class="product-specialty-callout" data-product-specialty-callout hidden>
           Looking for engraved bricks, student art keepsakes, or community cookbooks?{" "}
@@ -166,6 +173,7 @@ const breadcrumbs = schoolCategory
       <div class="directory-compact-toolbar-inner">
         <p data-compact-filter-summary>Showing {providers.length} of {providers.length} providers</p>
         <div class="directory-search-compact-host" data-directory-search-compact-host></div>
+        <div class="directory-compare-compact-host" data-directory-compare-compact-host></div>
       </div>
     </div>
     <div class="directory-browser">
@@ -217,6 +225,9 @@ const breadcrumbs = schoolCategory
   const searchHome = document.querySelector("[data-directory-search-home]");
   const compactSearchHost = document.querySelector("[data-directory-search-compact-host]");
   const compactToolbar = document.querySelector("[data-directory-compact-toolbar]");
+  const compareHome = document.querySelector("[data-directory-compare-home]");
+  const compactCompareHost = document.querySelector("[data-directory-compare-compact-host]");
+  const compareBar = document.querySelector("[data-directory-compare-bar]");
   const compactSummary = document.querySelector("[data-compact-filter-summary]");
   const searchSentinel = document.querySelector("[data-directory-search-sentinel]");
   const providerGrid = document.querySelector("[data-provider-grid]");
@@ -327,18 +338,28 @@ const breadcrumbs = schoolCategory
       if (selectionStart !== null && selectionEnd !== null) searchInput.setSelectionRange(selectionStart, selectionEnd);
     }
   };
+  const moveCompareControl = (target) => {
+    if (!compareBar || !target || compareBar.parentElement === target) return;
+    const activeEl = compareBar.contains(document.activeElement) ? document.activeElement : null;
+    target.append(compareBar);
+    if (activeEl instanceof HTMLElement) activeEl.focus({ preventScroll: true });
+  };
   const setCompactToolbar = (active) => {
     if (!compactToolbar || active === compactToolbarActive) return;
     compactToolbarActive = active;
     if (active) {
       if (searchHome && searchControl) searchHome.style.height = `${searchHome.getBoundingClientRect().height}px`;
+      if (compareHome && compareBar) compareHome.style.height = `${compareHome.getBoundingClientRect().height}px`;
       compactToolbar.hidden = false;
       compactToolbar.setAttribute("aria-hidden", "false");
       siteHeader?.classList.add("has-directory-compact-toolbar");
       moveSearchControl(compactSearchHost);
+      moveCompareControl(compactCompareHost);
     } else {
       moveSearchControl(searchHome);
+      moveCompareControl(compareHome);
       searchHome?.style.removeProperty("height");
+      compareHome?.style.removeProperty("height");
       compactToolbar.hidden = true;
       compactToolbar.setAttribute("aria-hidden", "true");
       siteHeader?.classList.remove("has-directory-compact-toolbar");
@@ -578,15 +599,56 @@ const breadcrumbs = schoolCategory
     }
   }
 
+  .directory-compare-home {
+    margin-top: 0.875rem;
+    padding-top: 0.875rem;
+    border-top: 1px solid var(--border);
+  }
+
+  .directory-compare-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+
+    .button {
+      min-height: 2.5rem;
+      padding: 0 0.9375rem;
+      font-size: 0.84rem;
+      white-space: nowrap;
+
+      &:disabled {
+        opacity: 0.52;
+        cursor: not-allowed;
+      }
+    }
+
+    .compare-clear-button {
+      border: 1px solid var(--border-strong);
+      background: var(--surface-elevated);
+      color: var(--ink);
+    }
+  }
+
+  .directory-compare-compact-host {
+    flex: 0 0 auto;
+
+    .directory-compare-bar .button {
+      min-height: 2.375rem;
+      padding: 0 0.75rem;
+      font-size: 0.8rem;
+    }
+  }
+
   @media (max-width: 48.75rem) {
     .directory-compact-toolbar {
-      padding: 0.625rem;
+      padding: 0.5rem 0.625rem;
     }
 
     .directory-compact-toolbar-inner {
       display: grid;
       grid-template-columns: minmax(0, 1fr);
-      gap: 0.5rem;
+      gap: 0.4375rem;
 
       > p {
         font-size: 0.78rem;
@@ -594,9 +656,21 @@ const breadcrumbs = schoolCategory
       }
     }
 
-    .directory-search-compact-host {
+    .directory-search-compact-host,
+    .directory-compare-compact-host {
       width: 100%;
       min-width: 0;
+    }
+
+    .directory-compare-bar {
+      width: 100%;
+
+      .button {
+        flex: 1 1 0;
+        min-width: 0;
+        padding: 0 0.5rem;
+        font-size: 0.76rem;
+      }
     }
   }
 
