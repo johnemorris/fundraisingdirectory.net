@@ -4,6 +4,11 @@ import path from "node:path";
 import test from "node:test";
 import yaml from "js-yaml";
 import { buildProviderAtAGlanceChips, buildProviderAtAGlanceRows } from "../src/data/providerAtAGlance.ts";
+import {
+  collectProviderComparisonDataGaps,
+  COMPARISON_SECTIONS,
+  structuredComparisonRecord,
+} from "../src/data/providerComparison.ts";
 
 const PROVIDERS_DIR = path.resolve("src/content/providers");
 
@@ -102,6 +107,7 @@ test("canonical ProviderCard is reused by ProviderDirectory and Finder serializa
   assert.match(cardSource, /at-a-glance-rows/);
   assert.match(cardSource, /provider-view-action/);
   assert.doesNotMatch(cardSource, /showResearchStatus/);
+  assert.doesNotMatch(cardSource, /Verification pending/);
   assert.match(directorySource, /import ProviderCard from "\.\.\/\.\.\/components\/ProviderCard\.astro"/);
   assert.doesNotMatch(directorySource, /<article class:list=\{\["provider-card"/);
   assert.match(finderSource, /buildProviderAtAGlanceChips/);
@@ -133,7 +139,7 @@ test("buildProviderAtAGlanceRows returns 3 predictable slots with muted dash and
   assert.match(littleCaesars[0].ariaLabel, /Not yet verified/);
 });
 
-test("consolidated comparison toolbar lives in directory/sticky toolbars and Copy comparison link is in results", () => {
+test("consolidated comparison toolbar lives in directory/sticky toolbars and comparison table is collapsible without sharing controls", () => {
   const directorySource = fs.readFileSync("src/components/directory/ProviderDirectory.astro", "utf8");
   const comparisonSource = fs.readFileSync("src/components/ProviderComparison.astro", "utf8");
 
@@ -144,10 +150,39 @@ test("consolidated comparison toolbar lives in directory/sticky toolbars and Cop
 
   assert.doesNotMatch(comparisonSource, /compare-controls\.has-selection/);
   assert.doesNotMatch(comparisonSource, /Share selection/);
-  assert.match(comparisonSource, /data-compare-copy/);
-  assert.match(comparisonSource, /Copy comparison link/);
+  assert.doesNotMatch(comparisonSource, /Copy comparison link/);
+  assert.match(comparisonSource, /data-compare-panel hidden/);
+  assert.match(comparisonSource, /data-compare-collapse/);
   assert.match(comparisonSource, /openButton\.disabled\s*=\s*selected\.length\s*<\s*2/);
   assert.match(comparisonSource, /clearButton\.disabled\s*=\s*selected\.length\s*===\s*0/);
+});
+
+test("structured comparison schema aligns 7 sections and distinguishes known, unavailable, and not-applicable", () => {
+  assert.deepEqual(
+    COMPARISON_SECTIONS.map((section) => [section.id, section.defaultOpen]),
+    [
+      ["pricing", true],
+      ["timing", true],
+      ["eligibility", true],
+      ["methods", false],
+      ["program-details", false],
+      ["restrictions", false],
+      ["sources", false],
+    ],
+  );
+
+  const pledges99 = structuredComparisonRecord(loadProvider("99pledges"));
+  assert.equal(pledges99.cells["platform-fee"].state, "known");
+  assert.equal(pledges99.cells["platform-fee"].value, "0%");
+  assert.equal(pledges99.cells["proceeds-profit"].state, "not-applicable");
+  assert.equal(pledges99.cells["proceeds-profit"].value, "Not applicable");
+
+  const snapRaise = structuredComparisonRecord(loadProvider("snap-raise"));
+  assert.equal(snapRaise.cells["platform-fee"].state, "unavailable");
+  assert.equal(snapRaise.cells["platform-fee"].value, "Unavailable");
+
+  const gaps = collectProviderComparisonDataGaps([loadProvider("99pledges"), loadProvider("snap-raise")]);
+  assert.ok(gaps.some((entry) => entry.slug === "snap-raise" && entry.missingAttributes.length > 0));
 });
 
 test("Compare checkbox and label sit above stretched card overlay and research-in-progress labels are removed", () => {

@@ -1,71 +1,169 @@
 ---
 import type { CollectionEntry } from "astro:content";
-import { comparisonRecord, COMPARISON_FIELDS } from "../data/providerComparison";
+import { COMPARISON_SECTIONS, structuredComparisonRecord } from "../data/providerComparison";
 interface Props { providers: CollectionEntry<"providers">[] }
-const records = Astro.props.providers.map(({ data }) => comparisonRecord(data));
+const records = Astro.props.providers.map(({ data }) => structuredComparisonRecord(data));
 ---
-<section class="comparison" aria-labelledby="comparison-title">
-  <h2 id="comparison-title">Compare your shortlist</h2>
-  <p>Select two to four providers using the Compare checkboxes below, then click Compare selected. Terms are grouped by program; platform fees, processing fees and product profits describe different costs. Missing terms are unknown, not zero. Dated offers apply only within their stated dates; confirm current terms.</p>
-  <div class="compare-table-wrap" role="region" aria-label="Selected provider comparison, scroll horizontally" tabindex="0" data-compare-view hidden>
-    <div class="compare-results-bar">
-      <p class="compare-results-summary" data-compare-results-summary></p>
-      <div class="compare-results-actions">
-        <button type="button" class="button compare-copy-button" data-compare-copy>Copy comparison link</button>
-        <span class="compare-copy-feedback" role="status" aria-live="polite" data-compare-copy-feedback></span>
-      </div>
+<section class="comparison" aria-labelledby="comparison-title" data-compare-panel hidden>
+  <div class="compare-panel-head">
+    <div>
+      <p class="eyebrow">Side-by-side comparison</p>
+      <h2 id="comparison-title" tabindex="-1">Compare your shortlist</h2>
+      <p class="compare-results-summary" data-compare-results-summary role="status" aria-live="polite"></p>
     </div>
-    <table><caption>Documented provider terms. Read source dates and conditions before deciding.</caption><thead data-compare-head></thead><tbody data-compare-body></tbody></table>
+    <button type="button" class="button compare-collapse-button" data-compare-collapse>Collapse comparison</button>
   </div>
+  <p class="compare-panel-note">Platform fees, processing fees, and product profits describe different economic models. Unavailable means a term could not be verified; Not applicable means the attribute does not apply.</p>
+  <div class="compare-sections" data-compare-sections></div>
   <noscript><p>Comparison requires JavaScript. Each provider profile includes program financial terms and source links.</p></noscript>
-  <script type="application/json" data-comparison-records set:html={JSON.stringify({ records, fields: COMPARISON_FIELDS }).replaceAll("<", "\\u003c")} />
+  <script type="application/json" data-comparison-records set:html={JSON.stringify({ records, sections: COMPARISON_SECTIONS }).replaceAll("<", "\\u003c")} />
 </section>
 <script>
   import { cloneBrandLogo } from "../lib/brandLogo";
   import { normalizeComparisonSelection } from "../lib/comparisonSelection";
-  type ComparisonRecord = { slug: string; name: string; href: string; fields: string[][] };
+  import type { ComparisonCell, ComparisonSectionDef, StructuredComparisonRecord } from "../data/providerComparison";
+
   const payload = document.querySelector("[data-comparison-records]");
   if (payload) {
-    const { records, fields }: { records: ComparisonRecord[]; fields: string[] } = JSON.parse(payload.textContent ?? "{}");
+    const { records, sections }: { records: StructuredComparisonRecord[]; sections: ComparisonSectionDef[] } = JSON.parse(payload.textContent ?? "{}");
     const available = records.map((record) => record.slug);
     const controls = Array.from(document.querySelectorAll<HTMLInputElement>("[data-compare-slug]"));
+    const panel = document.querySelector<HTMLElement>("[data-compare-panel]")!;
+    const sectionsHost = document.querySelector<HTMLElement>("[data-compare-sections]")!;
     const status = document.querySelector<HTMLElement>("[data-compare-status]");
-    const view = document.querySelector<HTMLElement>("[data-compare-view]")!;
     const openButton = document.querySelector<HTMLButtonElement>("[data-compare-open]");
     const clearButton = document.querySelector<HTMLButtonElement>("[data-compare-clear]");
-    const copyButton = document.querySelector<HTMLButtonElement>("[data-compare-copy]");
-    const copyFeedback = document.querySelector<HTMLElement>("[data-compare-copy-feedback]");
+    const collapseButton = document.querySelector<HTMLButtonElement>("[data-compare-collapse]");
     const resultsSummary = document.querySelector<HTMLElement>("[data-compare-results-summary]");
+    const titleHeading = document.querySelector<HTMLElement>("#comparison-title");
 
     let stored: string[] = [];
     try { stored = JSON.parse(sessionStorage.getItem("fdn_compare") ?? "[]"); } catch { /* URL remains usable when storage is unavailable. */ }
     const params = new URLSearchParams(location.search);
     const hasCompareQuery = params.has("compare");
     let selected = normalizeComparisonSelection(hasCompareQuery ? params.getAll("compare") : Array.isArray(stored) ? stored : [], available);
+    let expanded = hasCompareQuery && selected.length >= 2;
 
-    const buildShareUrl = () => {
-      const url = new URL(location.href);
-      url.searchParams.delete("compare");
-      selected.forEach((slug) => url.searchParams.append("compare", slug));
-      url.hash = "comparison-title";
-      return url.href;
-    };
-
-    const copyText = async (text: string) => {
-      if (navigator.clipboard?.writeText) {
-        await navigator.clipboard.writeText(text);
+    const renderCell = (td: HTMLTableCellElement, cell: ComparisonCell | undefined) => {
+      if (!cell) {
+        td.textContent = "Unavailable";
+        td.classList.add("is-unavailable");
         return;
       }
-      const textarea = document.createElement("textarea");
-      textarea.value = text;
-      textarea.setAttribute("readonly", "");
-      textarea.style.position = "fixed";
-      textarea.style.opacity = "0";
-      document.body.append(textarea);
-      textarea.select();
-      const copied = document.execCommand("copy");
-      textarea.remove();
-      if (!copied) throw new Error("Copy command rejected");
+
+      const valueEl = document.createElement("p");
+      valueEl.className = "cell-value";
+      if (cell.state === "unavailable") valueEl.classList.add("is-unavailable");
+      else if (cell.state === "not-applicable") valueEl.classList.add("is-not-applicable");
+      else if (cell.emphasis === "numeric") valueEl.classList.add("is-numeric");
+      valueEl.textContent = cell.value;
+      td.append(valueEl);
+
+      if (cell.qualifier) {
+        const qualEl = document.createElement("p");
+        qualEl.className = "cell-qualifier";
+        qualEl.textContent = cell.qualifier;
+        td.append(qualEl);
+      }
+
+      if (cell.bullets && cell.bullets.length > 0) {
+        const ul = document.createElement("ul");
+        ul.className = "cell-bullets";
+        cell.bullets.forEach((text) => {
+          const li = document.createElement("li");
+          li.textContent = text;
+          ul.append(li);
+        });
+        td.append(ul);
+      }
+
+      if (cell.links && cell.links.length > 0) {
+        const ul = document.createElement("ul");
+        ul.className = "cell-links";
+        cell.links.forEach((link) => {
+          const li = document.createElement("li");
+          const a = document.createElement("a");
+          a.href = link.href;
+          a.target = "_blank";
+          a.rel = "noopener noreferrer";
+          a.textContent = link.label;
+          li.append(a);
+          if (link.date) {
+            const small = document.createElement("small");
+            small.textContent = ` (${link.date})`;
+            li.append(small);
+          }
+          ul.append(li);
+        });
+        td.append(ul);
+      }
+    };
+
+    const renderSections = (chosen: StructuredComparisonRecord[]) => {
+      const openState = new Map<string, boolean>();
+      sectionsHost.querySelectorAll<HTMLDetailsElement>("details[data-compare-section]").forEach((el) => {
+        openState.set(el.dataset.compareSection!, el.open);
+      });
+
+      sectionsHost.replaceChildren();
+      if (chosen.length < 2) return;
+
+      sections.forEach((section) => {
+        const details = document.createElement("details");
+        details.className = "compare-section";
+        details.dataset.compareSection = section.id;
+        details.open = openState.get(section.id) ?? section.defaultOpen;
+
+        const summary = document.createElement("summary");
+        summary.textContent = section.title;
+        details.append(summary);
+
+        const wrap = document.createElement("div");
+        wrap.className = "compare-table-wrap";
+        wrap.setAttribute("role", "region");
+        wrap.setAttribute("aria-label", `${section.title}, scroll horizontally`);
+        wrap.tabIndex = 0;
+
+        const table = document.createElement("table");
+        const thead = document.createElement("thead");
+        const headRow = document.createElement("tr");
+        const corner = document.createElement("th");
+        corner.scope = "col";
+        corner.textContent = "Attribute";
+        headRow.append(corner);
+
+        chosen.forEach((record) => {
+          const th = document.createElement("th");
+          th.scope = "col";
+          const a = document.createElement("a");
+          a.href = record.href;
+          a.textContent = record.name;
+          th.append(cloneBrandLogo(record.slug), a);
+          headRow.append(th);
+        });
+        thead.append(headRow);
+        table.append(thead);
+
+        const tbody = document.createElement("tbody");
+        section.rows.forEach((row) => {
+          const tr = document.createElement("tr");
+          const th = document.createElement("th");
+          th.scope = "row";
+          th.textContent = row.label;
+          tr.append(th);
+
+          chosen.forEach((record) => {
+            const td = document.createElement("td");
+            renderCell(td, record.cells[row.key]);
+            tr.append(td);
+          });
+          tbody.append(tr);
+        });
+        table.append(tbody);
+        wrap.append(table);
+        details.append(wrap);
+        sectionsHost.append(details);
+      });
     };
 
     const render = () => {
@@ -86,9 +184,6 @@ const records = Astro.props.providers.map(({ data }) => comparisonRecord(data));
       if (resultsSummary) {
         resultsSummary.textContent = `Comparing ${selected.length} of 4 selected providers.`;
       }
-      if (copyFeedback) {
-        copyFeedback.textContent = "";
-      }
 
       const url = new URL(location.href);
       url.searchParams.delete("compare");
@@ -97,44 +192,15 @@ const records = Astro.props.providers.map(({ data }) => comparisonRecord(data));
       try { sessionStorage.setItem("fdn_compare", JSON.stringify(selected)); } catch { /* Selection still works on this page. */ }
 
       const chosen = selected.map((slug) => records.find((record) => record.slug === slug)!).filter(Boolean);
-      const head = document.querySelector("[data-compare-head]")!;
-      head.replaceChildren();
-      const header = document.createElement("tr");
-      const first = document.createElement("th");
-      first.scope = "col";
-      first.textContent = "Field";
-      header.append(first);
-      chosen.forEach((record) => {
-        const th = document.createElement("th");
-        th.scope = "col";
-        const a = document.createElement("a");
-        a.href = record.href;
-        a.textContent = record.name;
-        th.append(cloneBrandLogo(record.slug), a);
-        header.append(th);
-      });
-      head.append(header);
-
-      const body = document.querySelector("[data-compare-body]")!;
-      body.replaceChildren();
-      fields.forEach((field: string, index: number) => {
-        const tr = document.createElement("tr");
-        const th = document.createElement("th");
-        th.scope = "row";
-        th.textContent = field;
-        tr.append(th);
-        chosen.forEach((record) => {
-          const td = document.createElement("td");
-          record.fields[index].forEach((text: string) => {
-            const p = document.createElement("p");
-            p.textContent = text;
-            td.append(p);
-          });
-          tr.append(td);
-        });
-        body.append(tr);
-      });
-      if (chosen.length < 2) view.hidden = true;
+      if (chosen.length < 2) {
+        expanded = false;
+      }
+      panel.hidden = !expanded || chosen.length < 2;
+      if (!panel.hidden) {
+        renderSections(chosen);
+      } else {
+        sectionsHost.replaceChildren();
+      }
     };
 
     controls.forEach((control) => control.addEventListener("change", () => {
@@ -147,47 +213,53 @@ const records = Astro.props.providers.map(({ data }) => comparisonRecord(data));
 
     openButton?.addEventListener("click", () => {
       if (selected.length < 2) return;
-      view.hidden = false;
-      view.focus({ preventScroll: true });
-      document.querySelector("#comparison-title")?.scrollIntoView({ block: "start", behavior: "instant" });
+      expanded = true;
+      render();
+      titleHeading?.focus({ preventScroll: true });
+      titleHeading?.scrollIntoView({ block: "start", behavior: "instant" });
+    });
+
+    collapseButton?.addEventListener("click", () => {
+      expanded = false;
+      render();
     });
 
     clearButton?.addEventListener("click", () => {
       selected = [];
+      expanded = false;
       render();
     });
 
-    copyButton?.addEventListener("click", async () => {
-      if (!copyFeedback) return;
-      try {
-        await copyText(buildShareUrl());
-        copyFeedback.textContent = "Comparison link copied.";
-      } catch {
-        copyFeedback.textContent = "Could not copy automatically. Copy the URL from your browser address bar.";
-      }
-    });
-
     render();
-    if (hasCompareQuery && selected.length >= 2) {
-      view.hidden = false;
-    }
   }
 </script>
 <style lang="scss">
   .comparison { margin: 1.5rem 0; padding: 1.25rem; border: 1px solid var(--border); border-radius: 1rem; background: var(--surface-elevated); min-width: 0; }
-  h2 { margin: 0 0 0.75rem; color: var(--ink); scroll-margin-top: 6rem; }
-  p { line-height: 1.6; }
-  .compare-table-wrap[hidden] { display: none; }
-  .compare-table-wrap { max-width: 100%; overflow: auto; scroll-margin-top: 7rem; margin-top: 1rem; }
-  .compare-results-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem 1rem; margin-bottom: 0.875rem; padding-bottom: 0.75rem; border-bottom: 1px solid var(--border); }
-  .compare-results-summary { margin: 0; color: var(--ink); font-size: 0.9rem; font-weight: 650; }
-  .compare-results-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.625rem; }
-  .compare-copy-button { min-height: 2.5rem; padding: 0 0.875rem; border: 1px solid var(--border-strong); border-radius: 0.625rem; background: var(--page-canvas); color: var(--ink); font-size: 0.84rem; font-weight: 650; cursor: pointer; }
-  .compare-copy-button:hover { border-color: var(--teal); color: var(--teal-dark); }
-  .compare-copy-feedback { color: var(--teal-dark); font-size: 0.82rem; font-weight: 600; }
-  table { border-collapse: collapse; width: 100%; min-width: 38rem; }
-  .compare-table-wrap :global(th), .compare-table-wrap :global(td) { min-width: 13rem; max-width: 25rem; vertical-align: top; text-align: left; border: 1px solid var(--border); padding: 0.75rem; overflow-wrap: anywhere; }
-  .compare-table-wrap :global(th) { background: var(--surface-alternate); }
-  .compare-table-wrap :global(tr > th:first-child) { position: sticky; left: 0; z-index: 1; min-width: 8rem; max-width: 10rem; }
-  caption { text-align: left; padding: 0.75rem 0; }
+  .comparison[hidden] { display: none; }
+  .compare-panel-head { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 0.75rem 1rem; }
+  h2 { margin: 0.125rem 0 0.25rem; color: var(--ink); scroll-margin-top: 8.5rem; }
+  .compare-results-summary { margin: 0; color: var(--teal-dark); font-size: 0.9rem; font-weight: 650; }
+  .compare-collapse-button { min-height: 2.5rem; padding: 0 0.9375rem; border: 1px solid var(--border-strong); border-radius: 0.625rem; background: var(--page-canvas); color: var(--ink); font-size: 0.84rem; font-weight: 650; cursor: pointer; }
+  .compare-collapse-button:hover { border-color: var(--teal); color: var(--teal-dark); }
+  .compare-panel-note { margin: 0.75rem 0 1rem; color: var(--text-muted); font-size: 0.88rem; line-height: 1.55; }
+  .compare-sections { display: grid; gap: 0.75rem; }
+  :global(.compare-section) { border: 1px solid var(--border); border-radius: 0.75rem; background: var(--surface-elevated); overflow: hidden; }
+  :global(.compare-section > summary) { display: flex; align-items: center; justify-content: space-between; padding: 0.75rem 1rem; background: var(--page-canvas); color: var(--ink); font-size: 0.92rem; font-weight: 700; cursor: pointer; list-style: none; }
+  :global(.compare-section > summary::-webkit-details-marker) { display: none; }
+  :global(.compare-section > summary::after) { content: "+"; color: var(--teal-dark); font-size: 1.1rem; font-weight: 700; }
+  :global(.compare-section[open] > summary::after) { content: "−"; }
+  :global(.compare-section[open] > summary) { border-bottom: 1px solid var(--border); }
+  :global(.compare-table-wrap) { max-width: 100%; max-height: 30rem; overflow: auto; }
+  :global(.compare-table-wrap table) { border-collapse: collapse; width: 100%; min-width: 38rem; }
+  :global(.compare-table-wrap th), :global(.compare-table-wrap td) { min-width: 11.5rem; max-width: 22rem; vertical-align: top; text-align: left; border-bottom: 1px solid var(--border); border-right: 1px solid var(--border); padding: 0.625rem 0.75rem; font-size: 0.84rem; line-height: 1.45; overflow-wrap: anywhere; }
+  :global(.compare-table-wrap thead th) { position: sticky; top: 0; z-index: 2; background: var(--surface-alternate); color: var(--ink); font-weight: 700; }
+  :global(.compare-table-wrap tbody th) { position: sticky; left: 0; z-index: 1; min-width: 9.5rem; max-width: 11.5rem; background: var(--page-canvas); color: var(--text-muted); font-weight: 600; }
+  :global(.compare-table-wrap thead th:first-child) { left: 0; z-index: 3; min-width: 9.5rem; max-width: 11.5rem; }
+  :global(.compare-table-wrap .cell-value) { margin: 0; color: var(--ink); }
+  :global(.compare-table-wrap .cell-value.is-numeric) { font-variant-numeric: tabular-nums; font-weight: 700; }
+  :global(.compare-table-wrap .cell-value.is-unavailable), :global(.compare-table-wrap .cell-value.is-not-applicable) { color: var(--text-muted); font-weight: 500; }
+  :global(.compare-table-wrap .cell-value.is-unavailable) { font-style: italic; }
+  :global(.compare-table-wrap .cell-qualifier) { margin: 0.25rem 0 0; color: var(--text-muted); font-size: 0.78rem; }
+  :global(.compare-table-wrap .cell-bullets), :global(.compare-table-wrap .cell-links) { margin: 0.35rem 0 0; padding-left: 1rem; color: var(--text-muted); font-size: 0.78rem; }
+  :global(.compare-table-wrap .cell-links a) { color: var(--teal-dark); text-decoration: underline; }
 </style>

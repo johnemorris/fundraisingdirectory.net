@@ -1,0 +1,4382 @@
+{
+  "generatedAt": "2026-12-17",
+  "totalActiveProviders": 105,
+  "providersWithGaps": 105,
+  "missingAttributeCounts": {
+    "platform-fee": 33,
+    "processing-fee": 33,
+    "proceeds-profit": 52,
+    "upfront-cost": 52,
+    "minimum-commitment": 74,
+    "setup-lead-time": 84,
+    "payout-timing": 80,
+    "fulfillment-time": 70,
+    "online-ordering": 77,
+    "inventory-model": 48
+  },
+  "providers": [
+    {
+      "slug": "american-pride-xpress-carwash",
+      "name": "American Pride Xpress Carwash",
+      "methods": [
+        "product-sales"
+      ],
+      "verificationLevel": "partially-verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-11-26",
+      "missingAttributes": [
+        {
+          "key": "platform-fee",
+          "label": "Platform fee",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "processing-fee",
+          "label": "Processing / transaction fee",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "proceeds-profit",
+          "label": "Proceeds / profit model",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "upfront-cost",
+          "label": "Upfront cost",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "fulfillment-time",
+          "label": "Fulfillment / delivery time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        },
+        {
+          "key": "inventory-model",
+          "label": "Inventory model",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "bojangles",
+      "name": "Bojangles",
+      "methods": [
+        "restaurant-business-partnerships",
+        "product-sales"
+      ],
+      "verificationLevel": "partially-verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-11-26",
+      "missingAttributes": [
+        {
+          "key": "platform-fee",
+          "label": "Platform fee",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "processing-fee",
+          "label": "Processing / transaction fee",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "proceeds-profit",
+          "label": "Proceeds / profit model",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "upfront-cost",
+          "label": "Upfront cost",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "fulfillment-time",
+          "label": "Fulfillment / delivery time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        },
+        {
+          "key": "inventory-model",
+          "label": "Inventory model",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "buds-tavern",
+      "name": "Bud’s Tavern",
+      "methods": [
+        "restaurant-business-partnerships"
+      ],
+      "verificationLevel": "partially-verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-12-01",
+      "missingAttributes": [
+        {
+          "key": "platform-fee",
+          "label": "Platform fee",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "processing-fee",
+          "label": "Processing / transaction fee",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "proceeds-profit",
+          "label": "Proceeds / profit model",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "upfront-cost",
+          "label": "Upfront cost",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "fulfillment-time",
+          "label": "Fulfillment / delivery time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        },
+        {
+          "key": "inventory-model",
+          "label": "Inventory model",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "carolina-car-wash",
+      "name": "Carolina Car Wash and Detail",
+      "methods": [
+        "product-sales"
+      ],
+      "verificationLevel": "partially-verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-12-01",
+      "missingAttributes": [
+        {
+          "key": "platform-fee",
+          "label": "Platform fee",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "processing-fee",
+          "label": "Processing / transaction fee",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "proceeds-profit",
+          "label": "Proceeds / profit model",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "upfront-cost",
+          "label": "Upfront cost",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "fulfillment-time",
+          "label": "Fulfillment / delivery time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        },
+        {
+          "key": "inventory-model",
+          "label": "Inventory model",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "chick-fil-a",
+      "name": "Chick-fil-A",
+      "methods": [
+        "restaurant-business-partnerships"
+      ],
+      "verificationLevel": "partially-verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-11-26",
+      "missingAttributes": [
+        {
+          "key": "platform-fee",
+          "label": "Platform fee",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "processing-fee",
+          "label": "Processing / transaction fee",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "proceeds-profit",
+          "label": "Proceeds / profit model",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "upfront-cost",
+          "label": "Upfront cost",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "fulfillment-time",
+          "label": "Fulfillment / delivery time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        },
+        {
+          "key": "inventory-model",
+          "label": "Inventory model",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "culver-s",
+      "name": "Culver's",
+      "methods": [
+        "restaurant-business-partnerships"
+      ],
+      "verificationLevel": "partially-verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-11-26",
+      "missingAttributes": [
+        {
+          "key": "platform-fee",
+          "label": "Platform fee",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "processing-fee",
+          "label": "Processing / transaction fee",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "proceeds-profit",
+          "label": "Proceeds / profit model",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "upfront-cost",
+          "label": "Upfront cost",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "fulfillment-time",
+          "label": "Fulfillment / delivery time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        },
+        {
+          "key": "inventory-model",
+          "label": "Inventory model",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "dave-and-buster-s",
+      "name": "Dave & Buster's",
+      "methods": [
+        "product-sales",
+        "events-activities"
+      ],
+      "verificationLevel": "partially-verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-11-26",
+      "missingAttributes": [
+        {
+          "key": "platform-fee",
+          "label": "Platform fee",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "processing-fee",
+          "label": "Processing / transaction fee",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "proceeds-profit",
+          "label": "Proceeds / profit model",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "upfront-cost",
+          "label": "Upfront cost",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "fulfillment-time",
+          "label": "Fulfillment / delivery time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        },
+        {
+          "key": "inventory-model",
+          "label": "Inventory model",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "kona-ice",
+      "name": "Kona Ice",
+      "methods": [
+        "events-activities",
+        "product-sales"
+      ],
+      "verificationLevel": "partially-verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-11-26",
+      "missingAttributes": [
+        {
+          "key": "platform-fee",
+          "label": "Platform fee",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "processing-fee",
+          "label": "Processing / transaction fee",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "proceeds-profit",
+          "label": "Proceeds / profit model",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "upfront-cost",
+          "label": "Upfront cost",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "fulfillment-time",
+          "label": "Fulfillment / delivery time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        },
+        {
+          "key": "inventory-model",
+          "label": "Inventory model",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "nc-fun-services",
+      "name": "North Carolina Fun Services",
+      "methods": [
+        "product-sales"
+      ],
+      "verificationLevel": "partially-verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-12-01",
+      "missingAttributes": [
+        {
+          "key": "platform-fee",
+          "label": "Platform fee",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "processing-fee",
+          "label": "Processing / transaction fee",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "proceeds-profit",
+          "label": "Proceeds / profit model",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "upfront-cost",
+          "label": "Upfront cost",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "fulfillment-time",
+          "label": "Fulfillment / delivery time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        },
+        {
+          "key": "inventory-model",
+          "label": "Inventory model",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "stars-and-strikes",
+      "name": "Stars and Strikes",
+      "methods": [
+        "events-activities",
+        "product-sales"
+      ],
+      "verificationLevel": "partially-verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-11-26",
+      "missingAttributes": [
+        {
+          "key": "platform-fee",
+          "label": "Platform fee",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "processing-fee",
+          "label": "Processing / transaction fee",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "proceeds-profit",
+          "label": "Proceeds / profit model",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "upfront-cost",
+          "label": "Upfront cost",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "fulfillment-time",
+          "label": "Fulfillment / delivery time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        },
+        {
+          "key": "inventory-model",
+          "label": "Inventory model",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "texas-roadhouse",
+      "name": "Texas Roadhouse",
+      "methods": [
+        "product-sales",
+        "restaurant-business-partnerships"
+      ],
+      "verificationLevel": "partially-verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-11-26",
+      "missingAttributes": [
+        {
+          "key": "platform-fee",
+          "label": "Platform fee",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "processing-fee",
+          "label": "Processing / transaction fee",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "proceeds-profit",
+          "label": "Proceeds / profit model",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "upfront-cost",
+          "label": "Upfront cost",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "fulfillment-time",
+          "label": "Fulfillment / delivery time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        },
+        {
+          "key": "inventory-model",
+          "label": "Inventory model",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "urban-air-adventure-park",
+      "name": "Urban Air Adventure Park",
+      "methods": [
+        "events-activities",
+        "in-kind-resource-fundraising"
+      ],
+      "verificationLevel": "partially-verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-11-26",
+      "missingAttributes": [
+        {
+          "key": "platform-fee",
+          "label": "Platform fee",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "processing-fee",
+          "label": "Processing / transaction fee",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "proceeds-profit",
+          "label": "Proceeds / profit model",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "upfront-cost",
+          "label": "Upfront cost",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "fulfillment-time",
+          "label": "Fulfillment / delivery time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        },
+        {
+          "key": "inventory-model",
+          "label": "Inventory model",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "zaxby-s",
+      "name": "Zaxby's",
+      "methods": [
+        "restaurant-business-partnerships"
+      ],
+      "verificationLevel": "partially-verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-11-26",
+      "missingAttributes": [
+        {
+          "key": "platform-fee",
+          "label": "Platform fee",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "processing-fee",
+          "label": "Processing / transaction fee",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "proceeds-profit",
+          "label": "Proceeds / profit model",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "upfront-cost",
+          "label": "Upfront cost",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "fulfillment-time",
+          "label": "Fulfillment / delivery time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        },
+        {
+          "key": "inventory-model",
+          "label": "Inventory model",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "booster",
+      "name": "Booster",
+      "methods": [
+        "events-activities",
+        "pledge-athon",
+        "direct-donations",
+        "product-sales"
+      ],
+      "verificationLevel": "verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-08-29",
+      "missingAttributes": [
+        {
+          "key": "platform-fee",
+          "label": "Platform fee",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "processing-fee",
+          "label": "Processing / transaction fee",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "proceeds-profit",
+          "label": "Proceeds / profit model",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "upfront-cost",
+          "label": "Upfront cost",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "fulfillment-time",
+          "label": "Fulfillment / delivery time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "snap-raise",
+      "name": "Snap! Raise",
+      "methods": [
+        "crowdfunding",
+        "direct-donations"
+      ],
+      "verificationLevel": "verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-08-29",
+      "missingAttributes": [
+        {
+          "key": "platform-fee",
+          "label": "Platform fee",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "processing-fee",
+          "label": "Processing / transaction fee",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "proceeds-profit",
+          "label": "Proceeds / profit model",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "upfront-cost",
+          "label": "Upfront cost",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "fulfillment-time",
+          "label": "Fulfillment / delivery time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "alpaca-chicken",
+      "name": "Alpaca Chicken",
+      "methods": [
+        "restaurant-business-partnerships"
+      ],
+      "verificationLevel": "partially-verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-12-01",
+      "missingAttributes": [
+        {
+          "key": "proceeds-profit",
+          "label": "Proceeds / profit model",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "upfront-cost",
+          "label": "Upfront cost",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "fulfillment-time",
+          "label": "Fulfillment / delivery time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        },
+        {
+          "key": "inventory-model",
+          "label": "Inventory model",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "autobell-car-wash",
+      "name": "Autobell Car Wash",
+      "methods": [
+        "product-sales"
+      ],
+      "verificationLevel": "partially-verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-11-26",
+      "missingAttributes": [
+        {
+          "key": "proceeds-profit",
+          "label": "Proceeds / profit model",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "upfront-cost",
+          "label": "Upfront cost",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "fulfillment-time",
+          "label": "Fulfillment / delivery time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        },
+        {
+          "key": "inventory-model",
+          "label": "Inventory model",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "biscuitville",
+      "name": "Biscuitville",
+      "methods": [
+        "in-kind-resource-fundraising"
+      ],
+      "verificationLevel": "partially-verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-11-26",
+      "missingAttributes": [
+        {
+          "key": "proceeds-profit",
+          "label": "Proceeds / profit model",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "upfront-cost",
+          "label": "Upfront cost",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "fulfillment-time",
+          "label": "Fulfillment / delivery time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        },
+        {
+          "key": "inventory-model",
+          "label": "Inventory model",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "blaze-pizza",
+      "name": "Blaze Pizza",
+      "methods": [
+        "restaurant-business-partnerships"
+      ],
+      "verificationLevel": "partially-verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-11-26",
+      "missingAttributes": [
+        {
+          "key": "proceeds-profit",
+          "label": "Proceeds / profit model",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "upfront-cost",
+          "label": "Upfront cost",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "fulfillment-time",
+          "label": "Fulfillment / delivery time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        },
+        {
+          "key": "inventory-model",
+          "label": "Inventory model",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "brixx",
+      "name": "Brixx Wood Fired Pizza + Craft Bar",
+      "methods": [
+        "restaurant-business-partnerships"
+      ],
+      "verificationLevel": "partially-verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-12-01",
+      "missingAttributes": [
+        {
+          "key": "proceeds-profit",
+          "label": "Proceeds / profit model",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "upfront-cost",
+          "label": "Upfront cost",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "fulfillment-time",
+          "label": "Fulfillment / delivery time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        },
+        {
+          "key": "inventory-model",
+          "label": "Inventory model",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "buffalo-wild-wings",
+      "name": "Buffalo Wild Wings",
+      "methods": [
+        "restaurant-business-partnerships"
+      ],
+      "verificationLevel": "partially-verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-11-26",
+      "missingAttributes": [
+        {
+          "key": "proceeds-profit",
+          "label": "Proceeds / profit model",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "upfront-cost",
+          "label": "Upfront cost",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "fulfillment-time",
+          "label": "Fulfillment / delivery time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        },
+        {
+          "key": "inventory-model",
+          "label": "Inventory model",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "bumble-brews",
+      "name": "Bumble Brews Play Cafe",
+      "methods": [
+        "events-activities"
+      ],
+      "verificationLevel": "partially-verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-12-01",
+      "missingAttributes": [
+        {
+          "key": "platform-fee",
+          "label": "Platform fee",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "processing-fee",
+          "label": "Processing / transaction fee",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "proceeds-profit",
+          "label": "Proceeds / profit model",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "upfront-cost",
+          "label": "Upfront cost",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        },
+        {
+          "key": "inventory-model",
+          "label": "Inventory model",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "california-pizza-kitchen",
+      "name": "California Pizza Kitchen",
+      "methods": [
+        "restaurant-business-partnerships"
+      ],
+      "verificationLevel": "partially-verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-11-26",
+      "missingAttributes": [
+        {
+          "key": "proceeds-profit",
+          "label": "Proceeds / profit model",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "upfront-cost",
+          "label": "Upfront cost",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "fulfillment-time",
+          "label": "Fulfillment / delivery time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        },
+        {
+          "key": "inventory-model",
+          "label": "Inventory model",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "charleston-wrap",
+      "name": "Charleston Wrap",
+      "methods": [
+        "product-sales"
+      ],
+      "verificationLevel": "verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-08-29",
+      "missingAttributes": [
+        {
+          "key": "platform-fee",
+          "label": "Platform fee",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "processing-fee",
+          "label": "Processing / transaction fee",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "proceeds-profit",
+          "label": "Proceeds / profit model",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "upfront-cost",
+          "label": "Upfront cost",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "fulfillment-time",
+          "label": "Fulfillment / delivery time",
+          "section": "Timing and operations"
+        }
+      ]
+    },
+    {
+      "slug": "city-barbeque",
+      "name": "City Barbeque",
+      "methods": [
+        "restaurant-business-partnerships"
+      ],
+      "verificationLevel": "partially-verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-12-01",
+      "missingAttributes": [
+        {
+          "key": "proceeds-profit",
+          "label": "Proceeds / profit model",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "upfront-cost",
+          "label": "Upfront cost",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "fulfillment-time",
+          "label": "Fulfillment / delivery time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        },
+        {
+          "key": "inventory-model",
+          "label": "Inventory model",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "dick-s-sporting-goods",
+      "name": "Dick's Sporting Goods",
+      "methods": [
+        "in-kind-resource-fundraising"
+      ],
+      "verificationLevel": "partially-verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-11-26",
+      "missingAttributes": [
+        {
+          "key": "proceeds-profit",
+          "label": "Proceeds / profit model",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "upfront-cost",
+          "label": "Upfront cost",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "fulfillment-time",
+          "label": "Fulfillment / delivery time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        },
+        {
+          "key": "inventory-model",
+          "label": "Inventory model",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "durham-bulls",
+      "name": "Durham Bulls / Bull City Hospitality",
+      "methods": [
+        "events-activities"
+      ],
+      "verificationLevel": "partially-verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-12-01",
+      "missingAttributes": [
+        {
+          "key": "platform-fee",
+          "label": "Platform fee",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "processing-fee",
+          "label": "Processing / transaction fee",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "proceeds-profit",
+          "label": "Proceeds / profit model",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "upfront-cost",
+          "label": "Upfront cost",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        },
+        {
+          "key": "inventory-model",
+          "label": "Inventory model",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "freddy-s-frozen-custard-and-steakburgers",
+      "name": "Freddy's Frozen Custard & Steakburgers",
+      "methods": [
+        "restaurant-business-partnerships"
+      ],
+      "verificationLevel": "partially-verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-11-26",
+      "missingAttributes": [
+        {
+          "key": "proceeds-profit",
+          "label": "Proceeds / profit model",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "upfront-cost",
+          "label": "Upfront cost",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "fulfillment-time",
+          "label": "Fulfillment / delivery time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        },
+        {
+          "key": "inventory-model",
+          "label": "Inventory model",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "goodberry-s-frozen-custard",
+      "name": "Goodberry's Frozen Custard",
+      "methods": [
+        "restaurant-business-partnerships"
+      ],
+      "verificationLevel": "partially-verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-11-26",
+      "missingAttributes": [
+        {
+          "key": "proceeds-profit",
+          "label": "Proceeds / profit model",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "upfront-cost",
+          "label": "Upfront cost",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "fulfillment-time",
+          "label": "Fulfillment / delivery time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        },
+        {
+          "key": "inventory-model",
+          "label": "Inventory model",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "hangry-joes",
+      "name": "Hangry Joe’s Hot Chicken & Wings",
+      "methods": [
+        "restaurant-business-partnerships"
+      ],
+      "verificationLevel": "partially-verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-12-01",
+      "missingAttributes": [
+        {
+          "key": "proceeds-profit",
+          "label": "Proceeds / profit model",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "upfront-cost",
+          "label": "Upfront cost",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "fulfillment-time",
+          "label": "Fulfillment / delivery time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        },
+        {
+          "key": "inventory-model",
+          "label": "Inventory model",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "jason-s-deli",
+      "name": "Jason's Deli",
+      "methods": [
+        "restaurant-business-partnerships"
+      ],
+      "verificationLevel": "partially-verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-11-26",
+      "missingAttributes": [
+        {
+          "key": "proceeds-profit",
+          "label": "Proceeds / profit model",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "upfront-cost",
+          "label": "Upfront cost",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "fulfillment-time",
+          "label": "Fulfillment / delivery time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        },
+        {
+          "key": "inventory-model",
+          "label": "Inventory model",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "jenis",
+      "name": "Jeni’s Splendid Ice Creams",
+      "methods": [
+        "restaurant-business-partnerships"
+      ],
+      "verificationLevel": "partially-verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-12-01",
+      "missingAttributes": [
+        {
+          "key": "proceeds-profit",
+          "label": "Proceeds / profit model",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "upfront-cost",
+          "label": "Upfront cost",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "fulfillment-time",
+          "label": "Fulfillment / delivery time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        },
+        {
+          "key": "inventory-model",
+          "label": "Inventory model",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "jeremiah-s-italian-ice",
+      "name": "Jeremiah's Italian Ice",
+      "methods": [
+        "restaurant-business-partnerships"
+      ],
+      "verificationLevel": "partially-verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-11-26",
+      "missingAttributes": [
+        {
+          "key": "proceeds-profit",
+          "label": "Proceeds / profit model",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "upfront-cost",
+          "label": "Upfront cost",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "fulfillment-time",
+          "label": "Fulfillment / delivery time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        },
+        {
+          "key": "inventory-model",
+          "label": "Inventory model",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "kendra-scott",
+      "name": "Kendra Scott",
+      "methods": [
+        "restaurant-business-partnerships"
+      ],
+      "verificationLevel": "partially-verified",
+      "reviewStatus": "needs-recheck",
+      "lastVerifiedAt": "2026-11-26",
+      "missingAttributes": [
+        {
+          "key": "proceeds-profit",
+          "label": "Proceeds / profit model",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "upfront-cost",
+          "label": "Upfront cost",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "fulfillment-time",
+          "label": "Fulfillment / delivery time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        },
+        {
+          "key": "inventory-model",
+          "label": "Inventory model",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "maple-view",
+      "name": "Maple View Farm Ice Cream",
+      "methods": [
+        "in-kind-resource-fundraising"
+      ],
+      "verificationLevel": "partially-verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-12-01",
+      "missingAttributes": [
+        {
+          "key": "proceeds-profit",
+          "label": "Proceeds / profit model",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "upfront-cost",
+          "label": "Upfront cost",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "fulfillment-time",
+          "label": "Fulfillment / delivery time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        },
+        {
+          "key": "inventory-model",
+          "label": "Inventory model",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "mod-pizza",
+      "name": "MOD Pizza",
+      "methods": [
+        "restaurant-business-partnerships"
+      ],
+      "verificationLevel": "partially-verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-11-26",
+      "missingAttributes": [
+        {
+          "key": "proceeds-profit",
+          "label": "Proceeds / profit model",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "upfront-cost",
+          "label": "Upfront cost",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "fulfillment-time",
+          "label": "Fulfillment / delivery time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        },
+        {
+          "key": "inventory-model",
+          "label": "Inventory model",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "noodles-and-company",
+      "name": "Noodles & Company",
+      "methods": [
+        "restaurant-business-partnerships"
+      ],
+      "verificationLevel": "partially-verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-11-26",
+      "missingAttributes": [
+        {
+          "key": "proceeds-profit",
+          "label": "Proceeds / profit model",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "upfront-cost",
+          "label": "Upfront cost",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "fulfillment-time",
+          "label": "Fulfillment / delivery time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        },
+        {
+          "key": "inventory-model",
+          "label": "Inventory model",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "nothing-bundt-cakes",
+      "name": "Nothing Bundt Cakes",
+      "methods": [
+        "product-sales"
+      ],
+      "verificationLevel": "partially-verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-11-26",
+      "missingAttributes": [
+        {
+          "key": "proceeds-profit",
+          "label": "Proceeds / profit model",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "upfront-cost",
+          "label": "Upfront cost",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "fulfillment-time",
+          "label": "Fulfillment / delivery time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        },
+        {
+          "key": "inventory-model",
+          "label": "Inventory model",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "piada",
+      "name": "Piada Italian Street Food",
+      "methods": [
+        "restaurant-business-partnerships"
+      ],
+      "verificationLevel": "partially-verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-12-01",
+      "missingAttributes": [
+        {
+          "key": "proceeds-profit",
+          "label": "Proceeds / profit model",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "upfront-cost",
+          "label": "Upfront cost",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "fulfillment-time",
+          "label": "Fulfillment / delivery time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        },
+        {
+          "key": "inventory-model",
+          "label": "Inventory model",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "publix",
+      "name": "Publix",
+      "methods": [
+        "everyday-passive-fundraising"
+      ],
+      "verificationLevel": "partially-verified",
+      "reviewStatus": "needs-recheck",
+      "lastVerifiedAt": "2026-11-26",
+      "missingAttributes": [
+        {
+          "key": "proceeds-profit",
+          "label": "Proceeds / profit model",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "upfront-cost",
+          "label": "Upfront cost",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "fulfillment-time",
+          "label": "Fulfillment / delivery time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        },
+        {
+          "key": "inventory-model",
+          "label": "Inventory model",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "quail-ridge",
+      "name": "Quail Ridge Books",
+      "methods": [
+        "in-kind-resource-fundraising"
+      ],
+      "verificationLevel": "partially-verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-12-01",
+      "missingAttributes": [
+        {
+          "key": "proceeds-profit",
+          "label": "Proceeds / profit model",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "upfront-cost",
+          "label": "Upfront cost",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "fulfillment-time",
+          "label": "Fulfillment / delivery time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        },
+        {
+          "key": "inventory-model",
+          "label": "Inventory model",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "quickies-car-wash",
+      "name": "Quickies Car Wash",
+      "methods": [
+        "product-sales"
+      ],
+      "verificationLevel": "partially-verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-12-01",
+      "missingAttributes": [
+        {
+          "key": "proceeds-profit",
+          "label": "Proceeds / profit model",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "upfront-cost",
+          "label": "Upfront cost",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "fulfillment-time",
+          "label": "Fulfillment / delivery time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        },
+        {
+          "key": "inventory-model",
+          "label": "Inventory model",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "raising-cane-s",
+      "name": "Raising Cane's",
+      "methods": [
+        "restaurant-business-partnerships"
+      ],
+      "verificationLevel": "partially-verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-11-26",
+      "missingAttributes": [
+        {
+          "key": "proceeds-profit",
+          "label": "Proceeds / profit model",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "upfront-cost",
+          "label": "Upfront cost",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "fulfillment-time",
+          "label": "Fulfillment / delivery time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        },
+        {
+          "key": "inventory-model",
+          "label": "Inventory model",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "red-robin",
+      "name": "Red Robin",
+      "methods": [
+        "restaurant-business-partnerships",
+        "product-sales"
+      ],
+      "verificationLevel": "partially-verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-11-26",
+      "missingAttributes": [
+        {
+          "key": "proceeds-profit",
+          "label": "Proceeds / profit model",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "upfront-cost",
+          "label": "Upfront cost",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "fulfillment-time",
+          "label": "Fulfillment / delivery time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        },
+        {
+          "key": "inventory-model",
+          "label": "Inventory model",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "shake-shack",
+      "name": "Shake Shack",
+      "methods": [
+        "restaurant-business-partnerships"
+      ],
+      "verificationLevel": "partially-verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-12-01",
+      "missingAttributes": [
+        {
+          "key": "proceeds-profit",
+          "label": "Proceeds / profit model",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "upfront-cost",
+          "label": "Upfront cost",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "fulfillment-time",
+          "label": "Fulfillment / delivery time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        },
+        {
+          "key": "inventory-model",
+          "label": "Inventory model",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "sky-zone",
+      "name": "Sky Zone",
+      "methods": [
+        "events-activities"
+      ],
+      "verificationLevel": "partially-verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-11-26",
+      "missingAttributes": [
+        {
+          "key": "platform-fee",
+          "label": "Platform fee",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "processing-fee",
+          "label": "Processing / transaction fee",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "proceeds-profit",
+          "label": "Proceeds / profit model",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "upfront-cost",
+          "label": "Upfront cost",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        },
+        {
+          "key": "inventory-model",
+          "label": "Inventory model",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "smithfield-s-chicken-n-bar-b-q",
+      "name": "Smithfield's Chicken 'N Bar-B-Q",
+      "methods": [
+        "restaurant-business-partnerships"
+      ],
+      "verificationLevel": "partially-verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-11-26",
+      "missingAttributes": [
+        {
+          "key": "proceeds-profit",
+          "label": "Proceeds / profit model",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "upfront-cost",
+          "label": "Upfront cost",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "fulfillment-time",
+          "label": "Fulfillment / delivery time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        },
+        {
+          "key": "inventory-model",
+          "label": "Inventory model",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "tidal-wave-auto-spa",
+      "name": "Tidal Wave Auto Spa",
+      "methods": [
+        "product-sales"
+      ],
+      "verificationLevel": "partially-verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-11-26",
+      "missingAttributes": [
+        {
+          "key": "proceeds-profit",
+          "label": "Proceeds / profit model",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "upfront-cost",
+          "label": "Upfront cost",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "fulfillment-time",
+          "label": "Fulfillment / delivery time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        },
+        {
+          "key": "inventory-model",
+          "label": "Inventory model",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "barnes-and-noble",
+      "name": "Barnes & Noble",
+      "methods": [
+        "events-activities"
+      ],
+      "verificationLevel": "partially-verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-11-26",
+      "missingAttributes": [
+        {
+          "key": "platform-fee",
+          "label": "Platform fee",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "processing-fee",
+          "label": "Processing / transaction fee",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "upfront-cost",
+          "label": "Upfront cost",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        },
+        {
+          "key": "inventory-model",
+          "label": "Inventory model",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "chuck-e-cheese",
+      "name": "Chuck E. Cheese",
+      "methods": [
+        "events-activities"
+      ],
+      "verificationLevel": "partially-verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-11-26",
+      "missingAttributes": [
+        {
+          "key": "platform-fee",
+          "label": "Platform fee",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "processing-fee",
+          "label": "Processing / transaction fee",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "upfront-cost",
+          "label": "Upfront cost",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        },
+        {
+          "key": "inventory-model",
+          "label": "Inventory model",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "double-good",
+      "name": "Double Good",
+      "methods": [
+        "product-sales"
+      ],
+      "verificationLevel": "verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-08-29",
+      "missingAttributes": [
+        {
+          "key": "platform-fee",
+          "label": "Platform fee",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "processing-fee",
+          "label": "Processing / transaction fee",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "proceeds-profit",
+          "label": "Proceeds / profit model",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "fulfillment-time",
+          "label": "Fulfillment / delivery time",
+          "section": "Timing and operations"
+        }
+      ]
+    },
+    {
+      "slug": "fundraising-com",
+      "name": "Fundraising.com",
+      "methods": [
+        "product-sales",
+        "direct-donations"
+      ],
+      "verificationLevel": "verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-08-24",
+      "missingAttributes": [
+        {
+          "key": "platform-fee",
+          "label": "Platform fee",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "processing-fee",
+          "label": "Processing / transaction fee",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "proceeds-profit",
+          "label": "Proceeds / profit model",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "fulfillment-time",
+          "label": "Fulfillment / delivery time",
+          "section": "Timing and operations"
+        }
+      ]
+    },
+    {
+      "slug": "galaxy-fun-park",
+      "name": "Galaxy Fun Park",
+      "methods": [
+        "events-activities"
+      ],
+      "verificationLevel": "partially-verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-12-01",
+      "missingAttributes": [
+        {
+          "key": "platform-fee",
+          "label": "Platform fee",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "processing-fee",
+          "label": "Processing / transaction fee",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "upfront-cost",
+          "label": "Upfront cost",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        },
+        {
+          "key": "inventory-model",
+          "label": "Inventory model",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "lowes-foods",
+      "name": "Lowes Foods",
+      "methods": [
+        "everyday-passive-fundraising",
+        "product-sales"
+      ],
+      "verificationLevel": "partially-verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-11-26",
+      "missingAttributes": [
+        {
+          "key": "proceeds-profit",
+          "label": "Proceeds / profit model",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "fulfillment-time",
+          "label": "Fulfillment / delivery time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "panda-express",
+      "name": "Panda Express",
+      "methods": [
+        "restaurant-business-partnerships"
+      ],
+      "verificationLevel": "partially-verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-11-26",
+      "missingAttributes": [
+        {
+          "key": "proceeds-profit",
+          "label": "Proceeds / profit model",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "upfront-cost",
+          "label": "Upfront cost",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "fulfillment-time",
+          "label": "Fulfillment / delivery time",
+          "section": "Timing and operations"
+        }
+      ]
+    },
+    {
+      "slug": "fundingfactory",
+      "name": "FundingFactory",
+      "methods": [
+        "collection-reuse-fundraising",
+        "in-kind-resource-fundraising"
+      ],
+      "verificationLevel": "verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-09-20",
+      "missingAttributes": [
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "fulfillment-time",
+          "label": "Fulfillment / delivery time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "gofundme",
+      "name": "GoFundMe",
+      "methods": [
+        "crowdfunding",
+        "direct-donations"
+      ],
+      "verificationLevel": "verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-10-14",
+      "missingAttributes": [
+        {
+          "key": "platform-fee",
+          "label": "Platform fee",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "fulfillment-time",
+          "label": "Fulfillment / delivery time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "onecause",
+      "name": "OneCause",
+      "methods": [
+        "direct-donations",
+        "peer-to-peer",
+        "events-activities",
+        "auctions"
+      ],
+      "verificationLevel": "verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-09-20",
+      "missingAttributes": [
+        {
+          "key": "processing-fee",
+          "label": "Processing / transaction fee",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "fulfillment-time",
+          "label": "Fulfillment / delivery time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "beacon-design",
+      "name": "Beacon Design",
+      "methods": [
+        "product-sales"
+      ],
+      "verificationLevel": "partially-verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-12-16",
+      "missingAttributes": [
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "fulfillment-time",
+          "label": "Fulfillment / delivery time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "bonfire",
+      "name": "Bonfire",
+      "methods": [
+        "product-sales",
+        "direct-donations",
+        "crowdfunding"
+      ],
+      "verificationLevel": "verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-09-20",
+      "missingAttributes": [
+        {
+          "key": "platform-fee",
+          "label": "Platform fee",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "fulfillment-time",
+          "label": "Fulfillment / delivery time",
+          "section": "Timing and operations"
+        }
+      ]
+    },
+    {
+      "slug": "box-tops-for-education",
+      "name": "Box Tops for Education",
+      "methods": [
+        "everyday-passive-fundraising"
+      ],
+      "verificationLevel": "verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-09-20",
+      "missingAttributes": [
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "fulfillment-time",
+          "label": "Fulfillment / delivery time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "eteamsponsor",
+      "name": "eTeamSponsor",
+      "methods": [
+        "direct-donations",
+        "crowdfunding",
+        "peer-to-peer",
+        "events-activities",
+        "sponsorships"
+      ],
+      "verificationLevel": "verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-09-20",
+      "missingAttributes": [
+        {
+          "key": "platform-fee",
+          "label": "Platform fee",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "processing-fee",
+          "label": "Processing / transaction fee",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "every-org",
+      "name": "Every.org",
+      "methods": [
+        "direct-donations",
+        "peer-to-peer",
+        "giving-matching"
+      ],
+      "verificationLevel": "verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-10-14",
+      "missingAttributes": [
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "fundraise-up",
+      "name": "Fundraise Up",
+      "methods": [
+        "direct-donations",
+        "crowdfunding",
+        "peer-to-peer",
+        "events-activities",
+        "giving-matching"
+      ],
+      "verificationLevel": "verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-11-18",
+      "missingAttributes": [
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "graham-pelton",
+      "name": "Graham-Pelton",
+      "methods": [
+        "direct-donations"
+      ],
+      "verificationLevel": "verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-09-20",
+      "missingAttributes": [
+        {
+          "key": "processing-fee",
+          "label": "Processing / transaction fee",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "fulfillment-time",
+          "label": "Fulfillment / delivery time",
+          "section": "Timing and operations"
+        }
+      ]
+    },
+    {
+      "slug": "pledge-it",
+      "name": "Pledge It",
+      "methods": [
+        "direct-donations",
+        "crowdfunding",
+        "peer-to-peer",
+        "events-activities",
+        "auctions",
+        "pledge-athon",
+        "sponsorships",
+        "giving-matching"
+      ],
+      "verificationLevel": "verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-09-20",
+      "missingAttributes": [
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "savers-fundrive",
+      "name": "Savers FUNDrive",
+      "methods": [
+        "collection-reuse-fundraising",
+        "in-kind-resource-fundraising"
+      ],
+      "verificationLevel": "verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-09-20",
+      "missingAttributes": [
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "fulfillment-time",
+          "label": "Fulfillment / delivery time",
+          "section": "Timing and operations"
+        }
+      ]
+    },
+    {
+      "slug": "supportnow",
+      "name": "SupportNow",
+      "methods": [
+        "in-kind-resource-fundraising",
+        "crowdfunding",
+        "direct-donations"
+      ],
+      "verificationLevel": "verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-10-14",
+      "missingAttributes": [
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "fulfillment-time",
+          "label": "Fulfillment / delivery time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "waggle",
+      "name": "Waggle",
+      "methods": [
+        "crowdfunding",
+        "peer-to-peer",
+        "giving-matching",
+        "sponsorships"
+      ],
+      "verificationLevel": "verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-09-20",
+      "missingAttributes": [
+        {
+          "key": "platform-fee",
+          "label": "Platform fee",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "yougivegoods",
+      "name": "YouGiveGoods",
+      "methods": [
+        "in-kind-resource-fundraising"
+      ],
+      "verificationLevel": "verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-09-20",
+      "missingAttributes": [
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "fulfillment-time",
+          "label": "Fulfillment / delivery time",
+          "section": "Timing and operations"
+        }
+      ]
+    },
+    {
+      "slug": "chipotle-community-fundraising",
+      "name": "Chipotle Community Fundraising",
+      "methods": [
+        "restaurant-business-partnerships",
+        "events-activities"
+      ],
+      "verificationLevel": "verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-09-20",
+      "missingAttributes": [
+        {
+          "key": "platform-fee",
+          "label": "Platform fee",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "processing-fee",
+          "label": "Processing / transaction fee",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "fulfillment-time",
+          "label": "Fulfillment / delivery time",
+          "section": "Timing and operations"
+        }
+      ]
+    },
+    {
+      "slug": "donorschoose",
+      "name": "DonorsChoose",
+      "methods": [
+        "crowdfunding",
+        "direct-donations"
+      ],
+      "verificationLevel": "verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-09-20",
+      "missingAttributes": [
+        {
+          "key": "platform-fee",
+          "label": "Platform fee",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "dutch-mill-bulbs",
+      "name": "Dutch Mill Bulbs",
+      "methods": [
+        "product-sales"
+      ],
+      "verificationLevel": "verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-09-20",
+      "missingAttributes": [
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "fulfillment-time",
+          "label": "Fulfillment / delivery time",
+          "section": "Timing and operations"
+        }
+      ]
+    },
+    {
+      "slug": "funds2orgs",
+      "name": "Funds2Orgs",
+      "methods": [
+        "collection-reuse-fundraising",
+        "in-kind-resource-fundraising"
+      ],
+      "verificationLevel": "verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-09-20",
+      "missingAttributes": [
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "fulfillment-time",
+          "label": "Fulfillment / delivery time",
+          "section": "Timing and operations"
+        }
+      ]
+    },
+    {
+      "slug": "give-inkind",
+      "name": "Give InKind",
+      "methods": [
+        "in-kind-resource-fundraising",
+        "direct-donations"
+      ],
+      "verificationLevel": "verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-09-20",
+      "missingAttributes": [
+        {
+          "key": "processing-fee",
+          "label": "Processing / transaction fee",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        }
+      ]
+    },
+    {
+      "slug": "giving-bean",
+      "name": "Giving Bean",
+      "methods": [
+        "product-sales"
+      ],
+      "verificationLevel": "verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-09-20",
+      "missingAttributes": [
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        }
+      ]
+    },
+    {
+      "slug": "globalgiving",
+      "name": "GlobalGiving",
+      "methods": [
+        "direct-donations",
+        "crowdfunding",
+        "peer-to-peer",
+        "giving-matching"
+      ],
+      "verificationLevel": "verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-09-20",
+      "missingAttributes": [
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "groupraise",
+      "name": "GroupRaise",
+      "methods": [
+        "restaurant-business-partnerships"
+      ],
+      "verificationLevel": "verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-09-20",
+      "missingAttributes": [
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "fulfillment-time",
+          "label": "Fulfillment / delivery time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "help-hope-live",
+      "name": "Help Hope Live",
+      "methods": [
+        "direct-donations",
+        "crowdfunding",
+        "events-activities",
+        "giving-matching"
+      ],
+      "verificationLevel": "verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-09-20",
+      "missingAttributes": [
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "krispy-kreme-fundraising",
+      "name": "Krispy Kreme Fundraising",
+      "methods": [
+        "product-sales"
+      ],
+      "verificationLevel": "verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-09-20",
+      "missingAttributes": [
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "fulfillment-time",
+          "label": "Fulfillment / delivery time",
+          "section": "Timing and operations"
+        }
+      ]
+    },
+    {
+      "slug": "little-caesars-fundraising",
+      "name": "Little Caesars Fundraising",
+      "methods": [
+        "product-sales"
+      ],
+      "verificationLevel": "partially-verified",
+      "reviewStatus": "needs-recheck",
+      "lastVerifiedAt": "2026-09-20",
+      "missingAttributes": [
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "fulfillment-time",
+          "label": "Fulfillment / delivery time",
+          "section": "Timing and operations"
+        }
+      ]
+    },
+    {
+      "slug": "panera-bread-fundraising",
+      "name": "Panera Bread Fundraising",
+      "methods": [
+        "restaurant-business-partnerships",
+        "events-activities"
+      ],
+      "verificationLevel": "verified",
+      "reviewStatus": "needs-recheck",
+      "lastVerifiedAt": "2026-11-18",
+      "missingAttributes": [
+        {
+          "key": "platform-fee",
+          "label": "Platform fee",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "processing-fee",
+          "label": "Processing / transaction fee",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "fulfillment-time",
+          "label": "Fulfillment / delivery time",
+          "section": "Timing and operations"
+        }
+      ]
+    },
+    {
+      "slug": "patronicity",
+      "name": "Patronicity",
+      "methods": [
+        "crowdfunding",
+        "grant-seeking",
+        "giving-matching"
+      ],
+      "verificationLevel": "verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-09-20",
+      "missingAttributes": [
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "read-a-thon",
+      "name": "Read-A-Thon",
+      "methods": [
+        "pledge-athon",
+        "peer-to-peer",
+        "events-activities"
+      ],
+      "verificationLevel": "verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-09-20",
+      "missingAttributes": [
+        {
+          "key": "platform-fee",
+          "label": "Platform fee",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "processing-fee",
+          "label": "Processing / transaction fee",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "shopraise",
+      "name": "ShopRaise",
+      "methods": [
+        "everyday-passive-fundraising"
+      ],
+      "verificationLevel": "verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-09-20",
+      "missingAttributes": [
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "fulfillment-time",
+          "label": "Fulfillment / delivery time",
+          "section": "Timing and operations"
+        }
+      ]
+    },
+    {
+      "slug": "tom-pollard-designs",
+      "name": "Tom Pollard Designs",
+      "methods": [
+        "product-sales"
+      ],
+      "verificationLevel": "partially-verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-12-16",
+      "missingAttributes": [
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "fulfillment-time",
+          "label": "Fulfillment / delivery time",
+          "section": "Timing and operations"
+        }
+      ]
+    },
+    {
+      "slug": "betterworld",
+      "name": "BetterWorld",
+      "methods": [
+        "direct-donations",
+        "crowdfunding",
+        "peer-to-peer",
+        "events-activities",
+        "auctions",
+        "pledge-athon"
+      ],
+      "verificationLevel": "verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-09-20",
+      "missingAttributes": [
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "bricks-r-us",
+      "name": "Bricks R Us",
+      "methods": [
+        "product-sales"
+      ],
+      "verificationLevel": "verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-12-15",
+      "missingAttributes": [
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "fulfillment-time",
+          "label": "Fulfillment / delivery time",
+          "section": "Timing and operations"
+        }
+      ]
+    },
+    {
+      "slug": "cars-vehicle-donation",
+      "name": "CARS",
+      "methods": [
+        "in-kind-resource-fundraising",
+        "collection-reuse-fundraising"
+      ],
+      "verificationLevel": "verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-09-20",
+      "missingAttributes": [
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "custom-ink-fundraising",
+      "name": "Custom Ink Fundraising",
+      "methods": [
+        "product-sales",
+        "direct-donations",
+        "crowdfunding"
+      ],
+      "verificationLevel": "verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-09-20",
+      "missingAttributes": [
+        {
+          "key": "platform-fee",
+          "label": "Platform fee",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        }
+      ]
+    },
+    {
+      "slug": "double-the-donation",
+      "name": "Double the Donation",
+      "methods": [
+        "giving-matching",
+        "sponsorships"
+      ],
+      "verificationLevel": "verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-09-20",
+      "missingAttributes": [
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "givebutter",
+      "name": "Givebutter",
+      "methods": [
+        "direct-donations",
+        "crowdfunding",
+        "peer-to-peer",
+        "events-activities",
+        "auctions"
+      ],
+      "verificationLevel": "verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-11-18",
+      "missingAttributes": [
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "instrumentl",
+      "name": "Instrumentl",
+      "methods": [
+        "grant-seeking"
+      ],
+      "verificationLevel": "verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-09-20",
+      "missingAttributes": [
+        {
+          "key": "processing-fee",
+          "label": "Processing / transaction fee",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        }
+      ]
+    },
+    {
+      "slug": "morris-press-cookbooks",
+      "name": "Morris Press Cookbooks",
+      "methods": [
+        "product-sales"
+      ],
+      "verificationLevel": "verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-12-15",
+      "missingAttributes": [
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        }
+      ]
+    },
+    {
+      "slug": "raiseright",
+      "name": "RaiseRight",
+      "methods": [
+        "everyday-passive-fundraising",
+        "restaurant-business-partnerships"
+      ],
+      "verificationLevel": "verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-09-20",
+      "missingAttributes": [
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "fulfillment-time",
+          "label": "Fulfillment / delivery time",
+          "section": "Timing and operations"
+        }
+      ]
+    },
+    {
+      "slug": "seedosity",
+      "name": "Seedosity",
+      "methods": [
+        "crowdfunding"
+      ],
+      "verificationLevel": "verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-12-16",
+      "missingAttributes": [
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        }
+      ]
+    },
+    {
+      "slug": "square-1-art",
+      "name": "Square 1 Art",
+      "methods": [
+        "product-sales"
+      ],
+      "verificationLevel": "verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-12-15",
+      "missingAttributes": [
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        }
+      ]
+    },
+    {
+      "slug": "streamlabs-charity",
+      "name": "Streamlabs Charity",
+      "methods": [
+        "direct-donations",
+        "peer-to-peer",
+        "events-activities"
+      ],
+      "verificationLevel": "verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-09-20",
+      "missingAttributes": [
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "tiltify",
+      "name": "Tiltify",
+      "methods": [
+        "direct-donations",
+        "crowdfunding",
+        "peer-to-peer",
+        "events-activities",
+        "giving-matching"
+      ],
+      "verificationLevel": "verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-09-20",
+      "missingAttributes": [
+        {
+          "key": "minimum-commitment",
+          "label": "Minimum order / sales",
+          "section": "Pricing and financial terms"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "zeffy",
+      "name": "Zeffy",
+      "methods": [
+        "direct-donations",
+        "crowdfunding",
+        "peer-to-peer",
+        "events-activities",
+        "auctions"
+      ],
+      "verificationLevel": "verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-09-20",
+      "missingAttributes": [
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        },
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "99pledges",
+      "name": "99Pledges",
+      "methods": [
+        "pledge-athon",
+        "peer-to-peer",
+        "crowdfunding"
+      ],
+      "verificationLevel": "verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-09-20",
+      "missingAttributes": [
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "donorbox",
+      "name": "Donorbox",
+      "methods": [
+        "direct-donations",
+        "crowdfunding",
+        "peer-to-peer",
+        "events-activities"
+      ],
+      "verificationLevel": "verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-09-20",
+      "missingAttributes": [
+        {
+          "key": "online-ordering",
+          "label": "Online ordering",
+          "section": "Detailed program information"
+        }
+      ]
+    },
+    {
+      "slug": "grantstation",
+      "name": "GrantStation",
+      "methods": [
+        "grant-seeking"
+      ],
+      "verificationLevel": "verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-09-20",
+      "missingAttributes": [
+        {
+          "key": "processing-fee",
+          "label": "Processing / transaction fee",
+          "section": "Pricing and financial terms"
+        }
+      ]
+    },
+    {
+      "slug": "savearound",
+      "name": "SaveAround",
+      "methods": [
+        "product-sales",
+        "everyday-passive-fundraising"
+      ],
+      "verificationLevel": "verified",
+      "reviewStatus": "current",
+      "lastVerifiedAt": "2026-09-20",
+      "missingAttributes": [
+        {
+          "key": "setup-lead-time",
+          "label": "Setup / lead time",
+          "section": "Timing and operations"
+        }
+      ]
+    },
+    {
+      "slug": "worlds-finest-chocolate",
+      "name": "World's Finest Chocolate",
+      "methods": [
+        "product-sales"
+      ],
+      "verificationLevel": "verified",
+      "reviewStatus": "needs-recheck",
+      "lastVerifiedAt": "2026-09-20",
+      "missingAttributes": [
+        {
+          "key": "payout-timing",
+          "label": "Payout timing",
+          "section": "Timing and operations"
+        }
+      ]
+    }
+  ]
+}

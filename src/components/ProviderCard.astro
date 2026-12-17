@@ -42,7 +42,7 @@ const isVerified = hasVerifiedResearchSources(verification);
       {isVerified ? (
         <p class="provider-research"><span aria-hidden="true">✓</span> Sources checked</p>
       ) : (
-        <p class="provider-research provider-research-unverified">Verification pending</p>
+        <p class="provider-research is-empty" aria-hidden="true"></p>
       )}
       <h2><a class="provider-name-link" href={providerProfilePath(identity.slug)}>{identity.name}</a></h2>
     </div>
@@ -115,9 +115,8 @@ const isVerified = hasVerifiedResearchSources(verification);
     align-items: center;
   }
 
-  .provider-research-unverified {
-    color: var(--text-muted);
-    opacity: 0.85;
+  .provider-research.is-empty {
+    min-height: 1em;
   }
 
   .at-a-glance-heading {
