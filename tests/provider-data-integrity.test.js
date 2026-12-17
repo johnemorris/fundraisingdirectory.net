@@ -175,4 +175,20 @@ test("comparison component omits all-N/A rows, collapses all-unavailable section
   assert.match(compSource, /Last reviewed \$\{formatReviewDate\(record\.lastReviewedAt\)\}/);
   assert.match(compSource, /Fundraising terms may change\. Confirm current details with the provider\./);
   assert.match(compSource, /Not disclosed indicates information that was not publicly available/);
+  assert.match(compSource, /table-layout:\s*fixed/);
+  assert.match(compSource, /document\.createElement\("colgroup"\)/);
+  assert.match(compSource, /compare-col-attr/);
+  assert.match(compSource, /compare-col-provider/);
+});
+
+test("standard and hybrid provider profiles share the unified ProviderHero component", () => {
+  const slugPage = fs.readFileSync("src/pages/providers/[slug].astro", "utf8");
+  const hybridProfile = fs.readFileSync("src/components/ProviderHybridProfile.astro", "utf8");
+  const hero = fs.readFileSync("src/components/ProviderHero.astro", "utf8");
+
+  assert.match(slugPage, /<ProviderHero/);
+  assert.match(hybridProfile, /<ProviderHero/);
+  assert.match(hero, /Visit \{identity\.name\}/);
+  assert.match(hero, /Last reviewed/);
+  assert.match(hero, /buildProviderAtAGlanceRows/);
 });

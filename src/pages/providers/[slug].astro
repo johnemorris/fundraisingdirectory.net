@@ -2,6 +2,7 @@
 import { getCollection } from "astro:content";
 import BrandLogo from "../../components/BrandLogo.astro";
 import ProviderBottomCta from "../../components/ProviderBottomCta.astro";
+import ProviderHero from "../../components/ProviderHero.astro";
 import ProviderHybridProfile from "../../components/ProviderHybridProfile.astro";
 import ProviderProgramCard from "../../components/ProviderProgramCard.astro";
 import ProviderVisual from "../../components/ProviderVisual.astro";
@@ -118,45 +119,15 @@ const sharedEconomicsRows = provider.data.economics?.status === "known"
         </>
       ) : (
         <>
-      <header class:list={["provider-hero", { "provider-hero-with-visual": hasVisual }]}>
-        <div class="provider-identity">
-          <p class="eyebrow">Fundraising provider</p>
-          <h1 class:list={{ "provider-name-compact": hasCompactName }}>{identity.name}</h1>
-          <div class="provider-status-line">
-            <span class={`status-badge status-${status.lifecycle}`}>{statusLabel[status.lifecycle]}</span>
-          </div>
-        </div>
-        <div class="provider-hero-main">
-          <p class="hero-summary">{content.summary}</p>
-          <BrandLogo brandId={identity.brand_id} name={identity.name} />
-          <div class="hero-methods" aria-label="Fundraising methods">
-            {classification.methods.map((method) => <a class={semanticClass("method", method)} href={`/providers/?method=${method}`}>{formatProviderLabel(method)}</a>)}
-          </div>
-          <div class="hero-actions">
-            <div class="external-cta-group">
-              <a class="button button-primary provider-visit-link" href={outboundUrl} target="_blank" rel={outboundRel} aria-label={`Visit ${identity.name} website (opens in a new tab)`} data-analytics-provider-outbound data-provider-id={provider.data.meta.id} data-provider-slug={identity.slug} data-placement="profile_top">Visit Provider <span aria-hidden="true">↗</span></a>
-              <span class="external-note">Opens the provider's website. FundraisingDirectory.net is independent and is not the provider.</span>
-              <span class="verified-date">Last reviewed {status.last_verified_at ? formatDate(status.last_verified_at) : "Pending review"}</span>
-            </div>
-          </div>
-          {affiliation.disclosure_required && <p class="affiliate-disclosure">FundraisingDirectory.net may receive compensation if you visit or use this provider through certain links.</p>}
-        </div>
-
-        {visual && <ProviderVisual providerName={identity.name} logo={null} visual={visual} />}
-
-        <aside class="quick-facts">
-          <div class="quick-facts-heading">
-            <p class="eyebrow">At a glance</p>
-            <h2>Quick facts</h2>
-          </div>
-          <dl>
-            <div><dt>Programs listed</dt><dd>{programs.length}</dd></div>
-            <div><dt>Availability</dt><dd>{geography.scope.map(formatProviderLabel).join(", ")}</dd></div>
-            <div><dt>Channels</dt><dd>{channels.map(formatProviderLabel).join(", ")}</dd></div>
-            <div><dt>Source review</dt><dd>{verification.sources.length} listed source{verification.sources.length === 1 ? "" : "s"}</dd></div>
-          </dl>
-        </aside>
-      </header>
+      <ProviderHero
+        provider={provider.data}
+        outboundUrl={outboundUrl}
+        outboundRel={outboundRel}
+        statusLabel={statusLabel[status.lifecycle]}
+        channels={channels}
+        placement="profile_top"
+      />
+      {visual && <ProviderVisual providerName={identity.name} logo={null} visual={visual} />}
 
       {sharedEconomicsShown && (
         <section class="provider-financial-section" aria-labelledby="provider-financial-title">

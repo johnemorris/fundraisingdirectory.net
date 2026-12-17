@@ -1,5 +1,6 @@
 ---
 import BrandLogo from "./BrandLogo.astro";
+import ProviderHero from "./ProviderHero.astro";
 import ProviderVisual from "./ProviderVisual.astro";
 import type { CanonicalProvider } from "../data/providerSchema";
 import type { FundraisingVisual } from "../data/visuals";
@@ -93,75 +94,15 @@ const sectionSlug = identity.slug.replace(/[^a-z0-9-]/gi, "-");
 ---
 
 <div class="hybrid-profile">
-  <header class:list={["hybrid-hero", { "hybrid-hero-has-visual": Boolean(visual) }]}>
-    <div class="hybrid-hero-intro">
-      <div class="hybrid-brand-row">
-        <div class="hybrid-logo-frame">
-          <BrandLogo brandId={identity.brand_id} name={identity.name} size="profile" />
-        </div>
-        <div class="hybrid-meta-stack">
-          <p class="eyebrow">{primaryMethodLabel}</p>
-          <div class="hybrid-badges">
-            <span class={`status-badge status-${status.lifecycle}`}>{statusLabel}</span>
-            <span class="hybrid-verified-pill">Verified {formatProviderDate(status.last_verified_at)}</span>
-          </div>
-        </div>
-      </div>
-
-      <h1 class:list={{ "hybrid-name-compact": hasCompactName }}>{identity.name}</h1>
-      <p class="hybrid-lead">{content.summary}</p>
-
-      {classification.methods.length > 0 && (
-        <ul class="hybrid-method-tags" aria-label="Fundraising categories">
-          {classification.methods.map((method) => (
-            <li>
-              <a href={`/providers/?method=${method}`}>{formatProviderLabel(method)}</a>
-            </li>
-          ))}
-        </ul>
-      )}
-
-      <div class="hybrid-actions">
-        <a
-          class="button button-primary"
-          href={outboundUrl}
-          target="_blank"
-          rel={outboundRel}
-          aria-label={`Visit ${identity.name} website (opens in a new tab)`}
-          data-analytics-provider-outbound
-          data-provider-id={provider.meta.id}
-          data-provider-slug={identity.slug}
-          data-placement="provider_hero"
-        >
-          Visit {identity.name} <span aria-hidden="true">↗</span>
-        </a>
-        <a class="hybrid-jump-link" href={`#${sectionSlug}-details`}>
-          Review costs &amp; sources
-        </a>
-      </div>
-    </div>
-
-    {visual ? (
-      <div class="hybrid-hero-visual">
-        <ProviderVisual providerName={identity.name} logo={null} visual={visual} />
-      </div>
-    ) : (
-      <aside class="hybrid-summary-panel" aria-label="At a glance summary">
-        <p class="eyebrow">At a glance</p>
-        <dl class="hybrid-summary-list">
-          {summaryFacts.map((fact) => (
-            <div>
-              <dt>{fact.label}</dt>
-              <dd>{fact.value}</dd>
-            </div>
-          ))}
-        </dl>
-        <p class="hybrid-summary-foot">
-          {programs.length} {programs.length === 1 ? "program" : "programs"} listed · {verification.sources.length} source{verification.sources.length === 1 ? "" : "s"} reviewed
-        </p>
-      </aside>
-    )}
-  </header>
+  <ProviderHero
+    provider={provider}
+    outboundUrl={outboundUrl}
+    outboundRel={outboundRel}
+    statusLabel={statusLabel}
+    channels={[...new Set(programs.flatMap((program) => program.channels))]}
+    placement="provider_hero"
+  />
+  {visual && <ProviderVisual providerName={identity.name} logo={null} visual={visual} />}
 
   {visual && (
     <aside class="hybrid-essentials-strip" aria-label="Essential provider facts">

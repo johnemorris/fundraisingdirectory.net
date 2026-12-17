@@ -72,13 +72,14 @@ test("wizard renders exactly one initial step and avoids provider-facing interna
 });
 
 test("provider profile keeps logos secondary to its full-width identity row", async () => {
-  const [page, styles, visual, logo] = await Promise.all([
+  const [page, hero, styles, visual, logo] = await Promise.all([
     readFile("src/pages/providers/[slug].astro", "utf8"),
+    readFile("src/components/ProviderHero.astro", "utf8"),
     readFile("src/styles/providers.css", "utf8"),
     readFile("src/components/ProviderVisual.astro", "utf8"),
     readFile("src/components/BrandLogo.astro", "utf8"),
   ]);
-  assert.ok(page.indexOf('class="provider-identity"') < page.indexOf('class="provider-hero-main"'));
+  assert.ok(hero.indexOf('class="provider-identity"') < hero.indexOf('class="provider-hero-main"'));
   assert.match(page, /identity\.name\.length > 14/);
   assert.match(page, /!identity\.name\.includes\(" "\) && identity\.name\.length > 10/);
   assert.match(styles, /\.provider-identity\s*\{[\s\S]*?grid-column:\s*1 \/ -1/);
@@ -87,16 +88,16 @@ test("provider profile keeps logos secondary to its full-width identity row", as
   assert.match(styles, /hyphens:\s*none/);
   assert.doesNotMatch(visual, /initials|provider-identity-art|provider-visual-fallback/);
   assert.match(visual, /object-fit:\s*contain/);
-  assert.ok(page.indexOf("<BrandLogo") > page.indexOf('class="hero-summary"'));
-  assert.ok(page.indexOf("<BrandLogo") < page.indexOf('class="hero-methods"'));
+  assert.ok(hero.indexOf("<BrandLogo") < hero.indexOf('class="hero-summary"'));
+  assert.ok(hero.indexOf("<BrandLogo") < hero.indexOf('class="hero-methods"'));
   assert.match(page, /const hasVisual = Boolean\(visual\)/);
   assert.match(logo, /width:\s*9rem/);
   assert.match(logo, /height:\s*6rem/);
   assert.match(logo, /object-fit:\s*contain/);
   assert.match(logo, /data-logo-state/);
-  const ctaGroup = page.match(/<div class="external-cta-group">([\s\S]*?)<\/div>/)?.[1] ?? "";
+  const ctaGroup = hero.match(/<div class="external-cta-group">([\s\S]*?)<\/div>/)?.[1] ?? "";
   assert.match(ctaGroup, /external-note/);
-  assert.match(ctaGroup, /verified-date/);
+  assert.match(hero, /verified-date/);
 });
 
 test("the shared canvas and default surface use cool neutral and white tokens", async () => {
