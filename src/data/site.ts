@@ -24,6 +24,7 @@ export const SITE_ROUTES = {
   community: "/providers/?group=clubs-community",
   productSales: "/providers/?method=product-sales",
   commemorativeKeepsakes: "/fundraisers/commemorative-keepsakes/",
+  crowdfunding: "/fundraisers/crowdfunding/",
   onlineFundraising: "/providers/?method=crowdfunding",
 } as const;
 

@@ -14,3 +14,15 @@ export const providerItemList = (providers: CanonicalProvider[], path: string) =
     "@type": "ListItem", position: index + 1, name: provider.identity.name, url: absoluteUrl(`/providers/${provider.identity.slug}/`),
   })),
 });
+export const faqPageData = (faqs: Array<{ question: string; answer: string }>) => ({
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((faq) => ({
+    "@type": "Question",
+    name: faq.question,
+    acceptedAnswer: {
+      "@type": "Answer",
+      text: faq.answer,
+    },
+  })),
+});

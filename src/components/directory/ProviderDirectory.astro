@@ -19,11 +19,11 @@ import ProviderComparison from "../ProviderComparison.astro";
 import StructuredData from "../StructuredData.astro";
 import SpecialtyCategoryGuide from "./SpecialtyCategoryGuide.astro";
 import SpecialtyCategoryIntro from "./SpecialtyCategoryIntro.astro";
-import { COMMEMORATIVE_KEEPSAKES_LANDING } from "../../data/specialtyPages";
-import { providerItemList } from "../../data/structuredData";
+import { COMMEMORATIVE_KEEPSAKES_LANDING, CROWDFUNDING_LANDING } from "../../data/specialtyPages";
+import { faqPageData, providerItemList } from "../../data/structuredData";
 
-interface Props { schoolCategory?: boolean; commemorativeCategory?: boolean }
-const { schoolCategory = false, commemorativeCategory = false } = Astro.props;
+interface Props { schoolCategory?: boolean; commemorativeCategory?: boolean; crowdfundingCategory?: boolean }
+const { schoolCategory = false, commemorativeCategory = false, crowdfundingCategory = false } = Astro.props;
 
 const allProviders = (await getCollection("providers"))
   .filter((provider) => !provider.data.meta.deleted && provider.data.status.lifecycle === "active")
@@ -33,7 +33,10 @@ const providers = schoolCategory
   ? allProviders.filter(({ data }) => data.classification.organizations.includes("schools"))
   : commemorativeCategory
     ? allProviders.filter(({ data }) => data.classification.products_services.includes("commemorative-keepsakes"))
-    : allProviders;
+    : crowdfundingCategory
+      ? allProviders.filter(({ data }) => data.classification.methods.includes("crowdfunding"))
+      : allProviders;
+const specialtyConfig = commemorativeCategory ? COMMEMORATIVE_KEEPSAKES_LANDING : crowdfundingCategory ? CROWDFUNDING_LANDING : null;
 const easeRank = { easy: 1, moderate: 2, "hands-on": 3 } as const;
 const easeLabel = { easy: "Easy", moderate: "Moderate", "hands-on": "Hands-On" } as const;
 const providerEase = (programs: (typeof providers)[number]["data"]["programs"]) => {
@@ -60,36 +63,45 @@ const pageTitle = schoolCategory
   ? "School Fundraising Providers: Compare Programs & Requirements | FundraisingDirectory.net"
   : commemorativeCategory
     ? "Commemorative & Custom Keepsakes Fundraising Providers | FundraisingDirectory.net"
-    : "Fundraising Providers | FundraisingDirectory.net";
+    : crowdfundingCategory
+      ? "Crowdfunding Platforms & Fundraising Guide | FundraisingDirectory.net"
+      : "Fundraising Providers | FundraisingDirectory.net";
 const pageDescription = schoolCategory
   ? "Compare school fundraising providers by program, fees, eligibility, delivery and volunteer responsibilities, with links to source-backed profiles."
   : commemorativeCategory
     ? "Compare custom keepsake, engraved brick, student art, and community cookbook fundraisers by minimums, design approvals, delivery, and installation costs."
-    : "Browse researched fundraising providers and filter by group and fundraising method.";
+    : crowdfundingCategory
+      ? "Compare crowdfunding platforms for nonprofits, schools, individuals, creators, and independent businesses—including fees, donation vs. reward vs. investment models, and FAQs."
+      : "Browse researched fundraising providers and filter by group and fundraising method.";
 const canonicalPath = schoolCategory
   ? SITE_ROUTES.schools
   : commemorativeCategory
     ? SITE_ROUTES.commemorativeKeepsakes
-    : SITE_ROUTES.directory;
+    : crowdfundingCategory
+      ? SITE_ROUTES.crowdfunding
+      : SITE_ROUTES.directory;
 const breadcrumbs = schoolCategory
   ? [{ label: "Home", href: "/" }, { label: "Fundraising Providers", href: "/providers/" }, { label: "Schools" }]
   : commemorativeCategory
     ? [{ label: "Home", href: "/" }, { label: "Fundraising Providers", href: "/providers/" }, { label: "Product Sales", href: SITE_ROUTES.productSales }, { label: "Commemorative & Custom Keepsakes" }]
-    : [{ label: "Home", href: "/" }, { label: "Fundraising Providers", dynamic: "group-parent" }, { label: "Category", dynamic: "group" }];
+    : crowdfundingCategory
+      ? [{ label: "Home", href: "/" }, { label: "Fundraising Providers", href: "/providers/" }, { label: "Crowdfunding" }]
+      : [{ label: "Home", href: "/" }, { label: "Fundraising Providers", dynamic: "group-parent" }, { label: "Category", dynamic: "group" }];
 ---
 
 <SiteLayout title={pageTitle} description={pageDescription}>
   <StructuredData value={providerItemList(providers.map(({ data }) => data), canonicalPath)} />
+  {specialtyConfig && <StructuredData value={faqPageData(specialtyConfig.faqs)} />}
   <Breadcrumbs items={breadcrumbs} />
 
   <main class="directory-shell directory-index">
     <DiscoveryHero
-      eyebrow={commemorativeCategory ? "Product sales specialty" : "Fundraising provider directory"}
-      title={schoolCategory ? "Compare school fundraising providers" : commemorativeCategory ? "Commemorative & custom keepsake fundraisers" : "Find fundraising providers that fit your group"}
-      description={commemorativeCategory ? "Compare personalized brick, tile, student art, and community cookbook programs that honor donors, milestones, and shared history." : "Compare independently researched fundraising companies and platforms by who they serve and how their programs work."}
-      tone={commemorativeCategory ? "warm" : "navy"}
-      visualLabel={commemorativeCategory ? "Commemorative keepsakes" : "Provider discovery"}
-      visualKey={commemorativeCategory ? "product" : "provider-directory"}
+      eyebrow={commemorativeCategory ? "Product sales specialty" : crowdfundingCategory ? "Crowdfunding guide & directory" : "Fundraising provider directory"}
+      title={schoolCategory ? "Compare school fundraising providers" : commemorativeCategory ? "Commemorative & custom keepsake fundraisers" : crowdfundingCategory ? "Crowdfunding platforms & fundraising guide" : "Find fundraising providers that fit your group"}
+      description={commemorativeCategory ? "Compare personalized brick, tile, student art, and community cookbook programs that honor donors, milestones, and shared history." : crowdfundingCategory ? "Compare donation-based, reward-based, and voluntary business support platforms for nonprofits, schools, individuals, creators, and independent businesses." : "Compare independently researched fundraising companies and platforms by who they serve and how their programs work."}
+      tone={commemorativeCategory ? "warm" : crowdfundingCategory ? "teal" : "navy"}
+      visualLabel={commemorativeCategory ? "Commemorative keepsakes" : crowdfundingCategory ? "Crowdfunding platforms" : "Provider discovery"}
+      visualKey={commemorativeCategory ? "product" : crowdfundingCategory ? "crowdfunding" : "provider-directory"}
       dynamic
       compact
     />
@@ -102,7 +114,7 @@ const breadcrumbs = schoolCategory
       <p>For a planning checklist, read <a href="/Elementary-School-Fundraising.html">elementary school fundraising</a> or <a href="/High-School-Fundraising.html">high school fundraising</a>. For a tailored shortlist, <a href="/finder/?group=schools">start the Finder with schools selected</a>. You can also <a href="/providers/">browse every provider</a>.</p>
     </section>}
 
-    {commemorativeCategory && <SpecialtyCategoryIntro config={COMMEMORATIVE_KEEPSAKES_LANDING} />}
+    {specialtyConfig && <SpecialtyCategoryIntro config={specialtyConfig} />}
     <ProviderComparison providers={allProviders} />
     <p><a href="/providers/local/">Find local fundraising opportunities by ZIP</a> · <a href="/local/wake-county-nc/">Wake County pilot guide</a>. Nearby participation is researched separately from brand availability.</p>
     <section class="directory-results" id="directory-results" aria-labelledby="provider-results-title" data-directory-results-panel>
@@ -139,6 +151,12 @@ const breadcrumbs = schoolCategory
         <p class="product-specialty-callout" data-product-specialty-callout hidden>
           Looking for engraved bricks, student art keepsakes, or community cookbooks?{" "}
           <a href={SITE_ROUTES.commemorativeKeepsakes}>Explore Commemorative &amp; Custom Keepsakes →</a>
+        </p>
+      )}
+      {!crowdfundingCategory && (
+        <p class="product-specialty-callout" data-crowdfunding-specialty-callout hidden>
+          Comparing donation, reward, and voluntary business crowdfunding models?{" "}
+          <a href={SITE_ROUTES.crowdfunding}>Read the Crowdfunding guide &amp; FAQs →</a>
         </p>
       )}
     </section>
@@ -212,11 +230,11 @@ const breadcrumbs = schoolCategory
         </div>
       </section>
     </div>
-    {commemorativeCategory && <SpecialtyCategoryGuide config={COMMEMORATIVE_KEEPSAKES_LANDING} />}
+    {specialtyConfig && <SpecialtyCategoryGuide config={specialtyConfig} />}
   </main>
 </SiteLayout>
 
-<script define:vars={{ filterLabels, filterTones, validGroups, validMethods, validProducts, discoveryContexts: DISCOVERY_GROUP_CONTEXTS, schoolCategory, commemorativeCategory, commemorativePath: SITE_ROUTES.commemorativeKeepsakes }}>
+<script define:vars={{ filterLabels, filterTones, validGroups, validMethods, validProducts, discoveryContexts: DISCOVERY_GROUP_CONTEXTS, schoolCategory, commemorativeCategory, crowdfundingCategory, commemorativePath: SITE_ROUTES.commemorativeKeepsakes, crowdfundingPath: SITE_ROUTES.crowdfunding }}>
   const cards = Array.from(document.querySelectorAll(".provider-card"));
   const summary = document.querySelector("[data-filter-summary]");
   const heading = document.querySelector("#provider-results-title");
@@ -239,22 +257,23 @@ const breadcrumbs = schoolCategory
   const siteHeaderMain = siteHeader?.querySelector(".site-header-main");
   const emptyState = document.querySelector("[data-provider-empty-state]");
   const specialtyCallout = document.querySelector("[data-product-specialty-callout]");
+  const crowdfundingCallout = document.querySelector("[data-crowdfunding-specialty-callout]");
   const pendingSearchKey = "fdn_provider_search_pending";
   const pendingSearch = window.sessionStorage.getItem(pendingSearchKey) ?? "";
   window.sessionStorage.removeItem(pendingSearchKey);
   if (searchInput) searchInput.value = pendingSearch;
   const params = new URLSearchParams(window.location.search);
   const groupValues = params.has("group") ? params.getAll("group") : schoolCategory ? ["schools"] : [];
-  const methodValues = params.getAll("method");
+  const methodValues = params.has("method") ? params.getAll("method") : crowdfundingCategory ? ["crowdfunding"] : [];
   const productValues = params.has("product") ? params.getAll("product") : commemorativeCategory ? ["commemorative-keepsakes"] : [];
   const group = groupValues.find((value) => validGroups.includes(value)) ?? null;
   const methods = [...new Set(methodValues.filter((value) => validMethods.includes(value)))];
   const products = [...new Set(productValues.filter((value) => validProducts.includes(value)))];
   const hasUnknownFilters = groupValues.some((value) => !validGroups.includes(value)) || methodValues.some((value) => !validMethods.includes(value)) || productValues.some((value) => !validProducts.includes(value));
   const hasGroupCategoryContext = Boolean(group && discoveryContexts[group]);
-  const hasCategoryContext = hasGroupCategoryContext || commemorativeCategory;
+  const hasCategoryContext = hasGroupCategoryContext || commemorativeCategory || crowdfundingCategory;
   const hasFilters = Boolean(group || methods.length || products.length);
-  const hasRefinements = Boolean(methods.length || (products.length && !commemorativeCategory) || (group && !hasGroupCategoryContext));
+  const hasRefinements = Boolean((methods.length && !crowdfundingCategory) || (products.length && !commemorativeCategory) || (group && !hasGroupCategoryContext));
 
   const normalizeSearch = (value) => value.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLocaleLowerCase().trim().replace(/\s+/g, " ");
   const normalizedSearchText = new Map(cards.map((card) => [card, normalizeSearch(card.dataset.searchText ?? "")]));
@@ -263,9 +282,10 @@ const breadcrumbs = schoolCategory
 
   const navigateWith = ({ nextGroup = group, nextMethods = methods, nextProducts = products, returnToResults = true, source = "directory" } = {}) => {
     const stayOnCommemorative = commemorativeCategory && !nextGroup && !nextMethods.length && nextProducts.length === 1 && nextProducts[0] === "commemorative-keepsakes";
-    const url = new URL(stayOnCommemorative ? commemorativePath : "/providers/", window.location.origin);
+    const stayOnCrowdfunding = crowdfundingCategory && !nextGroup && !nextProducts.length && nextMethods.length === 1 && nextMethods[0] === "crowdfunding";
+    const url = new URL(stayOnCommemorative ? commemorativePath : stayOnCrowdfunding ? crowdfundingPath : "/providers/", window.location.origin);
     new URLSearchParams(location.search).getAll("compare").forEach((slug) => url.searchParams.append("compare", slug));
-    if (!stayOnCommemorative) {
+    if (!stayOnCommemorative && !stayOnCrowdfunding) {
       if (nextGroup) url.searchParams.set("group", nextGroup);
       nextMethods.forEach((value) => url.searchParams.append("method", value));
       nextProducts.forEach((value) => url.searchParams.append("product", value));
@@ -284,6 +304,9 @@ const breadcrumbs = schoolCategory
 
   if (specialtyCallout) {
     specialtyCallout.hidden = !(methods.includes("product-sales") || products.includes("commemorative-keepsakes"));
+  }
+  if (crowdfundingCallout) {
+    crowdfundingCallout.hidden = !methods.includes("crowdfunding");
   }
 
   const refinementLabels = [...methods.map((value) => filterLabels[value]), ...products.map((value) => filterLabels[value])].filter(Boolean);
