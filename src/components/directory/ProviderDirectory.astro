@@ -382,7 +382,8 @@ const breadcrumbs = schoolCategory
     compactToolbar.style.setProperty("--directory-toolbar-width", `${navigationRect.width}px`);
     compactToolbar.style.setProperty("--directory-toolbar-top", `${navigationRect.bottom}px`);
 
-    const shouldBeCompact = searchSentinel.getBoundingClientRect().top <= navigationRect.bottom;
+    const withinDirectoryResults = !providerGrid || providerGrid.getBoundingClientRect().bottom > navigationRect.bottom + 80;
+    const shouldBeCompact = searchSentinel.getBoundingClientRect().top <= navigationRect.bottom && withinDirectoryResults;
     if (shouldBeCompact !== compactToolbarActive) setCompactToolbar(shouldBeCompact);
 
     const toolbarRect = compactToolbarActive ? compactToolbar.getBoundingClientRect() : null;

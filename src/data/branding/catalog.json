@@ -4014,18 +4014,33 @@
   {
     "id": "brand-seedosity",
     "name": "Seedosity",
-    "variants": {},
+    "variants": {
+      "primary": {
+        "path": "/brands/brand-seedosity/primary.png",
+        "width": 782,
+        "height": 190,
+        "sha256": "eefc317542d751c6f17b473a00f330f2f35aa1ac42149f40fd7b4a8a056d9efc",
+        "surface": "light",
+        "source": {
+          "url": "https://www.seedosity.com/images/seedosity-wordmark.png",
+          "checked_at": "2026-12-17",
+          "notes": "Official Seedosity wordmark from seedosity.com; written authorization received from co-founder Carmen Crowley."
+        },
+        "acquired_at": "2026-12-17",
+        "original_sha256": "eefc317542d751c6f17b473a00f330f2f35aa1ac42149f40fd7b4a8a056d9efc"
+      }
+    },
     "colors": [],
     "usage": {
-      "status": "pending",
+      "status": "editorial-identification",
       "basis": [
         {
-          "url": "https://seedosity.com/",
-          "checked_at": "2026-12-16",
-          "notes": "Using existing fallback treatment for independent editorial identification; no local logo asset ingested."
+          "url": "https://www.seedosity.com/",
+          "checked_at": "2026-12-17",
+          "notes": "Written authorization to use Seedosity branding received from co-founder Carmen Crowley."
         }
       ],
-      "restrictions": "Independent business identification only; no affiliation or endorsement implied."
+      "restrictions": "Preserve official proportions, brand colors, and readability. Independent business identification only; no affiliation or endorsement implied."
     },
     "category": "fundraising"
   }

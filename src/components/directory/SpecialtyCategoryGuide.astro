@@ -33,7 +33,7 @@ const { config } = Astro.props;
     <div class="specialty-faq-list">
       {config.faqs.map((faq) => (
         <details class="specialty-faq-item">
-          <summary>
+          <summary aria-expanded="false">
             <span>{faq.question}</span>
             <i aria-hidden="true"></i>
           </summary>
@@ -45,6 +45,16 @@ const { config } = Astro.props;
     </div>
   </div>
 </section>
+
+<script>
+  document.querySelectorAll(".specialty-faq-item").forEach((details) => {
+    const summary = details.querySelector("summary");
+    if (!summary) return;
+    const sync = () => summary.setAttribute("aria-expanded", String((details as HTMLDetailsElement).open));
+    sync();
+    details.addEventListener("toggle", sync);
+  });
+</script>
 
 <style lang="scss">
   .specialty-guide {

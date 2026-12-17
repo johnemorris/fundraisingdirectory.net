@@ -4080,14 +4080,24 @@
     {
       "brand_id": "brand-seedosity",
       "name": "Seedosity",
-      "official_page": "https://seedosity.com/",
-      "source_url": "https://seedosity.com/",
-      "acquired_at": null,
-      "status": "unavailable",
-      "notes": "Using existing fallback treatment; no local logo asset ingested.",
+      "official_page": "https://www.seedosity.com/",
+      "source_url": "https://www.seedosity.com/images/seedosity-wordmark.png",
+      "acquired_at": "2026-12-17",
+      "status": "integrated",
+      "notes": "Official Seedosity wordmark integrated with written authorization from co-founder Carmen Crowley.",
       "restrictions": [],
-      "attempts": [],
-      "asset": null
+      "attempts": [
+        {
+          "url": "https://www.seedosity.com/images/seedosity-wordmark.png",
+          "status": 200
+        }
+      ],
+      "asset": {
+        "path": "/brands/brand-seedosity/primary.png",
+        "width": 782,
+        "height": 190,
+        "sha256": "eefc317542d751c6f17b473a00f330f2f35aa1ac42149f40fd7b4a8a056d9efc"
+      }
     }
   ]
 }
