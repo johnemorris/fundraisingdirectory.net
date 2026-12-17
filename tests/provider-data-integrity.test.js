@@ -172,7 +172,7 @@ test("comparison component omits all-N/A rows, collapses all-unavailable section
   const compSource = fs.readFileSync("src/components/ProviderComparison.astro", "utf8");
   assert.match(compSource, /chosen\.some\(\(record\) => record\.cells\[row\.key\]\?\.state !== "not-applicable"\)/);
   assert.match(compSource, /hasKnownCell \? section\.defaultOpen : false/);
-  assert.match(compSource, /Last reviewed \$\{record\.lastReviewedAt\}/);
+  assert.match(compSource, /Last reviewed \$\{formatReviewDate\(record\.lastReviewedAt\)\}/);
   assert.match(compSource, /Fundraising terms may change\. Confirm current details with the provider\./);
   assert.match(compSource, /Not disclosed indicates information that was not publicly available/);
 });

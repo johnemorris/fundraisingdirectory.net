@@ -142,18 +142,43 @@ const records = Astro.props.providers.map(({ data }) => structuredComparisonReco
         corner.textContent = "Attribute";
         headRow.append(corner);
 
+        const formatReviewDate = (iso: string | null) => {
+          if (!iso) return "Pending review";
+          const parsed = new Date(`${iso.slice(0, 10)}T00:00:00Z`);
+          if (Number.isNaN(parsed.getTime())) return iso;
+          return new Intl.DateTimeFormat("en-US", {
+            month: "short",
+            day: "numeric",
+            year: "numeric",
+            timeZone: "UTC",
+          }).format(parsed);
+        };
+
         chosen.forEach((record) => {
           const th = document.createElement("th");
           th.scope = "col";
+          th.className = "compare-provider-th";
+
+          const headerInner = document.createElement("div");
+          headerInner.className = "compare-provider-header";
+
+          const logoWrap = document.createElement("div");
+          logoWrap.className = "compare-provider-logo";
+          logoWrap.append(cloneBrandLogo(record.slug));
+
           const a = document.createElement("a");
+          a.className = "compare-provider-name";
           a.href = record.href;
           a.textContent = record.name;
+
           const reviewed = document.createElement("small");
           reviewed.className = "compare-provider-reviewed";
           reviewed.textContent = record.lastReviewedAt
-            ? `Last reviewed ${record.lastReviewedAt}`
+            ? `Last reviewed ${formatReviewDate(record.lastReviewedAt)}`
             : "Pending review";
-          th.append(cloneBrandLogo(record.slug), a, reviewed);
+
+          headerInner.append(logoWrap, a, reviewed);
+          th.append(headerInner);
           headRow.append(th);
         });
         thead.append(headRow);
@@ -267,7 +292,15 @@ const records = Astro.props.providers.map(({ data }) => structuredComparisonReco
   :global(.compare-table-wrap) { max-width: 100%; max-height: 30rem; overflow: auto; }
   :global(.compare-table-wrap table) { border-collapse: collapse; width: 100%; min-width: 38rem; }
   :global(.compare-table-wrap th), :global(.compare-table-wrap td) { min-width: 11.5rem; max-width: 22rem; vertical-align: top; text-align: left; border-bottom: 1px solid var(--border); border-right: 1px solid var(--border); padding: 0.625rem 0.75rem; font-size: 0.84rem; line-height: 1.45; overflow-wrap: anywhere; }
-  :global(.compare-table-wrap thead th) { position: sticky; top: 0; z-index: 2; background: var(--surface-alternate); color: var(--ink); font-weight: 700; }
+  :global(.compare-table-wrap thead th) { position: sticky; top: 0; z-index: 2; background: var(--surface-alternate); color: var(--ink); font-weight: 700; vertical-align: middle; }
+  :global(.compare-table-wrap thead th.compare-provider-th) { padding: 0.65rem 0.75rem 0.5rem; }
+  :global(.compare-provider-header) { display: flex; flex-direction: column; align-items: center; gap: 0.35rem; min-height: 5.75rem; text-align: center; }
+  :global(.compare-provider-logo) { display: flex; align-items: center; justify-content: center; width: 100%; height: 2.1rem; }
+  :global(.compare-provider-logo img), :global(.compare-provider-logo svg) { max-width: 7.5rem; max-height: 2rem; width: auto; height: auto; object-fit: contain; }
+  :global(.compare-provider-name) { color: var(--ink); font-weight: 700; font-size: 0.88rem; line-height: 1.25; text-decoration: none; }
+  :global(.compare-provider-name:hover) { text-decoration: underline; }
+  :global(.compare-provider-reviewed) { align-self: flex-end; margin-top: auto; padding-top: 0.2rem; color: var(--text-muted); font-size: 0.7rem; font-weight: 500; line-height: 1.2; text-align: right; white-space: nowrap; }
+  :global(.compare-disclaimer) { margin: 0 0 0.75rem; color: var(--text-muted); font-size: 0.82rem; }
   :global(.compare-table-wrap tbody th) { position: sticky; left: 0; z-index: 1; min-width: 9.5rem; max-width: 11.5rem; background: var(--page-canvas); color: var(--text-muted); font-weight: 600; }
   :global(.compare-table-wrap thead th:first-child) { left: 0; z-index: 3; min-width: 9.5rem; max-width: 11.5rem; }
   :global(.compare-table-wrap .cell-value) { margin: 0; color: var(--ink); }

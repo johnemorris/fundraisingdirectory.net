@@ -176,16 +176,20 @@ test("buildProviderAtAGlanceRows returns 3 predictable slots with muted dash and
   };
   const missingRows = buildProviderAtAGlanceRows(unresearchedRows);
   assert.equal(missingRows.length, 3);
-  assert.equal(missingRows[0].value, "—");
+  assert.equal(missingRows[0].value, "Pending verification");
   assert.equal(missingRows[0].missing, true);
   assert.match(missingRows[0].ariaLabel, /Not established in verified sources/);
-  assert.equal(missingRows[1].value, "—");
-  assert.equal(missingRows[2].value, "—");
+  assert.equal(missingRows[1].value, "Pending verification");
+  assert.equal(missingRows[2].value, "Pending verification");
 
   const littleCaesars = buildProviderAtAGlanceRows(loadProvider("little-caesars-fundraising"));
   assert.equal(littleCaesars.length, 3);
-  assert.ok(littleCaesars.every((row) => row.missing && row.value === "—"));
+  assert.ok(littleCaesars.every((row) => row.missing && row.value === "Pending verification"));
   assert.match(littleCaesars[0].ariaLabel, /Not yet verified/);
+
+  const snapRaiseRows = buildProviderAtAGlanceRows(loadProvider("snap-raise"));
+  assert.equal(snapRaiseRows[0].label, "Platform fee");
+  assert.equal(snapRaiseRows[0].value, "Contact provider");
 });
 
 test("consolidated comparison toolbar lives in directory/sticky toolbars and comparison table is collapsible without sharing controls", () => {

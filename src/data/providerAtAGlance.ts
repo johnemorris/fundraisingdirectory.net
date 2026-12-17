@@ -1,6 +1,7 @@
 import type { CanonicalProgram, CanonicalProvider } from "./providerSchema.ts";
 import { resolveProgramEconomics } from "./providerSchema.ts";
 import { formatProviderLabel } from "./providerLabels.ts";
+import { structuredComparisonRecord } from "./providerComparison.ts";
 import {
   formatAgeRange,
   formatCurrency,
@@ -487,11 +488,12 @@ function missingRow(
   slot: ProviderAtAGlanceRow["slot"],
   label: string,
   explanation: string,
+  value = "Pending verification",
 ): ProviderAtAGlanceRow {
   return {
     slot,
     label,
-    value: "—",
+    value,
     missing: true,
     ariaLabel: `${label}: ${explanation}`,
   };
@@ -540,6 +542,9 @@ export function buildProviderAtAGlanceRows(
   const upfront = upfrontFromEcon ?? pickUpfrontFromPrograms(provider.programs);
   const minimum = minimumFromEcon ?? pickMinimumFromRequirements(provider.programs);
 
+  const comparisonCells = structuredComparisonRecord(provider).cells;
+  const fallbackValue = (key: string) => comparisonCells[key]?.value ?? "Not disclosed";
+
   // Slot 1: Primary Financial (Benefit for product/sales/give-back; Platform fee for platforms)
   const slot1Chip = isPlatformMethod
     ? platformFee ?? primaryBenefit ?? processingOrTxFee
@@ -557,6 +562,7 @@ export function buildProviderAtAGlanceRows(
         "primary-financial",
         isPlatformMethod ? "Platform fee" : "Profit / terms",
         "Not established in verified sources",
+        fallbackValue(isPlatformMethod ? "platform-fee" : "proceeds-profit"),
       );
 
   // Slot 2: Secondary Fee or Minimum / Upfront Commitment
@@ -580,6 +586,7 @@ export function buildProviderAtAGlanceRows(
         "fees-commitment",
         isPlatformMethod ? "Processing / upfront" : "Upfront / minimum",
         "Not established in verified sources",
+        fallbackValue(isPlatformMethod ? "processing-fee" : "upfront-cost"),
       );
 
   // Slot 3: Timing or Eligibility
@@ -596,6 +603,7 @@ export function buildProviderAtAGlanceRows(
         "timing-eligibility",
         isPlatformMethod ? "Payout / eligibility" : "Timing / eligibility",
         "Not established in verified sources",
+        fallbackValue("payout-timing"),
       );
 
   return [row1, row2, row3];
