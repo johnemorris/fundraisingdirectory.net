@@ -13,13 +13,12 @@ const currentPath = Astro.url.pathname.replace(/\.html\/$/, ".html");
 const currentGroup = Astro.url.searchParams.get("group");
 const currentMethods = Astro.url.searchParams.getAll("method");
 const currentOrganization = PROVIDER_ORGANIZATION_NAVIGATION.find((item) => item.href === currentPath || item.group === currentGroup);
-const currentMethod = PROVIDER_METHOD_NAVIGATION.find((item) => currentMethods.includes(item.method));
+const currentMethod = PROVIDER_METHOD_NAVIGATION.find((item) => item.href === currentPath || currentMethods.includes(item.method));
 const legacyRoute = legacyRoutes.find((route) => `/${route.path}.html` === currentPath);
-const isCommemorativeKeepsakes = currentPath === SITE_ROUTES.commemorativeKeepsakes;
 const currentProviderChildKey = currentOrganization?.key ?? (!currentGroup ? currentMethod?.key : undefined);
 const isLocalHub = currentPath.startsWith('/local/');
 const isLocalSection = currentPath === SITE_ROUTES.local || isLocalHub;
-const isProviderSection = (currentPath.startsWith(SITE_ROUTES.directory) || isCommemorativeKeepsakes) && !isLocalSection;
+const isProviderSection = (currentPath.startsWith(SITE_ROUTES.directory) || currentPath.startsWith("/fundraisers/")) && !isLocalSection;
 const exactPrimary = PRIMARY_NAVIGATION.find((item) => item.href === currentPath);
 const currentTopKey = isLocalSection ? 'local' : isProviderSection
   ? "providers"

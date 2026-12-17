@@ -1,3 +1,5 @@
+import { CANONICAL_METHOD_ROUTES, CANONICAL_PRODUCT_ROUTES, CANONICAL_GROUP_ROUTES } from "./categoryRoutes.js";
+
 export const SITE_ROUTES = {
   origin: "https://fundraisingdirectory.net",
   home: "/",
@@ -17,15 +19,15 @@ export const SITE_ROUTES = {
   candy: "/Candy.html",
   discountCards: "/Discount-Card.html",
   elementarySchool: "/Elementary-School-Fundraising.html",
-  schools: "/providers/schools/",
+  schools: CANONICAL_GROUP_ROUTES.schools,
   sports: "/providers/?group=sports-athletics",
   churches: "/providers/?group=churches-faith",
   nonprofits: "/providers/?group=nonprofits-charities",
   community: "/providers/?group=clubs-community",
-  productSales: "/providers/?method=product-sales",
-  commemorativeKeepsakes: "/fundraisers/commemorative-keepsakes/",
-  crowdfunding: "/fundraisers/crowdfunding/",
-  onlineFundraising: "/providers/?method=crowdfunding",
+  productSales: CANONICAL_METHOD_ROUTES["product-sales"],
+  commemorativeKeepsakes: CANONICAL_PRODUCT_ROUTES["commemorative-keepsakes"],
+  crowdfunding: CANONICAL_METHOD_ROUTES.crowdfunding,
+  onlineFundraising: CANONICAL_METHOD_ROUTES.crowdfunding,
 } as const;
 
 export const SITE_CONTACT_EMAIL = "contact@fundraisingdirectory.net";

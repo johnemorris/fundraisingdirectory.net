@@ -90,7 +90,7 @@ export const COMMEMORATIVE_KEEPSAKES_LANDING: SpecialtyLandingConfig = {
     "Before setting supporter pricing, review each provider’s upfront commitment, shipping terms, and proof timeline. Some programs launch online with zero upfront fee, while others invoice on completion or apply small-order or freight charges depending on batch size and item weight.",
   ],
   morePlanningLinks: [
-    { label: "Compare all Product Sales providers", href: "/providers/?method=product-sales" },
+    { label: "Compare all Product Sales providers", href: SITE_ROUTES.productSales },
     { label: "Start Finder with Product Sales", href: "/finder/?method=product-sales" },
     { label: "Browse every provider", href: SITE_ROUTES.directory },
   ],
@@ -256,6 +256,109 @@ export const CROWDFUNDING_LANDING: SpecialtyLandingConfig = {
       question: "Do crowdfunding platforms guarantee funding or verify every business?",
       answer:
         "No. Raising funds still requires outreach to your own community, customers, or supporters. Additionally, publishing a page or confirming an email does not necessarily mean a platform independently verified a business—for example, Seedosity notes that checkout and payouts require separate Stripe checks and support cannot guarantee a business’s success.",
+    },
+  ],
+};
+
+export const PRODUCT_SALES_LANDING: SpecialtyLandingConfig = {
+  slug: "product-sales",
+  introHeading: "How product sales fundraisers work",
+  introLead:
+    "Product sales fundraisers let schools, sports teams, churches, and community groups earn a margin on items supporters already want to buy—ranging from snack and catalog campaigns to custom apparel and commemorative keepsakes.",
+  formats: [
+    {
+      id: "online-ship-to-home",
+      icon: "reward",
+      title: "Online & ship-to-home stores",
+      points: [
+        "Popcorn (Double Good), custom apparel (Bonfire, Custom Ink), coffee (Giving Bean), and seasonal catalogs (Charleston Wrap).",
+        "Zero inventory handling for volunteers; orders ship directly to supporters.",
+      ],
+    },
+    {
+      id: "in-person-and-bulk",
+      icon: "installation",
+      title: "In-person & bulk delivery",
+      points: [
+        "Chocolate bars (World’s Finest Chocolate), pizza kits (Little Caesars), discount cards (SaveAround), and car wash passes (Autobell).",
+        "Often higher unit margins, but organizers manage minimums, cash/checks, or local pickup.",
+      ],
+    },
+  ],
+  beforeYouStartTitle: "Before you choose a product fundraiser",
+  beforeYouStart: [
+    {
+      title: "Profit margins & minimums",
+      description:
+        "Compare net profit per item against minimum orders—online stores often start with $0 upfront, while bulk chocolate or print runs require case or unit minimums.",
+    },
+    {
+      title: "Delivery & volunteer load",
+      description:
+        "Decide whether supporters will receive direct shipping or if volunteers will sort and distribute frozen foods, kits, or cards at school or practice.",
+    },
+    {
+      title: "Specialty keepsakes",
+      description:
+        "Planning engraved bricks, student art gifts, or community cookbooks? Compare dedicated keepsake programs separately from everyday catalog goods.",
+    },
+  ],
+  morePlanningTitle: "More about planning a product sales fundraiser",
+  morePlanningParagraphs: [
+    "Product sales remain one of the most reliable formats for schools, PTOs/PTAs, booster clubs, and youth teams because supporters receive a tangible item—such as gourmet popcorn, donuts, flower bulbs, discount cards, or spirit wear—rather than making an unprompted cash gift.",
+    "Before committing to a provider, check whether prices are fixed or group-set, how shipping and card processing fees affect net proceeds, and whether unsold inventory can be returned. For donor-recognition walkways, student artwork gifts, or recipe books, explore our Commemorative & Custom Keepsakes category.",
+  ],
+  morePlanningLinks: [
+    { label: "Commemorative & Custom Keepsakes", href: SITE_ROUTES.commemorativeKeepsakes },
+    { label: "Double Good profile", href: "/providers/double-good/" },
+    { label: "Bonfire profile", href: "/providers/bonfire/" },
+    { label: "World’s Finest Chocolate profile", href: "/providers/worlds-finest-chocolate/" },
+    { label: "Start Finder with Product Sales", href: "/finder/?method=product-sales" },
+  ],
+  guideEyebrow: "Planning guide",
+  guideHeading: "Comparing product sales margins, minimums & fulfillment",
+  guideIntro:
+    "Matching the right product format to your group’s volunteer capacity, timeline, and supporter preferences prevents leftover inventory and surprise shipping costs.",
+  guideSections: [
+    {
+      title: "Food, catalog & seasonal goods",
+      body: "Food and seasonal catalog campaigns—such as Double Good, Little Caesars Fundraising, Krispy Kreme, World’s Finest Chocolate, Giving Bean, Dutch Mill Bulbs, and Charleston Wrap—appeal to families and neighbors. Online-only pop-up stores eliminate cash handling, while traditional order-form or case-based programs require distribution day coordination.",
+    },
+    {
+      title: "Apparel, spirit wear & keepsakes",
+      body: "On-demand apparel platforms like Bonfire and Custom Ink Fundraising let groups sell custom shirts without buying bulk inventory upfront. For permanent donor walls, student art keepsakes, or printed cookbooks, compare specialized programs under Commemorative & Custom Keepsakes.",
+    },
+    {
+      title: "Discount cards & local service passes",
+      body: "Coupon books, discount cards (SaveAround), and car wash fundraisers (such as Autobell Car Wash and Tidal Wave Auto Spa) offer high repeat value for local supporters and often work well for sports teams and band boosters selling in person or online.",
+    },
+    {
+      title: "Margins, upfront costs & sales tax",
+      body: "Online product fundraisers typically launch with $0 upfront cost and keep 30%–50% of sales depending on volume and item type, minus any card processing fees. Bulk-purchase programs may require upfront payment or minimum case orders. Always confirm shipping thresholds and whether tax-exempt certificates apply.",
+    },
+  ],
+  faqEyebrow: "Common questions",
+  faqHeading: "Frequently asked questions",
+  faqs: [
+    {
+      question: "Which product fundraisers require no upfront cost or inventory?",
+      answer:
+        "Online ship-to-home platforms—including Double Good, Bonfire, Custom Ink Fundraising, Charleston Wrap (online), and Dutch Mill Bulbs—typically charge $0 upfront and ship orders directly to supporters so volunteers never handle unsold stock.",
+    },
+    {
+      question: "How much profit do groups keep on product sales fundraisers?",
+      answer:
+        "Margins vary by product and volume. Many catalog, popcorn, coffee, and discount-card programs return roughly 40% to 50% of gross sales, while custom apparel and engraved keepsakes depend on the supporter price your group sets above base production costs.",
+    },
+    {
+      question: "What is the difference between general product sales and commemorative keepsakes?",
+      answer:
+        "General product sales cover everyday or seasonal items like popcorn, chocolate, coffee, bulbs, spirit wear, and discount cards. Commemorative keepsakes focus on individualized items—such as engraved donor bricks, student-created art gifts, and community cookbooks.",
+    },
+    {
+      question: "Should we choose direct shipping or group distribution?",
+      answer:
+        "Direct-to-supporter shipping saves volunteer hours and works well for out-of-town family members, though shipping fees may apply to small orders. Group distribution (common with frozen pizza kits, chocolate cases, or local cards) avoids individual shipping charges when your group can coordinate a pickup window.",
     },
   ],
 };
