@@ -1,0 +1,100 @@
+import assert from "node:assert/strict";
+import fs from "node:fs";
+import path from "node:path";
+import test from "node:test";
+import yaml from "js-yaml";
+import { buildProviderAtAGlanceChips } from "../src/data/providerAtAGlance.ts";
+
+const PROVIDERS_DIR = path.resolve("src/content/providers");
+
+function loadProvider(slug) {
+  const filePath = path.join(PROVIDERS_DIR, `${slug}.yaml`);
+  return yaml.load(fs.readFileSync(filePath, "utf8"));
+}
+
+test("at-a-glance chips cap at 3 facts and never emit research placeholders across all active providers", () => {
+  const files = fs.readdirSync(PROVIDERS_DIR).filter((file) => file.endsWith(".yaml"));
+  let activeCount = 0;
+
+  for (const file of files) {
+    const provider = yaml.load(fs.readFileSync(path.join(PROVIDERS_DIR, file), "utf8"));
+    if (provider.meta?.deleted || provider.status?.lifecycle !== "active") continue;
+    activeCount++;
+
+    const chips = buildProviderAtAGlanceChips(provider, { referenceDate: "2026-12-17T00:00:00Z" });
+    assert.ok(chips.length <= 3, `${provider.identity.slug} exceeded 3 chips`);
+
+    for (const chip of chips) {
+      assert.ok(chip.label.length > 0 && chip.value.length > 0);
+      assert.doesNotMatch(
+        `${chip.label} ${chip.value}`,
+        /not yet researched|not published|not applicable|unknown/i,
+        `${provider.identity.slug} leaked placeholder text in chip`,
+      );
+    }
+  }
+
+  assert.ok(activeCount >= 100);
+});
+
+test("distinguishes platform fees, processing fees, tiered profits, and financial qualifiers", () => {
+  const pledges99 = buildProviderAtAGlanceChips(loadProvider("99pledges"));
+  assert.deepEqual(
+    pledges99.map((chip) => `${chip.kind}:${chip.label}:${chip.value}`),
+    [
+      "platform-fee:Platform fee:0%",
+      "timing:Payout:1–4 business days",
+      "processing-fee:Processing fee:3.49%",
+    ],
+  );
+
+  const donorsChoose = buildProviderAtAGlanceChips(loadProvider("donorschoose"));
+  assert.equal(donorsChoose[0].kind, "processing-fee");
+  assert.equal(donorsChoose[0].value, "~1.5% (avg.)");
+  assert.equal(donorsChoose[2].kind, "eligibility");
+  assert.equal(donorsChoose[2].value, "Schools & education");
+
+  const chocolate = buildProviderAtAGlanceChips(loadProvider("worlds-finest-chocolate"));
+  assert.equal(chocolate[0].kind, "financial-benefit");
+  assert.equal(chocolate[0].label, "Profit");
+  assert.equal(chocolate[0].value, "40–50% (tiered)");
+
+  const square1 = buildProviderAtAGlanceChips(loadProvider("square-1-art"));
+  assert.equal(square1[0].value, "25–38% (tiered)");
+});
+
+test("omits unavailable or needs-recheck claims without fabricating facts", () => {
+  const snapRaise = buildProviderAtAGlanceChips(loadProvider("snap-raise"));
+  assert.ok(snapRaise.length <= 3);
+  assert.equal(
+    snapRaise.some((chip) => chip.kind === "financial-benefit" || chip.kind === "timing" || chip.kind === "eligibility"),
+    false,
+  );
+
+  const littleCaesars = buildProviderAtAGlanceChips(loadProvider("little-caesars-fundraising"));
+  assert.deepEqual(littleCaesars, []);
+});
+
+test("surfaces eligibility restrictions and alternative operational facts", () => {
+  const zeffy = buildProviderAtAGlanceChips(loadProvider("zeffy"));
+  assert.deepEqual(
+    zeffy.map((chip) => `${chip.label}: ${chip.value}`),
+    [
+      "Platform fee: 0%",
+      "Payout: Up to 2 business days",
+      "Eligibility: Nonprofit",
+    ],
+  );
+
+  const bricks = buildProviderAtAGlanceChips(loadProvider("bricks-r-us"));
+  assert.deepEqual(
+    bricks.map((chip) => `${chip.kind}`),
+    ["timing", "upfront-cost", "fulfillment"],
+  );
+});
+
+test("shared ProviderDirectory component renders ProviderAtAGlanceChips", () => {
+  const directorySource = fs.readFileSync("src/components/directory/ProviderDirectory.astro", "utf8");
+  assert.match(directorySource, /ProviderAtAGlanceChips/);
+  assert.match(directorySource, /buildProviderAtAGlanceChips/);
+});

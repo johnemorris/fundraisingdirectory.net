@@ -1,0 +1,105 @@
+---
+import AtAGlanceIcon from "./AtAGlanceIcon.astro";
+import type { ProviderAtAGlanceChip } from "../data/providerAtAGlance";
+
+interface Props {
+  chips: ProviderAtAGlanceChip[];
+}
+
+const { chips } = Astro.props;
+---
+
+{chips.length > 0 && (
+  <ul class="at-a-glance-list" aria-label="At-a-glance provider facts">
+    {chips.map((chip) => (
+      <li class:list={["at-a-glance-chip", `tone-${chip.tone}`]} aria-label={chip.ariaLabel}>
+        <AtAGlanceIcon icon={chip.icon} />
+        <span class="at-a-glance-text">
+          <span class="at-a-glance-label">{chip.label}:</span>{" "}
+          <strong class="at-a-glance-value">{chip.value}</strong>
+        </span>
+      </li>
+    ))}
+  </ul>
+)}
+
+<style lang="scss">
+  .at-a-glance-list {
+    display: flex;
+    flex-wrap: wrap;
+    align-content: start;
+    gap: 0.4375rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .at-a-glance-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.375rem;
+    max-width: 100%;
+    padding: 0.3125rem 0.5625rem;
+    border: 1px solid var(--border);
+    border-radius: 0.5625rem;
+    background: var(--page-canvas);
+    color: var(--ink);
+    font-size: 0.75rem;
+    line-height: 1.3;
+  }
+
+  .at-a-glance-chip.tone-teal {
+    border-color: color-mix(in srgb, var(--teal-border) 65%, var(--border));
+    background: color-mix(in srgb, var(--surface-teal) 32%, var(--surface-elevated));
+  }
+
+  .at-a-glance-chip.tone-teal :global(.at-a-glance-icon) {
+    color: var(--teal-dark);
+  }
+
+  .at-a-glance-chip.tone-blue {
+    border-color: color-mix(in srgb, var(--blue-light) 90%, var(--border));
+    background: color-mix(in srgb, var(--surface-blue) 36%, var(--surface-elevated));
+  }
+
+  .at-a-glance-chip.tone-blue :global(.at-a-glance-icon) {
+    color: var(--ink-teal);
+  }
+
+  .at-a-glance-chip.tone-purple {
+    border-color: color-mix(in srgb, var(--purple-light) 90%, var(--border));
+    background: color-mix(in srgb, var(--surface-purple) 34%, var(--surface-elevated));
+  }
+
+  .at-a-glance-chip.tone-purple :global(.at-a-glance-icon) {
+    color: var(--purple-dark);
+  }
+
+  .at-a-glance-chip.tone-warm {
+    border-color: color-mix(in srgb, #bd8a61 45%, var(--border));
+    background: color-mix(in srgb, #eee0cf 36%, var(--surface-elevated));
+  }
+
+  .at-a-glance-chip.tone-warm :global(.at-a-glance-icon) {
+    color: #754014;
+  }
+
+  .at-a-glance-chip.tone-neutral :global(.at-a-glance-icon) {
+    color: var(--text-muted);
+  }
+
+  .at-a-glance-text {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .at-a-glance-label {
+    color: var(--text-muted);
+    font-weight: 550;
+  }
+
+  .at-a-glance-value {
+    color: var(--ink);
+    font-weight: 650;
+  }
+</style>

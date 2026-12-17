@@ -388,9 +388,12 @@
   color: var(--teal);
 }
 .provider-summary {
-  margin: 1.125rem 0 1.375rem;
+  margin: 1.125rem 0 1rem;
   color: var(--text-muted);
   line-height: 1.65;
+}
+.provider-at-a-glance:not(:empty) {
+  margin-bottom: 1.125rem;
 }
 .provider-metadata {
   display: grid;
@@ -950,7 +953,7 @@ button.semantic-group:disabled {
 @media (min-width: 781px) {
   .provider-card {
     display: grid;
-    grid-row: span 5;
+    grid-row: span 6;
     grid-template-rows: subgrid;
     row-gap: 0.75rem;
   }
@@ -966,6 +969,11 @@ button.semantic-group:disabled {
   }
   .provider-summary {
     margin: 0;
+  }
+  .provider-at-a-glance,
+  .provider-at-a-glance:not(:empty) {
+    margin: 0;
+    align-self: start;
   }
   .provider-metadata {
     display: grid;

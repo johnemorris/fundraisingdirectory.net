@@ -10,6 +10,8 @@ import { DISCOVERY_GROUP_CONTEXTS } from "../../data/discovery";
 import { formatProviderLabel } from "../../data/providerLabels";
 import { providerProfilePath } from "../../data/providerLinks";
 import { hasVerifiedResearchSources } from "../../data/providerPresentation";
+import { buildProviderAtAGlanceChips } from "../../data/providerAtAGlance";
+import ProviderAtAGlanceChips from "../ProviderAtAGlanceChips.astro";
 import { buildProviderSearchText } from "../../lib/providerSearch";
 import { SITE_ROUTES } from "../../data/site";
 import { GROUP_OPTIONS, DIRECTORY_METHOD_OPTIONS as METHOD_OPTIONS, semanticClass, semanticToneClass } from "../../data/semanticTaxonomy";
@@ -196,6 +198,7 @@ const breadcrumbs = schoolCategory
       {providers.map((provider) => {
         const { identity, classification, content, programs, geography } = provider.data;
         const ease = providerEase(programs);
+        const atAGlanceChips = buildProviderAtAGlanceChips(provider.data);
         const visibleOrganizations = classification.organizations.length <= 3 ? classification.organizations : [];
         return (
           <article class:list={["provider-card", semanticToneClass("method", classification.methods[0])]} data-organizations={classification.organizations.join(",")} data-methods={classification.methods.join(",")} data-products={classification.products_services.join(",")} data-search-text={buildProviderSearchText(provider.data)}>
@@ -210,6 +213,9 @@ const breadcrumbs = schoolCategory
               {ease && <span class={`ease-badge ease-${ease}`}><span class="ease-dot" aria-hidden="true" />{easeLabel[ease]}</span>}
             </div>
             <p class="provider-summary">{content.summary}</p>
+            <div class="provider-at-a-glance">
+              <ProviderAtAGlanceChips chips={atAGlanceChips} />
+            </div>
             <div class="provider-metadata">
               <div class="tag-group">
                 <strong>Methods</strong>
