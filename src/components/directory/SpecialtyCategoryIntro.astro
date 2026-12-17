@@ -24,6 +24,15 @@ const { config } = Astro.props;
                 <rect x="3" y="4" width="18" height="16" rx="2" />
                 <path d="M3 10h18M3 15h18M9 4v6M15 10v5M9 15v5" />
               </svg>
+            ) : format.icon === "donation" ? (
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 21s-7-4.35-9-8.5C1.5 9.4 3.4 6 6.8 6c2 0 3.6 1.1 5.2 2.9C13.6 7.1 15.2 6 17.2 6 20.6 6 22.5 9.4 21 12.5 19 16.65 12 21 12 21Z" />
+              </svg>
+            ) : format.icon === "reward" ? (
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="8" width="18" height="13" rx="2" />
+                <path d="M12 8v13M3 12h18M12 8c-1.5-2.5-4.5-3-5.5-1.5S7.5 8 12 8Zm0 0c1.5-2.5 4.5-3 5.5-1.5S16.5 8 12 8Z" />
+              </svg>
             ) : (
               <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v16H6.5A2.5 2.5 0 0 0 4 21V5.5Z" />
