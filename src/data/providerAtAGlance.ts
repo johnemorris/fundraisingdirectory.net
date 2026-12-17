@@ -66,6 +66,14 @@ export interface ProviderAtAGlanceChip {
   tone: ProviderChipTone;
 }
 
+export interface ProviderAtAGlanceRow {
+  slot: "primary-financial" | "fees-commitment" | "timing-eligibility";
+  label: string;
+  value: string;
+  missing: boolean;
+  ariaLabel: string;
+}
+
 type Economics = NonNullable<CanonicalProvider["economics"]>;
 type EconomicArrangement = Economics["arrangements"][number];
 
@@ -463,4 +471,132 @@ export function buildProviderAtAGlanceChips(
   }
 
   return selected;
+}
+
+const PLATFORM_FIRST_METHODS = new Set([
+  "crowdfunding",
+  "direct-donations",
+  "peer-to-peer",
+  "pledge-athon",
+  "events-activities",
+  "auctions",
+  "grant-seeking",
+]);
+
+function missingRow(
+  slot: ProviderAtAGlanceRow["slot"],
+  label: string,
+  explanation: string,
+): ProviderAtAGlanceRow {
+  return {
+    slot,
+    label,
+    value: "—",
+    missing: true,
+    ariaLabel: `${label}: ${explanation}`,
+  };
+}
+
+export function buildProviderAtAGlanceRows(
+  provider: CanonicalProvider,
+  options: { referenceDate?: string } = {},
+): ProviderAtAGlanceRow[] {
+  const isVerified =
+    Boolean(provider.verification) && hasVerifiedResearchSources(provider.verification);
+  const primaryMethod = provider.classification.methods[0] ?? "product-sales";
+  const isPlatformMethod = PLATFORM_FIRST_METHODS.has(primaryMethod);
+
+  if (!isVerified) {
+    return [
+      missingRow(
+        "primary-financial",
+        isPlatformMethod ? "Platform fee" : "Profit / terms",
+        "Not yet verified in current sources",
+      ),
+      missingRow(
+        "fees-commitment",
+        isPlatformMethod ? "Processing fee" : "Upfront / min.",
+        "Not yet verified in current sources",
+      ),
+      missingRow(
+        "timing-eligibility",
+        isPlatformMethod ? "Payout / eligibility" : "Timing / eligibility",
+        "Not yet verified in current sources",
+      ),
+    ];
+  }
+
+  const arrangements = collectActiveArrangements(provider, options.referenceDate);
+  const {
+    primaryBenefit,
+    platformFee,
+    processingOrTxFee,
+    upfrontFromEcon,
+    minimumFromEcon,
+  } = pickFinancialChips(arrangements);
+
+  const timing = pickTimingChip(provider.programs);
+  const eligibility = pickEligibilityChip(provider.programs);
+  const upfront = upfrontFromEcon ?? pickUpfrontFromPrograms(provider.programs);
+  const minimum = minimumFromEcon ?? pickMinimumFromRequirements(provider.programs);
+
+  // Slot 1: Primary Financial (Benefit for product/sales/give-back; Platform fee for platforms)
+  const slot1Chip = isPlatformMethod
+    ? platformFee ?? primaryBenefit ?? processingOrTxFee
+    : primaryBenefit ?? platformFee ?? processingOrTxFee;
+
+  const row1: ProviderAtAGlanceRow = slot1Chip
+    ? {
+        slot: "primary-financial",
+        label: slot1Chip.label,
+        value: slot1Chip.value,
+        missing: false,
+        ariaLabel: slot1Chip.ariaLabel,
+      }
+    : missingRow(
+        "primary-financial",
+        isPlatformMethod ? "Platform fee" : "Profit / terms",
+        "Not established in verified sources",
+      );
+
+  // Slot 2: Secondary Fee or Minimum / Upfront Commitment
+  const secondaryFee =
+    slot1Chip?.kind !== "processing-fee" && slot1Chip?.kind !== "transaction-fee"
+      ? processingOrTxFee
+      : null;
+  const slot2Chip = isPlatformMethod
+    ? secondaryFee ?? upfront ?? minimum
+    : minimum ?? upfront ?? secondaryFee;
+
+  const row2: ProviderAtAGlanceRow = slot2Chip
+    ? {
+        slot: "fees-commitment",
+        label: slot2Chip.label,
+        value: slot2Chip.value,
+        missing: false,
+        ariaLabel: slot2Chip.ariaLabel,
+      }
+    : missingRow(
+        "fees-commitment",
+        isPlatformMethod ? "Processing / upfront" : "Upfront / minimum",
+        "Not established in verified sources",
+      );
+
+  // Slot 3: Timing or Eligibility
+  const slot3Chip = timing ?? eligibility;
+  const row3: ProviderAtAGlanceRow = slot3Chip
+    ? {
+        slot: "timing-eligibility",
+        label: slot3Chip.label,
+        value: slot3Chip.value,
+        missing: false,
+        ariaLabel: slot3Chip.ariaLabel,
+      }
+    : missingRow(
+        "timing-eligibility",
+        isPlatformMethod ? "Payout / eligibility" : "Timing / eligibility",
+        "Not established in verified sources",
+      );
+
+  return [row1, row2, row3];
 }

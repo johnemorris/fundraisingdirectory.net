@@ -1,8 +1,7 @@
 ---
 import type { CollectionEntry } from "astro:content";
 import BrandLogo from "./BrandLogo.astro";
-import ProviderAtAGlanceChips from "./ProviderAtAGlanceChips.astro";
-import { buildProviderAtAGlanceChips, type ProviderAtAGlanceChip } from "../data/providerAtAGlance";
+import { buildProviderAtAGlanceRows, type ProviderAtAGlanceRow } from "../data/providerAtAGlance";
 import { formatProviderLabel } from "../data/providerLabels";
 import { providerProfilePath } from "../data/providerLinks";
 import { hasVerifiedResearchSources } from "../data/providerPresentation";
@@ -11,29 +10,20 @@ import { buildProviderSearchText } from "../lib/providerSearch";
 
 interface Props {
   provider: CollectionEntry<"providers">["data"];
-  atAGlanceChips?: ProviderAtAGlanceChip[];
+  atAGlanceRows?: ProviderAtAGlanceRow[];
   interactiveTags?: boolean;
   showCompare?: boolean;
-  showEaseBadge?: boolean;
 }
 
 const {
   provider,
-  atAGlanceChips = buildProviderAtAGlanceChips(provider),
+  atAGlanceRows = buildProviderAtAGlanceRows(provider),
   interactiveTags = true,
   showCompare = true,
-  showEaseBadge = true,
 } = Astro.props;
 
-const { identity, classification, content, programs, geography, verification } = provider;
-
-const easeRank = { easy: 1, moderate: 2, "hands-on": 3 } as const;
-const easeLabel = { easy: "Easy", moderate: "Moderate", "hands-on": "Hands-On" } as const;
-const ratedPrograms = programs.filter(
-  (program): program is typeof program & { ease_to_raise: keyof typeof easeRank } => program.ease_to_raise !== null,
-);
-const ease = [...ratedPrograms].sort((a, b) => easeRank[a.ease_to_raise] - easeRank[b.ease_to_raise])[0]?.ease_to_raise ?? null;
-const visibleOrganizations = classification.organizations.length <= 3 ? classification.organizations : [];
+const { identity, classification, content, geography, verification } = provider;
+const isVerified = hasVerifiedResearchSources(verification);
 ---
 
 <article
@@ -43,22 +33,45 @@ const visibleOrganizations = classification.organizations.length <= 3 ? classifi
   data-products={classification.products_services.join(",")}
   data-search-text={buildProviderSearchText(provider)}
 >
-  <BrandLogo brandId={identity.brand_id} name={identity.name} />
+  <div class="provider-card-logo">
+    <BrandLogo brandId={identity.brand_id} name={identity.name} />
+  </div>
+
   <div class="provider-card-top">
     <div>
-      {hasVerifiedResearchSources(verification) && (
+      {isVerified ? (
         <p class="provider-research"><span aria-hidden="true">✓</span> Sources checked</p>
+      ) : (
+        <p class="provider-research provider-research-unverified">Verification pending</p>
       )}
       <h2><a class="provider-name-link" href={providerProfilePath(identity.slug)}>{identity.name}</a></h2>
     </div>
-    {showEaseBadge && ease && (
-      <span class={`ease-badge ease-${ease}`}><span class="ease-dot" aria-hidden="true" />{easeLabel[ease]}</span>
-    )}
+    <slot name="badge" />
   </div>
+
   <p class="provider-summary">{content.summary}</p>
-  <div class="provider-at-a-glance">
-    <ProviderAtAGlanceChips chips={atAGlanceChips} />
-  </div>
+
+  <section class="provider-at-a-glance" aria-label="At a glance">
+    <h3 class="at-a-glance-heading">At a glance</h3>
+    <dl class="at-a-glance-rows">
+      {atAGlanceRows.map((row) => (
+        <div class="at-a-glance-row" data-slot={row.slot}>
+          <dt>{row.label}</dt>
+          <dd class:list={[{ "is-missing": row.missing }]} title={row.missing ? row.ariaLabel : undefined}>
+            {row.missing ? (
+              <>
+                <span aria-hidden="true">—</span>
+                <span class="sr-only">{row.ariaLabel}</span>
+              </>
+            ) : (
+              row.value
+            )}
+          </dd>
+        </div>
+      ))}
+    </dl>
+  </section>
+
   <div class="provider-metadata">
     <div class="tag-group">
       <strong>Methods</strong>
@@ -74,29 +87,118 @@ const visibleOrganizations = classification.organizations.length <= 3 ? classifi
         )}
       </div>
     </div>
-    {visibleOrganizations.length > 0 && (
-      <div class="tag-group">
-        <strong>Supported organizers</strong>
-        <div class="tags">
-          {classification.organizations.slice(0, 3).map((org) =>
-            interactiveTags ? (
-              <button class={semanticClass("group", org)} type="button" data-filter-kind="group" data-filter-value={org}>
-                {formatProviderLabel(org)}
-              </button>
-            ) : (
-              <span class={semanticClass("group", org)}>{formatProviderLabel(org)}</span>
-            ),
-          )}
-        </div>
-      </div>
-    )}
   </div>
-  <div class="provider-card-footer">
+
+  <div class="provider-availability">
+    <strong>Availability</strong>
     <span>{geography.scope.map(formatProviderLabel).join(" · ")}</span>
-    {showCompare && (
+  </div>
+
+  <footer class="provider-card-footer">
+    {showCompare ? (
       <label class="compare-choice">
         <input type="checkbox" data-compare-slug={identity.slug} /> Compare <span class="sr-only">{identity.name}</span>
       </label>
+    ) : (
+      <span />
     )}
-  </div>
+    <a class="provider-view-action" href={providerProfilePath(identity.slug)}>
+      View provider <span class="sr-only">— {identity.name}</span> <span aria-hidden="true">→</span>
+    </a>
+  </footer>
 </article>
+
+<style lang="scss">
+  .provider-card-logo {
+    display: flex;
+    height: 3.5rem;
+    align-items: center;
+  }
+
+  .provider-research-unverified {
+    color: var(--text-muted);
+    opacity: 0.85;
+  }
+
+  .at-a-glance-heading {
+    margin: 0 0 0.375rem;
+    color: var(--text-muted);
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  .at-a-glance-rows {
+    display: grid;
+    margin: 0;
+    border-top: 1px solid var(--border);
+  }
+
+  .at-a-glance-row {
+    display: grid;
+    grid-template-columns: minmax(6.25rem, auto) minmax(0, 1fr);
+    align-items: baseline;
+    gap: 0.5rem 0.75rem;
+    padding: 0.4375rem 0;
+    border-bottom: 1px solid var(--border);
+    font-size: 0.8125rem;
+    line-height: 1.35;
+
+    dt {
+      color: var(--text-muted);
+      font-weight: 550;
+    }
+
+    dd {
+      margin: 0;
+      color: var(--ink);
+      font-weight: 650;
+      text-align: right;
+      overflow-wrap: anywhere;
+
+      &.is-missing {
+        color: var(--text-muted);
+        font-weight: 500;
+      }
+    }
+  }
+
+  .provider-availability {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.375rem 0.75rem;
+    font-size: 0.8125rem;
+    line-height: 1.4;
+
+    strong {
+      color: var(--ink);
+      font-size: 0.78rem;
+    }
+
+    span {
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+  }
+
+  .provider-view-action {
+    display: inline-flex;
+    min-height: 2.75rem;
+    align-items: center;
+    gap: 0.3125rem;
+    color: var(--teal-dark);
+    font-size: 0.84rem;
+    font-weight: 700;
+    text-decoration: none;
+    white-space: nowrap;
+
+    &:hover {
+      color: var(--ink);
+      text-decoration: underline;
+      text-underline-offset: 0.25rem;
+    }
+  }
+</style>

@@ -287,17 +287,13 @@
   display: flex;
   min-width: 0;
   flex-direction: column;
-  padding: 1.625rem 1.5rem 1.375rem;
-  border: 1px solid var(--border-strong);
+  gap: 0.875rem;
+  padding: 1.375rem 1.375rem 1.125rem;
+  border: 1px solid var(--border);
   border-top: 0.25rem solid var(--semantic-color, var(--teal));
-  border-radius: 1.25rem 1.25rem 2.125rem 1.25rem;
-  background: linear-gradient(
-    155deg,
-    var(--surface-elevated) 0%,
-    var(--surface-elevated) 70%,
-    var(--surface-alternate) 100%
-  );
-  box-shadow: 0 1.125rem 2.625rem rgba(10, 34, 55, 0.12);
+  border-radius: 1rem;
+  background: var(--surface-elevated);
+  box-shadow: var(--shadow-sm);
   transition:
     transform 160ms ease,
     box-shadow 160ms ease;
@@ -390,12 +386,17 @@
   color: var(--teal);
 }
 .provider-summary {
-  margin: 1.125rem 0 1rem;
+  display: -webkit-box;
+  margin: 0;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
   color: var(--text-muted);
-  line-height: 1.65;
+  font-size: 0.92rem;
+  line-height: 1.55;
 }
-.provider-at-a-glance:not(:empty) {
-  margin-bottom: 1.125rem;
+.provider-at-a-glance {
+  margin: 0;
 }
 .provider-metadata {
   display: grid;
@@ -475,8 +476,12 @@ button.semantic-group:disabled {
 }
 
 .provider-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
   margin-top: auto;
-  padding-top: 1.375rem;
+  padding-top: 0.875rem;
   border-top: 1px solid var(--provider-border);
   color: var(--text-muted);
   font-size: 0.82rem;
@@ -967,14 +972,14 @@ button.semantic-group:disabled {
 @media (min-width: 781px) {
   .provider-card {
     display: grid;
-    grid-row: span 6;
+    grid-row: span 7;
     grid-template-rows: subgrid;
     row-gap: 0.75rem;
   }
   .provider-card[hidden] {
     display: none;
   }
-  .provider-card > .brand-logo {
+  .provider-card > .provider-card-logo {
     align-self: center;
   }
   .provider-card-top {
@@ -984,8 +989,7 @@ button.semantic-group:disabled {
   .provider-summary {
     margin: 0;
   }
-  .provider-at-a-glance,
-  .provider-at-a-glance:not(:empty) {
+  .provider-at-a-glance {
     margin: 0;
     align-self: start;
   }
@@ -993,6 +997,9 @@ button.semantic-group:disabled {
     display: grid;
     gap: 0.75rem;
     align-content: start;
+  }
+  .provider-availability {
+    align-self: end;
   }
   .provider-card-footer {
     align-self: end;

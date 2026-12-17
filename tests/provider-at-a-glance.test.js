@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 import test from "node:test";
 import yaml from "js-yaml";
-import { buildProviderAtAGlanceChips } from "../src/data/providerAtAGlance.ts";
+import { buildProviderAtAGlanceChips, buildProviderAtAGlanceRows } from "../src/data/providerAtAGlance.ts";
 
 const PROVIDERS_DIR = path.resolve("src/content/providers");
 
@@ -98,12 +98,39 @@ test("canonical ProviderCard is reused by ProviderDirectory and Finder serializa
   const directorySource = fs.readFileSync("src/components/directory/ProviderDirectory.astro", "utf8");
   const finderSource = fs.readFileSync("src/data/finderProviders.ts", "utf8");
 
-  assert.match(cardSource, /ProviderAtAGlanceChips/);
-  assert.match(cardSource, /buildProviderAtAGlanceChips/);
+  assert.match(cardSource, /ProviderAtAGlanceRow|buildProviderAtAGlanceRows/);
+  assert.match(cardSource, /at-a-glance-rows/);
+  assert.match(cardSource, /provider-view-action/);
   assert.doesNotMatch(cardSource, /showResearchStatus/);
   assert.match(directorySource, /import ProviderCard from "\.\.\/\.\.\/components\/ProviderCard\.astro"/);
   assert.doesNotMatch(directorySource, /<article class:list=\{\["provider-card"/);
   assert.match(finderSource, /buildProviderAtAGlanceChips/);
+});
+
+test("buildProviderAtAGlanceRows returns 3 predictable slots with muted dash and accessible explanation for missing facts", () => {
+  const pledges99 = buildProviderAtAGlanceRows(loadProvider("99pledges"));
+  assert.equal(pledges99.length, 3);
+  assert.deepEqual(
+    pledges99.map((row) => [row.slot, row.label, row.value, row.missing]),
+    [
+      ["primary-financial", "Platform fee", "0%", false],
+      ["fees-commitment", "Processing fee", "3.49%", false],
+      ["timing-eligibility", "Payout", "1–4 business days", false],
+    ],
+  );
+
+  const snapRaise = buildProviderAtAGlanceRows(loadProvider("snap-raise"));
+  assert.equal(snapRaise.length, 3);
+  assert.equal(snapRaise[0].value, "—");
+  assert.equal(snapRaise[0].missing, true);
+  assert.match(snapRaise[0].ariaLabel, /Not established in verified sources/);
+  assert.equal(snapRaise[1].value, "—");
+  assert.equal(snapRaise[2].value, "—");
+
+  const littleCaesars = buildProviderAtAGlanceRows(loadProvider("little-caesars-fundraising"));
+  assert.equal(littleCaesars.length, 3);
+  assert.ok(littleCaesars.every((row) => row.missing && row.value === "—"));
+  assert.match(littleCaesars[0].ariaLabel, /Not yet verified/);
 });
 
 test("Compare checkbox and label sit above stretched card overlay and research-in-progress labels are removed", () => {
