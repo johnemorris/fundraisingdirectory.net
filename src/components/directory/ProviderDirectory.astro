@@ -119,6 +119,7 @@ const breadcrumbs = schoolCategory
     <ProviderComparison providers={allProviders} />
     <p><a href="/providers/local/">Find local fundraising opportunities by ZIP</a> · <a href="/local/wake-county-nc/">Wake County pilot guide</a>. Nearby participation is researched separately from brand availability.</p>
     <section class="directory-results" id="directory-results" aria-labelledby="provider-results-title" data-directory-results-panel>
+      <span class="directory-search-sentinel" data-directory-search-sentinel aria-hidden="true"></span>
       <div class="directory-results-heading">
         <div>
           <p class="eyebrow">Directory results</p>
@@ -128,7 +129,6 @@ const breadcrumbs = schoolCategory
 
         <div class="directory-results-tools">
           <div class="directory-search-home" data-directory-search-home>
-            <span class="directory-search-sentinel" data-directory-search-sentinel aria-hidden="true"></span>
             <ProviderSearch />
           </div>
           <details class="filter-panel" data-filter-panel>
@@ -150,9 +150,25 @@ const breadcrumbs = schoolCategory
       </div>
       <div class="directory-compare-home" data-directory-compare-home>
         <div class="directory-compare-bar" data-directory-compare-bar>
-          <button type="button" class="button button-primary compare-open-button" data-compare-open disabled>Compare selected (0/4)</button>
+          <div class="compare-split" data-compare-split>
+            <button type="button" class="button button-primary compare-open-button" data-compare-open disabled>Compare selected (0/4)</button>
+            <button
+              type="button"
+              class="button button-primary compare-menu-toggle"
+              data-compare-menu-toggle
+              aria-haspopup="true"
+              aria-expanded="false"
+              aria-label="Manage selected providers"
+              disabled
+            >
+              <span aria-hidden="true">▾</span>
+            </button>
+            <div class="compare-dropdown" data-compare-dropdown hidden role="region" aria-label="Selected providers for comparison">
+              <ul class="compare-dropdown-list" data-compare-dropdown-list></ul>
+            </div>
+          </div>
           <button type="button" class="button compare-clear-button" data-compare-clear disabled>Clear selection</button>
-          <span class="sr-only" role="status" aria-live="polite" data-compare-status></span>
+          <span class="compare-guidance" role="status" aria-live="polite" data-compare-status></span>
         </div>
       </div>
       {!commemorativeCategory && (
@@ -338,6 +354,7 @@ const breadcrumbs = schoolCategory
       if (selectionStart !== null && selectionEnd !== null) searchInput.setSelectionRange(selectionStart, selectionEnd);
     }
   };
+  const resultsPanel = document.querySelector("[data-directory-results-panel]");
   const moveCompareControl = (target) => {
     if (!compareBar || !target || compareBar.parentElement === target) return;
     const activeEl = compareBar.contains(document.activeElement) ? document.activeElement : null;
@@ -348,8 +365,9 @@ const breadcrumbs = schoolCategory
     if (!compactToolbar || active === compactToolbarActive) return;
     compactToolbarActive = active;
     if (active) {
-      if (searchHome && searchControl) searchHome.style.height = `${searchHome.getBoundingClientRect().height}px`;
-      if (compareHome && compareBar) compareHome.style.height = `${compareHome.getBoundingClientRect().height}px`;
+      resultsPanel?.classList.add("is-compact-active");
+      if (searchHome) searchHome.hidden = true;
+      if (compareHome) compareHome.hidden = true;
       compactToolbar.hidden = false;
       compactToolbar.setAttribute("aria-hidden", "false");
       siteHeader?.classList.add("has-directory-compact-toolbar");
@@ -358,8 +376,9 @@ const breadcrumbs = schoolCategory
     } else {
       moveSearchControl(searchHome);
       moveCompareControl(compareHome);
-      searchHome?.style.removeProperty("height");
-      compareHome?.style.removeProperty("height");
+      if (searchHome) searchHome.hidden = false;
+      if (compareHome) compareHome.hidden = false;
+      resultsPanel?.classList.remove("is-compact-active");
       compactToolbar.hidden = true;
       compactToolbar.setAttribute("aria-hidden", "true");
       siteHeader?.classList.remove("has-directory-compact-toolbar");
@@ -373,7 +392,9 @@ const breadcrumbs = schoolCategory
     compactToolbar.style.setProperty("--directory-toolbar-top", `${navigationRect.bottom}px`);
 
     const withinDirectoryResults = !providerGrid || providerGrid.getBoundingClientRect().bottom > navigationRect.bottom + 80;
-    const shouldBeCompact = searchSentinel.getBoundingClientRect().top <= navigationRect.bottom && withinDirectoryResults;
+    const sentinelTop = searchSentinel.getBoundingClientRect().top;
+    const threshold = compactToolbarActive ? navigationRect.bottom + 12 : navigationRect.bottom;
+    const shouldBeCompact = sentinelTop <= threshold && withinDirectoryResults;
     if (shouldBeCompact !== compactToolbarActive) setCompactToolbar(shouldBeCompact);
 
     const toolbarRect = compactToolbarActive ? compactToolbar.getBoundingClientRect() : null;
@@ -603,6 +624,18 @@ const breadcrumbs = schoolCategory
     margin-top: 0.875rem;
     padding-top: 0.875rem;
     border-top: 1px solid var(--border);
+
+    &[hidden] {
+      display: none;
+    }
+  }
+
+  .directory-search-home[hidden] {
+    display: none;
+  }
+
+  .directory-results.is-compact-active {
+    padding-bottom: 1rem;
   }
 
   .directory-compare-bar {
@@ -628,6 +661,92 @@ const breadcrumbs = schoolCategory
       background: var(--surface-elevated);
       color: var(--ink);
     }
+
+    .compare-guidance {
+      color: var(--text-muted);
+      font-size: 0.8rem;
+      font-weight: 550;
+    }
+  }
+
+  .compare-split {
+    position: relative;
+    display: inline-flex;
+    align-items: stretch;
+
+    .compare-open-button {
+      border-top-right-radius: 0;
+      border-bottom-right-radius: 0;
+    }
+
+    .compare-menu-toggle {
+      min-width: 2.25rem;
+      padding: 0 0.5rem;
+      border-left: 1px solid rgba(255, 255, 255, 0.28);
+      border-top-left-radius: 0;
+      border-bottom-left-radius: 0;
+      gap: 0;
+    }
+  }
+
+  .compare-dropdown {
+    position: absolute;
+    top: calc(100% + 0.375rem);
+    left: 0;
+    z-index: 120;
+    min-width: 16.5rem;
+    max-width: min(22rem, calc(100vw - 2rem));
+    padding: 0.5rem;
+    border: 1px solid var(--border-strong);
+    border-radius: 0.75rem;
+    background: var(--surface-elevated);
+    box-shadow: var(--shadow-lg);
+
+    &[hidden] {
+      display: none;
+    }
+  }
+
+  .compare-dropdown-list {
+    display: grid;
+    gap: 0.25rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+
+    :global(li) {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      padding: 0.3125rem 0.5rem;
+      border-radius: 0.45rem;
+      background: var(--page-canvas);
+      color: var(--ink);
+      font-size: 0.82rem;
+      font-weight: 600;
+    }
+
+    :global(.compare-dropdown-remove) {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 1.75rem;
+      height: 1.75rem;
+      border: 1px solid var(--border);
+      border-radius: 0.375rem;
+      background: var(--surface-elevated);
+      color: var(--ink);
+      font-size: 1rem;
+      font-weight: 700;
+      line-height: 1;
+      cursor: pointer;
+
+      &:hover {
+        border-color: var(--teal);
+        color: var(--teal-dark);
+      }
+    }
   }
 
   .directory-compare-compact-host {
@@ -637,6 +756,14 @@ const breadcrumbs = schoolCategory
       min-height: 2.375rem;
       padding: 0 0.75rem;
       font-size: 0.8rem;
+    }
+
+    .compare-menu-toggle {
+      padding: 0 0.45rem;
+    }
+
+    .compare-guidance {
+      display: none;
     }
   }
 

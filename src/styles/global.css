@@ -128,10 +128,12 @@ strong {
 }
 
 .eyebrow {
-  margin-bottom: 9px;
+  margin-bottom: 0.5625rem;
+  padding-block: 0.0625rem;
   color: var(--teal);
   font-size: 0.75rem;
   font-weight: 850;
+  line-height: 1.35;
   letter-spacing: 0.12em;
   text-transform: uppercase;
 }
@@ -330,7 +332,7 @@ strong {
 .provider-menu.is-open .provider-menu-parent,
 .provider-menu-parent:hover { background: rgba(140, 224, 208, 0.12); }
 .provider-parent-link { padding-right: 5px; }
-.provider-parent-link[aria-current="page"]::after { display: none; }
+.provider-parent-link:is([aria-current="page"], [aria-current="location"])::after { display: none; }
 .provider-menu-toggle {
   display: grid;
   width: 36px;

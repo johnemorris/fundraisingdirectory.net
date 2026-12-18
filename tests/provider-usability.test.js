@@ -75,10 +75,10 @@ test("directory compact mode reuses the live search control and synchronized res
   assert.match(directory, /data-directory-compact-toolbar hidden aria-hidden="true"/);
   assert.match(directory, /data-compact-filter-summary/);
   assert.match(directory, /target\.append\(searchControl\)/);
-  assert.match(directory, /searchHome\.style\.height = `\$\{searchHome\.getBoundingClientRect\(\)\.height\}px`/);
-  assert.match(directory, /searchHome\?\.style\.removeProperty\("height"\)/);
+  assert.match(directory, /if \(searchHome\) searchHome\.hidden = true/);
+  assert.match(directory, /if \(searchHome\) searchHome\.hidden = false/);
   assert.match(directory, /compactSummary\.textContent = `Showing \$\{visibleCount\} of \$\{cards\.length\} providers`/);
-  assert.match(directory, /searchSentinel\.getBoundingClientRect\(\)\.top <= navigationRect\.bottom/);
+  assert.match(directory, /sentinelTop <= threshold/);
   assert.match(directory, /--directory-toolbar-width/);
   assert.match(directory, /has-directory-compact-toolbar/);
   assert.doesNotMatch(directory, /data-directory-compact-toolbar-spacer/);

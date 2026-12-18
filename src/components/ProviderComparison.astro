@@ -13,8 +13,7 @@ const records = Astro.props.providers.map(({ data }) => structuredComparisonReco
     </div>
     <button type="button" class="button compare-collapse-button" data-compare-collapse>Collapse comparison</button>
   </div>
-  <p class="compare-panel-note">Platform fees, processing fees, and product profits describe different economic models. Not disclosed indicates information that was not publicly available in the official sources reviewed. Pending verification indicates research is in progress, and Contact provider indicates custom or location-specific terms.</p>
-  <p class="compare-disclaimer">Fundraising terms may change. Confirm current details with the provider.</p>
+  <p class="compare-panel-note">Platform fees, processing fees, and product profits describe different economic models. Unavailable means a term could not be verified; Not applicable means the attribute does not apply.</p>
   <div class="compare-sections" data-compare-sections></div>
   <noscript><p>Comparison requires JavaScript. Each provider profile includes program financial terms and source links.</p></noscript>
   <script type="application/json" data-comparison-records set:html={JSON.stringify({ records, sections: COMPARISON_SECTIONS }).replaceAll("<", "\\u003c")} />
@@ -37,17 +36,66 @@ const records = Astro.props.providers.map(({ data }) => structuredComparisonReco
     const collapseButton = document.querySelector<HTMLButtonElement>("[data-compare-collapse]");
     const resultsSummary = document.querySelector<HTMLElement>("[data-compare-results-summary]");
     const titleHeading = document.querySelector<HTMLElement>("#comparison-title");
+    const splitWrap = document.querySelector<HTMLElement>("[data-compare-split]");
+    const menuToggle = document.querySelector<HTMLButtonElement>("[data-compare-menu-toggle]");
+    const dropdown = document.querySelector<HTMLElement>("[data-compare-dropdown]");
+    const dropdownList = document.querySelector<HTMLUListElement>("[data-compare-dropdown-list]");
 
-    let stored: string[] = [];
-    try { stored = JSON.parse(sessionStorage.getItem("fdn_compare") ?? "[]"); } catch { /* URL remains usable when storage is unavailable. */ }
-    const params = new URLSearchParams(location.search);
-    const hasCompareQuery = params.has("compare");
-    let selected = normalizeComparisonSelection(hasCompareQuery ? params.getAll("compare") : Array.isArray(stored) ? stored : [], available);
-    let expanded = hasCompareQuery && selected.length >= 2;
+    const readSelectionFromLocation = () => {
+      const params = new URLSearchParams(location.search);
+      const hasCompareQuery = params.has("compare");
+      if (hasCompareQuery) {
+        const raw = params.getAll("compare").flatMap((value) => value.split(","));
+        return {
+          hasCompareQuery: true,
+          list: normalizeComparisonSelection(raw, available),
+        };
+      }
+      let stored: string[] = [];
+      try { stored = JSON.parse(sessionStorage.getItem("fdn_compare") ?? "[]"); } catch { /* URL remains usable when storage is unavailable. */ }
+      return {
+        hasCompareQuery: false,
+        list: normalizeComparisonSelection(Array.isArray(stored) ? stored : [], available),
+      };
+    };
+
+    const initial = readSelectionFromLocation();
+    let selected = initial.list;
+    let expanded = initial.hasCompareQuery && selected.length >= 2;
+    let dropdownOpen = false;
+    let hoverCloseTimer: number | undefined;
+
+    const setDropdownOpen = (open: boolean) => {
+      dropdownOpen = open && selected.length > 0;
+      if (dropdown) dropdown.hidden = !dropdownOpen;
+      menuToggle?.setAttribute("aria-expanded", String(dropdownOpen));
+    };
+
+    const renderDropdown = (chosen: StructuredComparisonRecord[]) => {
+      if (!dropdownList) return;
+      dropdownList.replaceChildren();
+      chosen.forEach((record) => {
+        const li = document.createElement("li");
+        const nameSpan = document.createElement("span");
+        nameSpan.textContent = record.name;
+        const removeBtn = document.createElement("button");
+        removeBtn.type = "button";
+        removeBtn.className = "compare-dropdown-remove";
+        removeBtn.dataset.compareRemove = record.slug;
+        removeBtn.setAttribute("aria-label", `Remove ${record.name} from comparison`);
+        removeBtn.textContent = "×";
+        li.append(nameSpan, removeBtn);
+        dropdownList.append(li);
+      });
+      if (menuToggle) {
+        menuToggle.disabled = chosen.length === 0;
+      }
+      if (chosen.length === 0) setDropdownOpen(false);
+    };
 
     const renderCell = (td: HTMLTableCellElement, cell: ComparisonCell | undefined) => {
       if (!cell) {
-        td.textContent = "Pending verification";
+        td.textContent = "Unavailable";
         td.classList.add("is-unavailable");
         return;
       }
@@ -109,23 +157,17 @@ const records = Astro.props.providers.map(({ data }) => structuredComparisonReco
       sectionsHost.replaceChildren();
       if (chosen.length < 2) return;
 
-      sections.forEach((section) => {
-        const visibleRows = section.rows.filter((row) =>
-          chosen.some((record) => record.cells[row.key]?.state !== "not-applicable"),
-        );
-        if (visibleRows.length === 0) return;
+      const attrPct = 22;
+      const providerPct = (100 - attrPct) / chosen.length;
 
-        const hasKnownCell = visibleRows.some((row) =>
-          chosen.some((record) => record.cells[row.key]?.state === "known"),
-        );
-
+      sections.forEach((section, sectionIndex) => {
         const details = document.createElement("details");
         details.className = "compare-section";
         details.dataset.compareSection = section.id;
-        details.open = openState.get(section.id) ?? (hasKnownCell ? section.defaultOpen : false);
+        details.open = openState.get(section.id) ?? section.defaultOpen;
 
         const summary = document.createElement("summary");
-        summary.textContent = hasKnownCell ? section.title : `${section.title} (no verified details)`;
+        summary.textContent = section.title;
         details.append(summary);
 
         const wrap = document.createElement("div");
@@ -135,16 +177,13 @@ const records = Astro.props.providers.map(({ data }) => structuredComparisonReco
         wrap.tabIndex = 0;
 
         const table = document.createElement("table");
-        table.dataset.providerCount = String(chosen.length);
-        table.style.setProperty("--compare-cols", String(chosen.length));
-
         const colgroup = document.createElement("colgroup");
         const attrCol = document.createElement("col");
-        attrCol.className = "compare-col-attr";
+        attrCol.style.width = `${attrPct}%`;
         colgroup.append(attrCol);
         chosen.forEach(() => {
           const col = document.createElement("col");
-          col.className = "compare-col-provider";
+          col.style.width = `${providerPct}%`;
           colgroup.append(col);
         });
         table.append(colgroup);
@@ -156,50 +195,32 @@ const records = Astro.props.providers.map(({ data }) => structuredComparisonReco
         corner.textContent = "Attribute";
         headRow.append(corner);
 
-        const formatReviewDate = (iso: string | null) => {
-          if (!iso) return "Pending review";
-          const parsed = new Date(`${iso.slice(0, 10)}T00:00:00Z`);
-          if (Number.isNaN(parsed.getTime())) return iso;
-          return new Intl.DateTimeFormat("en-US", {
-            month: "short",
-            day: "numeric",
-            year: "numeric",
-            timeZone: "UTC",
-          }).format(parsed);
-        };
-
         chosen.forEach((record) => {
           const th = document.createElement("th");
           th.scope = "col";
-          th.className = "compare-provider-th";
-
-          const headerInner = document.createElement("div");
-          headerInner.className = "compare-provider-header";
-
-          const logoWrap = document.createElement("div");
-          logoWrap.className = "compare-provider-logo";
-          logoWrap.append(cloneBrandLogo(record.slug));
-
+          const headerTop = document.createElement("div");
+          headerTop.className = "compare-col-head";
           const a = document.createElement("a");
-          a.className = "compare-provider-name";
           a.href = record.href;
           a.textContent = record.name;
-
-          const reviewed = document.createElement("small");
-          reviewed.className = "compare-provider-reviewed";
-          reviewed.textContent = record.lastReviewedAt
-            ? `Last reviewed ${formatReviewDate(record.lastReviewedAt)}`
-            : "Pending review";
-
-          headerInner.append(logoWrap, a, reviewed);
-          th.append(headerInner);
+          headerTop.append(cloneBrandLogo(record.slug), a);
+          if (sectionIndex === 0) {
+            const removeBtn = document.createElement("button");
+            removeBtn.type = "button";
+            removeBtn.className = "compare-col-remove";
+            removeBtn.dataset.compareColRemove = record.slug;
+            removeBtn.setAttribute("aria-label", `Remove ${record.name} from comparison`);
+            removeBtn.textContent = "×";
+            headerTop.append(removeBtn);
+          }
+          th.append(headerTop);
           headRow.append(th);
         });
         thead.append(headRow);
         table.append(thead);
 
         const tbody = document.createElement("tbody");
-        visibleRows.forEach((row) => {
+        section.rows.forEach((row) => {
           const tr = document.createElement("tr");
           const th = document.createElement("th");
           th.scope = "row";
@@ -220,7 +241,8 @@ const records = Astro.props.providers.map(({ data }) => structuredComparisonReco
       });
     };
 
-    const render = () => {
+    const render = (options: { syncUrl?: boolean } = {}) => {
+      const syncUrl = options.syncUrl ?? true;
       controls.forEach((control) => {
         control.checked = selected.includes(control.dataset.compareSlug!);
         control.disabled = selected.length === 4 && !control.checked;
@@ -233,19 +255,26 @@ const records = Astro.props.providers.map(({ data }) => structuredComparisonReco
         clearButton.disabled = selected.length === 0;
       }
       if (status) {
-        status.textContent = `${selected.length} of 4 selected.${selected.length >= 2 ? " Ready to compare." : selected.length === 1 ? " Select at least one more provider to compare." : ""}`;
+        status.textContent = selected.length === 0
+          ? ""
+          : selected.length === 1
+            ? "1 of 4 selected. Select at least 1 more provider to compare."
+            : `${selected.length} of 4 selected. Ready to compare.`;
       }
       if (resultsSummary) {
         resultsSummary.textContent = `Comparing ${selected.length} of 4 selected providers.`;
       }
 
-      const url = new URL(location.href);
-      url.searchParams.delete("compare");
-      selected.forEach((slug) => url.searchParams.append("compare", slug));
-      history.replaceState({}, "", url);
+      if (syncUrl) {
+        const url = new URL(location.href);
+        url.searchParams.delete("compare");
+        selected.forEach((slug) => url.searchParams.append("compare", slug));
+        history.replaceState({}, "", url);
+      }
       try { sessionStorage.setItem("fdn_compare", JSON.stringify(selected)); } catch { /* Selection still works on this page. */ }
 
       const chosen = selected.map((slug) => records.find((record) => record.slug === slug)!).filter(Boolean);
+      renderDropdown(chosen);
       if (chosen.length < 2) {
         expanded = false;
       }
@@ -255,6 +284,11 @@ const records = Astro.props.providers.map(({ data }) => structuredComparisonReco
       } else {
         sectionsHost.replaceChildren();
       }
+    };
+
+    const removeSlug = (slug: string) => {
+      selected = selected.filter((item) => item !== slug);
+      render();
     };
 
     controls.forEach((control) => control.addEventListener("change", () => {
@@ -267,10 +301,58 @@ const records = Astro.props.providers.map(({ data }) => structuredComparisonReco
 
     openButton?.addEventListener("click", () => {
       if (selected.length < 2) return;
+      setDropdownOpen(false);
       expanded = true;
       render();
       titleHeading?.focus({ preventScroll: true });
       titleHeading?.scrollIntoView({ block: "start", behavior: "instant" });
+    });
+
+    menuToggle?.addEventListener("click", (event) => {
+      event.stopPropagation();
+      setDropdownOpen(!dropdownOpen);
+    });
+
+    if (splitWrap) {
+      splitWrap.addEventListener("mouseenter", () => {
+        window.clearTimeout(hoverCloseTimer);
+        if (selected.length > 0 && window.matchMedia("(hover: hover)").matches) {
+          setDropdownOpen(true);
+        }
+      });
+      splitWrap.addEventListener("mouseleave", () => {
+        if (window.matchMedia("(hover: hover)").matches) {
+          hoverCloseTimer = window.setTimeout(() => setDropdownOpen(false), 150);
+        }
+      });
+    }
+
+    dropdownList?.addEventListener("click", (event) => {
+      const target = event.target instanceof HTMLElement ? event.target.closest<HTMLButtonElement>("[data-compare-remove]") : null;
+      if (!target?.dataset.compareRemove) return;
+      event.stopPropagation();
+      removeSlug(target.dataset.compareRemove);
+    });
+
+    sectionsHost.addEventListener("click", (event) => {
+      const target = event.target instanceof HTMLElement ? event.target.closest<HTMLButtonElement>("[data-compare-col-remove]") : null;
+      if (!target?.dataset.compareColRemove) return;
+      const prevY = window.scrollY;
+      removeSlug(target.dataset.compareColRemove);
+      window.scrollTo({ top: prevY, behavior: "instant" });
+    });
+
+    document.addEventListener("click", (event) => {
+      if (dropdownOpen && event.target instanceof Node && !splitWrap?.contains(event.target)) {
+        setDropdownOpen(false);
+      }
+    });
+
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && dropdownOpen) {
+        setDropdownOpen(false);
+        menuToggle?.focus();
+      }
     });
 
     collapseButton?.addEventListener("click", () => {
@@ -281,7 +363,15 @@ const records = Astro.props.providers.map(({ data }) => structuredComparisonReco
     clearButton?.addEventListener("click", () => {
       selected = [];
       expanded = false;
+      setDropdownOpen(false);
       render();
+    });
+
+    window.addEventListener("popstate", () => {
+      const next = readSelectionFromLocation();
+      selected = next.list;
+      expanded = next.hasCompareQuery && selected.length >= 2;
+      render({ syncUrl: false });
     });
 
     render();
@@ -304,28 +394,15 @@ const records = Astro.props.providers.map(({ data }) => structuredComparisonReco
   :global(.compare-section[open] > summary::after) { content: "−"; }
   :global(.compare-section[open] > summary) { border-bottom: 1px solid var(--border); }
   :global(.compare-table-wrap) { max-width: 100%; max-height: 30rem; overflow: auto; }
-  :global(.compare-table-wrap table) { border-collapse: collapse; table-layout: fixed; width: max(100%, calc(11.5rem + var(--compare-cols, 2) * 13rem)); }
-  :global(.compare-table-wrap col.compare-col-attr) { width: 11.5rem; }
-  :global(.compare-table-wrap col.compare-col-provider) { width: calc((100% - 11.5rem) / var(--compare-cols, 2)); }
+  :global(.compare-table-wrap table) { border-collapse: collapse; table-layout: fixed; width: 100%; min-width: 40rem; }
   :global(.compare-table-wrap th), :global(.compare-table-wrap td) { vertical-align: top; text-align: left; border-bottom: 1px solid var(--border); border-right: 1px solid var(--border); padding: 0.625rem 0.75rem; font-size: 0.84rem; line-height: 1.45; overflow-wrap: anywhere; }
-  :global(.compare-table-wrap thead th) { position: sticky; top: 0; z-index: 2; background: var(--surface-alternate); color: var(--ink); font-weight: 700; vertical-align: middle; }
-  :global(.compare-table-wrap thead th.compare-provider-th) { padding: 0.65rem 0.75rem 0.5rem; }
-  :global(.compare-provider-header) { display: flex; flex-direction: column; align-items: center; gap: 0.35rem; min-height: 5.75rem; text-align: center; }
-  :global(.compare-provider-header .compare-provider-logo) { display: flex; align-items: center; justify-content: center; width: 100%; height: 2.5rem; }
-  :global(.compare-provider-header .compare-provider-logo .brand-logo),
-  :global(.compare-provider-header .compare-provider-logo .brand-logo[data-logo-size][data-logo-shape][data-logo-state]) { width: auto; min-width: 3.5rem; max-width: 8rem; height: 2.35rem; padding: 0.25rem 0.5rem; }
-  :global(.compare-provider-header .compare-provider-logo img), :global(.compare-provider-header .compare-provider-logo svg) { max-width: 7rem; max-height: 1.85rem; width: auto; height: auto; object-fit: contain; }
-  :global(.compare-provider-name) { color: var(--ink); font-weight: 700; font-size: 0.88rem; line-height: 1.25; text-decoration: none; }
-  :global(.compare-provider-name:hover) { text-decoration: underline; }
-  :global(.compare-provider-reviewed) { align-self: flex-end; margin-top: auto; padding-top: 0.2rem; color: var(--text-muted); font-size: 0.7rem; font-weight: 500; line-height: 1.2; text-align: right; white-space: nowrap; }
-  :global(.compare-disclaimer) { margin: 0 0 0.75rem; color: var(--text-muted); font-size: 0.82rem; }
+  :global(.compare-table-wrap thead th) { position: sticky; top: 0; z-index: 2; background: var(--surface-alternate); color: var(--ink); font-weight: 700; }
   :global(.compare-table-wrap tbody th) { position: sticky; left: 0; z-index: 1; background: var(--page-canvas); color: var(--text-muted); font-weight: 600; }
   :global(.compare-table-wrap thead th:first-child) { left: 0; z-index: 3; }
-  @media (max-width: 48rem) {
-    :global(.compare-table-wrap table) { width: max(100%, calc(9.5rem + var(--compare-cols, 2) * 12rem)); }
-    :global(.compare-table-wrap col.compare-col-attr) { width: 9.5rem; }
-    :global(.compare-table-wrap col.compare-col-provider) { width: calc((100% - 9.5rem) / var(--compare-cols, 2)); }
-  }
+  :global(.compare-col-head) { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 0.45rem; }
+  :global(.compare-col-head a) { flex: 1 1 7rem; min-width: 0; }
+  :global(.compare-col-remove) { flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center; width: 1.65rem; height: 1.65rem; border: 1px solid var(--border-strong); border-radius: 0.375rem; background: var(--surface-elevated); color: var(--ink); font-size: 1rem; font-weight: 700; line-height: 1; cursor: pointer; }
+  :global(.compare-col-remove:hover) { border-color: var(--teal); color: var(--teal-dark); }
   :global(.compare-table-wrap .cell-value) { margin: 0; color: var(--ink); }
   :global(.compare-table-wrap .cell-value.is-numeric) { font-variant-numeric: tabular-nums; font-weight: 700; }
   :global(.compare-table-wrap .cell-value.is-unavailable), :global(.compare-table-wrap .cell-value.is-not-applicable) { color: var(--text-muted); font-weight: 500; }

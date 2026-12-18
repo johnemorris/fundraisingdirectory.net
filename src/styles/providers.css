@@ -1309,7 +1309,7 @@ button.semantic-group:disabled {
   gap: 0.875rem;
 }
 .program-grid-single .program-decision-sections {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16.5rem), 1fr));
   gap: 1rem 1.25rem;
 }
 .program-grid-single .financial-terms {

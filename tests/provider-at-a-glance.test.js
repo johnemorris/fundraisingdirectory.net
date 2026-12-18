@@ -238,6 +238,29 @@ test("structured comparison schema aligns 7 sections and distinguishes known, un
   assert.ok(gaps.some((entry) => entry.slug === "snap-raise" && entry.missingAttributes.length > 0));
 });
 
+test("ANTI-12B review fixes: split dropdown, column removal, URL precedence, nav underline, logo fallback, hero branding, and disclosure", () => {
+  const directorySource = fs.readFileSync("src/components/directory/ProviderDirectory.astro", "utf8");
+  const comparisonSource = fs.readFileSync("src/components/ProviderComparison.astro", "utf8");
+  const globalCss = fs.readFileSync("src/styles/global.css", "utf8");
+  const brandLogoSource = fs.readFileSync("src/components/BrandLogo.astro", "utf8");
+  const heroSource = fs.readFileSync("src/components/ProviderHero.astro", "utf8");
+  const providersCss = fs.readFileSync("src/styles/providers.css", "utf8");
+  const profileSource = fs.readFileSync("src/pages/providers/[slug].astro", "utf8");
+
+  assert.match(directorySource, /data-compare-menu-toggle/);
+  assert.match(directorySource, /data-compare-dropdown/);
+  assert.match(directorySource, /is-compact-active/);
+  assert.match(comparisonSource, /data-compare-col-remove/);
+  assert.match(comparisonSource, /popstate/);
+  assert.match(comparisonSource, /split\(","\)/);
+  assert.match(globalCss, /\.eyebrow\s*\{[^}]*line-height:\s*1\.35;/s);
+  assert.match(globalCss, /\.provider-parent-link:is\(\[aria-current="page"\],\s*\[aria-current="location"\]\)::after\s*\{\s*display:\s*none;\s*\}/);
+  assert.match(brandLogoSource, /\/favicon\.svg/);
+  assert.match(heroSource, /\.quick-facts-heading[\s\S]*\.eyebrow[\s\S]*var\(--teal-dark\)/);
+  assert.match(providersCss, /repeat\(auto-fit,\s*minmax\(min\(100%,\s*16\.5rem\),\s*1fr\)\)/);
+  assert.match(profileSource, /Source last checked:/);
+});
+
 test("Compare checkbox and label sit above stretched card overlay and research-in-progress labels are removed", () => {
   const css = fs.readFileSync("src/styles/providers.css", "utf8");
   const directorySource = fs.readFileSync("src/components/directory/ProviderDirectory.astro", "utf8");
