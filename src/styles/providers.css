@@ -1782,7 +1782,7 @@ button.semantic-group:disabled {
     display: block;
   }
   .quick-facts dl {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: minmax(0, 1fr);
   }
   .quick-facts dl > div {
     border-left: 0;
@@ -1885,7 +1885,7 @@ button.semantic-group:disabled {
     font-size: clamp(2.45rem, 12vw, 3.5rem);
   }
   .quick-facts dl {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: minmax(0, 1fr);
   }
   .external-cta-group,
   .provider-visit-link {
