@@ -259,6 +259,12 @@ test("ANTI-12B review fixes: split dropdown, column removal, URL precedence, nav
   assert.match(heroSource, /\.quick-facts-heading[\s\S]*\.eyebrow[\s\S]*var\(--teal-dark\)/);
   assert.match(providersCss, /repeat\(auto-fit,\s*minmax\(min\(100%,\s*16\.5rem\),\s*1fr\)\)/);
   assert.match(profileSource, /Source last checked:/);
+
+  // ANTI-12C unified sticky comparison header assertions
+  assert.match(comparisonSource, /data-compare-unified-header/);
+  assert.match(comparisonSource, /thead\.className\s*=\s*"sr-only"/);
+  assert.match(comparisonSource, /syncHorizontalScroll/);
+  assert.match(directorySource, /--compare-sticky-top/);
 });
 
 test("Compare checkbox and label sit above stretched card overlay and research-in-progress labels are removed", () => {

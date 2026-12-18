@@ -14,13 +14,21 @@ const records = Astro.props.providers.map(({ data }) => structuredComparisonReco
     <button type="button" class="button compare-collapse-button" data-compare-collapse>Collapse comparison</button>
   </div>
   <p class="compare-panel-note">Platform fees, processing fees, and product profits describe different economic models. Unavailable means a term could not be verified; Not applicable means the attribute does not apply.</p>
-  <div class="compare-sections" data-compare-sections></div>
+  <div class="compare-sections-wrap" data-compare-sections-wrap>
+    <div class="compare-unified-header" data-compare-unified-header>
+      <div class="compare-unified-header-scroll" data-compare-header-scroll>
+        <div class="compare-unified-grid" data-compare-unified-grid></div>
+      </div>
+    </div>
+    <div class="compare-sections" data-compare-sections></div>
+  </div>
   <noscript><p>Comparison requires JavaScript. Each provider profile includes program financial terms and source links.</p></noscript>
   <script type="application/json" data-comparison-records set:html={JSON.stringify({ records, sections: COMPARISON_SECTIONS }).replaceAll("<", "\\u003c")} />
 </section>
 <script>
   import { cloneBrandLogo } from "../lib/brandLogo";
   import { normalizeComparisonSelection } from "../lib/comparisonSelection";
+  import { formatProviderDate } from "../data/providerPresentation";
   import type { ComparisonCell, ComparisonSectionDef, StructuredComparisonRecord } from "../data/providerComparison";
 
   const payload = document.querySelector("[data-comparison-records]");
@@ -29,6 +37,9 @@ const records = Astro.props.providers.map(({ data }) => structuredComparisonReco
     const available = records.map((record) => record.slug);
     const controls = Array.from(document.querySelectorAll<HTMLInputElement>("[data-compare-slug]"));
     const panel = document.querySelector<HTMLElement>("[data-compare-panel]")!;
+    const sectionsWrap = document.querySelector<HTMLElement>("[data-compare-sections-wrap]")!;
+    const headerScroll = document.querySelector<HTMLElement>("[data-compare-header-scroll]")!;
+    const unifiedGrid = document.querySelector<HTMLElement>("[data-compare-unified-grid]")!;
     const sectionsHost = document.querySelector<HTMLElement>("[data-compare-sections]")!;
     const status = document.querySelector<HTMLElement>("[data-compare-status]");
     const openButton = document.querySelector<HTMLButtonElement>("[data-compare-open]");
@@ -64,6 +75,7 @@ const records = Astro.props.providers.map(({ data }) => structuredComparisonReco
     let expanded = initial.hasCompareQuery && selected.length >= 2;
     let dropdownOpen = false;
     let hoverCloseTimer: number | undefined;
+    let syncingScroll = false;
 
     const setDropdownOpen = (open: boolean) => {
       dropdownOpen = open && selected.length > 0;
@@ -148,6 +160,61 @@ const records = Astro.props.providers.map(({ data }) => structuredComparisonReco
       }
     };
 
+    const syncHorizontalScroll = (source: HTMLElement) => {
+      if (syncingScroll) return;
+      syncingScroll = true;
+      const left = source.scrollLeft;
+      if (headerScroll !== source) headerScroll.scrollLeft = left;
+      sectionsHost.querySelectorAll<HTMLElement>(".compare-table-wrap").forEach((wrap) => {
+        if (wrap !== source) wrap.scrollLeft = left;
+      });
+      syncingScroll = false;
+    };
+
+    headerScroll.addEventListener("scroll", () => syncHorizontalScroll(headerScroll), { passive: true });
+
+    const renderUnifiedHeader = (chosen: StructuredComparisonRecord[]) => {
+      unifiedGrid.replaceChildren();
+      if (chosen.length < 2) return;
+
+      sectionsWrap.style.setProperty("--compare-cols", String(chosen.length));
+
+      const corner = document.createElement("div");
+      corner.className = "compare-unified-corner";
+      corner.textContent = "Attribute";
+      unifiedGrid.append(corner);
+
+      chosen.forEach((record) => {
+        const col = document.createElement("div");
+        col.className = "compare-unified-provider";
+
+        const removeBtn = document.createElement("button");
+        removeBtn.type = "button";
+        removeBtn.className = "compare-col-remove";
+        removeBtn.dataset.compareColRemove = record.slug;
+        removeBtn.setAttribute("aria-label", `Remove ${record.name} from comparison`);
+        removeBtn.textContent = "×";
+
+        const logoWrap = document.createElement("div");
+        logoWrap.className = "compare-unified-logo";
+        logoWrap.append(cloneBrandLogo(record.slug, "card"));
+
+        const nameLink = document.createElement("a");
+        nameLink.className = "compare-unified-name";
+        nameLink.href = record.href;
+        nameLink.textContent = record.name;
+
+        const reviewed = document.createElement("p");
+        reviewed.className = "compare-unified-reviewed";
+        reviewed.textContent = record.lastReviewedAt
+          ? `Reviewed ${formatProviderDate(record.lastReviewedAt)}`
+          : "Review date unavailable";
+
+        col.append(removeBtn, logoWrap, nameLink, reviewed);
+        unifiedGrid.append(col);
+      });
+    };
+
     const renderSections = (chosen: StructuredComparisonRecord[]) => {
       const openState = new Map<string, boolean>();
       sectionsHost.querySelectorAll<HTMLDetailsElement>("details[data-compare-section]").forEach((el) => {
@@ -160,7 +227,7 @@ const records = Astro.props.providers.map(({ data }) => structuredComparisonReco
       const attrPct = 22;
       const providerPct = (100 - attrPct) / chosen.length;
 
-      sections.forEach((section, sectionIndex) => {
+      sections.forEach((section) => {
         const details = document.createElement("details");
         details.className = "compare-section";
         details.dataset.compareSection = section.id;
@@ -175,6 +242,7 @@ const records = Astro.props.providers.map(({ data }) => structuredComparisonReco
         wrap.setAttribute("role", "region");
         wrap.setAttribute("aria-label", `${section.title}, scroll horizontally`);
         wrap.tabIndex = 0;
+        wrap.addEventListener("scroll", () => syncHorizontalScroll(wrap), { passive: true });
 
         const table = document.createElement("table");
         const colgroup = document.createElement("colgroup");
@@ -188,32 +256,18 @@ const records = Astro.props.providers.map(({ data }) => structuredComparisonReco
         });
         table.append(colgroup);
 
+        // Visually hidden semantic column headers preserve table accessibility without repeating visible headers.
         const thead = document.createElement("thead");
+        thead.className = "sr-only";
         const headRow = document.createElement("tr");
         const corner = document.createElement("th");
         corner.scope = "col";
         corner.textContent = "Attribute";
         headRow.append(corner);
-
         chosen.forEach((record) => {
           const th = document.createElement("th");
           th.scope = "col";
-          const headerTop = document.createElement("div");
-          headerTop.className = "compare-col-head";
-          const a = document.createElement("a");
-          a.href = record.href;
-          a.textContent = record.name;
-          headerTop.append(cloneBrandLogo(record.slug), a);
-          if (sectionIndex === 0) {
-            const removeBtn = document.createElement("button");
-            removeBtn.type = "button";
-            removeBtn.className = "compare-col-remove";
-            removeBtn.dataset.compareColRemove = record.slug;
-            removeBtn.setAttribute("aria-label", `Remove ${record.name} from comparison`);
-            removeBtn.textContent = "×";
-            headerTop.append(removeBtn);
-          }
-          th.append(headerTop);
+          th.textContent = record.name;
           headRow.append(th);
         });
         thead.append(headRow);
@@ -280,8 +334,10 @@ const records = Astro.props.providers.map(({ data }) => structuredComparisonReco
       }
       panel.hidden = !expanded || chosen.length < 2;
       if (!panel.hidden) {
+        renderUnifiedHeader(chosen);
         renderSections(chosen);
       } else {
+        unifiedGrid.replaceChildren();
         sectionsHost.replaceChildren();
       }
     };
@@ -334,7 +390,7 @@ const records = Astro.props.providers.map(({ data }) => structuredComparisonReco
       removeSlug(target.dataset.compareRemove);
     });
 
-    sectionsHost.addEventListener("click", (event) => {
+    unifiedGrid.addEventListener("click", (event) => {
       const target = event.target instanceof HTMLElement ? event.target.closest<HTMLButtonElement>("[data-compare-col-remove]") : null;
       if (!target?.dataset.compareColRemove) return;
       const prevY = window.scrollY;
@@ -378,7 +434,7 @@ const records = Astro.props.providers.map(({ data }) => structuredComparisonReco
   }
 </script>
 <style lang="scss">
-  .comparison { margin: 1.5rem 0; padding: 1.25rem; border: 1px solid var(--border); border-radius: 1rem; background: var(--surface-elevated); min-width: 0; }
+  .comparison { margin: 1.5rem 0; padding: 1.25rem; border: 1px solid var(--border); border-radius: 1rem; background: var(--surface-elevated); min-width: 0; overflow-x: clip; }
   .comparison[hidden] { display: none; }
   .compare-panel-head { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 0.75rem 1rem; }
   h2 { margin: 0.125rem 0 0.25rem; color: var(--ink); scroll-margin-top: 8.5rem; }
@@ -386,6 +442,22 @@ const records = Astro.props.providers.map(({ data }) => structuredComparisonReco
   .compare-collapse-button { min-height: 2.5rem; padding: 0 0.9375rem; border: 1px solid var(--border-strong); border-radius: 0.625rem; background: var(--page-canvas); color: var(--ink); font-size: 0.84rem; font-weight: 650; cursor: pointer; }
   .compare-collapse-button:hover { border-color: var(--teal); color: var(--teal-dark); }
   .compare-panel-note { margin: 0.75rem 0 1rem; color: var(--text-muted); font-size: 0.88rem; line-height: 1.55; }
+  .compare-sections-wrap { --compare-attr-col: 22%; --compare-provider-col: calc((100% - 22%) / var(--compare-cols, 2)); display: grid; gap: 0.75rem; }
+  .compare-unified-header { position: sticky; top: var(--compare-sticky-top, 8.75rem); z-index: 35; border: 1px solid var(--border-strong); border-radius: 0.75rem; background: var(--surface-elevated); box-shadow: 0 0.375rem 1rem rgba(7, 30, 48, 0.1); overflow: hidden; }
+  .compare-unified-header-scroll { overflow-x: auto; scrollbar-width: none; }
+  .compare-unified-header-scroll::-webkit-scrollbar { display: none; }
+  :global(.compare-unified-grid) { display: grid; grid-template-columns: var(--compare-attr-col) repeat(var(--compare-cols, 2), var(--compare-provider-col)); min-width: 40rem; width: 100%; align-items: stretch; }
+  :global(.compare-unified-corner) { position: sticky; left: 0; z-index: 2; display: flex; align-items: flex-end; padding: 0.75rem; border-right: 1px solid var(--border); background: var(--surface-alternate); color: var(--ink); font-size: 0.84rem; font-weight: 700; }
+  :global(.compare-unified-provider) { position: relative; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 0.45rem; min-width: 0; padding: 0.75rem 2.15rem 0.6875rem 0.75rem; border-right: 1px solid var(--border); background: var(--surface-elevated); }
+  :global(.compare-unified-provider:last-child) { border-right: 0; }
+  :global(.compare-unified-logo) { display: flex; align-items: center; justify-content: center; width: 100%; height: 3.25rem; }
+  :global(.compare-unified-logo .brand-logo[data-logo-size="card"]) { width: auto; max-width: 100%; height: 3.25rem; padding: 0.25rem 0.4rem; }
+  :global(.compare-unified-logo .brand-logo[data-logo-state="missing"]) { width: 2.75rem; height: 2.75rem; padding: 0.45rem; }
+  :global(.compare-unified-name) { color: var(--ink); font-size: 0.88rem; font-weight: 700; line-height: 1.25; text-decoration: underline; text-decoration-color: rgba(8, 127, 120, 0.35); text-underline-offset: 0.2rem; overflow-wrap: anywhere; }
+  :global(.compare-unified-name:hover) { color: var(--teal-dark); }
+  :global(.compare-unified-reviewed) { margin: auto 0 0; color: var(--text-muted); font-size: 0.72rem; font-weight: 500; line-height: 1.25; }
+  :global(.compare-col-remove) { position: absolute; top: 0.45rem; right: 0.45rem; display: inline-flex; align-items: center; justify-content: center; width: 1.65rem; height: 1.65rem; border: 1px solid var(--border-strong); border-radius: 0.375rem; background: var(--page-canvas); color: var(--ink); font-size: 1rem; font-weight: 700; line-height: 1; cursor: pointer; }
+  :global(.compare-col-remove:hover) { border-color: var(--teal); color: var(--teal-dark); }
   .compare-sections { display: grid; gap: 0.75rem; }
   :global(.compare-section) { border: 1px solid var(--border); border-radius: 0.75rem; background: var(--surface-elevated); overflow: hidden; }
   :global(.compare-section > summary) { display: flex; align-items: center; justify-content: space-between; padding: 0.75rem 1rem; background: var(--page-canvas); color: var(--ink); font-size: 0.92rem; font-weight: 700; cursor: pointer; list-style: none; }
@@ -393,16 +465,11 @@ const records = Astro.props.providers.map(({ data }) => structuredComparisonReco
   :global(.compare-section > summary::after) { content: "+"; color: var(--teal-dark); font-size: 1.1rem; font-weight: 700; }
   :global(.compare-section[open] > summary::after) { content: "−"; }
   :global(.compare-section[open] > summary) { border-bottom: 1px solid var(--border); }
-  :global(.compare-table-wrap) { max-width: 100%; max-height: 30rem; overflow: auto; }
+  :global(.compare-table-wrap) { max-width: 100%; overflow-x: auto; }
   :global(.compare-table-wrap table) { border-collapse: collapse; table-layout: fixed; width: 100%; min-width: 40rem; }
   :global(.compare-table-wrap th), :global(.compare-table-wrap td) { vertical-align: top; text-align: left; border-bottom: 1px solid var(--border); border-right: 1px solid var(--border); padding: 0.625rem 0.75rem; font-size: 0.84rem; line-height: 1.45; overflow-wrap: anywhere; }
-  :global(.compare-table-wrap thead th) { position: sticky; top: 0; z-index: 2; background: var(--surface-alternate); color: var(--ink); font-weight: 700; }
+  :global(.compare-table-wrap td:last-child) { border-right: 0; }
   :global(.compare-table-wrap tbody th) { position: sticky; left: 0; z-index: 1; background: var(--page-canvas); color: var(--text-muted); font-weight: 600; }
-  :global(.compare-table-wrap thead th:first-child) { left: 0; z-index: 3; }
-  :global(.compare-col-head) { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 0.45rem; }
-  :global(.compare-col-head a) { flex: 1 1 7rem; min-width: 0; }
-  :global(.compare-col-remove) { flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center; width: 1.65rem; height: 1.65rem; border: 1px solid var(--border-strong); border-radius: 0.375rem; background: var(--surface-elevated); color: var(--ink); font-size: 1rem; font-weight: 700; line-height: 1; cursor: pointer; }
-  :global(.compare-col-remove:hover) { border-color: var(--teal); color: var(--teal-dark); }
   :global(.compare-table-wrap .cell-value) { margin: 0; color: var(--ink); }
   :global(.compare-table-wrap .cell-value.is-numeric) { font-variant-numeric: tabular-nums; font-weight: 700; }
   :global(.compare-table-wrap .cell-value.is-unavailable), :global(.compare-table-wrap .cell-value.is-not-applicable) { color: var(--text-muted); font-weight: 500; }
@@ -410,4 +477,11 @@ const records = Astro.props.providers.map(({ data }) => structuredComparisonReco
   :global(.compare-table-wrap .cell-qualifier) { margin: 0.25rem 0 0; color: var(--text-muted); font-size: 0.78rem; }
   :global(.compare-table-wrap .cell-bullets), :global(.compare-table-wrap .cell-links) { margin: 0.35rem 0 0; padding-left: 1rem; color: var(--text-muted); font-size: 0.78rem; }
   :global(.compare-table-wrap .cell-links a) { color: var(--teal-dark); text-decoration: underline; }
+
+  @media (max-width: 48.75rem) {
+    .comparison { padding: 0.875rem; }
+    :global(.compare-unified-provider) { padding: 0.625rem 2rem 0.5625rem 0.5rem; }
+    :global(.compare-unified-logo) { height: 2.5rem; }
+    :global(.compare-unified-logo .brand-logo[data-logo-size="card"]) { height: 2.5rem; }
+  }
 </style>

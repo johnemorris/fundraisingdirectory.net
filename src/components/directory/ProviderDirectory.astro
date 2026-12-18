@@ -400,6 +400,10 @@ const breadcrumbs = schoolCategory
     const toolbarRect = compactToolbarActive ? compactToolbar.getBoundingClientRect() : null;
     if (facetRail && toolbarRect) facetRail.style.setProperty("--directory-facet-sticky-top", `${toolbarRect.bottom + 14}px`);
     else facetRail?.style.removeProperty("--directory-facet-sticky-top");
+    document.documentElement.style.setProperty(
+      "--compare-sticky-top",
+      `${(toolbarRect ? toolbarRect.bottom : navigationRect.bottom) + 8}px`,
+    );
   };
   const returnToFilteredResults = () => {
     if (!compactToolbarActive || !providerGrid || !compactToolbar || !siteHeaderMain) return;
