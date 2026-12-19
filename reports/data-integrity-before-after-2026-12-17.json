@@ -1,7 +1,39 @@
 {
-  "generatedAt": "2026-12-17",
-  "totalActiveProviders": 105,
-  "totalActivePrograms": 145,
+  "generatedAt": "2026-12-18",
+  "totalProviders": 106,
+  "totalActiveProviders": 104,
+  "inactiveProviders": 1,
+  "uncertainProviders": 1,
+  "totalActivePrograms": 144,
+  "primaryMetric": "substantiveCompletenessPct",
+  "substantiveCompleteness": {
+    "known": 1356,
+    "unavailable": 336,
+    "notApplicable": 596,
+    "applicable": 1692,
+    "completenessPct": 80.14,
+    "definition": "Known applicable fundraising-information fields divided by total applicable fundraising-information fields, excluding administrative metadata (verification-status, last-verified, sources)."
+  },
+  "administrativeMetadataCompleteness": {
+    "known": 312,
+    "unavailable": 0,
+    "applicable": 312,
+    "completenessPct": 100,
+    "definition": "Administrative metadata fields (verification-status, last-verified, sources) tracked independently from substantive fundraising-information fields."
+  },
+  "evidenceCoverage": {
+    "providersWithCurrentSources": 104,
+    "providersWithCurrentSourcesPct": 100,
+    "knownSubstantiveFieldsOnProvidersWithCurrentSources": 1356,
+    "providerLevelSourceProxyPct": 80.14,
+    "claimLevelEvidenceCoverage": {
+      "measured": false,
+      "status": "not-measured",
+      "supportedClaims": null,
+      "coveragePct": null,
+      "note": "Source supports paths map coarse top-level sections rather than individual comparison cells; claim-level evidence coverage is not measured."
+    }
+  },
   "originalBaseline": {
     "known": 1517,
     "unavailable": 603,
@@ -16,270 +48,251 @@
     "applicable": 2040,
     "completenessPct": 74.36
   },
-  "finalMetrics": {
-    "known": 1678,
-    "unavailable": 347,
-    "notApplicable": 600,
-    "applicable": 2025,
-    "verifiedCompletenessPct": 82.86,
-    "researchedUnknownCells": 103,
+  "legacyOverallMetrics": {
+    "known": 1668,
+    "unavailable": 336,
+    "notApplicable": 596,
+    "applicable": 2004,
+    "legacyOverallCompletenessPct": 83.23,
+    "researchedUnknownCells": 92,
     "unresolvedMissingCells": 244,
-    "researchDispositionCoveragePct": 87.95
+    "researchDispositionCoveragePct": 87.82,
+    "label": "Legacy overall completeness (includes administrative metadata rows; retained for historical baseline comparison only)"
   },
   "improvements": {
-    "vsOriginalBaselinePctPoints": 11.3,
-    "vsCorrectedBaselinePctPoints": 8.5,
-    "netNewlyPopulatedCells": 161,
-    "unavailableReduction": 256,
+    "legacyVsOriginalBaselinePctPoints": 11.67,
+    "legacyVsCorrectedBaselinePctPoints": 8.87,
+    "netNewlyPopulatedCells": 151,
+    "unavailableReduction": 267,
     "unassessedProvidersRemaining": 0,
-    "providersRequiringOutreach": 90
+    "providersRequiringOutreach": 89
   },
   "byMethod": {
     "pledge-athon": {
       "providers": 5,
-      "known": 87,
+      "known": 72,
       "unavailable": 16,
       "notApplicable": 22
     },
     "peer-to-peer": {
       "providers": 15,
-      "known": 263,
+      "known": 218,
       "unavailable": 38,
       "notApplicable": 74
     },
     "crowdfunding": {
       "providers": 20,
-      "known": 355,
+      "known": 295,
       "unavailable": 42,
       "notApplicable": 103
     },
     "restaurant-business-partnerships": {
       "providers": 31,
-      "known": 467,
+      "known": 374,
       "unavailable": 99,
       "notApplicable": 209
     },
     "product-sales": {
       "providers": 31,
-      "known": 530,
+      "known": 437,
       "unavailable": 115,
       "notApplicable": 130
     },
     "events-activities": {
       "providers": 25,
-      "known": 402,
+      "known": 327,
       "unavailable": 91,
       "notApplicable": 132
     },
     "direct-donations": {
       "providers": 23,
-      "known": 407,
+      "known": 338,
       "unavailable": 67,
       "notApplicable": 101
     },
     "auctions": {
       "providers": 5,
-      "known": 84,
+      "known": 69,
       "unavailable": 18,
       "notApplicable": 23
     },
     "in-kind-resource-fundraising": {
       "providers": 12,
-      "known": 176,
+      "known": 140,
       "unavailable": 48,
       "notApplicable": 76
     },
     "everyday-passive-fundraising": {
-      "providers": 6,
-      "known": 102,
-      "unavailable": 20,
-      "notApplicable": 28
+      "providers": 5,
+      "known": 77,
+      "unavailable": 9,
+      "notApplicable": 24
     },
     "collection-reuse-fundraising": {
       "providers": 4,
-      "known": 60,
+      "known": 48,
       "unavailable": 11,
       "notApplicable": 29
     },
     "giving-matching": {
       "providers": 9,
-      "known": 150,
+      "known": 123,
       "unavailable": 22,
       "notApplicable": 53
     },
     "sponsorships": {
       "providers": 4,
-      "known": 66,
+      "known": 54,
       "unavailable": 10,
       "notApplicable": 24
     },
     "grant-seeking": {
       "providers": 3,
-      "known": 48,
+      "known": 39,
       "unavailable": 3,
       "notApplicable": 24
     }
   },
   "bySection": {
     "Pricing and financial terms": {
-      "known": 218,
-      "unavailable": 128,
-      "notApplicable": 179
+      "known": 217,
+      "unavailable": 126,
+      "notApplicable": 177
     },
     "Timing and operations": {
-      "known": 295,
-      "unavailable": 158,
+      "known": 293,
+      "unavailable": 155,
       "notApplicable": 72
     },
     "Eligibility and requirements": {
-      "known": 217,
-      "unavailable": 3,
+      "known": 216,
+      "unavailable": 0,
       "notApplicable": 200
     },
     "Fundraising methods": {
-      "known": 254,
+      "known": 252,
       "unavailable": 0,
-      "notApplicable": 61
+      "notApplicable": 60
     },
     "Detailed program information": {
-      "known": 181,
-      "unavailable": 48,
-      "notApplicable": 86
+      "known": 180,
+      "unavailable": 47,
+      "notApplicable": 85
     },
     "Restrictions and exceptions": {
       "known": 198,
-      "unavailable": 10,
+      "unavailable": 8,
       "notApplicable": 2
-    },
-    "Sources and verification": {
-      "known": 315,
-      "unavailable": 0,
-      "notApplicable": 0
     }
   },
   "byAttribute": {
     "platform-fee": {
       "known": 28,
       "unavailable": 3,
-      "notApplicable": 74
+      "notApplicable": 73
     },
     "processing-fee": {
       "known": 24,
       "unavailable": 7,
-      "notApplicable": 74
+      "notApplicable": 73
     },
     "proceeds-profit": {
       "known": 56,
-      "unavailable": 26,
+      "unavailable": 25,
       "notApplicable": 23
     },
     "upfront-cost": {
-      "known": 88,
+      "known": 87,
       "unavailable": 17,
       "notApplicable": 0
     },
     "minimum-commitment": {
       "known": 22,
-      "unavailable": 75,
+      "unavailable": 74,
       "notApplicable": 8
     },
     "setup-lead-time": {
       "known": 38,
-      "unavailable": 65,
+      "unavailable": 64,
       "notApplicable": 2
     },
     "payout-timing": {
       "known": 39,
-      "unavailable": 60,
+      "unavailable": 59,
       "notApplicable": 6
     },
     "fulfillment-time": {
       "known": 14,
-      "unavailable": 33,
+      "unavailable": 32,
       "notApplicable": 58
     },
     "fulfillment-method": {
-      "known": 99,
+      "known": 98,
       "unavailable": 0,
       "notApplicable": 6
     },
     "channels": {
-      "known": 105,
+      "known": 104,
       "unavailable": 0,
       "notApplicable": 0
     },
     "legal-status": {
       "known": 104,
-      "unavailable": 1,
+      "unavailable": 0,
       "notApplicable": 0
     },
     "age-grade": {
       "known": 7,
-      "unavailable": 1,
+      "unavailable": 0,
       "notApplicable": 97
     },
     "group-size": {
       "known": 1,
-      "unavailable": 1,
+      "unavailable": 0,
       "notApplicable": 103
     },
     "geography": {
-      "known": 105,
+      "known": 104,
       "unavailable": 0,
       "notApplicable": 0
     },
     "approaches": {
-      "known": 105,
+      "known": 104,
       "unavailable": 0,
       "notApplicable": 0
     },
     "products-services": {
       "known": 44,
       "unavailable": 0,
-      "notApplicable": 61
+      "notApplicable": 60
     },
     "program-count": {
-      "known": 105,
+      "known": 104,
       "unavailable": 0,
       "notApplicable": 0
     },
     "program-summary": {
-      "known": 105,
+      "known": 104,
       "unavailable": 0,
       "notApplicable": 0
     },
     "online-ordering": {
       "known": 48,
-      "unavailable": 41,
+      "unavailable": 40,
       "notApplicable": 16
     },
     "inventory-model": {
       "known": 28,
       "unavailable": 7,
-      "notApplicable": 70
+      "notApplicable": 69
     },
     "financial-conditions": {
       "known": 94,
-      "unavailable": 9,
+      "unavailable": 8,
       "notApplicable": 2
     },
     "participation-restrictions": {
       "known": 104,
-      "unavailable": 1,
-      "notApplicable": 0
-    },
-    "verification-status": {
-      "known": 105,
-      "unavailable": 0,
-      "notApplicable": 0
-    },
-    "last-verified": {
-      "known": 105,
-      "unavailable": 0,
-      "notApplicable": 0
-    },
-    "sources": {
-      "known": 105,
       "unavailable": 0,
       "notApplicable": 0
     }
@@ -287,49 +300,49 @@
   "highestImpactRemainingGaps": [
     {
       "key": "minimum-commitment",
-      "unavailable": 75,
+      "unavailable": 74,
       "known": 22,
       "notApplicable": 8
     },
     {
       "key": "setup-lead-time",
-      "unavailable": 65,
+      "unavailable": 64,
       "known": 38,
       "notApplicable": 2
     },
     {
       "key": "payout-timing",
-      "unavailable": 60,
+      "unavailable": 59,
       "known": 39,
       "notApplicable": 6
     },
     {
       "key": "online-ordering",
-      "unavailable": 41,
+      "unavailable": 40,
       "known": 48,
       "notApplicable": 16
     },
     {
       "key": "fulfillment-time",
-      "unavailable": 33,
+      "unavailable": 32,
       "known": 14,
       "notApplicable": 58
     },
     {
       "key": "proceeds-profit",
-      "unavailable": 26,
+      "unavailable": 25,
       "known": 56,
       "notApplicable": 23
     },
     {
       "key": "upfront-cost",
       "unavailable": 17,
-      "known": 88,
+      "known": 87,
       "notApplicable": 0
     },
     {
       "key": "financial-conditions",
-      "unavailable": 9,
+      "unavailable": 8,
       "known": 94,
       "notApplicable": 2
     },
@@ -337,67 +350,32 @@
       "key": "processing-fee",
       "unavailable": 7,
       "known": 24,
-      "notApplicable": 74
+      "notApplicable": 73
     },
     {
       "key": "inventory-model",
       "unavailable": 7,
       "known": 28,
-      "notApplicable": 70
+      "notApplicable": 69
     },
     {
       "key": "platform-fee",
       "unavailable": 3,
       "known": 28,
-      "notApplicable": 74
-    },
-    {
-      "key": "legal-status",
-      "unavailable": 1,
-      "known": 104,
-      "notApplicable": 0
-    },
-    {
-      "key": "age-grade",
-      "unavailable": 1,
-      "known": 7,
-      "notApplicable": 97
-    },
-    {
-      "key": "group-size",
-      "unavailable": 1,
-      "known": 1,
-      "notApplicable": 103
-    },
-    {
-      "key": "participation-restrictions",
-      "unavailable": 1,
-      "known": 104,
-      "notApplicable": 0
+      "notApplicable": 73
     }
   ],
   "providerCompletenessSummary": [
-    {
-      "slug": "publix",
-      "name": "Publix",
-      "methods": [
-        "everyday-passive-fundraising"
-      ],
-      "known": 10,
-      "unavailable": 11,
-      "notApplicable": 4,
-      "completenessPct": 47.6
-    },
     {
       "slug": "american-pride-xpress-carwash",
       "name": "American Pride Xpress Carwash",
       "methods": [
         "product-sales"
       ],
-      "known": 11,
+      "known": 8,
       "unavailable": 9,
       "notApplicable": 5,
-      "completenessPct": 55
+      "completenessPct": 47.1
     },
     {
       "slug": "carolina-car-wash",
@@ -405,10 +383,10 @@
       "methods": [
         "product-sales"
       ],
-      "known": 11,
+      "known": 8,
       "unavailable": 9,
       "notApplicable": 5,
-      "completenessPct": 55
+      "completenessPct": 47.1
     },
     {
       "slug": "nc-fun-services",
@@ -416,10 +394,10 @@
       "methods": [
         "product-sales"
       ],
-      "known": 11,
+      "known": 8,
       "unavailable": 9,
       "notApplicable": 5,
-      "completenessPct": 55
+      "completenessPct": 47.1
     },
     {
       "slug": "quickies-car-wash",
@@ -427,10 +405,10 @@
       "methods": [
         "product-sales"
       ],
-      "known": 12,
+      "known": 9,
       "unavailable": 8,
       "notApplicable": 5,
-      "completenessPct": 60
+      "completenessPct": 52.9
     },
     {
       "slug": "buds-tavern",
@@ -438,10 +416,10 @@
       "methods": [
         "restaurant-business-partnerships"
       ],
-      "known": 11,
+      "known": 8,
       "unavailable": 7,
       "notApplicable": 7,
-      "completenessPct": 61.1
+      "completenessPct": 53.3
     },
     {
       "slug": "bumble-brews",
@@ -449,10 +427,10 @@
       "methods": [
         "events-activities"
       ],
-      "known": 11,
+      "known": 8,
       "unavailable": 7,
       "notApplicable": 7,
-      "completenessPct": 61.1
+      "completenessPct": 53.3
     },
     {
       "slug": "chick-fil-a",
@@ -460,10 +438,10 @@
       "methods": [
         "restaurant-business-partnerships"
       ],
-      "known": 11,
+      "known": 8,
       "unavailable": 7,
       "notApplicable": 7,
-      "completenessPct": 61.1
+      "completenessPct": 53.3
     },
     {
       "slug": "durham-bulls",
@@ -471,10 +449,21 @@
       "methods": [
         "events-activities"
       ],
-      "known": 11,
+      "known": 8,
       "unavailable": 7,
       "notApplicable": 7,
-      "completenessPct": 61.1
+      "completenessPct": 53.3
+    },
+    {
+      "slug": "biscuitville",
+      "name": "Biscuitville",
+      "methods": [
+        "in-kind-resource-fundraising"
+      ],
+      "known": 9,
+      "unavailable": 6,
+      "notApplicable": 7,
+      "completenessPct": 60
     },
     {
       "slug": "booster",
@@ -485,21 +474,10 @@
         "direct-donations",
         "product-sales"
       ],
-      "known": 15,
+      "known": 12,
       "unavailable": 8,
       "notApplicable": 2,
-      "completenessPct": 65.2
-    },
-    {
-      "slug": "biscuitville",
-      "name": "Biscuitville",
-      "methods": [
-        "in-kind-resource-fundraising"
-      ],
-      "known": 12,
-      "unavailable": 6,
-      "notApplicable": 7,
-      "completenessPct": 66.7
+      "completenessPct": 60
     },
     {
       "slug": "brixx",
@@ -507,10 +485,10 @@
       "methods": [
         "restaurant-business-partnerships"
       ],
-      "known": 12,
+      "known": 9,
       "unavailable": 6,
       "notApplicable": 7,
-      "completenessPct": 66.7
+      "completenessPct": 60
     },
     {
       "slug": "galaxy-fun-park",
@@ -518,10 +496,10 @@
       "methods": [
         "events-activities"
       ],
-      "known": 12,
+      "known": 9,
       "unavailable": 6,
       "notApplicable": 7,
-      "completenessPct": 66.7
+      "completenessPct": 60
     },
     {
       "slug": "hangry-joes",
@@ -529,10 +507,10 @@
       "methods": [
         "restaurant-business-partnerships"
       ],
-      "known": 12,
+      "known": 9,
       "unavailable": 6,
       "notApplicable": 7,
-      "completenessPct": 66.7
+      "completenessPct": 60
     },
     {
       "slug": "jenis",
@@ -540,10 +518,10 @@
       "methods": [
         "restaurant-business-partnerships"
       ],
-      "known": 12,
+      "known": 9,
       "unavailable": 6,
       "notApplicable": 7,
-      "completenessPct": 66.7
+      "completenessPct": 60
     },
     {
       "slug": "jeremiah-s-italian-ice",
@@ -551,10 +529,10 @@
       "methods": [
         "restaurant-business-partnerships"
       ],
-      "known": 12,
+      "known": 9,
       "unavailable": 6,
       "notApplicable": 7,
-      "completenessPct": 66.7
+      "completenessPct": 60
     },
     {
       "slug": "maple-view",
@@ -562,10 +540,10 @@
       "methods": [
         "in-kind-resource-fundraising"
       ],
-      "known": 12,
+      "known": 9,
       "unavailable": 6,
       "notApplicable": 7,
-      "completenessPct": 66.7
+      "completenessPct": 60
     },
     {
       "slug": "quail-ridge",
@@ -573,10 +551,10 @@
       "methods": [
         "in-kind-resource-fundraising"
       ],
-      "known": 12,
+      "known": 9,
       "unavailable": 6,
       "notApplicable": 7,
-      "completenessPct": 66.7
+      "completenessPct": 60
     },
     {
       "slug": "smithfield-s-chicken-n-bar-b-q",
@@ -584,10 +562,10 @@
       "methods": [
         "restaurant-business-partnerships"
       ],
-      "known": 12,
+      "known": 9,
       "unavailable": 6,
       "notApplicable": 7,
-      "completenessPct": 66.7
+      "completenessPct": 60
     },
     {
       "slug": "urban-air-adventure-park",
@@ -596,10 +574,21 @@
         "events-activities",
         "in-kind-resource-fundraising"
       ],
-      "known": 13,
+      "known": 10,
       "unavailable": 6,
       "notApplicable": 6,
-      "completenessPct": 68.4
+      "completenessPct": 62.5
+    },
+    {
+      "slug": "culver-s",
+      "name": "Culver's",
+      "methods": [
+        "restaurant-business-partnerships"
+      ],
+      "known": 9,
+      "unavailable": 5,
+      "notApplicable": 8,
+      "completenessPct": 64.3
     },
     {
       "slug": "bojangles",
@@ -608,21 +597,10 @@
         "restaurant-business-partnerships",
         "product-sales"
       ],
-      "known": 14,
+      "known": 11,
       "unavailable": 6,
       "notApplicable": 5,
-      "completenessPct": 70
-    },
-    {
-      "slug": "culver-s",
-      "name": "Culver's",
-      "methods": [
-        "restaurant-business-partnerships"
-      ],
-      "known": 12,
-      "unavailable": 5,
-      "notApplicable": 8,
-      "completenessPct": 70.6
+      "completenessPct": 64.7
     },
     {
       "slug": "sky-zone",
@@ -630,10 +608,10 @@
       "methods": [
         "events-activities"
       ],
-      "known": 13,
+      "known": 10,
       "unavailable": 5,
       "notApplicable": 7,
-      "completenessPct": 72.2
+      "completenessPct": 66.7
     },
     {
       "slug": "onecause",
@@ -644,10 +622,10 @@
         "events-activities",
         "auctions"
       ],
-      "known": 16,
+      "known": 13,
       "unavailable": 6,
       "notApplicable": 3,
-      "completenessPct": 72.7
+      "completenessPct": 68.4
     },
     {
       "slug": "texas-roadhouse",
@@ -656,10 +634,10 @@
         "product-sales",
         "restaurant-business-partnerships"
       ],
-      "known": 15,
+      "known": 12,
       "unavailable": 5,
       "notApplicable": 5,
-      "completenessPct": 75
+      "completenessPct": 70.6
     },
     {
       "slug": "alpaca-chicken",
@@ -667,10 +645,10 @@
       "methods": [
         "restaurant-business-partnerships"
       ],
-      "known": 14,
+      "known": 11,
       "unavailable": 4,
       "notApplicable": 7,
-      "completenessPct": 77.8
+      "completenessPct": 73.3
     },
     {
       "slug": "jason-s-deli",
@@ -678,10 +656,10 @@
       "methods": [
         "restaurant-business-partnerships"
       ],
-      "known": 14,
+      "known": 11,
       "unavailable": 4,
       "notApplicable": 7,
-      "completenessPct": 77.8
+      "completenessPct": 73.3
     },
     {
       "slug": "savers-fundrive",
@@ -690,10 +668,10 @@
         "collection-reuse-fundraising",
         "in-kind-resource-fundraising"
       ],
-      "known": 14,
+      "known": 11,
       "unavailable": 4,
       "notApplicable": 7,
-      "completenessPct": 77.8
+      "completenessPct": 73.3
     },
     {
       "slug": "fundraising-com",
@@ -702,10 +680,10 @@
         "product-sales",
         "direct-donations"
       ],
-      "known": 18,
+      "known": 15,
       "unavailable": 5,
       "notApplicable": 2,
-      "completenessPct": 78.3
+      "completenessPct": 75
     },
     {
       "slug": "kona-ice",
@@ -714,10 +692,10 @@
         "events-activities",
         "product-sales"
       ],
-      "known": 15,
+      "known": 12,
       "unavailable": 4,
       "notApplicable": 6,
-      "completenessPct": 78.9
+      "completenessPct": 75
     },
     {
       "slug": "autobell-car-wash",
@@ -725,10 +703,10 @@
       "methods": [
         "product-sales"
       ],
-      "known": 16,
+      "known": 13,
       "unavailable": 4,
       "notApplicable": 5,
-      "completenessPct": 80
+      "completenessPct": 76.5
     },
     {
       "slug": "dave-and-buster-s",
@@ -737,10 +715,10 @@
         "product-sales",
         "events-activities"
       ],
-      "known": 16,
+      "known": 13,
       "unavailable": 4,
       "notApplicable": 5,
-      "completenessPct": 80
+      "completenessPct": 76.5
     },
     {
       "slug": "graham-pelton",
@@ -748,10 +726,10 @@
       "methods": [
         "direct-donations"
       ],
-      "known": 16,
+      "known": 13,
       "unavailable": 4,
       "notApplicable": 5,
-      "completenessPct": 80
+      "completenessPct": 76.5
     },
     {
       "slug": "lowes-foods",
@@ -760,10 +738,10 @@
         "everyday-passive-fundraising",
         "product-sales"
       ],
-      "known": 16,
+      "known": 13,
       "unavailable": 4,
       "notApplicable": 5,
-      "completenessPct": 80
+      "completenessPct": 76.5
     },
     {
       "slug": "pledge-it",
@@ -778,10 +756,10 @@
         "sponsorships",
         "giving-matching"
       ],
-      "known": 16,
+      "known": 13,
       "unavailable": 4,
       "notApplicable": 5,
-      "completenessPct": 80
+      "completenessPct": 76.5
     },
     {
       "slug": "stars-and-strikes",
@@ -790,10 +768,10 @@
         "events-activities",
         "product-sales"
       ],
-      "known": 16,
+      "known": 13,
       "unavailable": 4,
       "notApplicable": 5,
-      "completenessPct": 80
+      "completenessPct": 76.5
     },
     {
       "slug": "yougivegoods",
@@ -801,10 +779,10 @@
       "methods": [
         "in-kind-resource-fundraising"
       ],
-      "known": 16,
+      "known": 13,
       "unavailable": 4,
       "notApplicable": 5,
-      "completenessPct": 80
+      "completenessPct": 76.5
     },
     {
       "slug": "fundraise-up",
@@ -816,10 +794,10 @@
         "events-activities",
         "giving-matching"
       ],
-      "known": 17,
+      "known": 14,
       "unavailable": 4,
       "notApplicable": 4,
-      "completenessPct": 81
+      "completenessPct": 77.8
     },
     {
       "slug": "dick-s-sporting-goods",
@@ -827,10 +805,10 @@
       "methods": [
         "in-kind-resource-fundraising"
       ],
-      "known": 14,
+      "known": 11,
       "unavailable": 3,
       "notApplicable": 8,
-      "completenessPct": 82.4
+      "completenessPct": 78.6
     },
     {
       "slug": "fundingfactory",
@@ -839,10 +817,10 @@
         "collection-reuse-fundraising",
         "in-kind-resource-fundraising"
       ],
-      "known": 14,
+      "known": 11,
       "unavailable": 3,
       "notApplicable": 8,
-      "completenessPct": 82.4
+      "completenessPct": 78.6
     },
     {
       "slug": "barnes-and-noble",
@@ -850,10 +828,10 @@
       "methods": [
         "events-activities"
       ],
-      "known": 15,
+      "known": 12,
       "unavailable": 3,
       "notApplicable": 7,
-      "completenessPct": 83.3
+      "completenessPct": 80
     },
     {
       "slug": "blaze-pizza",
@@ -861,10 +839,10 @@
       "methods": [
         "restaurant-business-partnerships"
       ],
-      "known": 15,
+      "known": 12,
       "unavailable": 3,
       "notApplicable": 7,
-      "completenessPct": 83.3
+      "completenessPct": 80
     },
     {
       "slug": "snap-raise",
@@ -873,10 +851,10 @@
         "crowdfunding",
         "direct-donations"
       ],
-      "known": 15,
+      "known": 12,
       "unavailable": 3,
       "notApplicable": 7,
-      "completenessPct": 83.3
+      "completenessPct": 80
     },
     {
       "slug": "zaxby-s",
@@ -884,10 +862,10 @@
       "methods": [
         "restaurant-business-partnerships"
       ],
-      "known": 15,
+      "known": 12,
       "unavailable": 3,
       "notApplicable": 7,
-      "completenessPct": 83.3
+      "completenessPct": 80
     },
     {
       "slug": "funds2orgs",
@@ -896,10 +874,10 @@
         "collection-reuse-fundraising",
         "in-kind-resource-fundraising"
       ],
-      "known": 16,
+      "known": 13,
       "unavailable": 3,
       "notApplicable": 6,
-      "completenessPct": 84.2
+      "completenessPct": 81.3
     },
     {
       "slug": "red-robin",
@@ -908,10 +886,10 @@
         "restaurant-business-partnerships",
         "product-sales"
       ],
-      "known": 16,
+      "known": 13,
       "unavailable": 3,
       "notApplicable": 6,
-      "completenessPct": 84.2
+      "completenessPct": 81.3
     },
     {
       "slug": "givebutter",
@@ -923,10 +901,10 @@
         "events-activities",
         "auctions"
       ],
-      "known": 17,
+      "known": 14,
       "unavailable": 3,
       "notApplicable": 5,
-      "completenessPct": 85
+      "completenessPct": 82.4
     },
     {
       "slug": "help-hope-live",
@@ -937,10 +915,10 @@
         "events-activities",
         "giving-matching"
       ],
-      "known": 17,
+      "known": 14,
       "unavailable": 3,
       "notApplicable": 5,
-      "completenessPct": 85
+      "completenessPct": 82.4
     },
     {
       "slug": "nothing-bundt-cakes",
@@ -948,10 +926,10 @@
       "methods": [
         "product-sales"
       ],
-      "known": 17,
+      "known": 14,
       "unavailable": 3,
       "notApplicable": 5,
-      "completenessPct": 85
+      "completenessPct": 82.4
     },
     {
       "slug": "streamlabs-charity",
@@ -961,10 +939,10 @@
         "peer-to-peer",
         "events-activities"
       ],
-      "known": 17,
+      "known": 14,
       "unavailable": 3,
       "notApplicable": 5,
-      "completenessPct": 85
+      "completenessPct": 82.4
     },
     {
       "slug": "tidal-wave-auto-spa",
@@ -972,10 +950,10 @@
       "methods": [
         "product-sales"
       ],
-      "known": 17,
+      "known": 14,
       "unavailable": 3,
       "notApplicable": 5,
-      "completenessPct": 85
+      "completenessPct": 82.4
     },
     {
       "slug": "zeffy",
@@ -987,10 +965,10 @@
         "events-activities",
         "auctions"
       ],
-      "known": 17,
+      "known": 14,
       "unavailable": 3,
       "notApplicable": 5,
-      "completenessPct": 85
+      "completenessPct": 82.4
     },
     {
       "slug": "dutch-mill-bulbs",
@@ -998,10 +976,10 @@
       "methods": [
         "product-sales"
       ],
-      "known": 18,
+      "known": 15,
       "unavailable": 3,
       "notApplicable": 4,
-      "completenessPct": 85.7
+      "completenessPct": 83.3
     },
     {
       "slug": "giving-bean",
@@ -1009,10 +987,10 @@
       "methods": [
         "product-sales"
       ],
-      "known": 18,
+      "known": 15,
       "unavailable": 3,
       "notApplicable": 4,
-      "completenessPct": 85.7
+      "completenessPct": 83.3
     },
     {
       "slug": "krispy-kreme-fundraising",
@@ -1020,10 +998,10 @@
       "methods": [
         "product-sales"
       ],
-      "known": 18,
+      "known": 15,
       "unavailable": 3,
       "notApplicable": 4,
-      "completenessPct": 85.7
+      "completenessPct": 83.3
     },
     {
       "slug": "little-caesars-fundraising",
@@ -1031,10 +1009,10 @@
       "methods": [
         "product-sales"
       ],
-      "known": 18,
+      "known": 15,
       "unavailable": 3,
       "notApplicable": 4,
-      "completenessPct": 85.7
+      "completenessPct": 83.3
     },
     {
       "slug": "supportnow",
@@ -1044,10 +1022,10 @@
         "crowdfunding",
         "direct-donations"
       ],
-      "known": 18,
+      "known": 15,
       "unavailable": 3,
       "notApplicable": 4,
-      "completenessPct": 85.7
+      "completenessPct": 83.3
     },
     {
       "slug": "give-inkind",
@@ -1056,10 +1034,10 @@
         "in-kind-resource-fundraising",
         "direct-donations"
       ],
-      "known": 19,
+      "known": 16,
       "unavailable": 3,
       "notApplicable": 3,
-      "completenessPct": 86.4
+      "completenessPct": 84.2
     },
     {
       "slug": "double-the-donation",
@@ -1068,10 +1046,10 @@
         "giving-matching",
         "sponsorships"
       ],
-      "known": 14,
+      "known": 11,
       "unavailable": 2,
       "notApplicable": 9,
-      "completenessPct": 87.5
+      "completenessPct": 84.6
     },
     {
       "slug": "california-pizza-kitchen",
@@ -1079,10 +1057,10 @@
       "methods": [
         "restaurant-business-partnerships"
       ],
-      "known": 16,
+      "known": 13,
       "unavailable": 2,
       "notApplicable": 7,
-      "completenessPct": 88.9
+      "completenessPct": 86.7
     },
     {
       "slug": "freddy-s-frozen-custard-and-steakburgers",
@@ -1090,10 +1068,10 @@
       "methods": [
         "restaurant-business-partnerships"
       ],
-      "known": 16,
+      "known": 13,
       "unavailable": 2,
       "notApplicable": 7,
-      "completenessPct": 88.9
+      "completenessPct": 86.7
     },
     {
       "slug": "goodberry-s-frozen-custard",
@@ -1101,10 +1079,10 @@
       "methods": [
         "restaurant-business-partnerships"
       ],
-      "known": 16,
+      "known": 13,
       "unavailable": 2,
       "notApplicable": 7,
-      "completenessPct": 88.9
+      "completenessPct": 86.7
     },
     {
       "slug": "kendra-scott",
@@ -1112,10 +1090,10 @@
       "methods": [
         "restaurant-business-partnerships"
       ],
-      "known": 16,
+      "known": 13,
       "unavailable": 2,
       "notApplicable": 7,
-      "completenessPct": 88.9
+      "completenessPct": 86.7
     },
     {
       "slug": "mod-pizza",
@@ -1123,10 +1101,10 @@
       "methods": [
         "restaurant-business-partnerships"
       ],
-      "known": 16,
+      "known": 13,
       "unavailable": 2,
       "notApplicable": 7,
-      "completenessPct": 88.9
+      "completenessPct": 86.7
     },
     {
       "slug": "noodles-and-company",
@@ -1134,10 +1112,10 @@
       "methods": [
         "restaurant-business-partnerships"
       ],
-      "known": 16,
+      "known": 13,
       "unavailable": 2,
       "notApplicable": 7,
-      "completenessPct": 88.9
+      "completenessPct": 86.7
     },
     {
       "slug": "panda-express",
@@ -1145,10 +1123,10 @@
       "methods": [
         "restaurant-business-partnerships"
       ],
-      "known": 16,
+      "known": 13,
       "unavailable": 2,
       "notApplicable": 7,
-      "completenessPct": 88.9
+      "completenessPct": 86.7
     },
     {
       "slug": "seedosity",
@@ -1156,10 +1134,10 @@
       "methods": [
         "crowdfunding"
       ],
-      "known": 16,
+      "known": 13,
       "unavailable": 2,
       "notApplicable": 7,
-      "completenessPct": 88.9
+      "completenessPct": 86.7
     },
     {
       "slug": "shake-shack",
@@ -1167,10 +1145,10 @@
       "methods": [
         "restaurant-business-partnerships"
       ],
-      "known": 16,
+      "known": 13,
       "unavailable": 2,
       "notApplicable": 7,
-      "completenessPct": 88.9
+      "completenessPct": 86.7
     },
     {
       "slug": "waggle",
@@ -1181,10 +1159,10 @@
         "giving-matching",
         "sponsorships"
       ],
-      "known": 16,
+      "known": 13,
       "unavailable": 2,
       "notApplicable": 7,
-      "completenessPct": 88.9
+      "completenessPct": 86.7
     },
     {
       "slug": "every-org",
@@ -1194,10 +1172,10 @@
         "peer-to-peer",
         "giving-matching"
       ],
-      "known": 17,
+      "known": 14,
       "unavailable": 2,
       "notApplicable": 6,
-      "completenessPct": 89.5
+      "completenessPct": 87.5
     },
     {
       "slug": "groupraise",
@@ -1205,10 +1183,10 @@
       "methods": [
         "restaurant-business-partnerships"
       ],
-      "known": 17,
+      "known": 14,
       "unavailable": 2,
       "notApplicable": 6,
-      "completenessPct": 89.5
+      "completenessPct": 87.5
     },
     {
       "slug": "patronicity",
@@ -1218,10 +1196,10 @@
         "grant-seeking",
         "giving-matching"
       ],
-      "known": 17,
+      "known": 14,
       "unavailable": 2,
       "notApplicable": 6,
-      "completenessPct": 89.5
+      "completenessPct": 87.5
     },
     {
       "slug": "betterworld",
@@ -1234,10 +1212,10 @@
         "auctions",
         "pledge-athon"
       ],
-      "known": 18,
+      "known": 15,
       "unavailable": 2,
       "notApplicable": 5,
-      "completenessPct": 90
+      "completenessPct": 88.2
     },
     {
       "slug": "box-tops-for-education",
@@ -1245,10 +1223,10 @@
       "methods": [
         "everyday-passive-fundraising"
       ],
-      "known": 18,
+      "known": 15,
       "unavailable": 2,
       "notApplicable": 5,
-      "completenessPct": 90
+      "completenessPct": 88.2
     },
     {
       "slug": "donorbox",
@@ -1259,10 +1237,10 @@
         "peer-to-peer",
         "events-activities"
       ],
-      "known": 18,
+      "known": 15,
       "unavailable": 2,
       "notApplicable": 5,
-      "completenessPct": 90
+      "completenessPct": 88.2
     },
     {
       "slug": "tiltify",
@@ -1274,10 +1252,10 @@
         "events-activities",
         "giving-matching"
       ],
-      "known": 18,
+      "known": 15,
       "unavailable": 2,
       "notApplicable": 5,
-      "completenessPct": 90
+      "completenessPct": 88.2
     },
     {
       "slug": "beacon-design",
@@ -1285,10 +1263,10 @@
       "methods": [
         "product-sales"
       ],
-      "known": 19,
+      "known": 16,
       "unavailable": 2,
       "notApplicable": 4,
-      "completenessPct": 90.5
+      "completenessPct": 88.9
     },
     {
       "slug": "morris-press-cookbooks",
@@ -1296,10 +1274,10 @@
       "methods": [
         "product-sales"
       ],
-      "known": 19,
+      "known": 16,
       "unavailable": 2,
       "notApplicable": 4,
-      "completenessPct": 90.5
+      "completenessPct": 88.9
     },
     {
       "slug": "square-1-art",
@@ -1307,10 +1285,10 @@
       "methods": [
         "product-sales"
       ],
-      "known": 19,
+      "known": 16,
       "unavailable": 2,
       "notApplicable": 4,
-      "completenessPct": 90.5
+      "completenessPct": 88.9
     },
     {
       "slug": "eteamsponsor",
@@ -1322,10 +1300,10 @@
         "events-activities",
         "sponsorships"
       ],
-      "known": 20,
+      "known": 17,
       "unavailable": 2,
       "notApplicable": 3,
-      "completenessPct": 90.9
+      "completenessPct": 89.5
     },
     {
       "slug": "bonfire",
@@ -1335,10 +1313,10 @@
         "direct-donations",
         "crowdfunding"
       ],
-      "known": 21,
+      "known": 18,
       "unavailable": 2,
       "notApplicable": 2,
-      "completenessPct": 91.3
+      "completenessPct": 90
     },
     {
       "slug": "read-a-thon",
@@ -1348,10 +1326,10 @@
         "peer-to-peer",
         "events-activities"
       ],
-      "known": 21,
+      "known": 18,
       "unavailable": 2,
       "notApplicable": 2,
-      "completenessPct": 91.3
+      "completenessPct": 90
     },
     {
       "slug": "cars-vehicle-donation",
@@ -1360,10 +1338,10 @@
         "in-kind-resource-fundraising",
         "collection-reuse-fundraising"
       ],
-      "known": 16,
+      "known": 13,
       "unavailable": 1,
       "notApplicable": 8,
-      "completenessPct": 94.1
+      "completenessPct": 92.9
     },
     {
       "slug": "instrumentl",
@@ -1371,10 +1349,10 @@
       "methods": [
         "grant-seeking"
       ],
-      "known": 16,
+      "known": 13,
       "unavailable": 1,
       "notApplicable": 8,
-      "completenessPct": 94.1
+      "completenessPct": 92.9
     },
     {
       "slug": "chuck-e-cheese",
@@ -1382,10 +1360,10 @@
       "methods": [
         "events-activities"
       ],
-      "known": 17,
+      "known": 14,
       "unavailable": 1,
       "notApplicable": 7,
-      "completenessPct": 94.4
+      "completenessPct": 93.3
     },
     {
       "slug": "city-barbeque",
@@ -1393,10 +1371,10 @@
       "methods": [
         "restaurant-business-partnerships"
       ],
-      "known": 17,
+      "known": 14,
       "unavailable": 1,
       "notApplicable": 7,
-      "completenessPct": 94.4
+      "completenessPct": 93.3
     },
     {
       "slug": "piada",
@@ -1404,10 +1382,10 @@
       "methods": [
         "restaurant-business-partnerships"
       ],
-      "known": 17,
+      "known": 14,
       "unavailable": 1,
       "notApplicable": 7,
-      "completenessPct": 94.4
+      "completenessPct": 93.3
     },
     {
       "slug": "raising-cane-s",
@@ -1415,10 +1393,10 @@
       "methods": [
         "restaurant-business-partnerships"
       ],
-      "known": 17,
+      "known": 14,
       "unavailable": 1,
       "notApplicable": 7,
-      "completenessPct": 94.4
+      "completenessPct": 93.3
     },
     {
       "slug": "donorschoose",
@@ -1427,10 +1405,10 @@
         "crowdfunding",
         "direct-donations"
       ],
-      "known": 18,
+      "known": 15,
       "unavailable": 1,
       "notApplicable": 6,
-      "completenessPct": 94.7
+      "completenessPct": 93.8
     },
     {
       "slug": "globalgiving",
@@ -1441,10 +1419,10 @@
         "peer-to-peer",
         "giving-matching"
       ],
-      "known": 18,
+      "known": 15,
       "unavailable": 1,
       "notApplicable": 6,
-      "completenessPct": 94.7
+      "completenessPct": 93.8
     },
     {
       "slug": "shopraise",
@@ -1452,10 +1430,10 @@
       "methods": [
         "everyday-passive-fundraising"
       ],
-      "known": 18,
+      "known": 15,
       "unavailable": 1,
       "notApplicable": 6,
-      "completenessPct": 94.7
+      "completenessPct": 93.8
     },
     {
       "slug": "charleston-wrap",
@@ -1463,10 +1441,10 @@
       "methods": [
         "product-sales"
       ],
-      "known": 20,
+      "known": 17,
       "unavailable": 1,
       "notApplicable": 4,
-      "completenessPct": 95.2
+      "completenessPct": 94.4
     },
     {
       "slug": "double-good",
@@ -1474,10 +1452,10 @@
       "methods": [
         "product-sales"
       ],
-      "known": 20,
+      "known": 17,
       "unavailable": 1,
       "notApplicable": 4,
-      "completenessPct": 95.2
+      "completenessPct": 94.4
     },
     {
       "slug": "raiseright",
@@ -1486,10 +1464,10 @@
         "everyday-passive-fundraising",
         "restaurant-business-partnerships"
       ],
-      "known": 20,
+      "known": 17,
       "unavailable": 1,
       "notApplicable": 4,
-      "completenessPct": 95.2
+      "completenessPct": 94.4
     },
     {
       "slug": "savearound",
@@ -1498,10 +1476,10 @@
         "product-sales",
         "everyday-passive-fundraising"
       ],
-      "known": 20,
+      "known": 17,
       "unavailable": 1,
       "notApplicable": 4,
-      "completenessPct": 95.2
+      "completenessPct": 94.4
     },
     {
       "slug": "tom-pollard-designs",
@@ -1509,10 +1487,10 @@
       "methods": [
         "product-sales"
       ],
-      "known": 20,
+      "known": 17,
       "unavailable": 1,
       "notApplicable": 4,
-      "completenessPct": 95.2
+      "completenessPct": 94.4
     },
     {
       "slug": "worlds-finest-chocolate",
@@ -1520,10 +1498,10 @@
       "methods": [
         "product-sales"
       ],
-      "known": 20,
+      "known": 17,
       "unavailable": 1,
       "notApplicable": 4,
-      "completenessPct": 95.2
+      "completenessPct": 94.4
     },
     {
       "slug": "bricks-r-us",
@@ -1531,10 +1509,10 @@
       "methods": [
         "product-sales"
       ],
-      "known": 21,
+      "known": 18,
       "unavailable": 1,
       "notApplicable": 3,
-      "completenessPct": 95.5
+      "completenessPct": 94.7
     },
     {
       "slug": "custom-ink-fundraising",
@@ -1544,10 +1522,10 @@
         "direct-donations",
         "crowdfunding"
       ],
-      "known": 23,
+      "known": 20,
       "unavailable": 1,
       "notApplicable": 1,
-      "completenessPct": 95.8
+      "completenessPct": 95.2
     },
     {
       "slug": "99pledges",
@@ -1557,7 +1535,7 @@
         "peer-to-peer",
         "crowdfunding"
       ],
-      "known": 17,
+      "known": 14,
       "unavailable": 0,
       "notApplicable": 8,
       "completenessPct": 100
@@ -1568,7 +1546,7 @@
       "methods": [
         "restaurant-business-partnerships"
       ],
-      "known": 18,
+      "known": 15,
       "unavailable": 0,
       "notApplicable": 7,
       "completenessPct": 100
@@ -1580,7 +1558,7 @@
         "restaurant-business-partnerships",
         "events-activities"
       ],
-      "known": 18,
+      "known": 15,
       "unavailable": 0,
       "notApplicable": 7,
       "completenessPct": 100
@@ -1592,7 +1570,7 @@
         "crowdfunding",
         "direct-donations"
       ],
-      "known": 18,
+      "known": 15,
       "unavailable": 0,
       "notApplicable": 7,
       "completenessPct": 100
@@ -1603,7 +1581,7 @@
       "methods": [
         "grant-seeking"
       ],
-      "known": 15,
+      "known": 12,
       "unavailable": 0,
       "notApplicable": 10,
       "completenessPct": 100
@@ -1615,7 +1593,7 @@
         "restaurant-business-partnerships",
         "events-activities"
       ],
-      "known": 18,
+      "known": 15,
       "unavailable": 0,
       "notApplicable": 7,
       "completenessPct": 100

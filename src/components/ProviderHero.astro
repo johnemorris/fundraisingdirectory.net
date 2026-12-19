@@ -56,26 +56,37 @@ const lastReviewedLabel = status.last_verified_at
           </a>
         ))}
       </div>
-      <div class="hero-actions">
-        <div class="external-cta-group">
-          <a
-            class="button button-primary provider-visit-link"
-            href={outboundUrl}
-            target="_blank"
-            rel={outboundRel}
-            aria-label={`Visit ${identity.name} website (opens in a new tab)`}
-            data-analytics-provider-outbound
-            data-provider-id={provider.meta.id}
-            data-provider-slug={identity.slug}
-            data-placement={placement}
-          >
-            Visit {identity.name} <span aria-hidden="true">↗</span>
-          </a>
-          <span class="external-note">
-            Opens the provider's website. FundraisingDirectory.net is independent and is not the provider.
-          </span>
+      {status.lifecycle !== "active" && (
+        <div class="inactive-provider-notice" role="status">
+          <strong>Program no longer active{status.inactive_since ? ` (ended ${formatProviderDate(status.inactive_since)})` : ""}.</strong>
+          {" "}
+          {status.inactive_reason ?? "This fundraising program is currently unavailable or unverified for new enrollment."}
+          {" "}
+          <a href="/providers/">Browse active fundraising providers</a>.
         </div>
-      </div>
+      )}
+      {status.lifecycle === "active" && (
+        <div class="hero-actions">
+          <div class="external-cta-group">
+            <a
+              class="button button-primary provider-visit-link"
+              href={outboundUrl}
+              target="_blank"
+              rel={outboundRel}
+              aria-label={`Visit ${identity.name} website (opens in a new tab)`}
+              data-analytics-provider-outbound
+              data-provider-id={provider.meta.id}
+              data-provider-slug={identity.slug}
+              data-placement={placement}
+            >
+              Visit {identity.name} <span aria-hidden="true">↗</span>
+            </a>
+            <span class="external-note">
+              Opens the provider's website. FundraisingDirectory.net is independent and is not the provider.
+            </span>
+          </div>
+        </div>
+      )}
       {affiliation.disclosure_required && (
         <p class="affiliate-disclosure">
           FundraisingDirectory.net may receive compensation if you visit or use this provider through certain links.
@@ -341,6 +352,23 @@ const lastReviewedLabel = status.last_verified_at
           font-style: italic;
         }
       }
+    }
+  }
+
+  .inactive-provider-notice {
+    margin: 0.9rem 0 0.4rem;
+    padding: 0.85rem 1rem;
+    border-radius: 0.65rem;
+    border: 1px solid #d9b99b;
+    background: #fdf6ee;
+    color: #5b3412;
+    font-size: 0.92rem;
+    line-height: 1.45;
+
+    a {
+      color: inherit;
+      font-weight: 600;
+      text-decoration: underline;
     }
   }
 </style>

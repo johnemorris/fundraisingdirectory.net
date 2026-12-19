@@ -1,10 +1,10 @@
-# Prioritized Provider Outreach Report — 2026-12-17
+# Prioritized Provider Outreach Report — 2026-12-18
 
 > **Status:** Preparation only. Do **not** send emails or contact providers without owner authorization.
 
-- **Providers queued for outreach:** 90 (P1: 32, P2: 58)
+- **Providers queued for outreach:** 89 (High outreach priority: 31, Medium outreach priority: 58, Low outreach priority: 0)
 
-## P1 Outreach Priorities (Core Earnings, Fees, or Upfront Terms Missing)
+## High Outreach Priority (Core Earnings, Fees, or Upfront Terms Missing)
 
 | Provider | Methods | Missing High-Impact Terms | Suggested Questions |
 |---|---|---|---|
@@ -31,7 +31,6 @@
 | [Give InKind](https://www.giveinkind.com/) (`give-inkind`) | in-kind-resource-fundraising, direct-donations | processing-fee, minimum-commitment, payout-timing | What payment or credit-card processing fees apply, and can donors cover them? / Is there a minimum sales threshold, minimum order quantity, or minimum payout amount? |
 | [Maple View Farm Ice Cream](https://mapleviewfarm.com/) (`maple-view`) | in-kind-resource-fundraising | proceeds-profit, upfront-cost, minimum-commitment | What percentage or dollar amount of qualifying sales does the fundraising group receive? / Is there any upfront cost, deposit, or starter fee required to launch a fundraiser? |
 | [OneCause](https://www.onecause.com/) (`onecause`) | direct-donations, peer-to-peer, events-activities, auctions | processing-fee, minimum-commitment, payout-timing | What payment or credit-card processing fees apply, and can donors cover them? / Is there a minimum sales threshold, minimum order quantity, or minimum payout amount? |
-| [Publix](https://www.publix.com/) (`publix`) | everyday-passive-fundraising | proceeds-profit, minimum-commitment, payout-timing | What percentage or dollar amount of qualifying sales does the fundraising group receive? / Is there a minimum sales threshold, minimum order quantity, or minimum payout amount? |
 | [Quail Ridge Books](https://quailridgebooks.com/) (`quail-ridge`) | in-kind-resource-fundraising | proceeds-profit, upfront-cost, minimum-commitment | What percentage or dollar amount of qualifying sales does the fundraising group receive? / Is there any upfront cost, deposit, or starter fee required to launch a fundraiser? |
 | [Sky Zone](https://www.skyzone.com/) (`sky-zone`) | events-activities | proceeds-profit, minimum-commitment, payout-timing | What percentage or dollar amount of qualifying sales does the fundraising group receive? / Is there a minimum sales threshold, minimum order quantity, or minimum payout amount? |
 | [Urban Air Adventure Park](https://www.urbanair.com/) (`urban-air-adventure-park`) | events-activities, in-kind-resource-fundraising | proceeds-profit, minimum-commitment, payout-timing | What percentage or dollar amount of qualifying sales does the fundraising group receive? / Is there a minimum sales threshold, minimum order quantity, or minimum payout amount? |
@@ -41,7 +40,7 @@
 | [Noodles & Company](https://www.noodles.com/) (`noodles-and-company`) | restaurant-business-partnerships | proceeds-profit, minimum-commitment | What percentage or dollar amount of qualifying sales does the fundraising group receive? / Is there a minimum sales threshold, minimum order quantity, or minimum payout amount? |
 | [Snap! Raise](https://www.snapraise.com/) (`snap-raise`) | crowdfunding, direct-donations | platform-fee, processing-fee | What platform fee percentage or flat fee (if any) applies to standard campaigns? / What payment or credit-card processing fees apply, and can donors cover them? |
 
-## P2 Outreach Priorities (Minimums or Payout Timing Missing)
+## Medium Outreach Priority (Minimums or Payout Timing Missing)
 
 | Provider | Methods | Missing High-Impact Terms | Suggested Questions |
 |---|---|---|---|

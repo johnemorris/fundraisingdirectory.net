@@ -1,92 +1,21 @@
 {
   "generatedAt": "2026-12-19",
-  "totalActiveProviders": 105,
-  "providersWithGaps": 99,
+  "totalActiveProviders": 104,
+  "providersWithGaps": 98,
   "missingAttributeCounts": {
-    "proceeds-profit": 26,
-    "minimum-commitment": 75,
-    "setup-lead-time": 65,
-    "payout-timing": 60,
-    "fulfillment-time": 33,
-    "legal-status": 1,
-    "age-grade": 1,
-    "group-size": 1,
-    "online-ordering": 41,
-    "financial-conditions": 9,
-    "participation-restrictions": 1,
+    "proceeds-profit": 25,
     "upfront-cost": 17,
+    "minimum-commitment": 74,
+    "setup-lead-time": 64,
+    "payout-timing": 59,
+    "fulfillment-time": 32,
+    "online-ordering": 40,
     "inventory-model": 7,
+    "financial-conditions": 8,
     "platform-fee": 3,
     "processing-fee": 7
   },
   "providers": [
-    {
-      "slug": "publix",
-      "name": "Publix",
-      "methods": [
-        "everyday-passive-fundraising"
-      ],
-      "verificationLevel": "partially-verified",
-      "reviewStatus": "needs-recheck",
-      "lastVerifiedAt": "2026-11-26",
-      "missingAttributes": [
-        {
-          "key": "proceeds-profit",
-          "label": "Proceeds / profit model",
-          "section": "Pricing and financial terms"
-        },
-        {
-          "key": "minimum-commitment",
-          "label": "Minimum order / sales",
-          "section": "Pricing and financial terms"
-        },
-        {
-          "key": "setup-lead-time",
-          "label": "Setup / lead time",
-          "section": "Timing and operations"
-        },
-        {
-          "key": "payout-timing",
-          "label": "Payout timing",
-          "section": "Timing and operations"
-        },
-        {
-          "key": "fulfillment-time",
-          "label": "Fulfillment / delivery time",
-          "section": "Timing and operations"
-        },
-        {
-          "key": "legal-status",
-          "label": "Eligible organizations",
-          "section": "Eligibility and requirements"
-        },
-        {
-          "key": "age-grade",
-          "label": "Age / grade range",
-          "section": "Eligibility and requirements"
-        },
-        {
-          "key": "group-size",
-          "label": "Minimum group size",
-          "section": "Eligibility and requirements"
-        },
-        {
-          "key": "online-ordering",
-          "label": "Online ordering",
-          "section": "Detailed program information"
-        },
-        {
-          "key": "financial-conditions",
-          "label": "Financial conditions & caveats",
-          "section": "Restrictions and exceptions"
-        },
-        {
-          "key": "participation-restrictions",
-          "label": "Participation restrictions",
-          "section": "Restrictions and exceptions"
-        }
-      ]
-    },
     {
       "slug": "american-pride-xpress-carwash",
       "name": "American Pride Xpress Carwash",

@@ -2,7 +2,9 @@ import fs from "node:fs";
 import path from "node:path";
 import yaml from "js-yaml";
 import {
+  ADMINISTRATIVE_METADATA_KEYS,
   COMPARISON_SECTIONS,
+  computeCanonicalCompleteness,
   structuredComparisonRecord,
 } from "../src/data/providerComparison.ts";
 import { ATTRIBUTE_APPLICABILITY_RULES } from "../src/data/methodApplicability.ts";
@@ -75,6 +77,13 @@ const allRows = COMPARISON_SECTIONS.flatMap((sec) =>
   sec.rows.map((row) => ({ ...row, sectionId: sec.id, sectionTitle: sec.title })),
 );
 
+type OutreachPriority = "high" | "medium" | "low";
+const OUTREACH_PRIORITY_LABELS: Record<OutreachPriority, string> = {
+  high: "High outreach priority",
+  medium: "Medium outreach priority",
+  low: "Low outreach priority",
+};
+
 // 1. Prioritized Provider Outreach Report
 const outreachEntries: Array<{
   slug: string;
@@ -82,7 +91,8 @@ const outreachEntries: Array<{
   website: string;
   contact: { email: string | null; phone: string | null; notes: string | null };
   methods: string[];
-  priority: "P1" | "P2";
+  outreachPriority: OutreachPriority;
+  outreachPriorityLabel: string;
   missingHighImpactKeys: string[];
   missingOtherKeys: string[];
   unansweredQuestions: string[];
@@ -119,19 +129,26 @@ for (const provider of providers) {
 
   for (const row of allRows) {
     const cell = record.cells[row.key];
-    bySection[row.sectionTitle] ??= { known: 0, unavailable: 0, notApplicable: 0 };
-    byAttribute[row.key] ??= { known: 0, unavailable: 0, notApplicable: 0 };
+    const isAdmin = ADMINISTRATIVE_METADATA_KEYS.has(row.key);
+    if (!isAdmin) {
+      bySection[row.sectionTitle] ??= { known: 0, unavailable: 0, notApplicable: 0 };
+      byAttribute[row.key] ??= { known: 0, unavailable: 0, notApplicable: 0 };
+    }
 
     if (cell.state === "known") {
       finalKnown++;
-      pKnown++;
-      bySection[row.sectionTitle].known++;
-      byAttribute[row.key].known++;
+      if (!isAdmin) {
+        pKnown++;
+        bySection[row.sectionTitle].known++;
+        byAttribute[row.key].known++;
+      }
     } else if (cell.state === "unavailable") {
       finalUnavailable++;
-      pUnavail++;
-      bySection[row.sectionTitle].unavailable++;
-      byAttribute[row.key].unavailable++;
+      if (!isAdmin) {
+        pUnavail++;
+        bySection[row.sectionTitle].unavailable++;
+        byAttribute[row.key].unavailable++;
+      }
 
       const econs = provider.programs.map((pr) =>
         resolveProgramEconomics(provider, pr, { includeExpired: true }),
@@ -144,12 +161,14 @@ for (const provider of providers) {
       else unresolvedMissingCells++;
 
       if (HIGH_IMPACT_KEYS.has(row.key)) missingHighImpact.push(row.key);
-      else missingOther.push(row.key);
+      else if (!isAdmin) missingOther.push(row.key);
     } else {
       finalNotApplicable++;
-      pNa++;
-      bySection[row.sectionTitle].notApplicable++;
-      byAttribute[row.key].notApplicable++;
+      if (!isAdmin) {
+        pNa++;
+        bySection[row.sectionTitle].notApplicable++;
+        byAttribute[row.key].notApplicable++;
+      }
     }
   }
 
@@ -173,10 +192,10 @@ for (const provider of providers) {
   });
 
   if (missingHighImpact.length > 0) {
-    const priority: "P1" | "P2" =
+    const outreachPriority: OutreachPriority =
       missingHighImpact.some((k) => ["proceeds-profit", "platform-fee", "processing-fee", "upfront-cost"].includes(k))
-        ? "P1"
-        : "P2";
+        ? "high"
+        : "medium";
     const keysToAsk = [...missingHighImpact, ...missingOther].filter((k) => QUESTION_MAP[k]);
     outreachEntries.push({
       slug: provider.identity.slug,
@@ -188,7 +207,8 @@ for (const provider of providers) {
         notes: provider.identity.contact?.notes ?? null,
       },
       methods: [...provider.classification.methods],
-      priority,
+      outreachPriority,
+      outreachPriorityLabel: OUTREACH_PRIORITY_LABELS[outreachPriority],
       missingHighImpactKeys: missingHighImpact,
       missingOtherKeys: missingOther,
       unansweredQuestions: keysToAsk.map((k) => QUESTION_MAP[k].question),
@@ -202,17 +222,21 @@ for (const provider of providers) {
   }
 }
 
+const PRIORITY_RANK: Record<OutreachPriority, number> = { high: 0, medium: 1, low: 2 };
 outreachEntries.sort((a, b) => {
-  if (a.priority !== b.priority) return a.priority.localeCompare(b.priority);
+  if (a.outreachPriority !== b.outreachPriority) {
+    return PRIORITY_RANK[a.outreachPriority] - PRIORITY_RANK[b.outreachPriority];
+  }
   return b.missingHighImpactKeys.length - a.missingHighImpactKeys.length || a.name.localeCompare(b.name);
 });
 
 const outreachJson = {
-  generatedAt: "2026-12-17",
+  generatedAt: "2026-12-18",
   authorizationNote: "PREPARATION ONLY — Do not send emails or contact providers without owner authorization.",
   totalProvidersRequiringOutreach: outreachEntries.length,
-  p1Count: outreachEntries.filter((e) => e.priority === "P1").length,
-  p2Count: outreachEntries.filter((e) => e.priority === "P2").length,
+  highOutreachPriorityCount: outreachEntries.filter((e) => e.outreachPriority === "high").length,
+  mediumOutreachPriorityCount: outreachEntries.filter((e) => e.outreachPriority === "medium").length,
+  lowOutreachPriorityCount: outreachEntries.filter((e) => e.outreachPriority === "low").length,
   providers: outreachEntries,
 };
 
@@ -223,26 +247,26 @@ fs.writeFileSync(
 );
 
 const outreachMd = [
-  "# Prioritized Provider Outreach Report — 2026-12-17",
+  "# Prioritized Provider Outreach Report — 2026-12-18",
   "",
   "> **Status:** Preparation only. Do **not** send emails or contact providers without owner authorization.",
   "",
-  `- **Providers queued for outreach:** ${outreachJson.totalProvidersRequiringOutreach} (P1: ${outreachJson.p1Count}, P2: ${outreachJson.p2Count})`,
+  `- **Providers queued for outreach:** ${outreachJson.totalProvidersRequiringOutreach} (High outreach priority: ${outreachJson.highOutreachPriorityCount}, Medium outreach priority: ${outreachJson.mediumOutreachPriorityCount}, Low outreach priority: ${outreachJson.lowOutreachPriorityCount})`,
   "",
-  "## P1 Outreach Priorities (Core Earnings, Fees, or Upfront Terms Missing)",
+  "## High Outreach Priority (Core Earnings, Fees, or Upfront Terms Missing)",
   "",
   "| Provider | Methods | Missing High-Impact Terms | Suggested Questions |",
   "|---|---|---|---|",
   ...outreachEntries
-    .filter((e) => e.priority === "P1")
+    .filter((e) => e.outreachPriority === "high")
     .map((e) => `| [${e.name}](${e.website}) (\`${e.slug}\`) | ${e.methods.join(", ")} | ${e.missingHighImpactKeys.join(", ")} | ${e.unansweredQuestions.slice(0, 2).join(" / ")} |`),
   "",
-  "## P2 Outreach Priorities (Minimums or Payout Timing Missing)",
+  "## Medium Outreach Priority (Minimums or Payout Timing Missing)",
   "",
   "| Provider | Methods | Missing High-Impact Terms | Suggested Questions |",
   "|---|---|---|---|",
   ...outreachEntries
-    .filter((e) => e.priority === "P2")
+    .filter((e) => e.outreachPriority === "medium")
     .slice(0, 25)
     .map((e) => `| [${e.name}](${e.website}) (\`${e.slug}\`) | ${e.methods.join(", ")} | ${e.missingHighImpactKeys.join(", ")} | ${e.unansweredQuestions.slice(0, 2).join(" / ")} |`),
   "",
@@ -255,6 +279,13 @@ fs.writeFileSync(
 );
 
 // 2. Before-and-After Completeness Report
+const allCanonicalProviders = fs
+  .readdirSync(PROVIDERS_DIR)
+  .filter((f) => f.endsWith(".yaml"))
+  .sort()
+  .map((f) => yaml.load(fs.readFileSync(path.join(PROVIDERS_DIR, f), "utf8")) as CanonicalProvider);
+const canonicalSummary = computeCanonicalCompleteness(allCanonicalProviders);
+
 const baseline = JSON.parse(fs.readFileSync(BASELINE_PATH, "utf8"));
 const finalApplicable = finalKnown + finalUnavailable;
 const finalCompletenessPct = Number(((finalKnown / finalApplicable) * 100).toFixed(2));
@@ -267,9 +298,36 @@ const correctedBaselineApplicable = 2040;
 const correctedBaselinePct = 74.36;
 
 const beforeAfter = {
-  generatedAt: "2026-12-17",
-  totalActiveProviders: providers.length,
-  totalActivePrograms: totalPrograms,
+  generatedAt: "2026-12-18",
+  totalProviders: canonicalSummary.totalProviders,
+  totalActiveProviders: canonicalSummary.activeProviders,
+  inactiveProviders: canonicalSummary.inactiveProviders,
+  uncertainProviders: canonicalSummary.uncertainProviders,
+  totalActivePrograms: canonicalSummary.activePrograms,
+  primaryMetric: "substantiveCompletenessPct",
+  substantiveCompleteness: {
+    known: canonicalSummary.substantiveKnownCells,
+    unavailable: canonicalSummary.substantiveUnavailableCells,
+    notApplicable: canonicalSummary.substantiveNotApplicableCells,
+    applicable: canonicalSummary.substantiveApplicableCells,
+    completenessPct: canonicalSummary.substantiveCompletenessPct,
+    definition: "Known applicable fundraising-information fields divided by total applicable fundraising-information fields, excluding administrative metadata (verification-status, last-verified, sources).",
+  },
+  administrativeMetadataCompleteness: {
+    known: canonicalSummary.administrativeKnownCells,
+    unavailable: canonicalSummary.administrativeUnavailableCells,
+    applicable: canonicalSummary.administrativeApplicableCells,
+    completenessPct: canonicalSummary.administrativeCompletenessPct,
+    definition: "Administrative metadata fields (verification-status, last-verified, sources) tracked independently from substantive fundraising-information fields.",
+  },
+  evidenceCoverage: {
+    providersWithCurrentSources: canonicalSummary.providersWithCurrentSources,
+    providersWithCurrentSourcesPct: canonicalSummary.providersWithCurrentSourcesPct,
+    knownSubstantiveFieldsOnProvidersWithCurrentSources:
+      canonicalSummary.knownSubstantiveFieldsOnProvidersWithCurrentSources,
+    providerLevelSourceProxyPct: canonicalSummary.providerLevelSourceProxyPct,
+    claimLevelEvidenceCoverage: canonicalSummary.claimLevelEvidenceCoverage,
+  },
   originalBaseline: baseline.originalBaseline,
   correctedBaseline: {
     known: correctedBaselineKnown,
@@ -278,19 +336,20 @@ const beforeAfter = {
     applicable: correctedBaselineApplicable,
     completenessPct: correctedBaselinePct,
   },
-  finalMetrics: {
+  legacyOverallMetrics: {
     known: finalKnown,
     unavailable: finalUnavailable,
     notApplicable: finalNotApplicable,
     applicable: finalApplicable,
-    verifiedCompletenessPct: finalCompletenessPct,
+    legacyOverallCompletenessPct: finalCompletenessPct,
     researchedUnknownCells,
     unresolvedMissingCells,
     researchDispositionCoveragePct: finalDispositionCoveragePct,
+    label: "Legacy overall completeness (includes administrative metadata rows; retained for historical baseline comparison only)",
   },
   improvements: {
-    vsOriginalBaselinePctPoints: Number((finalCompletenessPct - baseline.originalBaseline.completenessPct).toFixed(2)),
-    vsCorrectedBaselinePctPoints: Number((finalCompletenessPct - correctedBaselinePct).toFixed(2)),
+    legacyVsOriginalBaselinePctPoints: Number((finalCompletenessPct - baseline.originalBaseline.completenessPct).toFixed(2)),
+    legacyVsCorrectedBaselinePctPoints: Number((finalCompletenessPct - correctedBaselinePct).toFixed(2)),
     netNewlyPopulatedCells: finalKnown - correctedBaselineKnown,
     unavailableReduction: baseline.originalBaseline.unavailable - finalUnavailable,
     unassessedProvidersRemaining: providers.filter((p) => p.verification.completeness === "unassessed").length,
@@ -313,37 +372,43 @@ fs.writeFileSync(
 );
 
 const beforeAfterMd = [
-  "# Provider Data Integrity & Enrichment — Before-and-After Report (2026-12-17)",
+  "# Provider Data Integrity & Enrichment — Before-and-After Report (2026-12-18)",
   "",
-  `- **Active providers audited:** ${beforeAfter.totalActiveProviders}`,
+  `- **Total provider records:** ${beforeAfter.totalProviders} (Active: ${beforeAfter.totalActiveProviders}, Inactive: ${beforeAfter.inactiveProviders}, Uncertain: ${beforeAfter.uncertainProviders})`,
   `- **Active fundraising programs audited:** ${beforeAfter.totalActivePrograms}`,
+  `- **Substantive data completeness (primary metric):** **${beforeAfter.substantiveCompleteness.completenessPct}%** (${beforeAfter.substantiveCompleteness.known} / ${beforeAfter.substantiveCompleteness.applicable})`,
+  `- **Administrative metadata completeness:** **${beforeAfter.administrativeMetadataCompleteness.completenessPct}%** (${beforeAfter.administrativeMetadataCompleteness.known} / ${beforeAfter.administrativeMetadataCompleteness.applicable})`,
+  `- **Legacy overall completeness (includes admin metadata):** **${beforeAfter.legacyOverallMetrics.legacyOverallCompletenessPct}%** (${beforeAfter.legacyOverallMetrics.known} / ${beforeAfter.legacyOverallMetrics.applicable})`,
+  `- **Providers with current sources:** ${beforeAfter.evidenceCoverage.providersWithCurrentSources} / ${beforeAfter.totalActiveProviders} (${beforeAfter.evidenceCoverage.providersWithCurrentSourcesPct}%)`,
+  `- **Known substantive fields on providers with current sources (provider-level proxy):** ${beforeAfter.evidenceCoverage.knownSubstantiveFieldsOnProvidersWithCurrentSources} / ${beforeAfter.substantiveCompleteness.applicable} (${beforeAfter.evidenceCoverage.providerLevelSourceProxyPct}%)`,
+  `- **Claim-level evidence coverage:** Not measured (${beforeAfter.evidenceCoverage.claimLevelEvidenceCoverage.note})`,
   `- **Unassessed providers remaining:** ${beforeAfter.improvements.unassessedProvidersRemaining} (down from 5)`,
   `- **Providers queued for outreach:** ${beforeAfter.improvements.providersRequiringOutreach}`,
   "",
-  "## Completeness Comparison",
+  "## Legacy Overall Completeness Comparison (Historical Baseline Reference)",
   "",
-  "| Metric | Known | Unavailable | Not Applicable | Applicable | Verified Completeness |",
+  "| Metric | Known | Unavailable | Not Applicable | Applicable | Legacy Overall Completeness |",
   "|---|---:|---:|---:|---:|---:|",
   `| Original Baseline | ${beforeAfter.originalBaseline.known} | ${beforeAfter.originalBaseline.unavailable} | ${beforeAfter.originalBaseline.notApplicable} | ${beforeAfter.originalBaseline.applicable} | **${beforeAfter.originalBaseline.completenessPct}%** |`,
   `| Corrected Baseline (Applicability Fixed) | ${beforeAfter.correctedBaseline.known} | ${beforeAfter.correctedBaseline.unavailable} | ${beforeAfter.correctedBaseline.notApplicable} | ${beforeAfter.correctedBaseline.applicable} | **${beforeAfter.correctedBaseline.completenessPct}%** |`,
-  `| Final Enriched State | ${beforeAfter.finalMetrics.known} | ${beforeAfter.finalMetrics.unavailable} | ${beforeAfter.finalMetrics.notApplicable} | ${beforeAfter.finalMetrics.applicable} | **${beforeAfter.finalMetrics.verifiedCompletenessPct}%** |`,
+  `| Current Legacy Overall State | ${beforeAfter.legacyOverallMetrics.known} | ${beforeAfter.legacyOverallMetrics.unavailable} | ${beforeAfter.legacyOverallMetrics.notApplicable} | ${beforeAfter.legacyOverallMetrics.applicable} | **${beforeAfter.legacyOverallMetrics.legacyOverallCompletenessPct}%** |`,
   "",
-  `- **Improvement vs. Original Baseline:** +${beforeAfter.improvements.vsOriginalBaselinePctPoints} percentage points`,
-  `- **Improvement vs. Corrected Baseline:** +${beforeAfter.improvements.vsCorrectedBaselinePctPoints} percentage points (+${beforeAfter.improvements.netNewlyPopulatedCells} verified populated cells)`,
-  `- **Research Disposition Coverage:** **${beforeAfter.finalMetrics.researchDispositionCoveragePct}%**`,
+  `- **Legacy Improvement vs. Original Baseline:** +${beforeAfter.improvements.legacyVsOriginalBaselinePctPoints} percentage points`,
+  `- **Legacy Improvement vs. Corrected Baseline:** +${beforeAfter.improvements.legacyVsCorrectedBaselinePctPoints} percentage points (+${beforeAfter.improvements.netNewlyPopulatedCells} populated cells)`,
+  `- **Research Disposition Coverage:** **${beforeAfter.legacyOverallMetrics.researchDispositionCoveragePct}%**`,
   "",
-  "## Completeness by Comparison Section",
+  "## Substantive Completeness by Comparison Section",
   "",
-  "| Section | Known | Unavailable | Not Applicable | Verified Completeness |",
+  "| Section | Known | Unavailable | Not Applicable | Substantive Completeness |",
   "|---|---:|---:|---:|---:|",
   ...Object.entries(bySection).map(([sec, v]) => {
     const app = v.known + v.unavailable;
     return `| ${sec} | ${v.known} | ${v.unavailable} | ${v.notApplicable} | ${app > 0 ? ((v.known / app) * 100).toFixed(1) : "100.0"}% |`;
   }),
   "",
-  "## Completeness by Fundraising Method",
+  "## Substantive Completeness by Fundraising Method",
   "",
-  "| Method | Providers | Known | Unavailable | N/A | Verified Completeness |",
+  "| Method | Providers | Known | Unavailable | N/A | Substantive Completeness |",
   "|---|---:|---:|---:|---:|---:|",
   ...Object.entries(byMethod)
     .sort((a, b) => b[1].providers - a[1].providers)
@@ -352,7 +417,7 @@ const beforeAfterMd = [
       return `| \`${m}\` | ${v.providers} | ${v.known} | ${v.unavailable} | ${v.notApplicable} | ${app > 0 ? ((v.known / app) * 100).toFixed(1) : "100.0"}% |`;
     }),
   "",
-  "## Highest-Impact Remaining Gaps",
+  "## Highest-Impact Remaining Substantive Gaps",
   "",
   "| Attribute | Known | Unavailable | Not Applicable |",
   "|---|---:|---:|---:|",
@@ -368,5 +433,5 @@ fs.writeFileSync(
   "utf8",
 );
 
-console.log(`Outreach report: ${outreachJson.totalProvidersRequiringOutreach} providers (P1=${outreachJson.p1Count}, P2=${outreachJson.p2Count})`);
-console.log(`Before-and-after report written. Final completeness: ${finalCompletenessPct}% (${finalKnown}/${finalApplicable}), disposition coverage: ${finalDispositionCoveragePct}%`);
+console.log(`Outreach report: ${outreachJson.totalProvidersRequiringOutreach} providers (High=${outreachJson.highOutreachPriorityCount}, Medium=${outreachJson.mediumOutreachPriorityCount}, Low=${outreachJson.lowOutreachPriorityCount})`);
+console.log(`Substantive completeness: ${canonicalSummary.substantiveCompletenessPct}% (${canonicalSummary.substantiveKnownCells}/${canonicalSummary.substantiveApplicableCells}); Admin: ${canonicalSummary.administrativeCompletenessPct}%; Legacy overall: ${finalCompletenessPct}% (${finalKnown}/${finalApplicable})`);

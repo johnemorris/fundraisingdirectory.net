@@ -14,7 +14,7 @@ export function serializeFinderProvider(data: CanonicalProvider) {
       profilePath: providerProfilePath(data.identity.slug),
     },
     classification: data.classification,
-    programs: data.programs.filter((program) => program.local_discovery?.program_status !== 'unverified').map((program) => ({
+    programs: data.programs.filter((program) => (program.lifecycle ?? "active") === "active" && program.local_discovery?.program_status !== 'unverified').map((program) => ({
       name: program.name,
       summary: program.summary,
       method: program.method,

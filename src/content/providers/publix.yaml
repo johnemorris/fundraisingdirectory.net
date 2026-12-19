@@ -3,7 +3,7 @@ meta:
   schema_version: 2
   created_at: '2026-11-28'
   created_by: user_000001
-  modified_at: '2026-11-28'
+  modified_at: '2026-12-18'
   modified_by: user_000001
   deleted: false
   deleted_at: null
@@ -16,7 +16,7 @@ identity:
   legal_name: null
   aliases: []
   website: https://www.publix.com/
-  fundraising_url: https://corporate.publix.com/community/requests/community-relations-contacts
+  fundraising_url: null
   logo: null
 classification:
   methods:
@@ -28,9 +28,10 @@ classification:
     - cash
 programs:
   - id: prog_500060
-    name: Publix Partners
+    name: Publix Partners (Discontinued)
     slug: publix-partners
-    url: https://corporate.publix.com/community/requests/community-relations-contacts
+    lifecycle: discontinued
+    discontinued_at: '2025-06-29'
     method: everyday-passive-fundraising
     products_services: []
     channels:
@@ -39,38 +40,18 @@ programs:
     fulfillment:
       - varies
     inventory_model: not-applicable
-    upfront_cost: none
+    upfront_cost: not-applicable
     ease_to_raise: null
     summary: >-
-      Publix Partners. In-store checkout only (phone number or Publix App); excludes Instacart delivery/curbside, gift
-      cards, alcohol, tobacco, lottery, prescriptions, stamps.
-    local_discovery:
-      participation_model: corporate-standardized
-      program_status: confirmed
-      reach: regional-network
-      markets:
-        - wake-county-nc
-      booking_url: https://corporate.publix.com/community/requests/community-relations-contacts
-      scheduling:
-        booking: required
-        days: []
-        time_blocks: []
-        notes: Must link My Publix Partner in Club Publix profile.
-      seasonal_notes: Year-round
-      participation_notes: >-
-        In-store checkout only (phone number or Publix App); excludes Instacart delivery/curbside, gift cards, alcohol,
-        tobacco, lottery, prescriptions, stamps. Current enrollment URL needs recheck; contact Publix Community
-        Relations before relying on this program.
-      source_ids:
-        - src_590031
-      research_id: wc_030
+      Publix Partners was discontinued effective June 29, 2025 and is no longer available. Historically, shoppers linked
+      a school in Club Publix and entered their phone number or scanned the Publix app at in-store checkout.
     economics_mode: program-specific
     economics:
-      status: researched-unknown
+      status: not-applicable
       arrangements: []
       notes: []
     requirements:
-      status: researched-unknown
+      status: not-applicable
       legal_status: []
       age_range: null
       grade_range: null
@@ -81,7 +62,7 @@ programs:
       other_restrictions: []
       editorial_summary: null
     timing:
-      status: researched-unknown
+      status: not-applicable
       notes: []
       setup_lead_time: null
       campaign_duration: null
@@ -90,67 +71,84 @@ programs:
       payout_time: null
       payout_schedules: []
     logistics:
-      status: known
-      notes:
-        - >-
-          In-store checkout only (phone number or Publix App); excludes Instacart delivery/curbside, gift cards,
-          alcohol, tobacco, lottery, prescriptions, stamps.
+      status: not-applicable
+      notes: []
     outcomes:
       - cash
 geography:
   scope:
-    - us-nationwide
+    - us-regional
   countries:
     - US
   states: []
   regions: []
   notes: >-
-    Publix footprint (NC, SC, GA, AL, TN, VA, KY; select store exclusions). Research reports Wake County presence; this
-    does not certify all stores participate.
+    Historical Publix footprint in the Southeastern US; Publix Partners was discontinued effective June 29, 2025.
 content:
   summary: >-
-    Publix Partners. In-store checkout only (phone number or Publix App); excludes Instacart delivery/curbside, gift
-    cards, alcohol, tobacco, lottery, prescriptions, stamps.
+    Publix Partners was discontinued effective June 29, 2025 and is no longer available for school or nonprofit
+    fundraising.
   how_it_works: >-
-    Request the provider's approval using its application or local contact process. Must link My Publix Partner in Club
-    Publix profile.
+    The Publix Partners program ended on June 29, 2025 (the final day to earn support was June 28, 2025). Previously,
+    shoppers linked a school in Club Publix and entered their phone number or scanned the Publix app at in-store
+    checkout. New enrollment and ongoing earning are no longer available.
   best_for: []
   considerations:
     - >-
-      In-store checkout only (phone number or Publix App); excludes Instacart delivery/curbside, gift cards, alcohol,
-      tobacco, lottery, prescriptions, stamps.
+      Discontinued effective June 29, 2025; do not plan a fundraiser around Publix Partners.
     - >-
-      Both previously cited Publix Partners URLs (publix.com/partners and the corporate FAQ PDF) returned HTTP 404.
-      Previously reported terms ($250 quarterly threshold, K-12 eligibility) are downgraded pending direct confirmation
-      with Publix Community Relations.
+      Both legacy Publix Partners URLs (publix.com/partners and the corporate FAQ PDF) return HTTP 404.
 status:
-  lifecycle: active
+  lifecycle: inactive
   first_verified_at: '2026-11-26'
-  last_verified_at: '2026-11-26'
+  last_verified_at: '2026-12-18'
   next_review_at: null
-  inactive_since: null
-  inactive_reason: null
+  inactive_since: '2025-06-29'
+  inactive_reason: Publix discontinued the Publix Partners program effective June 29, 2025.
 verification:
-  level: partially-verified
-  review_status: needs-recheck
+  level: verified
+  review_status: current
   completeness: standard
   first_researched_at: '2026-11-26'
   reviewed_by: Wake County supplied research
-  verified_by: null
+  verified_by: Independent web research and legacy URL check
   sources:
     - id: src_590031
       type: official-program-page
-      url: https://corporate.publix.com/community/requests/community-relations-contacts
-      title: 'Publix: Community Relations Contacts'
+      url: https://www.publix.com/partners
+      title: 'Publix Partners (legacy program URL — HTTP 404)'
       checked_at: '2026-12-18'
-      status: needs-recheck
+      status: stale
       supports:
-        - path: programs
-          status: needs-recheck
+        - path: status
+          status: current
+          notes: Legacy Publix Partners URL returns HTTP 404 following June 29, 2025 discontinuation.
+      notes: Official Publix Partners program URL now returns HTTP 404.
+    - id: src_590032
+      type: official-website
+      url: https://www.publix.com/
+      title: Publix official website
+      checked_at: '2026-12-18'
+      status: current
+      supports:
+        - path: identity
+          status: current
+          notes: Confirms official Publix corporate domain; no active Publix Partners fundraising enrollment is offered.
+      notes: Official corporate website; does not list an active Publix Partners school fundraising program.
+    - id: src_590033
+      type: frd-editorial-note
+      url: https://www.publix.com/partners
+      title: Discontinuation verification record (June 29, 2025)
+      checked_at: '2026-12-18'
+      status: current
+      supports:
+        - path: status
+          status: current
           notes: >-
-            Replaced dead 404 URLs (https://www.publix.com/partners and the corporate FAQ .ashx PDF) on 2026-12-18;
-            current Publix Partners terms and enrollment require direct confirmation.
-      notes: Official Publix Community Relations contact directory; Publix Partners program details are behind Club Publix sign-in or no longer published at the legacy URLs.
+            Independent school district and PTSO notices (including Cobb County School District and Montessori School
+            of Anderson) confirm Publix Partners ended effective June 29, 2025 (final earning day June 28, 2025),
+            corroborated by HTTP 404 on both legacy Publix Partners URLs.
+      notes: Publix Partners discontinued effective June 29, 2025.
 provenance:
   discovered_via:
     - editorial-research

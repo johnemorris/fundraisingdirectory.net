@@ -1,70 +1,71 @@
-# Provider Data Integrity & Enrichment — Before-and-After Report (2026-12-17)
+# Provider Data Integrity & Enrichment — Before-and-After Report (2026-12-18)
 
-- **Active providers audited:** 105
-- **Active fundraising programs audited:** 145
+- **Total provider records:** 106 (Active: 104, Inactive: 1, Uncertain: 1)
+- **Active fundraising programs audited:** 144
+- **Substantive data completeness (primary metric):** **80.14%** (1356 / 1692)
+- **Administrative metadata completeness:** **100%** (312 / 312)
+- **Legacy overall completeness (includes admin metadata):** **83.23%** (1668 / 2004)
+- **Providers with current sources:** 104 / 104 (100%)
+- **Known substantive fields on providers with current sources (provider-level proxy):** 1356 / 1692 (80.14%)
+- **Claim-level evidence coverage:** Not measured (Source supports paths map coarse top-level sections rather than individual comparison cells; claim-level evidence coverage is not measured.)
 - **Unassessed providers remaining:** 0 (down from 5)
-- **Providers queued for outreach:** 90
+- **Providers queued for outreach:** 89
 
-## Completeness Comparison
+## Legacy Overall Completeness Comparison (Historical Baseline Reference)
 
-| Metric | Known | Unavailable | Not Applicable | Applicable | Verified Completeness |
+| Metric | Known | Unavailable | Not Applicable | Applicable | Legacy Overall Completeness |
 |---|---:|---:|---:|---:|---:|
 | Original Baseline | 1517 | 603 | 505 | 2120 | **71.56%** |
 | Corrected Baseline (Applicability Fixed) | 1517 | 523 | 585 | 2040 | **74.36%** |
-| Final Enriched State | 1678 | 347 | 600 | 2025 | **82.86%** |
+| Current Legacy Overall State | 1668 | 336 | 596 | 2004 | **83.23%** |
 
-- **Improvement vs. Original Baseline:** +11.3 percentage points
-- **Improvement vs. Corrected Baseline:** +8.5 percentage points (+161 verified populated cells)
-- **Research Disposition Coverage:** **87.95%**
+- **Legacy Improvement vs. Original Baseline:** +11.67 percentage points
+- **Legacy Improvement vs. Corrected Baseline:** +8.87 percentage points (+151 populated cells)
+- **Research Disposition Coverage:** **87.82%**
 
-## Completeness by Comparison Section
+## Substantive Completeness by Comparison Section
 
-| Section | Known | Unavailable | Not Applicable | Verified Completeness |
+| Section | Known | Unavailable | Not Applicable | Substantive Completeness |
 |---|---:|---:|---:|---:|
-| Pricing and financial terms | 218 | 128 | 179 | 63.0% |
-| Timing and operations | 295 | 158 | 72 | 65.1% |
-| Eligibility and requirements | 217 | 3 | 200 | 98.6% |
-| Fundraising methods | 254 | 0 | 61 | 100.0% |
-| Detailed program information | 181 | 48 | 86 | 79.0% |
-| Restrictions and exceptions | 198 | 10 | 2 | 95.2% |
-| Sources and verification | 315 | 0 | 0 | 100.0% |
+| Pricing and financial terms | 217 | 126 | 177 | 63.3% |
+| Timing and operations | 293 | 155 | 72 | 65.4% |
+| Eligibility and requirements | 216 | 0 | 200 | 100.0% |
+| Fundraising methods | 252 | 0 | 60 | 100.0% |
+| Detailed program information | 180 | 47 | 85 | 79.3% |
+| Restrictions and exceptions | 198 | 8 | 2 | 96.1% |
 
-## Completeness by Fundraising Method
+## Substantive Completeness by Fundraising Method
 
-| Method | Providers | Known | Unavailable | N/A | Verified Completeness |
+| Method | Providers | Known | Unavailable | N/A | Substantive Completeness |
 |---|---:|---:|---:|---:|---:|
-| `restaurant-business-partnerships` | 31 | 467 | 99 | 209 | 82.5% |
-| `product-sales` | 31 | 530 | 115 | 130 | 82.2% |
-| `events-activities` | 25 | 402 | 91 | 132 | 81.5% |
-| `direct-donations` | 23 | 407 | 67 | 101 | 85.9% |
-| `crowdfunding` | 20 | 355 | 42 | 103 | 89.4% |
-| `peer-to-peer` | 15 | 263 | 38 | 74 | 87.4% |
-| `in-kind-resource-fundraising` | 12 | 176 | 48 | 76 | 78.6% |
-| `giving-matching` | 9 | 150 | 22 | 53 | 87.2% |
-| `everyday-passive-fundraising` | 6 | 102 | 20 | 28 | 83.6% |
-| `pledge-athon` | 5 | 87 | 16 | 22 | 84.5% |
-| `auctions` | 5 | 84 | 18 | 23 | 82.4% |
-| `collection-reuse-fundraising` | 4 | 60 | 11 | 29 | 84.5% |
-| `sponsorships` | 4 | 66 | 10 | 24 | 86.8% |
-| `grant-seeking` | 3 | 48 | 3 | 24 | 94.1% |
+| `restaurant-business-partnerships` | 31 | 374 | 99 | 209 | 79.1% |
+| `product-sales` | 31 | 437 | 115 | 130 | 79.2% |
+| `events-activities` | 25 | 327 | 91 | 132 | 78.2% |
+| `direct-donations` | 23 | 338 | 67 | 101 | 83.5% |
+| `crowdfunding` | 20 | 295 | 42 | 103 | 87.5% |
+| `peer-to-peer` | 15 | 218 | 38 | 74 | 85.2% |
+| `in-kind-resource-fundraising` | 12 | 140 | 48 | 76 | 74.5% |
+| `giving-matching` | 9 | 123 | 22 | 53 | 84.8% |
+| `pledge-athon` | 5 | 72 | 16 | 22 | 81.8% |
+| `auctions` | 5 | 69 | 18 | 23 | 79.3% |
+| `everyday-passive-fundraising` | 5 | 77 | 9 | 24 | 89.5% |
+| `collection-reuse-fundraising` | 4 | 48 | 11 | 29 | 81.4% |
+| `sponsorships` | 4 | 54 | 10 | 24 | 84.4% |
+| `grant-seeking` | 3 | 39 | 3 | 24 | 92.9% |
 
-## Highest-Impact Remaining Gaps
+## Highest-Impact Remaining Substantive Gaps
 
 | Attribute | Known | Unavailable | Not Applicable |
 |---|---:|---:|---:|
-| `minimum-commitment` | 22 | 75 | 8 |
-| `setup-lead-time` | 38 | 65 | 2 |
-| `payout-timing` | 39 | 60 | 6 |
-| `online-ordering` | 48 | 41 | 16 |
-| `fulfillment-time` | 14 | 33 | 58 |
-| `proceeds-profit` | 56 | 26 | 23 |
-| `upfront-cost` | 88 | 17 | 0 |
-| `financial-conditions` | 94 | 9 | 2 |
-| `processing-fee` | 24 | 7 | 74 |
-| `inventory-model` | 28 | 7 | 70 |
-| `platform-fee` | 28 | 3 | 74 |
-| `legal-status` | 104 | 1 | 0 |
-| `age-grade` | 7 | 1 | 97 |
-| `group-size` | 1 | 1 | 103 |
-| `participation-restrictions` | 104 | 1 | 0 |
+| `minimum-commitment` | 22 | 74 | 8 |
+| `setup-lead-time` | 38 | 64 | 2 |
+| `payout-timing` | 39 | 59 | 6 |
+| `online-ordering` | 48 | 40 | 16 |
+| `fulfillment-time` | 14 | 32 | 58 |
+| `proceeds-profit` | 56 | 25 | 23 |
+| `upfront-cost` | 87 | 17 | 0 |
+| `financial-conditions` | 94 | 8 | 2 |
+| `processing-fee` | 24 | 7 | 73 |
+| `inventory-model` | 28 | 7 | 69 |
+| `platform-fee` | 28 | 3 | 73 |
 

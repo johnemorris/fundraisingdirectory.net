@@ -34,7 +34,7 @@ function loadProvider(slug) {
 
 test("all active providers pass canonical schema, have sources, and none remain unassessed", () => {
   const providers = loadActiveProviders();
-  assert.equal(providers.length, 105);
+  assert.equal(providers.length, 104);
 
   for (const provider of providers) {
     const parsed = providerSchema.safeParse(provider);
@@ -178,17 +178,31 @@ test("comparison component renders unified review dates, disclaimer, and fixed c
   assert.match(compSource, /compare-unified-header/);
 });
 
-test("ANTI-13: all active providers have valid review dates not exceeding latest source check and canonical completeness reconciles", () => {
+test("ANTI-13C: all active providers have valid review dates, Publix is inactive, and completeness/evidence metrics separate substantive vs admin", () => {
   const allFiles = fs.readdirSync(PROVIDERS_DIR).filter((f) => f.endsWith(".yaml")).sort();
   const allProviders = allFiles.map((f) => yaml.load(fs.readFileSync(path.join(PROVIDERS_DIR, f), "utf8")));
   const summary = computeCanonicalCompleteness(allProviders);
 
   assert.equal(summary.totalProviders, 106);
-  assert.equal(summary.activeProviders, 105);
-  assert.equal(summary.inactiveOrUncertainProviders, 1);
-  assert.equal(summary.activePrograms, 145);
-  assert.equal(summary.applicableCells, 2025);
-  assert.equal(summary.knownCells, 1678);
+  assert.equal(summary.activeProviders, 104);
+  assert.equal(summary.inactiveProviders, 1);
+  assert.equal(summary.uncertainProviders, 1);
+  assert.equal(summary.inactiveOrUncertainProviders, 2);
+  assert.equal(summary.activePrograms, 144);
+  assert.equal(summary.substantiveApplicableCells, 1692);
+  assert.equal(summary.substantiveKnownCells, 1356);
+  assert.equal(summary.substantiveCompletenessPct, 80.14);
+  assert.equal(summary.administrativeApplicableCells, 312);
+  assert.equal(summary.administrativeKnownCells, 312);
+  assert.equal(summary.administrativeCompletenessPct, 100);
+  assert.equal(summary.applicableCells, 2004);
+  assert.equal(summary.knownCells, 1668);
+  assert.equal(summary.legacyOverallCompletenessPct, 83.23);
+  assert.equal(summary.providersWithCurrentSources, 104);
+  assert.equal(summary.providersWithCurrentSourcesPct, 100);
+  assert.equal(summary.knownSubstantiveFieldsOnProvidersWithCurrentSources, 1356);
+  assert.equal(summary.claimLevelEvidenceCoverage.measured, false);
+  assert.equal(summary.claimLevelEvidenceCoverage.status, "not-measured");
 
   const dateRe = /^\d{4}-\d{2}-\d{2}$/;
   for (const provider of loadActiveProviders()) {
@@ -201,10 +215,20 @@ test("ANTI-13: all active providers have valid review dates not exceeding latest
     );
   }
 
-  const publix = structuredComparisonRecord(loadProvider("publix"));
-  assert.equal(publix.cells["proceeds-profit"].state, "unavailable");
-  assert.equal(publix.cells["minimum-commitment"].state, "unavailable");
+  const publixRaw = loadProvider("publix");
+  assert.equal(publixRaw.status.lifecycle, "inactive");
+  assert.equal(publixRaw.status.inactive_since, "2025-06-29");
+  assert.equal(publixRaw.programs[0].lifecycle, "discontinued");
+  assert.equal(publixRaw.programs[0].discontinued_at, "2025-06-29");
+  assert.equal(publixRaw.identity.fundraising_url, null);
+  const publix = structuredComparisonRecord(publixRaw);
+  assert.equal(publix.cells["proceeds-profit"].state, "not-applicable");
+  assert.equal(publix.cells["minimum-commitment"].state, "not-applicable");
   assert.equal(loadProvider("grantstation").programs[0].url, "https://grantstation.com/why-join/member-benefits");
+
+  const outreachReport = JSON.parse(fs.readFileSync("reports/provider-outreach-2026-12-17.json", "utf8"));
+  assert.equal(outreachReport.providers.some((p) => p.slug === "publix"), false);
+  assert.ok(outreachReport.providers.every((p) => ["high", "medium", "low"].includes(p.outreachPriority)));
 });
 
 test("standard and hybrid provider profiles share the unified ProviderHero component", () => {

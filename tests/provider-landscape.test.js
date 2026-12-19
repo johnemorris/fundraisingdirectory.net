@@ -222,13 +222,27 @@ test("Stage 1 historical intake preserves its snapshot and exposes the reviewed 
   for (const record of run.records) {
     assert.equal(record.duplicate.classification, "update-candidate");
     if (record.normalized?.identity?.slug === 'givebutter') {
-      assert.equal(record.publication.diff.length, 1);
-      const change = record.publication.diff[0];
-      assert.equal(change.path, 'programs');
-      assert.equal(change.destructive, true, 'Historical date-only snapshot requires explicit destructive-update review');
-      const restored = structuredClone(change.before);
+      assert.equal(record.publication.diff.length, 2);
+      const programsChange = record.publication.diff.find((entry) => entry.path === 'programs');
+      assert.ok(programsChange, 'Expected programs diff for Givebutter historical snapshot');
+      assert.equal(programsChange.destructive, true, 'Historical date-only snapshot requires explicit destructive-update review');
+      const restored = structuredClone(programsChange.before);
       restored[0].economics.arrangements[6].effective_window = {start_date:'2026-12-01',end_date:'2026-12-02'};
-      assert.equal(JSON.stringify(restored), JSON.stringify(change.after));
+      assert.equal(JSON.stringify(restored), JSON.stringify(programsChange.after));
+
+      const verificationChange = record.publication.diff.find((entry) => entry.path === 'verification.sources');
+      assert.ok(verificationChange, 'Expected verification.sources diff reflecting canonical src_000195 redirect update');
+      assert.equal(verificationChange.before.length, 12);
+      assert.equal(verificationChange.after.length, 13);
+      const canonicalSrc = verificationChange.before.find((s) => s.id === 'src_000195');
+      const historicalPreRedirectSrc = verificationChange.after.find(
+        (s) => s.url === 'https://help.givebutter.com/en/articles/17234450-how-to-manage-your-event-tickets',
+      );
+      assert.equal(
+        canonicalSrc?.url,
+        'https://help.givebutter.com/en/articles/17234450-how-to-manage-your-event-tickets-in-the-givebutter-portal',
+      );
+      assert.ok(historicalPreRedirectSrc, 'Expected historical pre-redirect URL from Stage 1 snapshot');
     } else assert.equal(record.publication?.diff.length, 0, `Unexpected diff for ${record.normalized?.identity?.slug}`);
   }
 });

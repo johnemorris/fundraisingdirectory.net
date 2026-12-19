@@ -23,6 +23,7 @@ export async function getStaticPaths() {
   const providers = (await getCollection("providers")).filter((provider) => !provider.data.meta.deleted);
   const topics = await getCollection("topics");
   const providerOptions = providers
+    .filter((provider) => provider.data.status.lifecycle === "active")
     .map(({ data }) => ({ name: data.identity.name, slug: data.identity.slug }))
     .sort((a, b) => a.name.localeCompare(b.name));
 
@@ -109,13 +110,15 @@ const sharedEconomicsRows = provider.data.economics?.status === "known"
 
           {relatedTopics.length > 0 && <RelatedTopics title="Related fundraising guides" items={relatedTopics.map((route) => ({ title: route.title, href: topicPath(route.path) }))} />}
 
-          <ProviderBottomCta
-            providerName={identity.name}
-            providerId={provider.data.meta.id}
-            providerSlug={identity.slug}
-            href={outboundUrl}
-            rel={outboundRel}
-          />
+          {status.lifecycle === "active" && (
+            <ProviderBottomCta
+              providerName={identity.name}
+              providerId={provider.data.meta.id}
+              providerSlug={identity.slug}
+              href={outboundUrl}
+              rel={outboundRel}
+            />
+          )}
         </>
       ) : (
         <>
@@ -212,19 +215,21 @@ const sharedEconomicsRows = provider.data.economics?.status === "known"
 
       {relatedTopics.length > 0 && <RelatedTopics title="Related fundraising guides" items={relatedTopics.map((route) => ({ title: route.title, href: topicPath(route.path) }))} />}
 
-      <ProviderBottomCta
-        providerName={identity.name}
-        providerId={provider.data.meta.id}
-        providerSlug={identity.slug}
-        href={outboundUrl}
-        rel={outboundRel}
-      />
+      {status.lifecycle === "active" && (
+        <ProviderBottomCta
+          providerName={identity.name}
+          providerId={provider.data.meta.id}
+          providerSlug={identity.slug}
+          href={outboundUrl}
+          rel={outboundRel}
+        />
+      )}
 
       <details class="sources-disclosure">
         <summary><span><small>Research disclosure</small><strong>{verification.sources.length} {verification.sources.every((source) => source.type.startsWith("official-")) ? "official" : "reviewed"} source{verification.sources.length === 1 ? "" : "s"}</strong></span><i aria-hidden="true"></i></summary>
         <div class="sources-content">
           <p>Provider details are summarized from the sources below. Provider review dates (“Last reviewed” above) reflect when the overall provider record was reviewed; individual “Source last checked” dates reflect when each listed URL was last checked. Confirm current pricing, terms, availability, and requirements directly with the provider.</p>
-          <p><a href="/how-we-research/">How we research and explain verification</a> · <a href={`/providers/?compare=${identity.slug}#comparison-title`}>Compare this provider</a></p>
+          <p><a href="/how-we-research/">How we research and explain verification</a>{status.lifecycle === "active" && <> · <a href={`/providers/?compare=${identity.slug}#comparison-title`}>Compare this provider</a></>}</p>
           <ol>{verification.sources.map((source) => <li><a href={source.url} target="_blank" rel="noopener noreferrer">{source.title ?? formatProviderLabel(source.type)}</a><span>Source last checked: {formatDate(source.checked_at)}</span>{source.notes && <p>{source.notes}</p>}</li>)}</ol>
         </div>
       </details>

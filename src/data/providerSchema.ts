@@ -398,6 +398,8 @@ export const providerProgramSchema = z.object({
   name: z.string().min(1),
   slug: z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/),
   url: z.string().url().optional(),
+  lifecycle: z.enum(["active", "inactive", "discontinued", "uncertain", "historical"]).optional(),
+  discontinued_at: nullableDate.optional(),
   method: fundraisingMethodSchema,
   products_services: z.array(z.enum(PRODUCTS_SERVICES)),
   channels: z.array(z.enum(CHANNELS)).min(1),

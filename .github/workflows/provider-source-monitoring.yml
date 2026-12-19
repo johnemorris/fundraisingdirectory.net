@@ -12,7 +12,7 @@ on:
         default: ""
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: provider-source-monitoring
@@ -35,26 +35,8 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Restore monitoring state
-        id: restore_cache
-        uses: actions/cache/restore@v4
-        with:
-          path: reports/monitoring
-          key: provider-source-monitoring-${{ github.run_id }}
-          restore-keys: |
-            provider-source-monitoring-
-
-      - name: Verify baseline fallback on cache miss
-        run: |
-          if [ "${{ steps.restore_cache.outputs.cache-hit }}" != "true" ]; then
-            echo "Cache miss: falling back to Git-committed durable baseline in reports/monitoring/"
-          fi
-          node -e '
-            const fs = require("fs");
-            const s = JSON.parse(fs.readFileSync("reports/monitoring/source-monitor-state.json", "utf8"));
-            if (!s || s.schemaVersion !== 1 || !s.sources) process.exit(1);
-            console.log("Verified baseline sources:", Object.keys(s.sources).length);
-          '
+      - name: Restore durable monitoring state from monitoring-state branch
+        run: node scripts/sync-monitoring-state.ts restore
 
       - name: Run provider source monitor
         run: |
@@ -64,14 +46,11 @@ jobs:
             npm run providers:monitor
           fi
 
-      - name: Save updated monitoring state
+      - name: Persist updated monitoring state to monitoring-state branch
         if: success()
-        uses: actions/cache/save@v4
-        with:
-          path: reports/monitoring
-          key: provider-source-monitoring-${{ github.run_id }}
+        run: node scripts/sync-monitoring-state.ts persist
 
-      - name: Upload monitoring reports and review queue
+      - name: Upload monitoring reports and review queue (observability artifact)
         if: always()
         uses: actions/upload-artifact@v4
         with:

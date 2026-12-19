@@ -802,69 +802,167 @@ export function collectProviderComparisonDataGaps(
   return gaps.sort((a, b) => b.missingAttributes.length - a.missingAttributes.length || a.name.localeCompare(b.name));
 }
 
+export const ADMINISTRATIVE_METADATA_KEYS = new Set([
+  "verification-status",
+  "last-verified",
+  "sources",
+]);
+
+export interface ClaimLevelEvidenceCoverage {
+  measured: false;
+  status: "not-measured";
+  supportedClaims: null;
+  coveragePct: null;
+  note: string;
+}
+
 export interface CanonicalCompletenessSummary {
   totalProviders: number;
   activeProviders: number;
+  inactiveProviders: number;
+  uncertainProviders: number;
+  historicalProviders: number;
   inactiveOrUncertainProviders: number;
   activePrograms: number;
+  // Primary internal data-quality metric: substantive fundraising-information fields only.
+  substantiveKnownCells: number;
+  substantiveUnavailableCells: number;
+  substantiveNotApplicableCells: number;
+  substantiveApplicableCells: number;
+  substantiveCompletenessPct: number;
+  // Administrative metadata tracked independently (verification-status, last-verified, sources).
+  administrativeKnownCells: number;
+  administrativeUnavailableCells: number;
+  administrativeApplicableCells: number;
+  administrativeCompletenessPct: number;
+  // Legacy overall completeness (all rows including administrative metadata) retained for historical comparison.
   totalCells: number;
   applicableCells: number;
   knownCells: number;
   unavailableCells: number;
   notApplicableCells: number;
-  completenessPct: number;
-  evidenceSupportedCells: number;
-  evidenceCoveragePct: number;
+  legacyOverallCompletenessPct: number;
+  // Separated evidence metrics (D-02): provider-level proxy vs unmeasured claim-level evidence.
+  providersWithCurrentSources: number;
+  providersWithCurrentSourcesPct: number;
+  knownSubstantiveFieldsOnProvidersWithCurrentSources: number;
+  providerLevelSourceProxyPct: number;
+  claimLevelEvidenceCoverage: ClaimLevelEvidenceCoverage;
 }
 
 export function computeCanonicalCompleteness(
   providers: CanonicalProvider[],
 ): CanonicalCompletenessSummary {
-  const active = providers.filter((p) => !p.meta.deleted && p.status.lifecycle === "active");
+  const nonDeleted = providers.filter((p) => !p.meta.deleted);
+  const active = nonDeleted.filter((p) => p.status.lifecycle === "active");
+  const inactiveProviders = nonDeleted.filter((p) => p.status.lifecycle === "inactive").length;
+  const uncertainProviders = nonDeleted.filter((p) => p.status.lifecycle === "uncertain").length;
+  const historicalProviders = nonDeleted.filter((p) => p.status.lifecycle === "historical").length;
   const inactiveOrUncertainProviders = providers.length - active.length;
-  const activePrograms = active.reduce((sum, p) => sum + p.programs.length, 0);
+  const activePrograms = active.reduce(
+    (sum, p) => sum + p.programs.filter((prog) => (prog.lifecycle ?? "active") === "active").length,
+    0,
+  );
   const rows = COMPARISON_SECTIONS.flatMap((s) => s.rows);
 
+  let substantiveKnownCells = 0;
+  let substantiveUnavailableCells = 0;
+  let substantiveNotApplicableCells = 0;
+  let administrativeKnownCells = 0;
+  let administrativeUnavailableCells = 0;
   let knownCells = 0;
   let unavailableCells = 0;
   let notApplicableCells = 0;
-  let evidenceSupportedCells = 0;
+  let providersWithCurrentSources = 0;
+  let knownSubstantiveFieldsOnProvidersWithCurrentSources = 0;
 
   for (const provider of active) {
     const hasCurrentSource = provider.verification.sources.some((s) => s.status === "current");
+    if (hasCurrentSource) providersWithCurrentSources++;
     const record = structuredComparisonRecord(provider);
     for (const row of rows) {
       const cell = record.cells[row.key];
+      const isAdmin = ADMINISTRATIVE_METADATA_KEYS.has(row.key);
       if (cell.state === "known") {
         knownCells++;
-        if (hasCurrentSource) evidenceSupportedCells++;
+        if (isAdmin) {
+          administrativeKnownCells++;
+        } else {
+          substantiveKnownCells++;
+          if (hasCurrentSource) knownSubstantiveFieldsOnProvidersWithCurrentSources++;
+        }
       } else if (cell.state === "unavailable") {
         unavailableCells++;
+        if (isAdmin) {
+          administrativeUnavailableCells++;
+        } else {
+          substantiveUnavailableCells++;
+        }
       } else {
         notApplicableCells++;
+        if (!isAdmin) {
+          substantiveNotApplicableCells++;
+        }
       }
     }
   }
 
   const totalCells = active.length * rows.length;
   const applicableCells = knownCells + unavailableCells;
-  const completenessPct = applicableCells > 0 ? Number(((knownCells / applicableCells) * 100).toFixed(2)) : 0;
-  const evidenceCoveragePct =
-    applicableCells > 0 ? Number(((evidenceSupportedCells / applicableCells) * 100).toFixed(2)) : 0;
+  const substantiveApplicableCells = substantiveKnownCells + substantiveUnavailableCells;
+  const administrativeApplicableCells = administrativeKnownCells + administrativeUnavailableCells;
+
+  const substantiveCompletenessPct =
+    substantiveApplicableCells > 0
+      ? Number(((substantiveKnownCells / substantiveApplicableCells) * 100).toFixed(2))
+      : 0;
+  const administrativeCompletenessPct =
+    administrativeApplicableCells > 0
+      ? Number(((administrativeKnownCells / administrativeApplicableCells) * 100).toFixed(2))
+      : 0;
+  const legacyOverallCompletenessPct =
+    applicableCells > 0 ? Number(((knownCells / applicableCells) * 100).toFixed(2)) : 0;
+  const providersWithCurrentSourcesPct =
+    active.length > 0 ? Number(((providersWithCurrentSources / active.length) * 100).toFixed(2)) : 0;
+  const providerLevelSourceProxyPct =
+    substantiveApplicableCells > 0
+      ? Number(((knownSubstantiveFieldsOnProvidersWithCurrentSources / substantiveApplicableCells) * 100).toFixed(2))
+      : 0;
 
   return {
     totalProviders: providers.length,
     activeProviders: active.length,
+    inactiveProviders,
+    uncertainProviders,
+    historicalProviders,
     inactiveOrUncertainProviders,
     activePrograms,
+    substantiveKnownCells,
+    substantiveUnavailableCells,
+    substantiveNotApplicableCells,
+    substantiveApplicableCells,
+    substantiveCompletenessPct,
+    administrativeKnownCells,
+    administrativeUnavailableCells,
+    administrativeApplicableCells,
+    administrativeCompletenessPct,
     totalCells,
     applicableCells,
     knownCells,
     unavailableCells,
     notApplicableCells,
-    completenessPct,
-    evidenceSupportedCells,
-    evidenceCoveragePct,
+    legacyOverallCompletenessPct,
+    providersWithCurrentSources,
+    providersWithCurrentSourcesPct,
+    knownSubstantiveFieldsOnProvidersWithCurrentSources,
+    providerLevelSourceProxyPct,
+    claimLevelEvidenceCoverage: {
+      measured: false,
+      status: "not-measured",
+      supportedClaims: null,
+      coveragePct: null,
+      note: "Source supports paths map coarse top-level sections rather than individual comparison cells; claim-level evidence coverage is not measured.",
+    },
   };
 }
 

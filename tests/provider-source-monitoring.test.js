@@ -1,8 +1,13 @@
+import { execFileSync } from "node:child_process";
 import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
+import {
+  persistDurableState,
+  restoreDurableState,
+} from "../src/lib/provider-monitoring/gitState.ts";
 import {
   classifyChangePriority,
   extractAndFingerprintHtml,
@@ -76,8 +81,8 @@ test("extractAndFingerprintHtml detects JS-dependent shells and anti-bot challen
 
 test("discoverActiveProviderSources deduplicates URLs across active providers", () => {
   const discovered = discoverActiveProviderSources(path.resolve("src/content/providers"));
-  assert.equal(discovered.activeProvidersCount, 105);
-  assert.equal(discovered.activeProgramsCount, 145);
+  assert.equal(discovered.activeProvidersCount, 104);
+  assert.equal(discovered.activeProgramsCount, 144);
   const uniqueUrls = new Set(discovered.sources.map((s) => s.url));
   assert.equal(uniqueUrls.size, discovered.sources.length);
   assert.ok(discovered.sources.length >= 300);
@@ -233,4 +238,326 @@ test("monitoring durability: cache miss with backup, unrecoverable loss, total o
   assert.equal(r5.baselineStatus, "unrecoverable-baseline-loss");
   assert.ok(r5.baselineRecoveryNote?.includes("no recoverable backup"));
   assert.equal(r5.outstandingReviewItems, 2);
+});
+
+test("durable Git-backed monitoring state passes all 10 cross-run and failure simulations", async () => {
+  const tmpRoot = fs.mkdtempSync(path.join(os.tmpdir(), "frd-git-state-sim-"));
+  const remoteDir = path.join(tmpRoot, "remote.git");
+  const seedRepo = path.join(tmpRoot, "seed");
+  const providersDir = path.join(tmpRoot, "providers");
+  fs.mkdirSync(providersDir, { recursive: true });
+
+  const makeProvider = (slug, name, url) => `meta:
+  id: prov_${slug === "alpha" ? "900001" : "900002"}
+  schema_version: 2
+  created_at: "2026-12-01"
+  created_by: user_000001
+  modified_at: "2026-12-01"
+  modified_by: user_000001
+  deleted: false
+  deleted_at: null
+  deleted_by: null
+  deletion_reason: null
+identity:
+  name: "${name}"
+  slug: "${slug}"
+  legal_name: null
+  aliases: []
+  website: "${url}"
+  fundraising_url: "${url}"
+  logo: null
+classification:
+  methods: ["product-sales"]
+  products_services: []
+  organizations: ["schools"]
+programs:
+  - id: prog_${slug === "alpha" ? "900001" : "900002"}
+    name: "${name} Program"
+    slug: "${slug}-program"
+    method: "product-sales"
+    products_services: []
+    channels: ["online"]
+    online_ordering: true
+    fulfillment: ["ship-to-home"]
+    inventory_model: "no-inventory"
+    upfront_cost: "none"
+    ease_to_raise: "easy"
+    summary: "Test"
+    economics_mode: "program-specific"
+    economics:
+      status: "researched-unknown"
+      arrangements: []
+      notes: []
+    requirements:
+      status: "researched-unknown"
+      legal_status: []
+      age_range: null
+      grade_range: null
+      participation_requirements: []
+      minimum_group_size: null
+      minimum_order: null
+      minimum_sales: null
+      other_restrictions: []
+      editorial_summary: null
+    timing:
+      status: "researched-unknown"
+      notes: []
+    logistics:
+      status: "researched-unknown"
+      notes: []
+geography:
+  scope: ["us-nationwide"]
+  countries: ["US"]
+  states: []
+  regions: []
+  notes: null
+content:
+  summary: "Test"
+  how_it_works: "Test"
+  best_for: []
+  considerations: []
+status:
+  lifecycle: "active"
+  first_verified_at: "2026-12-01"
+  last_verified_at: "2026-12-01"
+  next_review_at: null
+  inactive_since: null
+  inactive_reason: null
+verification:
+  level: "verified"
+  review_status: "current"
+  completeness: "standard"
+  first_researched_at: "2026-12-01"
+  reviewed_by: "Test"
+  verified_by: "Test"
+  sources:
+    - id: src_${slug === "alpha" ? "900001" : "900002"}
+      type: "official-website"
+      url: "${url}"
+      title: "${name}"
+      checked_at: "2026-12-01"
+      status: "current"
+      supports:
+        - path: "programs"
+          status: "current"
+          notes: null
+      notes: null
+provenance:
+  discovered_via: ["editorial-research"]
+  intake_origins: ["internal-research"]
+  legacy:
+    listed: false
+    name: null
+    url: null
+commercial_research:
+  affiliate_status: "unknown"
+  affiliate_program_url: null
+  affiliate_network: null
+  commission_structure: null
+  cookie_duration_days: null
+  eligibility_requirements: null
+  checked_at: null
+  approved_destination_url: null
+  internal_notes: null
+affiliation:
+  type: "none"
+  disclosure_required: false
+editorial:
+  featured: false
+`;
+  fs.writeFileSync(path.join(providersDir, "alpha.yaml"), makeProvider("alpha", "Alpha", "https://alpha.example.com/"), "utf8");
+  fs.writeFileSync(path.join(providersDir, "beta.yaml"), makeProvider("beta", "Beta", "https://beta.example.com/"), "utf8");
+
+  const git = (cwd, args) => execFileSync("git", args, { cwd, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] }).trim();
+  git(tmpRoot, ["init", "--bare", remoteDir]);
+  git(tmpRoot, ["clone", remoteDir, seedRepo]);
+  git(seedRepo, ["config", "user.name", "Test"]);
+  git(seedRepo, ["config", "user.email", "test@example.com"]);
+  fs.writeFileSync(path.join(seedRepo, "README.md"), "app repo\n", "utf8");
+  git(seedRepo, ["add", "README.md"]);
+  git(seedRepo, ["commit", "-m", "init main"]);
+  git(seedRepo, ["push", "origin", "HEAD:main"]);
+
+  // 5. Missing durable state without --init fails explicitly
+  const runner0 = path.join(tmpRoot, "runner0");
+  git(tmpRoot, ["clone", remoteDir, runner0]);
+  assert.throws(
+    () => restoreDurableState({
+      repoDir: runner0,
+      worktreeDir: path.join(runner0, ".tmp/wt"),
+      monitoringDir: path.join(runner0, "reports/monitoring"),
+      allowInit: false,
+    }),
+    /does not exist/,
+  );
+
+  // 1. Initial state creation + 2. Successful monitoring run & durable state update
+  const runner1 = path.join(tmpRoot, "runner1");
+  git(tmpRoot, ["clone", remoteDir, runner1]);
+  const r1MonDir = path.join(runner1, "reports/monitoring");
+  const initRes = restoreDurableState({
+    repoDir: runner1,
+    worktreeDir: path.join(runner1, ".tmp/wt"),
+    monitoringDir: r1MonDir,
+    allowInit: true,
+  });
+  assert.equal(initRes.mode, "initialized");
+
+  let phase = "baseline";
+  const fetchSim = async (url) => {
+    if (url.endsWith("/robots.txt")) return new Response("User-agent: *\nAllow: /\n", { status: 200 });
+    if (phase === "outage") throw new Error("Network down");
+    if (phase === "partial" && url.includes("beta")) return new Response("Not Found", { status: 404 });
+    const body = phase === "changed" && url.includes("alpha")
+      ? "<html><title>Alpha Fundraising</title><body><main><h1>Alpha Fundraising</h1><p>Schools and nonprofits earn 55% profit with zero upfront cost and fast two-week payout schedules nationwide.</p></main></body></html>"
+      : `<html><title>${url}</title><body><main><h1>Fundraising Program</h1><p>Schools and nonprofits earn 40% profit with zero upfront cost and standard four-week payout schedules.</p></main></body></html>`;
+    return new Response(body, { status: 200, headers: { "content-type": "text/html" } });
+  };
+
+  await runSourceMonitoring({
+    providersDir,
+    monitoringDir: r1MonDir,
+    fetchImpl: fetchSim,
+    domainDelayMs: 0,
+    now: () => new Date("2026-12-18T12:00:00Z"),
+  });
+  const persist1 = persistDurableState({
+    repoDir: runner1,
+    worktreeDir: path.join(runner1, ".tmp/wt"),
+    monitoringDir: r1MonDir,
+  });
+  assert.equal(persist1.pushed, true);
+
+  const branchFiles = git(tmpRoot, ["--git-dir", remoteDir, "ls-tree", "--name-only", "monitoring-state"]).split("\n");
+  assert.ok(!branchFiles.includes("README.md"));
+  assert.ok(branchFiles.includes("source-monitor-state.json"));
+
+  // 3. Fresh runner without cache + 4. Recovery of latest state & unresolved queue
+  phase = "changed";
+  const runner2 = path.join(tmpRoot, "runner2");
+  git(tmpRoot, ["clone", remoteDir, runner2]);
+  const r2MonDir = path.join(runner2, "reports/monitoring");
+  const restore2 = restoreDurableState({
+    repoDir: runner2,
+    worktreeDir: path.join(runner2, ".tmp/wt"),
+    monitoringDir: r2MonDir,
+  });
+  assert.equal(restore2.mode, "restored");
+  assert.equal(restore2.sourcesCount, 2);
+
+  const r2Report = await runSourceMonitoring({
+    providersDir,
+    monitoringDir: r2MonDir,
+    fetchImpl: fetchSim,
+    domainDelayMs: 0,
+    now: () => new Date("2026-12-19T12:00:00Z"),
+  });
+  assert.equal(r2Report.outstandingReviewItems, 1, `r2Report=${JSON.stringify(r2Report)}`);
+  const persist2 = persistDurableState({ repoDir: runner2, worktreeDir: path.join(runner2, ".tmp/wt"), monitoringDir: r2MonDir });
+  assert.equal(persist2.pushed, true, `persist2=${JSON.stringify(persist2)}`);
+
+  const runner3 = path.join(tmpRoot, "runner3");
+  git(tmpRoot, ["clone", remoteDir, runner3]);
+  const r3MonDir = path.join(runner3, "reports/monitoring");
+  const restore3 = restoreDurableState({
+    repoDir: runner3,
+    worktreeDir: path.join(runner3, ".tmp/wt"),
+    monitoringDir: r3MonDir,
+  });
+  assert.equal(restore3.openQueueItems, 1);
+
+  // 7. Partial source failure
+  phase = "partial";
+  const partialReport = await runSourceMonitoring({
+    providersDir,
+    monitoringDir: r3MonDir,
+    fetchImpl: fetchSim,
+    domainDelayMs: 0,
+    now: () => new Date("2026-12-20T12:00:00Z"),
+  });
+  assert.equal(partialReport.countsByClassification["broken-source"], 1);
+  persistDurableState({ repoDir: runner3, worktreeDir: path.join(runner3, ".tmp/wt"), monitoringDir: r3MonDir });
+
+  // 8. Total monitoring outage
+  phase = "outage";
+  const outageReport = await runSourceMonitoring({
+    providersDir,
+    monitoringDir: r3MonDir,
+    fetchImpl: fetchSim,
+    domainDelayMs: 0,
+    now: () => new Date("2026-12-21T12:00:00Z"),
+  });
+  assert.ok(outageReport.outstandingReviewItems >= 2);
+  persistDurableState({ repoDir: runner3, worktreeDir: path.join(runner3, ".tmp/wt"), monitoringDir: r3MonDir });
+
+  // 9. Interrupted state update
+  fs.writeFileSync(path.join(r3MonDir, "source-monitor-state.json"), "{broken", "utf8");
+  fs.writeFileSync(path.join(r3MonDir, "source-monitor-state.bak.json"), "{broken", "utf8");
+  assert.throws(
+    () => persistDurableState({ repoDir: runner3, worktreeDir: path.join(runner3, ".tmp/wt"), monitoringDir: r3MonDir }),
+    /missing or corrupt/,
+  );
+
+  // 10. Concurrent / conflicting state updates
+  const runnerA = path.join(tmpRoot, "runnerA");
+  const runnerB = path.join(tmpRoot, "runnerB");
+  git(tmpRoot, ["clone", remoteDir, runnerA]);
+  git(tmpRoot, ["clone", remoteDir, runnerB]);
+  const monA = path.join(runnerA, "reports/monitoring");
+  const monB = path.join(runnerB, "reports/monitoring");
+  restoreDurableState({ repoDir: runnerA, worktreeDir: path.join(runnerA, ".tmp/wt"), monitoringDir: monA });
+  restoreDurableState({ repoDir: runnerB, worktreeDir: path.join(runnerB, ".tmp/wt"), monitoringDir: monB });
+
+  phase = "baseline";
+  await runSourceMonitoring({ providersDir, monitoringDir: monA, fetchImpl: fetchSim, domainDelayMs: 0, now: () => new Date("2026-12-22T12:00:00Z") });
+  await runSourceMonitoring({ providersDir, monitoringDir: monB, fetchImpl: fetchSim, domainDelayMs: 0, now: () => new Date("2026-12-22T13:00:00Z") });
+  const pushA = persistDurableState({ repoDir: runnerA, worktreeDir: path.join(runnerA, ".tmp/wt"), monitoringDir: monA });
+  const pushB = persistDurableState({ repoDir: runnerB, worktreeDir: path.join(runnerB, ".tmp/wt"), monitoringDir: monB });
+  assert.equal(pushA.pushed, true);
+  assert.equal(pushB.pushed, true);
+  assert.equal(pushB.reconciledConcurrentUpdate, true);
+
+  // 6. Corrupt durable state (primary corrupt -> backup; both corrupt -> explicit fail)
+  const runnerCorrupt = path.join(tmpRoot, "runnerCorrupt");
+  git(tmpRoot, ["clone", remoteDir, runnerCorrupt]);
+  const wtCorrupt = path.join(runnerCorrupt, ".tmp/wt");
+  restoreDurableState({ repoDir: runnerCorrupt, worktreeDir: wtCorrupt, monitoringDir: path.join(runnerCorrupt, "reports/monitoring") });
+  fs.writeFileSync(path.join(wtCorrupt, "source-monitor-state.json"), "{corrupt", "utf8");
+  git(wtCorrupt, ["add", "source-monitor-state.json"]);
+  git(wtCorrupt, ["commit", "-m", "corrupt primary"]);
+  git(wtCorrupt, ["push", "origin", "HEAD:refs/heads/monitoring-state"]);
+
+  const runnerBackupOk = path.join(tmpRoot, "runnerBackupOk");
+  git(tmpRoot, ["clone", remoteDir, runnerBackupOk]);
+  const backupRestore = restoreDurableState({
+    repoDir: runnerBackupOk,
+    worktreeDir: path.join(runnerBackupOk, ".tmp/wt"),
+    monitoringDir: path.join(runnerBackupOk, "reports/monitoring"),
+  });
+  assert.equal(backupRestore.mode, "restored-from-backup");
+
+  fs.writeFileSync(path.join(wtCorrupt, "source-monitor-state.bak.json"), "{corrupt", "utf8");
+  git(wtCorrupt, ["add", "source-monitor-state.bak.json"]);
+  git(wtCorrupt, ["commit", "-m", "corrupt backup too"]);
+  git(wtCorrupt, ["push", "origin", "HEAD:refs/heads/monitoring-state"]);
+
+  const runnerBothCorrupt = path.join(tmpRoot, "runnerBothCorrupt");
+  git(tmpRoot, ["clone", remoteDir, runnerBothCorrupt]);
+  assert.throws(
+    () => restoreDurableState({
+      repoDir: runnerBothCorrupt,
+      worktreeDir: path.join(runnerBothCorrupt, ".tmp/wt"),
+      monitoringDir: path.join(runnerBothCorrupt, "reports/monitoring"),
+    }),
+    /missing or corrupt/,
+  );
+
+  const workflow = fs.readFileSync(".github/workflows/provider-source-monitoring.yml", "utf8");
+  assert.match(workflow, /contents:\s*write/);
+  assert.match(workflow, /sync-monitoring-state\.ts restore/);
+  assert.match(workflow, /sync-monitoring-state\.ts persist/);
+  assert.doesNotMatch(workflow, /actions\/cache/);
+  assert.doesNotMatch(workflow, /^\s*push:/m);
+
+  fs.rmSync(tmpRoot, { recursive: true, force: true });
 });

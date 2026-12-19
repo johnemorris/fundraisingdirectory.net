@@ -19,7 +19,7 @@ export async function getLocalIndex(): Promise<LocalIndex> {
   if(files.some(file=>file.data.locations.some(l=>l.provider_slug!==file.data.provider_slug))) throw new Error('Location file brand mismatch');
   validateLocalReferences(providers,locations);
   const programs=providers.flatMap(provider=>provider.programs.flatMap(program=>{
-    if(program.local_discovery?.program_status==='unverified')return [];
+    if((program.lifecycle ?? 'active') !== 'active' || program.local_discovery?.program_status==='unverified')return [];
     const national=program.local_discovery?.reach==='national-online' || (!program.local_discovery && !program.geographic_restriction?.location_participation_required && provider.geography.scope.includes('us-nationwide') && program.channels.includes('online') && ['direct-donations','crowdfunding','peer-to-peer','grant-seeking'].includes(program.method));
     if(!national&&!program.local_discovery) return [];
     const economics=resolveProgramEconomics(provider,program,{includeExpired:true});
