@@ -460,7 +460,7 @@ editorial:
   assert.equal(persist2.pushed, true, `persist2=${JSON.stringify(persist2)}`);
 
   const runner3 = path.join(tmpRoot, "runner3");
-  git(tmpRoot, ["clone", remoteDir, runner3]);
+  cloneWithLocalIdentity(runner3);
   const r3MonDir = path.join(runner3, "reports/monitoring");
   const restore3 = restoreDurableState({
     repoDir: runner3,
@@ -504,8 +504,8 @@ editorial:
   // 10. Concurrent / conflicting state updates
   const runnerA = path.join(tmpRoot, "runnerA");
   const runnerB = path.join(tmpRoot, "runnerB");
-  git(tmpRoot, ["clone", remoteDir, runnerA]);
-  git(tmpRoot, ["clone", remoteDir, runnerB]);
+  cloneWithLocalIdentity(runnerA);
+  cloneWithLocalIdentity(runnerB);
   const monA = path.join(runnerA, "reports/monitoring");
   const monB = path.join(runnerB, "reports/monitoring");
   restoreDurableState({ repoDir: runnerA, worktreeDir: path.join(runnerA, ".tmp/wt"), monitoringDir: monA });
@@ -522,7 +522,7 @@ editorial:
 
   // 6. Corrupt durable state (primary corrupt -> backup; both corrupt -> explicit fail)
   const runnerCorrupt = path.join(tmpRoot, "runnerCorrupt");
-  git(tmpRoot, ["clone", remoteDir, runnerCorrupt]);
+  cloneWithLocalIdentity(runnerCorrupt);
   const wtCorrupt = path.join(runnerCorrupt, ".tmp/wt");
   restoreDurableState({ repoDir: runnerCorrupt, worktreeDir: wtCorrupt, monitoringDir: path.join(runnerCorrupt, "reports/monitoring") });
   fs.writeFileSync(path.join(wtCorrupt, "source-monitor-state.json"), "{corrupt", "utf8");
@@ -531,7 +531,7 @@ editorial:
   git(wtCorrupt, ["push", "origin", "HEAD:refs/heads/monitoring-state"]);
 
   const runnerBackupOk = path.join(tmpRoot, "runnerBackupOk");
-  git(tmpRoot, ["clone", remoteDir, runnerBackupOk]);
+  cloneWithLocalIdentity(runnerBackupOk);
   const backupRestore = restoreDurableState({
     repoDir: runnerBackupOk,
     worktreeDir: path.join(runnerBackupOk, ".tmp/wt"),
@@ -545,7 +545,7 @@ editorial:
   git(wtCorrupt, ["push", "origin", "HEAD:refs/heads/monitoring-state"]);
 
   const runnerBothCorrupt = path.join(tmpRoot, "runnerBothCorrupt");
-  git(tmpRoot, ["clone", remoteDir, runnerBothCorrupt]);
+  cloneWithLocalIdentity(runnerBothCorrupt);
   assert.throws(
     () => restoreDurableState({
       repoDir: runnerBothCorrupt,
