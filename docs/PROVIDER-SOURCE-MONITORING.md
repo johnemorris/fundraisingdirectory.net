@@ -55,18 +55,24 @@ npm run providers:monitor -- --dry-run --limit 10
 Cross-run persistence uses a dedicated orphan Git branch (`monitoring-state`) managed via an isolated Git worktree (`.tmp/monitoring-state-worktree`) by `scripts/sync-monitoring-state.ts` and `src/lib/provider-monitoring/gitState.ts`.
 
 - **No cache dependency:** GitHub Actions cache is no longer used for state persistence.
-- **Deployment-trigger protection:** `monitoring-state` is an orphan branch containing only monitoring JSON/Markdown files (no application code, no `package.json`, no `astro.config.*`). Commits include `[skip ci]`, and `provider-source-monitoring.yml` triggers only on `schedule` and `workflow_dispatch` (never `push`). Configure Cloudflare Pages branch build exclusions to exclude `monitoring-state` from preview builds.
+- **Deployment-trigger protection:** `monitoring-state` is an orphan branch containing only monitoring JSON/Markdown files (no application code, no `package.json`, no `astro.config.*`). Commits include `[skip ci]`, and `provider-source-monitoring.yml` triggers only on `schedule` and `workflow_dispatch` (never `push`). Configure **Cloudflare Workers Builds** branch build exclusions to exclude `monitoring-state` from all automated builds.
+- **GitHub Actions permissions & branch protection:** The monitoring workflow requires `permissions: contents: write` to push updates to `origin/monitoring-state`. Keep `main` branch protection strict, and ensure repository/ruleset protections do not block the workflow from pushing fast-forward commits to `monitoring-state` (never use `--force`).
 - **Concurrency & history safety:** Pushes never use `--force`. Non-fast-forward updates trigger a fetch, per-URL timestamp merge + review-queue reconciliation, and fast-forward commit on top of `origin/monitoring-state`.
 
 ### Production Initialization & Activation Procedure
 
-Do **not** initialize `origin/monitoring-state` until authorized for production:
+Do **not** initialize `origin/monitoring-state` until authorized for production. Follow this exact initialization order:
 
-1. From an authorized clean checkout of `main` (with the verified baseline in `reports/monitoring/`):
+1. **Configure Cloudflare Workers Builds exclusions first:** Exclude `monitoring-state` in Cloudflare Workers Builds settings (production branch remains `main`) so pushing `monitoring-state` never triggers a Worker build or preview deployment.
+2. **Verify GitHub Actions permissions and branch rules:** Confirm `provider-source-monitoring.yml` has `contents: write` and that `monitoring-state` is writable by GitHub Actions while `main` remains protected.
+3. **Initialize from an authorized clean checkout of `main`** (with the verified baseline in `reports/monitoring/`):
    ```bash
    node scripts/sync-monitoring-state.ts restore --init
    node scripts/sync-monitoring-state.ts persist
    ```
-2. Verify `origin/monitoring-state` exists on GitHub and contains only the 7 monitoring files (`source-monitor-state.json`, `source-monitor-state.bak.json`, `manual-review-queue.json`, `manual-review-queue.bak.json`, `manual-review-queue.md`, `weekly-maintenance-report.json`, `weekly-maintenance-report.md`).
-3. Confirm Cloudflare Pages does not build or deploy `monitoring-state` (set branch exclusion / production branch = `main`).
-4. Trigger `Provider Source Monitoring` via `workflow_dispatch` (e.g. `limit: 5`) and confirm `Restore durable monitoring state` and `Persist updated monitoring state` succeed without `--init`.
+4. **Verify persistence on `origin/monitoring-state`:** Confirm `origin/monitoring-state` exists on GitHub and contains only the 7 monitoring files (`source-monitor-state.json`, `source-monitor-state.bak.json`, `manual-review-queue.json`, `manual-review-queue.bak.json`, `manual-review-queue.md`, `weekly-maintenance-report.json`, `weekly-maintenance-report.md`).
+5. **Run a limited `workflow_dispatch` check:** Trigger `Provider Source Monitoring` manually with a small limit (e.g., `limit: 5`) and confirm both `Restore durable monitoring state` and `Persist updated monitoring state` succeed without `--init`, and that a new commit appears on `origin/monitoring-state` without triggering a Cloudflare Workers Build.
+6. **Failure and recovery procedures:**
+   - If `source-monitor-state.json` or `manual-review-queue.json` is corrupt, `restoreDurableState` automatically falls back to the `.bak.json` file and records a recovery note.
+   - If both primary and backup files are corrupt or `origin/monitoring-state` is missing without `--init`, the run fails closed to prevent silent baseline overwrites; inspect `origin/monitoring-state` history and restore a known-good commit before re-running.
+   - To pause monitoring immediately, disable `Provider Source Monitoring` in GitHub Actions (**Actions → Provider Source Monitoring → Disable workflow**).

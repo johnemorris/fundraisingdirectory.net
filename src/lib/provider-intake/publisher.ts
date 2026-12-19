@@ -99,26 +99,79 @@ function mergeSupportedClaims(existing: Record<string, any>[], incoming: Record<
   return output;
 }
 
+const CANONICAL_SOURCE_REDIRECT_ALIASES = new Map<string, string>([
+  [
+    "https://help.givebutter.com/en/articles/17234450-how-to-manage-your-event-tickets",
+    "https://help.givebutter.com/en/articles/17234450-how-to-manage-your-event-tickets-in-the-givebutter-portal",
+  ],
+]);
+
+function normalizeSourceComparisonUrl(url: string | undefined | null): string {
+  if (!url) return "";
+  try {
+    const parsed = new URL(url.trim());
+    parsed.protocol = parsed.protocol.toLowerCase();
+    parsed.hostname = parsed.hostname.toLowerCase();
+    return parsed.toString();
+  } catch {
+    return url.trim();
+  }
+}
+
+export function resolveCanonicalSourceUrl(url: string | undefined | null): string {
+  const normalized = normalizeSourceComparisonUrl(url);
+  return CANONICAL_SOURCE_REDIRECT_ALIASES.get(normalized) ?? normalized;
+}
+
+function isOlderOrEqualCheckDate(incoming: string | undefined, existing: string | undefined): boolean {
+  if (!incoming || !existing) return false;
+  return incoming <= existing;
+}
+
 function mergeSources(existing: Record<string, any>[], incoming: Record<string, any>[], nextSourceId: () => string) {
   const output = structuredClone(existing);
   incoming.forEach((source) => {
-    const index = output.findIndex((current) => source.id ? current.id === source.id : current.url === source.url);
+    const incomingCanonicalUrl = resolveCanonicalSourceUrl(source.url);
+    const index = output.findIndex((current) => {
+      if (source.id && current.id === source.id) return true;
+      return Boolean(incomingCanonicalUrl) && resolveCanonicalSourceUrl(current.url) === incomingCanonicalUrl;
+    });
     if (index >= 0) {
+      const current = output[index];
       const patch = canonicalSourcePatch(source);
+      const isRedirectAlias = Boolean(source.url)
+        && normalizeSourceComparisonUrl(source.url) !== normalizeSourceComparisonUrl(current.url)
+        && incomingCanonicalUrl === resolveCanonicalSourceUrl(current.url);
+      if (isRedirectAlias) {
+        // Preserve canonical URL and avoid letting older redirect-alias snapshots overwrite newer corrections.
+        delete patch.url;
+        if (isOlderOrEqualCheckDate(source.checked_at, current.checked_at)) {
+          delete patch.title;
+          delete patch.checked_at;
+          delete patch.status;
+          delete patch.notes;
+        }
+      }
       if (source.supports !== undefined) {
         patch.supports = source.supports_mode === "replace"
           ? structuredClone(source.supports)
-          : mergeSupportedClaims(output[index].supports, source.supports);
+          : mergeSupportedClaims(current.supports, source.supports);
       }
-      output[index] = mergeProvided(output[index], patch);
+      output[index] = mergeProvided(current, patch);
     }
-    else output.push(mergeProvided({
-      id: nextSourceId(),
-      title: null,
-      status: "current",
-      supports: [],
-      notes: null,
-    }, canonicalSourcePatch(source)));
+    else {
+      const patch = canonicalSourcePatch(source);
+      if (incomingCanonicalUrl && incomingCanonicalUrl !== normalizeSourceComparisonUrl(source.url)) {
+        patch.url = incomingCanonicalUrl;
+      }
+      output.push(mergeProvided({
+        id: nextSourceId(),
+        title: null,
+        status: "current",
+        supports: [],
+        notes: null,
+      }, patch));
+    }
   });
   return output;
 }

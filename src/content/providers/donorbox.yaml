@@ -146,7 +146,8 @@ programs:
           caveats:
             - "Fee is capped at $5 per transaction"
       notes:
-        - "Donors may be offered the option to cover platform and processing fees. Pro and Premium plans use different subscription and platform-fee terms."
+        - "Platform fees (Donorbox) and payment-processing fees (Stripe/PayPal) are separate charges. Standard plan platform fees are 2.95% (donation forms, fundraising pages, QuickDonate, organization peer-to-peer, crowdfunding) or 3.95% (event ticketing, memberships, supporter peer-to-peer); Pro ($150/month) lowers platform fees to 1.75%–2%, and Premium lowers them to 1.6%–2%."
+        - "US registered nonprofit payment-processing fees (separate from platform fees): Stripe cards/digital wallets 2.2% + $0.30 (non-AMEX), Stripe ACH 0.8% (capped at $5), PayPal/Venmo 1.99% + $0.49 (non-AMEX). Donors may be offered the option to cover fees."
     requirements:
       status: "known"
       legal_status: []
@@ -224,7 +225,7 @@ content:
 status:
   lifecycle: "active"
   first_verified_at: "2026-09-20"
-  last_verified_at: "2026-09-20"
+  last_verified_at: "2026-12-18"
   next_review_at: null
   inactive_since: null
   inactive_reason: null
@@ -240,12 +241,12 @@ verification:
       type: "terms-or-fees"
       url: "https://donorbox.org/plans/pricing"
       title: "Donorbox Pricing"
-      checked_at: "2026-09-20"
+      checked_at: "2026-12-18"
       status: "current"
       supports:
         - path: "programs.donorbox-fundraising-platform.economics"
           status: "current"
-          notes: null
+          notes: "Distinguishes Donorbox platform fees (Standard 2.95%/3.95%, Pro 1.75%–2%, Premium 1.6%–2%) from US registered nonprofit processor fees (Stripe 2.2% + $0.30 cards/wallets, 0.8% ACH capped at $5; PayPal/Venmo 1.99% + $0.49)."
         - path: "geography"
           status: "current"
           notes: null

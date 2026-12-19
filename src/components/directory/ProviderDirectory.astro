@@ -796,10 +796,34 @@ const breadcrumbs = schoolCategory
     .directory-compare-bar {
       width: 100%;
 
-      .button {
-        flex: 1 1 0;
+      .compare-split {
+        flex: 1 1 auto;
         min-width: 0;
-        padding: 0 0.5rem;
+        max-width: 100%;
+
+        .compare-open-button {
+          flex: 1 1 auto;
+          min-width: 0;
+          white-space: normal;
+          text-align: center;
+          line-height: 1.2;
+          padding: 0.35rem 0.55rem;
+          font-size: 0.76rem;
+        }
+
+        .compare-menu-toggle {
+          flex: 0 0 2.5rem;
+          min-width: 2.5rem;
+          min-height: 2.5rem;
+          padding: 0;
+        }
+      }
+
+      .compare-clear-button {
+        flex: 0 1 auto;
+        min-width: 0;
+        min-height: 2.5rem;
+        padding: 0 0.65rem;
         font-size: 0.76rem;
       }
     }

@@ -1,12 +1,12 @@
 # Provider Data Integrity & Enrichment — Before-and-After Report (2026-12-18)
 
-- **Total provider records:** 106 (Active: 104, Inactive: 1, Uncertain: 1)
+- **Total provider records:** 106 (Active: 104, Inactive: 2, Uncertain: 0)
 - **Active fundraising programs audited:** 144
-- **Substantive data completeness (primary metric):** **80.14%** (1356 / 1692)
+- **Substantive data completeness (primary metric):** **79.49%** (1349 / 1697)
 - **Administrative metadata completeness:** **100%** (312 / 312)
-- **Legacy overall completeness (includes admin metadata):** **83.23%** (1668 / 2004)
-- **Providers with current sources:** 104 / 104 (100%)
-- **Known substantive fields on providers with current sources (provider-level proxy):** 1356 / 1692 (80.14%)
+- **Legacy overall completeness (includes admin metadata):** **82.68%** (1661 / 2009)
+- **Providers with current sources:** 103 / 104 (99.04%)
+- **Known substantive fields on providers with current sources (provider-level proxy):** 1338 / 1697 (78.85%)
 - **Claim-level evidence coverage:** Not measured (Source supports paths map coarse top-level sections rather than individual comparison cells; claim-level evidence coverage is not measured.)
 - **Unassessed providers remaining:** 0 (down from 5)
 - **Providers queued for outreach:** 89
@@ -17,29 +17,29 @@
 |---|---:|---:|---:|---:|---:|
 | Original Baseline | 1517 | 603 | 505 | 2120 | **71.56%** |
 | Corrected Baseline (Applicability Fixed) | 1517 | 523 | 585 | 2040 | **74.36%** |
-| Current Legacy Overall State | 1668 | 336 | 596 | 2004 | **83.23%** |
+| Current Legacy Overall State | 1661 | 348 | 591 | 2009 | **82.68%** |
 
-- **Legacy Improvement vs. Original Baseline:** +11.67 percentage points
-- **Legacy Improvement vs. Corrected Baseline:** +8.87 percentage points (+151 populated cells)
-- **Research Disposition Coverage:** **87.82%**
+- **Legacy Improvement vs. Original Baseline:** +11.12 percentage points
+- **Legacy Improvement vs. Corrected Baseline:** +8.32 percentage points (+144 populated cells)
+- **Research Disposition Coverage:** **87.76%**
 
 ## Substantive Completeness by Comparison Section
 
 | Section | Known | Unavailable | Not Applicable | Substantive Completeness |
 |---|---:|---:|---:|---:|
 | Pricing and financial terms | 217 | 126 | 177 | 63.3% |
-| Timing and operations | 293 | 155 | 72 | 65.4% |
-| Eligibility and requirements | 216 | 0 | 200 | 100.0% |
+| Timing and operations | 290 | 159 | 71 | 64.6% |
+| Eligibility and requirements | 214 | 6 | 196 | 97.3% |
 | Fundraising methods | 252 | 0 | 60 | 100.0% |
 | Detailed program information | 180 | 47 | 85 | 79.3% |
-| Restrictions and exceptions | 198 | 8 | 2 | 96.1% |
+| Restrictions and exceptions | 196 | 10 | 2 | 95.1% |
 
 ## Substantive Completeness by Fundraising Method
 
 | Method | Providers | Known | Unavailable | N/A | Substantive Completeness |
 |---|---:|---:|---:|---:|---:|
-| `restaurant-business-partnerships` | 31 | 374 | 99 | 209 | 79.1% |
-| `product-sales` | 31 | 437 | 115 | 130 | 79.2% |
+| `restaurant-business-partnerships` | 31 | 369 | 109 | 204 | 77.2% |
+| `product-sales` | 31 | 432 | 122 | 128 | 78.0% |
 | `events-activities` | 25 | 327 | 91 | 132 | 78.2% |
 | `direct-donations` | 23 | 338 | 67 | 101 | 83.5% |
 | `crowdfunding` | 20 | 295 | 42 | 103 | 87.5% |
@@ -58,14 +58,18 @@
 | Attribute | Known | Unavailable | Not Applicable |
 |---|---:|---:|---:|
 | `minimum-commitment` | 22 | 74 | 8 |
-| `setup-lead-time` | 38 | 64 | 2 |
-| `payout-timing` | 39 | 59 | 6 |
+| `setup-lead-time` | 37 | 65 | 2 |
+| `payout-timing` | 38 | 60 | 6 |
 | `online-ordering` | 48 | 40 | 16 |
-| `fulfillment-time` | 14 | 32 | 58 |
+| `fulfillment-time` | 13 | 34 | 57 |
 | `proceeds-profit` | 56 | 25 | 23 |
 | `upfront-cost` | 87 | 17 | 0 |
 | `financial-conditions` | 94 | 8 | 2 |
 | `processing-fee` | 24 | 7 | 73 |
 | `inventory-model` | 28 | 7 | 69 |
 | `platform-fee` | 28 | 3 | 73 |
+| `legal-status` | 102 | 2 | 0 |
+| `age-grade` | 7 | 2 | 95 |
+| `group-size` | 1 | 2 | 101 |
+| `participation-restrictions` | 102 | 2 | 0 |
 

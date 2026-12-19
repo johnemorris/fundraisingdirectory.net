@@ -16,7 +16,7 @@ identity:
   legal_name: null
   aliases: []
   website: https://www.bojangles.com/
-  fundraising_url: https://www.bojangles.com/
+  fundraising_url: null
   logo: null
 classification:
   methods:
@@ -34,7 +34,7 @@ programs:
   - id: prog_510170
     name: Share Nights
     slug: share-nights
-    url: https://www.bojangles.com/
+    url: https://www.groupraise.com/bojangleschicken
     method: restaurant-business-partnerships
     products_services: []
     channels:
@@ -54,18 +54,18 @@ programs:
       reach: national-network
       markets:
         - wake-county-nc
-      booking_url: https://www.bojangles.com/
+      booking_url: https://www.groupraise.com/bojangleschicken
       scheduling:
         booking: required
         days: []
         time_blocks: []
-        notes: Coordinate with local franchise operator or GroupRaise where enabled.
-      seasonal_notes: Year-round
+        notes: Book via GroupRaise at participating locations or contact the local franchise operator.
+      seasonal_notes: Year-round (subject to local franchise availability)
       participation_notes: >-
-        Franchise-operated territories set local Share Night availability and coupon book participation (some locations
-        book via GroupRaise).
+        Franchise-operated territories set local Share Night availability; participating locations book group meals via
+        GroupRaise where enabled.
       source_ids:
-        - src_500017
+        - src_500018
       research_id: wc_017
     economics_mode: program-specific
     economics:
@@ -73,47 +73,34 @@ programs:
       arrangements: []
       notes: []
     requirements:
-      status: known
+      status: researched-unknown
       legal_status: []
       age_range: null
       grade_range: null
-      participation_requirements:
-        - Local schools; Youth sports teams; Clubs; Nonprofits
-        - Location-dependent.
+      participation_requirements: []
       minimum_group_size: null
       minimum_order: null
       minimum_sales: null
-      other_restrictions:
-        - >-
-          Franchise-operated territories set local Share Night availability and coupon book participation (some
-          locations book via GroupRaise).
-      editorial_summary: Local schools; Youth sports teams; Clubs; Nonprofits
+      other_restrictions: []
+      editorial_summary: null
     timing:
-      status: known
-      notes:
-        - Coordinate with local franchise operator or GroupRaise where enabled.
-        - Year-round
-      setup_lead_time:
-        minimum:
-          value: 30
-          unit: days
+      status: researched-unknown
+      notes: []
+      setup_lead_time: null
       campaign_duration: null
       fulfillment_time: null
       funds_available_time: null
       payout_time: null
       payout_schedules: []
     logistics:
-      status: known
-      notes:
-        - >-
-          Franchise-operated territories set local Share Night availability and coupon book participation (some
-          locations book via GroupRaise).
+      status: researched-unknown
+      notes: []
     outcomes:
       - cash
   - id: prog_510171
-    name: Bo Flavor Coupon Book Resale
+    name: Bo Flavor Coupon Book Resale (Regional SC Franchisee)
     slug: bo-flavor-coupon-book-resale
-    url: https://www.bojangles.com/
+    url: https://boflavor.com/community
     method: product-sales
     products_services: []
     channels:
@@ -125,26 +112,25 @@ programs:
     upfront_cost: none
     ease_to_raise: null
     summary: >-
-      Bo Flavor Coupon Book Resale. Franchise-operated territories set local Share Night availability and coupon book
-      participation (some locations book via GroupRaise).
+      Regional franchisee program offered by Bo Flavor Bojangles (Horry and Georgetown Counties, SC): $10 coupon books
+      with $120+ in Bo savings; not verified as a national program.
     local_discovery:
       participation_model: franchise-location-verified
       program_status: location-dependent
-      reach: national-network
-      markets:
-        - wake-county-nc
-      booking_url: https://www.bojangles.com/
+      reach: regional-network
+      markets: []
+      booking_url: https://boflavor.com/community
       scheduling:
         booking: required
         days: []
         time_blocks: []
-        notes: Coordinate with local franchise operator or GroupRaise where enabled.
-      seasonal_notes: Year-round
+        notes: Request via Bo Flavor's Bo Cares fundraiser form (Horry and Georgetown Counties, SC only).
+      seasonal_notes: Subject to regional franchisee availability
       participation_notes: >-
-        Franchise-operated territories set local Share Night availability and coupon book participation (some locations
-        book via GroupRaise).
+        Offered specifically by Bo Flavor Bojangles (C3K5 LLC) across 12 locations in Horry and Georgetown Counties, SC;
+        their site explicitly directs groups outside those counties to bojangles.com.
       source_ids:
-        - src_500017
+        - src_500019
       research_id: wc_017
     economics_mode: program-specific
     economics:
@@ -152,26 +138,19 @@ programs:
       arrangements: []
       notes: []
     requirements:
-      status: known
+      status: researched-unknown
       legal_status: []
       age_range: null
       grade_range: null
-      participation_requirements:
-        - Local schools; Youth sports teams; Clubs; Nonprofits
-        - Location-dependent.
+      participation_requirements: []
       minimum_group_size: null
       minimum_order: null
       minimum_sales: null
-      other_restrictions:
-        - >-
-          Franchise-operated territories set local Share Night availability and coupon book participation (some
-          locations book via GroupRaise).
-      editorial_summary: Local schools; Youth sports teams; Clubs; Nonprofits
+      other_restrictions: []
+      editorial_summary: null
     timing:
-      status: known
-      notes:
-        - Coordinate with local franchise operator or GroupRaise where enabled.
-        - Year-round
+      status: researched-unknown
+      notes: []
       setup_lead_time: null
       campaign_duration: null
       fulfillment_time: null
@@ -179,11 +158,8 @@ programs:
       payout_time: null
       payout_schedules: []
     logistics:
-      status: known
-      notes:
-        - >-
-          Franchise-operated territories set local Share Night availability and coupon book participation (some
-          locations book via GroupRaise).
+      status: researched-unknown
+      notes: []
     outcomes:
       - cash
 geography:
@@ -217,23 +193,45 @@ status:
   inactive_reason: null
 verification:
   level: partially-verified
-  review_status: current
+  review_status: needs-recheck
   completeness: standard
   first_researched_at: '2026-11-26'
   reviewed_by: Wake County supplied research
   verified_by: null
   sources:
     - id: src_500017
-      type: official-program
+      type: official-website
       url: https://www.bojangles.com/
-      title: 'Bojangles: program source supplied by Wake County research'
-      checked_at: '2026-11-26'
+      title: Bojangles official website (corporate fundraising terms not publicly verified)
+      checked_at: '2026-12-18'
+      status: needs-recheck
+      supports:
+        - path: identity
+          status: current
+          notes: Official corporate domain; automated checks return HTTP 403 and no corporate-wide fundraising terms page was verified.
+      notes: Retained as corporate domain identity only; does not substantiate national fundraising terms.
+    - id: src_500018
+      type: reputable-third-party
+      url: https://www.groupraise.com/bojangleschicken
+      title: GroupRaise — Bojangles Famous Chicken n' Biscuits Fundraisers
+      checked_at: '2026-12-18'
       status: current
       supports:
-        - path: programs
+        - path: programs.0
           status: current
-          notes: Imported from supplied research wc_017; brand program evidence does not confirm every store.
-      notes: Research inventory wc_017. Local participation and uncertain terms retain their qualifications.
+          notes: Confirms participating Bojangles locations book restaurant Share Night fundraisers (% of sales) through GroupRaise.
+      notes: Participation is location- and franchise-dependent; specific giveback percentages vary by location.
+    - id: src_500019
+      type: official-program-page
+      url: https://boflavor.com/community
+      title: Bo Flavor Bojangles — Bo Cares Fundraisers (Horry & Georgetown Counties, SC)
+      checked_at: '2026-12-18'
+      status: current
+      supports:
+        - path: programs.1
+          status: current
+          notes: Confirms regional SC franchisee offers $10 coupon books and Share Nights within Horry and Georgetown Counties, SC only.
+      notes: Regional franchisee evidence; must not be generalized to all Bojangles locations nationwide.
 provenance:
   discovered_via:
     - editorial-research

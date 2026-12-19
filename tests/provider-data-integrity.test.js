@@ -162,7 +162,7 @@ test("standardized unavailable display states distinguish Not disclosed, Pending
   assert.equal(snapRaise.cells["platform-fee"].value, "Contact provider");
   assert.equal(snapRaise.cells["platform-fee"].unavailableReason, "contact-provider");
   assert.equal(snapRaise.cells["proceeds-profit"].value, "Not applicable");
-  assert.equal(snapRaise.lastReviewedAt, "2026-12-17");
+  assert.equal(snapRaise.lastReviewedAt, "2026-12-18");
 
   const missingReview = structuredClone(loadProvider("double-good"));
   missingReview.status.last_verified_at = undefined;
@@ -178,29 +178,29 @@ test("comparison component renders unified review dates, disclaimer, and fixed c
   assert.match(compSource, /compare-unified-header/);
 });
 
-test("ANTI-13C: all active providers have valid review dates, Publix is inactive, and completeness/evidence metrics separate substantive vs admin", () => {
+test("ANTI-13E: all active providers have valid review dates, Publix & Harris Teeter are inactive, and completeness/evidence metrics separate substantive vs admin", () => {
   const allFiles = fs.readdirSync(PROVIDERS_DIR).filter((f) => f.endsWith(".yaml")).sort();
   const allProviders = allFiles.map((f) => yaml.load(fs.readFileSync(path.join(PROVIDERS_DIR, f), "utf8")));
   const summary = computeCanonicalCompleteness(allProviders);
 
   assert.equal(summary.totalProviders, 106);
   assert.equal(summary.activeProviders, 104);
-  assert.equal(summary.inactiveProviders, 1);
-  assert.equal(summary.uncertainProviders, 1);
+  assert.equal(summary.inactiveProviders, 2);
+  assert.equal(summary.uncertainProviders, 0);
   assert.equal(summary.inactiveOrUncertainProviders, 2);
   assert.equal(summary.activePrograms, 144);
-  assert.equal(summary.substantiveApplicableCells, 1692);
-  assert.equal(summary.substantiveKnownCells, 1356);
-  assert.equal(summary.substantiveCompletenessPct, 80.14);
+  assert.equal(summary.substantiveApplicableCells, 1697);
+  assert.equal(summary.substantiveKnownCells, 1349);
+  assert.equal(summary.substantiveCompletenessPct, 79.49);
   assert.equal(summary.administrativeApplicableCells, 312);
   assert.equal(summary.administrativeKnownCells, 312);
   assert.equal(summary.administrativeCompletenessPct, 100);
-  assert.equal(summary.applicableCells, 2004);
-  assert.equal(summary.knownCells, 1668);
-  assert.equal(summary.legacyOverallCompletenessPct, 83.23);
-  assert.equal(summary.providersWithCurrentSources, 104);
-  assert.equal(summary.providersWithCurrentSourcesPct, 100);
-  assert.equal(summary.knownSubstantiveFieldsOnProvidersWithCurrentSources, 1356);
+  assert.equal(summary.applicableCells, 2009);
+  assert.equal(summary.knownCells, 1661);
+  assert.equal(summary.legacyOverallCompletenessPct, 82.68);
+  assert.equal(summary.providersWithCurrentSources, 103);
+  assert.equal(summary.providersWithCurrentSourcesPct, 99.04);
+  assert.equal(summary.knownSubstantiveFieldsOnProvidersWithCurrentSources, 1338);
   assert.equal(summary.claimLevelEvidenceCoverage.measured, false);
   assert.equal(summary.claimLevelEvidenceCoverage.status, "not-measured");
 

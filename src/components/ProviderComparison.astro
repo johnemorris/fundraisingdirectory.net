@@ -1,8 +1,12 @@
 ---
-import type { CollectionEntry } from "astro:content";
+import { getCollection, type CollectionEntry } from "astro:content";
 import { COMPARISON_SECTIONS, structuredComparisonRecord } from "../data/providerComparison";
 interface Props { providers: CollectionEntry<"providers">[] }
 const records = Astro.props.providers.map(({ data }) => structuredComparisonRecord(data));
+const allCollection = await getCollection("providers");
+const inactiveProviders = allCollection
+  .filter(({ data }) => data.status.lifecycle === "inactive")
+  .map(({ data }) => ({ slug: data.identity.slug, name: data.identity.name }));
 ---
 <section class="comparison" aria-labelledby="comparison-title" data-compare-panel hidden>
   <div class="compare-panel-head">
@@ -13,6 +17,7 @@ const records = Astro.props.providers.map(({ data }) => structuredComparisonReco
     </div>
     <button type="button" class="button compare-collapse-button" data-compare-collapse>Collapse comparison</button>
   </div>
+  <p class="compare-inactive-notice" data-compare-inactive-notice role="status" aria-live="polite" hidden></p>
   <p class="compare-panel-note">Platform fees, processing fees, and product profits describe different economic models. Unavailable means a term could not be verified; Not applicable means the attribute does not apply.</p>
   <div class="compare-sections-wrap" data-compare-sections-wrap>
     <div class="compare-unified-header" data-compare-unified-header>
@@ -23,17 +28,25 @@ const records = Astro.props.providers.map(({ data }) => structuredComparisonReco
     <div class="compare-sections" data-compare-sections></div>
   </div>
   <noscript><p>Comparison requires JavaScript. Each provider profile includes program financial terms and source links.</p></noscript>
-  <script type="application/json" data-comparison-records set:html={JSON.stringify({ records, sections: COMPARISON_SECTIONS }).replaceAll("<", "\\u003c")} />
+  <script type="application/json" data-comparison-records set:html={JSON.stringify({ records, sections: COMPARISON_SECTIONS, inactiveProviders }).replaceAll("<", "\\u003c")} />
 </section>
 <script>
   import { cloneBrandLogo } from "../lib/brandLogo";
-  import { normalizeComparisonSelection } from "../lib/comparisonSelection";
+  import { resolveComparisonSelection, type InactiveComparisonProvider } from "../lib/comparisonSelection";
   import { formatProviderDate } from "../data/providerPresentation";
   import type { ComparisonCell, ComparisonSectionDef, StructuredComparisonRecord } from "../data/providerComparison";
 
   const payload = document.querySelector("[data-comparison-records]");
   if (payload) {
-    const { records, sections }: { records: StructuredComparisonRecord[]; sections: ComparisonSectionDef[] } = JSON.parse(payload.textContent ?? "{}");
+    const {
+      records,
+      sections,
+      inactiveProviders = [],
+    }: {
+      records: StructuredComparisonRecord[];
+      sections: ComparisonSectionDef[];
+      inactiveProviders?: InactiveComparisonProvider[];
+    } = JSON.parse(payload.textContent ?? "{}");
     const available = records.map((record) => record.slug);
     const controls = Array.from(document.querySelectorAll<HTMLInputElement>("[data-compare-slug]"));
     const panel = document.querySelector<HTMLElement>("[data-compare-panel]")!;
@@ -46,6 +59,7 @@ const records = Astro.props.providers.map(({ data }) => structuredComparisonReco
     const clearButton = document.querySelector<HTMLButtonElement>("[data-compare-clear]");
     const collapseButton = document.querySelector<HTMLButtonElement>("[data-compare-collapse]");
     const resultsSummary = document.querySelector<HTMLElement>("[data-compare-results-summary]");
+    const inactiveNoticeEl = document.querySelector<HTMLElement>("[data-compare-inactive-notice]");
     const titleHeading = document.querySelector<HTMLElement>("#comparison-title");
     const splitWrap = document.querySelector<HTMLElement>("[data-compare-split]");
     const menuToggle = document.querySelector<HTMLButtonElement>("[data-compare-menu-toggle]");
@@ -57,21 +71,26 @@ const records = Astro.props.providers.map(({ data }) => structuredComparisonReco
       const hasCompareQuery = params.has("compare");
       if (hasCompareQuery) {
         const raw = params.getAll("compare").flatMap((value) => value.split(","));
+        const resolved = resolveComparisonSelection(raw, available, inactiveProviders);
         return {
           hasCompareQuery: true,
-          list: normalizeComparisonSelection(raw, available),
+          list: resolved.selected,
+          inactiveNotice: resolved.notice,
         };
       }
       let stored: string[] = [];
       try { stored = JSON.parse(sessionStorage.getItem("fdn_compare") ?? "[]"); } catch { /* URL remains usable when storage is unavailable. */ }
+      const resolved = resolveComparisonSelection(Array.isArray(stored) ? stored : [], available, inactiveProviders);
       return {
         hasCompareQuery: false,
-        list: normalizeComparisonSelection(Array.isArray(stored) ? stored : [], available),
+        list: resolved.selected,
+        inactiveNotice: null as string | null,
       };
     };
 
     const initial = readSelectionFromLocation();
     let selected = initial.list;
+    let inactiveNotice = initial.inactiveNotice;
     let expanded = initial.hasCompareQuery && selected.length >= 2;
     let dropdownOpen = false;
     let hoverCloseTimer: number | undefined;
@@ -309,11 +328,18 @@ const records = Astro.props.providers.map(({ data }) => structuredComparisonReco
         clearButton.disabled = selected.length === 0;
       }
       if (status) {
-        status.textContent = selected.length === 0
+        const baseStatus = selected.length === 0
           ? ""
           : selected.length === 1
             ? "1 of 4 selected. Select at least 1 more provider to compare."
             : `${selected.length} of 4 selected. Ready to compare.`;
+        status.textContent = inactiveNotice && (!expanded || selected.length < 2)
+          ? [inactiveNotice, baseStatus].filter(Boolean).join(" ")
+          : baseStatus;
+      }
+      if (inactiveNoticeEl) {
+        inactiveNoticeEl.textContent = inactiveNotice ?? "";
+        inactiveNoticeEl.hidden = !inactiveNotice;
       }
       if (resultsSummary) {
         resultsSummary.textContent = `Comparing ${selected.length} of 4 selected providers.`;
@@ -418,6 +444,7 @@ const records = Astro.props.providers.map(({ data }) => structuredComparisonReco
 
     clearButton?.addEventListener("click", () => {
       selected = [];
+      inactiveNotice = null;
       expanded = false;
       setDropdownOpen(false);
       render();
@@ -441,6 +468,7 @@ const records = Astro.props.providers.map(({ data }) => structuredComparisonReco
   .compare-results-summary { margin: 0; color: var(--teal-dark); font-size: 0.9rem; font-weight: 650; }
   .compare-collapse-button { min-height: 2.5rem; padding: 0 0.9375rem; border: 1px solid var(--border-strong); border-radius: 0.625rem; background: var(--page-canvas); color: var(--ink); font-size: 0.84rem; font-weight: 650; cursor: pointer; }
   .compare-collapse-button:hover { border-color: var(--teal); color: var(--teal-dark); }
+  .compare-inactive-notice { margin: 0.75rem 0 0; padding: 0.625rem 0.875rem; border: 1px solid #d97706; border-radius: 0.625rem; background: #fffbeb; color: #78350f; font-size: 0.88rem; font-weight: 550; line-height: 1.5; }
   .compare-panel-note { margin: 0.75rem 0 1rem; color: var(--text-muted); font-size: 0.88rem; line-height: 1.55; }
   .compare-sections-wrap { --compare-attr-col: 22%; --compare-provider-col: calc((100% - 22%) / var(--compare-cols, 2)); display: grid; gap: 0.75rem; }
   .compare-unified-header { position: sticky; top: var(--compare-sticky-top, 8.75rem); z-index: 35; border: 1px solid var(--border-strong); border-radius: 0.75rem; background: var(--surface-elevated); box-shadow: 0 0.375rem 1rem rgba(7, 30, 48, 0.1); overflow: hidden; }

@@ -342,8 +342,13 @@
       ],
       "missingOtherKeys": [
         "setup-lead-time",
+        "fulfillment-time",
+        "legal-status",
+        "age-grade",
+        "group-size",
         "online-ordering",
-        "financial-conditions"
+        "financial-conditions",
+        "participation-restrictions"
       ],
       "unansweredQuestions": [
         "What percentage or dollar amount of qualifying sales does the fundraising group receive?",
@@ -351,6 +356,7 @@
         "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
         "How and when are fundraising proceeds paid out after the event or campaign closes?",
         "How far in advance must an organization apply or schedule an event?",
+        "What is the typical shipping or production timeline after orders close?",
         "Can supporters place qualifying orders online or via mobile app using a promo code?"
       ],
       "whyItMatters": [
@@ -359,12 +365,23 @@
         "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
         "Groups plan tournament deposits and school budgets around payout schedules.",
         "Coordinators need lead-time visibility to meet school calendar deadlines.",
+        "Organizers must coordinate supporter delivery expectations.",
         "Online ordering expands reach beyond in-person attendees."
       ],
       "researchAttempted": [
         {
           "url": "https://www.chick-fil-a.com/",
-          "checked_at": "2026-11-26",
+          "checked_at": "2026-12-18",
+          "status": "stale"
+        },
+        {
+          "url": "https://www.chick-fil-a.com/customer-support/who-we-are/giving-back/does-chick-fil-a-offer-fundraising-opportunities-to-help-organizations-raise-money",
+          "checked_at": "2026-12-18",
+          "status": "current"
+        },
+        {
+          "url": "https://www.cfarestaurant.com/celebration/fundraising",
+          "checked_at": "2026-12-18",
           "status": "current"
         }
       ]
@@ -959,14 +976,20 @@
         "payout-timing"
       ],
       "missingOtherKeys": [
+        "setup-lead-time",
         "fulfillment-time",
+        "legal-status",
+        "age-grade",
+        "group-size",
         "online-ordering",
-        "financial-conditions"
+        "financial-conditions",
+        "participation-restrictions"
       ],
       "unansweredQuestions": [
         "What percentage or dollar amount of qualifying sales does the fundraising group receive?",
         "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
         "How and when are fundraising proceeds paid out after the event or campaign closes?",
+        "How far in advance must an organization apply or schedule an event?",
         "What is the typical shipping or production timeline after orders close?",
         "Can supporters place qualifying orders online or via mobile app using a promo code?"
       ],
@@ -974,13 +997,24 @@
         "Prospective organizers need expected net proceeds to compare fundraising ROI across providers.",
         "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
         "Groups plan tournament deposits and school budgets around payout schedules.",
+        "Coordinators need lead-time visibility to meet school calendar deadlines.",
         "Organizers must coordinate supporter delivery expectations.",
         "Online ordering expands reach beyond in-person attendees."
       ],
       "researchAttempted": [
         {
           "url": "https://www.bojangles.com/",
-          "checked_at": "2026-11-26",
+          "checked_at": "2026-12-18",
+          "status": "needs-recheck"
+        },
+        {
+          "url": "https://www.groupraise.com/bojangleschicken",
+          "checked_at": "2026-12-18",
+          "status": "current"
+        },
+        {
+          "url": "https://boflavor.com/community",
+          "checked_at": "2026-12-18",
           "status": "current"
         }
       ]
@@ -1543,7 +1577,17 @@
       "researchAttempted": [
         {
           "url": "https://www.snapraise.com/engage/team-club-fundraising/",
-          "checked_at": "2026-12-17",
+          "checked_at": "2026-12-18",
+          "status": "stale"
+        },
+        {
+          "url": "https://snapraise.com/welcome/pricing/",
+          "checked_at": "2026-12-18",
+          "status": "current"
+        },
+        {
+          "url": "https://helpdesk.snapraise.com/when-will-i-receive-my-check",
+          "checked_at": "2026-12-18",
           "status": "current"
         }
       ]
@@ -1585,13 +1629,13 @@
       "researchAttempted": [
         {
           "url": "https://www.alpacachicken.com/donations/",
-          "checked_at": "2026-12-01",
-          "status": "current"
+          "checked_at": "2026-12-18",
+          "status": "needs-recheck"
         },
         {
           "url": "https://alpacachicken.force4good.com/apply",
-          "checked_at": "2026-12-01",
-          "status": "current"
+          "checked_at": "2026-12-18",
+          "status": "needs-recheck"
         }
       ]
     },
@@ -2072,6 +2116,51 @@
         {
           "url": "https://fundraising.jasonsdeli.com/",
           "checked_at": "2026-11-26",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "kendra-scott",
+      "name": "Kendra Scott",
+      "website": "https://www.kendrascott.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "restaurant-business-partnerships"
+      ],
+      "outreachPriority": "medium",
+      "outreachPriorityLabel": "Medium outreach priority",
+      "missingHighImpactKeys": [
+        "minimum-commitment",
+        "payout-timing"
+      ],
+      "missingOtherKeys": [],
+      "unansweredQuestions": [
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
+        "How and when are fundraising proceeds paid out after the event or campaign closes?"
+      ],
+      "whyItMatters": [
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
+        "Groups plan tournament deposits and school budgets around payout schedules."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://www.kendrascott.com/",
+          "checked_at": "2026-12-18",
+          "status": "current"
+        },
+        {
+          "url": "https://kscott.submittable.com/submit",
+          "checked_at": "2026-12-18",
+          "status": "current"
+        },
+        {
+          "url": "https://www.kendrascott.com/philanthropy.html",
+          "checked_at": "2026-12-18",
           "status": "current"
         }
       ]
@@ -2919,7 +3008,7 @@
       "researchAttempted": [
         {
           "url": "https://donorbox.org/plans/pricing",
-          "checked_at": "2026-09-20",
+          "checked_at": "2026-12-18",
           "status": "current"
         },
         {
@@ -2994,22 +3083,39 @@
       "missingHighImpactKeys": [
         "minimum-commitment"
       ],
-      "missingOtherKeys": [],
+      "missingOtherKeys": [
+        "setup-lead-time",
+        "fulfillment-time"
+      ],
       "unansweredQuestions": [
-        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?"
+        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
+        "How far in advance must an organization apply or schedule an event?",
+        "What is the typical shipping or production timeline after orders close?"
       ],
       "whyItMatters": [
-        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met."
+        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
+        "Coordinators need lead-time visibility to meet school calendar deadlines.",
+        "Organizers must coordinate supporter delivery expectations."
       ],
       "researchAttempted": [
         {
           "url": "https://www.doublegood.com/clubs-activities",
-          "checked_at": "2026-12-17",
+          "checked_at": "2026-12-18",
           "status": "current"
         },
         {
           "url": "https://www.doublegood.com/terms-and-conditions",
-          "checked_at": "2026-12-17",
+          "checked_at": "2026-12-18",
+          "status": "current"
+        },
+        {
+          "url": "https://www.doublegood.com/blog/fast-flexible-fundraising",
+          "checked_at": "2026-12-18",
+          "status": "current"
+        },
+        {
+          "url": "https://help.doublegood.com/payout-timing-and-replacement-checks",
+          "checked_at": "2026-12-18",
           "status": "current"
         }
       ]
@@ -3520,47 +3626,6 @@
         {
           "url": "https://help.instrumentl.com/en/articles/3723776-which-kinds-of-funding-opportunities-does-instrumentl-have",
           "checked_at": "2026-09-20",
-          "status": "current"
-        }
-      ]
-    },
-    {
-      "slug": "kendra-scott",
-      "name": "Kendra Scott",
-      "website": "https://www.kendrascott.com/",
-      "contact": {
-        "email": null,
-        "phone": null,
-        "notes": null
-      },
-      "methods": [
-        "restaurant-business-partnerships"
-      ],
-      "outreachPriority": "medium",
-      "outreachPriorityLabel": "Medium outreach priority",
-      "missingHighImpactKeys": [
-        "minimum-commitment"
-      ],
-      "missingOtherKeys": [
-        "setup-lead-time"
-      ],
-      "unansweredQuestions": [
-        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
-        "How far in advance must an organization apply or schedule an event?"
-      ],
-      "whyItMatters": [
-        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
-        "Coordinators need lead-time visibility to meet school calendar deadlines."
-      ],
-      "researchAttempted": [
-        {
-          "url": "https://www.kendrascott.com/",
-          "checked_at": "2026-11-26",
-          "status": "current"
-        },
-        {
-          "url": "https://kendrascott.submittable.com/submit",
-          "checked_at": "2026-11-28",
           "status": "current"
         }
       ]

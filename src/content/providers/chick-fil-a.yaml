@@ -16,7 +16,7 @@ identity:
   legal_name: null
   aliases: []
   website: https://www.chick-fil-a.com/
-  fundraising_url: https://www.chick-fil-a.com/
+  fundraising_url: https://www.chick-fil-a.com/customer-support/who-we-are/giving-back/does-chick-fil-a-offer-fundraising-opportunities-to-help-organizations-raise-money
   logo: null
 classification:
   methods:
@@ -34,7 +34,7 @@ programs:
   - id: prog_500028
     name: Operator-Managed Spirit Nights & Mobile Spirit Nights
     slug: operator-managed-spirit-nights-and-mobile-spirit-nights
-    url: https://www.chick-fil-a.com/
+    url: https://www.chick-fil-a.com/customer-support/who-we-are/giving-back/does-chick-fil-a-offer-fundraising-opportunities-to-help-organizations-raise-money
     method: restaurant-business-partnerships
     products_services: []
     channels:
@@ -52,16 +52,17 @@ programs:
       reach: national-network
       markets:
         - wake-county-nc
-      booking_url: https://www.chick-fil-a.com/
+      booking_url: https://www.chick-fil-a.com/customer-support/who-we-are/giving-back/does-chick-fil-a-offer-fundraising-opportunities-to-help-organizations-raise-money
       scheduling:
         booking: required
         days: []
         time_blocks: []
-        notes: Submit proposal several weeks ahead via specific local restaurant's community/donation form.
-      seasonal_notes: Year-round
-      participation_notes: Every Chick-fil-A is independently franchised; some Wake County operators run mobile-app Spirit Nights or chilled-tray fundraisers while others limit events.
+        notes: Reach out directly to your local Chick-fil-A Operator to inquire about Spirit Nights or local fundraising.
+      seasonal_notes: Determined by local Operator
+      participation_notes: Most Chick-fil-A restaurants are locally owned and operated by independent franchised Operators, and fundraising opportunities are determined by the individual Operator.
       source_ids:
-        - src_500014
+        - src_590014
+        - src_590015
       research_id: wc_014
     economics_mode: program-specific
     economics:
@@ -69,24 +70,19 @@ programs:
       arrangements: []
       notes: []
     requirements:
-      status: known
+      status: researched-unknown
       legal_status: []
       age_range: null
       grade_range: null
-      participation_requirements:
-        - Schools; PTAs/PTOs; Sports teams; Churches; Nonprofits (per local operator policy)
-        - Set by local operator.
+      participation_requirements: []
       minimum_group_size: null
       minimum_order: null
       minimum_sales: null
-      other_restrictions:
-        - Every Chick-fil-A is independently franchised; some Wake County operators run mobile-app Spirit Nights or chilled-tray fundraisers while others limit events.
-      editorial_summary: Schools; PTAs/PTOs; Sports teams; Churches; Nonprofits (per local operator policy)
+      other_restrictions: []
+      editorial_summary: null
     timing:
-      status: known
-      notes:
-        - Submit proposal several weeks ahead via specific local restaurant's community/donation form.
-        - Year-round
+      status: researched-unknown
+      notes: []
       setup_lead_time: null
       campaign_duration: null
       fulfillment_time: null
@@ -94,9 +90,8 @@ programs:
       payout_time: null
       payout_schedules: []
     logistics:
-      status: known
-      notes:
-        - Every Chick-fil-A is independently franchised; some Wake County operators run mobile-app Spirit Nights or chilled-tray fundraisers while others limit events.
+      status: researched-unknown
+      notes: []
     outcomes:
       - cash
 geography:
@@ -118,7 +113,7 @@ content:
 status:
   lifecycle: active
   first_verified_at: '2026-11-26'
-  last_verified_at: '2026-11-26'
+  last_verified_at: '2026-12-18'
   next_review_at: null
   inactive_since: null
   inactive_reason: null
@@ -128,19 +123,41 @@ verification:
   completeness: standard
   first_researched_at: '2026-11-26'
   reviewed_by: Wake County supplied research
-  verified_by: null
+  verified_by: Independent web verification against official Chick-fil-A customer support
   sources:
     - id: src_500014
-      type: official-program
+      type: official-website
       url: https://www.chick-fil-a.com/
-      title: 'Chick-fil-A: program source supplied by Wake County research'
-      checked_at: '2026-11-26'
+      title: Chick-fil-A official homepage
+      checked_at: '2026-12-18'
+      status: stale
+      supports:
+        - path: identity.website
+          status: current
+          notes: Official brand homepage; contains no fundraising details.
+      notes: Replaced as program evidence by Chick-fil-A Customer Support fundraising FAQ.
+    - id: src_590014
+      type: official-program-page
+      url: https://www.chick-fil-a.com/customer-support/who-we-are/giving-back/does-chick-fil-a-offer-fundraising-opportunities-to-help-organizations-raise-money
+      title: Chick-fil-A Customer Support — Does Chick-fil-A offer fundraising opportunities?
+      checked_at: '2026-12-18'
       status: current
       supports:
-        - path: programs
+        - path: programs.0
           status: current
-          notes: Imported from supplied research wc_014; brand program evidence does not confirm every store.
-      notes: Research inventory wc_014. Local participation and uncertain terms retain their qualifications.
+          notes: Confirms most Chick-fil-A restaurants are locally owned by independent franchised Operators and fundraising opportunities are determined by each individual Operator.
+      notes: Official corporate guidance establishing location-dependent operator control without universal national terms.
+    - id: src_590015
+      type: official-program-page
+      url: https://www.cfarestaurant.com/celebration/fundraising
+      title: Example Chick-fil-A Operator Fundraising Page (Celebration)
+      checked_at: '2026-12-18'
+      status: current
+      supports:
+        - path: programs.0.summary
+          status: current
+          notes: Illustrates local Operator Spirit Night process; terms are specific to that restaurant and not generalized to the national brand.
+      notes: Single-restaurant example only; local terms vary by Operator.
 provenance:
   discovered_via:
     - editorial-research

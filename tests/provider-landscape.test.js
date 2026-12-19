@@ -10,6 +10,7 @@ import {
   parseIntakeJson,
   processIntakeRecords,
 } from "../src/lib/provider-intake/index.ts";
+import { writePublication } from "../src/lib/provider-intake/publisher.ts";
 
 const loadProvider = async (slug) => providerSchema.parse(load(await readFile(`src/content/providers/${slug}.yaml`, "utf8")));
 
@@ -222,7 +223,7 @@ test("Stage 1 historical intake preserves its snapshot and exposes the reviewed 
   for (const record of run.records) {
     assert.equal(record.duplicate.classification, "update-candidate");
     if (record.normalized?.identity?.slug === 'givebutter') {
-      assert.equal(record.publication.diff.length, 2);
+      assert.equal(record.publication.diff.length, 1);
       const programsChange = record.publication.diff.find((entry) => entry.path === 'programs');
       assert.ok(programsChange, 'Expected programs diff for Givebutter historical snapshot');
       assert.equal(programsChange.destructive, true, 'Historical date-only snapshot requires explicit destructive-update review');
@@ -231,18 +232,74 @@ test("Stage 1 historical intake preserves its snapshot and exposes the reviewed 
       assert.equal(JSON.stringify(restored), JSON.stringify(programsChange.after));
 
       const verificationChange = record.publication.diff.find((entry) => entry.path === 'verification.sources');
-      assert.ok(verificationChange, 'Expected verification.sources diff reflecting canonical src_000195 redirect update');
-      assert.equal(verificationChange.before.length, 12);
-      assert.equal(verificationChange.after.length, 13);
-      const canonicalSrc = verificationChange.before.find((s) => s.id === 'src_000195');
-      const historicalPreRedirectSrc = verificationChange.after.find(
-        (s) => s.url === 'https://help.givebutter.com/en/articles/17234450-how-to-manage-your-event-tickets',
-      );
+      assert.equal(verificationChange, undefined, 'Historical redirect alias must not mutate verification.sources');
+      const sourcesAfter = record.publication.candidate.verification.sources;
+      assert.equal(sourcesAfter.length, 12);
+      const canonicalSrc = sourcesAfter.find((s) => s.id === 'src_000195');
       assert.equal(
         canonicalSrc?.url,
         'https://help.givebutter.com/en/articles/17234450-how-to-manage-your-event-tickets-in-the-givebutter-portal',
       );
-      assert.ok(historicalPreRedirectSrc, 'Expected historical pre-redirect URL from Stage 1 snapshot');
+      assert.equal(
+        sourcesAfter.some((s) => s.url === 'https://help.givebutter.com/en/articles/17234450-how-to-manage-your-event-tickets'),
+        false,
+        'Obsolete pre-redirect Givebutter URL must not be reintroduced',
+      );
     } else assert.equal(record.publication?.diff.length, 0, `Unexpected diff for ${record.normalized?.identity?.slug}`);
   }
+});
+
+test("Intake source deduplication is idempotent, preserves distinct sources and canonical corrections, and keeps approval gates", async () => {
+  const existing = await loadExistingProviders();
+  const raw = await readFile("docs/provider-intake/2026-11-18-stage1-provider-refresh.json", "utf8");
+  const parsed = parseIntakeJson(raw);
+  const baseGivebutter = structuredClone(parsed.records.find((r) => r.identity?.slug === "givebutter"));
+  assert.ok(baseGivebutter);
+
+  baseGivebutter.sources = [
+    {
+      url: "https://help.givebutter.com/en/articles/17234450-how-to-manage-your-event-tickets",
+      source_type: "platform-documentation",
+      title: "Old pre-redirect title",
+      checked_at: "2026-11-01",
+      status: "current",
+      supports: [{ path: "programs.online-fundraising-platform.logistics", status: "current", notes: null }],
+    },
+    {
+      url: "https://help.givebutter.com/en/articles/99999999-distinct-new-article",
+      source_type: "platform-documentation",
+      title: "Distinct new source",
+      checked_at: "2026-12-18",
+      status: "current",
+      supports: [{ path: "programs.online-fundraising-platform.summary", status: "current", notes: null }],
+    },
+  ];
+
+  // 1 & 4: Canonical correction survives historical replay without appending obsolete alias
+  const run1 = processIntakeRecords([baseGivebutter], existing, { date: "2026-12-18" });
+  const rec1 = run1.records[0];
+  assert.ok(rec1.publication, "Expected publication output for fixtureRecord");
+  const sources1 = rec1.publication.candidate.verification.sources;
+  assert.equal(sources1.length, 13);
+  const src195 = sources1.find((s) => s.id === "src_000195");
+  assert.equal(src195?.url, "https://help.givebutter.com/en/articles/17234450-how-to-manage-your-event-tickets-in-the-givebutter-portal");
+  assert.equal(src195?.checked_at, "2026-11-18");
+  assert.equal(src195?.title, "How to manage your event tickets");
+  assert.equal(sources1.some((s) => s.url === "https://help.givebutter.com/en/articles/99999999-distinct-new-article"), true);
+
+  // 2: Repeated application is idempotent
+  const updatedExisting = existing.map((entry) =>
+    entry.data.identity.slug === "givebutter" ? { ...entry, data: rec1.publication.candidate } : entry,
+  );
+  const run2 = processIntakeRecords([baseGivebutter], updatedExisting, { date: "2026-12-18" });
+  const rec2 = run2.records[0];
+  assert.equal(rec2.publication.candidate.verification.sources.length, 13);
+  const sourcesDiff2 = rec2.publication.diff.find((entry) => entry.path === "verification.sources");
+  assert.equal(sourcesDiff2, undefined, "Repeated application must not produce a verification.sources diff");
+
+  // 5: Mandatory approval gate remains intact (unapproved record cannot write)
+  await assert.rejects(
+    () => writePublication(rec1.normalized, rec1.publication, { write: true }),
+    /workflow approval requires approved=true/,
+  );
 });

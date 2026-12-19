@@ -139,9 +139,9 @@ test("monitoring handles baseline, 304 unchanged, meaningful change, 404, PDF, t
   assert.equal(run1.firstRun, true);
   assert.equal(run1.activeProvidersCovered, 2);
   assert.equal(run1.countsByClassification["baseline-established"], 2);
-  assert.equal(run1.countsByClassification["broken-source"], 1);
-  assert.equal(run1.outstandingReviewItems, 1);
-  assert.equal(run1.countsByPriority.P1, 1);
+  assert.equal(run1.countsByClassification["broken-source"], 3);
+  assert.equal(run1.outstandingReviewItems, 5);
+  assert.equal(run1.countsByPriority.P1, 3);
 
   // Verify provider YAML was NOT modified
   assert.equal(fs.readFileSync(path.join(providersDir, "double-good.yaml"), "utf8"), doubleGoodYaml);
@@ -160,7 +160,7 @@ test("monitoring handles baseline, 304 unchanged, meaningful change, 404, PDF, t
 
   assert.equal(run2.firstRun, false);
   assert.equal(run2.countsByClassification["potential-content-change"], 1);
-  assert.equal(run2.countsByClassification["temporarily-inaccessible"], 1);
+  assert.equal(run2.countsByClassification["temporarily-inaccessible"], 3);
   assert.equal(run2.countsByClassification.unchanged, 1);
   // Prior 404 review item remains open + new P1 content change + repeated failure P2
   assert.ok(run2.outstandingReviewItems >= 2);
@@ -169,7 +169,7 @@ test("monitoring handles baseline, 304 unchanged, meaningful change, 404, PDF, t
   const queuePath = path.join(monitoringDir, "manual-review-queue.json");
   const queue = loadReviewQueue(queuePath, "2026-12-24T13:00:00Z");
   const resolved = resolveReviewItem(queue, "double-good", "Verified", "2026-12-24T13:00:00Z");
-  assert.equal(resolved, 1);
+  assert.equal(resolved, 3);
 
   // Corrupted state recovery
   fs.writeFileSync(path.join(monitoringDir, "source-monitor-state.json"), "{corrupted", "utf8");
@@ -206,7 +206,7 @@ test("monitoring durability: cache miss with backup, unrecoverable loss, total o
   const r2 = await runSourceMonitoring({ providersDir, monitoringDir, fetchImpl: okFetch, domainDelayMs: 0, backoffMs: 0, now: () => new Date("2026-12-19T12:00:00Z") });
   assert.equal(r2.firstRun, false);
   assert.equal(r2.baselineStatus, "recovered-from-backup");
-  assert.equal(r2.countsByClassification.unchanged, 3);
+  assert.equal(r2.countsByClassification.unchanged, 5);
 
   // 3. Partial source failure + unresolved review item preserved
   const partialFetch = async (url) => {
@@ -225,7 +225,7 @@ test("monitoring durability: cache miss with backup, unrecoverable loss, total o
   // 4. Total network outage preserves backup and unresolved review items
   const outageFetch = async () => { throw new Error("ECONNREFUSED"); };
   const r4 = await runSourceMonitoring({ providersDir, monitoringDir, fetchImpl: outageFetch, domainDelayMs: 0, backoffMs: 0, maxRetries: 0, now: () => new Date("2026-12-21T12:00:00Z") });
-  assert.equal(r4.countsByClassification["temporarily-inaccessible"], 3);
+  assert.equal(r4.countsByClassification["temporarily-inaccessible"], 5);
   assert.equal(r4.outstandingReviewItems, 2);
   const bakAfterOutage = JSON.parse(fs.readFileSync(path.join(monitoringDir, "source-monitor-state.bak.json"), "utf8"));
   assert.equal(bakAfterOutage.sources["https://www.doublegood.com/clubs-activities"].lastStatus, "potential-content-change");
@@ -369,10 +369,13 @@ editorial:
   fs.writeFileSync(path.join(providersDir, "beta.yaml"), makeProvider("beta", "Beta", "https://beta.example.com/"), "utf8");
 
   const git = (cwd, args) => execFileSync("git", args, { cwd, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] }).trim();
+  const cloneWithLocalIdentity = (targetDir) => {
+    git(tmpRoot, ["clone", remoteDir, targetDir]);
+    git(targetDir, ["config", "user.name", "Test"]);
+    git(targetDir, ["config", "user.email", "test@example.com"]);
+  };
   git(tmpRoot, ["init", "--bare", remoteDir]);
-  git(tmpRoot, ["clone", remoteDir, seedRepo]);
-  git(seedRepo, ["config", "user.name", "Test"]);
-  git(seedRepo, ["config", "user.email", "test@example.com"]);
+  cloneWithLocalIdentity(seedRepo);
   fs.writeFileSync(path.join(seedRepo, "README.md"), "app repo\n", "utf8");
   git(seedRepo, ["add", "README.md"]);
   git(seedRepo, ["commit", "-m", "init main"]);
@@ -380,7 +383,7 @@ editorial:
 
   // 5. Missing durable state without --init fails explicitly
   const runner0 = path.join(tmpRoot, "runner0");
-  git(tmpRoot, ["clone", remoteDir, runner0]);
+  cloneWithLocalIdentity(runner0);
   assert.throws(
     () => restoreDurableState({
       repoDir: runner0,
@@ -393,7 +396,7 @@ editorial:
 
   // 1. Initial state creation + 2. Successful monitoring run & durable state update
   const runner1 = path.join(tmpRoot, "runner1");
-  git(tmpRoot, ["clone", remoteDir, runner1]);
+  cloneWithLocalIdentity(runner1);
   const r1MonDir = path.join(runner1, "reports/monitoring");
   const initRes = restoreDurableState({
     repoDir: runner1,
@@ -435,7 +438,7 @@ editorial:
   // 3. Fresh runner without cache + 4. Recovery of latest state & unresolved queue
   phase = "changed";
   const runner2 = path.join(tmpRoot, "runner2");
-  git(tmpRoot, ["clone", remoteDir, runner2]);
+  cloneWithLocalIdentity(runner2);
   const r2MonDir = path.join(runner2, "reports/monitoring");
   const restore2 = restoreDurableState({
     repoDir: runner2,

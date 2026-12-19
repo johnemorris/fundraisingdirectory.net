@@ -16,7 +16,7 @@ identity:
   legal_name: null
   aliases: []
   website: https://www.kendrascott.com/
-  fundraising_url: https://www.kendrascott.com/stores/directory/store?StoreID=265056
+  fundraising_url: https://www.kendrascott.com/philanthropy.html
   logo: null
 classification:
   methods:
@@ -30,7 +30,7 @@ programs:
   - id: prog_500054
     name: Kendra Gives Back
     slug: kendra-gives-back
-    url: https://kendrascott.submittable.com/submit
+    url: https://kscott.submittable.com/submit
     method: restaurant-business-partnerships
     products_services: []
     channels:
@@ -50,19 +50,19 @@ programs:
       reach: national-network
       markets:
         - wake-county-nc
-      booking_url: https://www.kendrascott.com/stores/directory/store?StoreID=265056
+      booking_url: https://kscott.submittable.com/submit
       scheduling:
         booking: required
         days: []
         time_blocks: []
-        notes: Apply via Submittable at least 30 days in advance; limit 1 Kendra Gives Back event per organization per year.
+        notes: Apply via Submittable (kscott.submittable.com/submit) at least 1 month in advance; limit 1 Kendra Gives Back event per organization annually.
       seasonal_notes: Year-round
       participation_notes: >-
-        In-store at participating boutiques or 48-hour online code; excludes engagement rings, hats/accessories, boots,
-        blankets, curated collections. Current supplied Submittable portal is labeled DEMO; confirm the request process
-        with the boutique.
+        In-store at participating Kendra Scott retail stores or 48-hour online giveback code (valid through midnight PST).
+        Excludes engagement rings, hats, hat accessories, boots, blankets, and curated collection items.
       source_ids:
         - src_500027
+        - src_591027
       research_id: wc_027
     economics_mode: program-specific
     economics:
@@ -71,12 +71,12 @@ programs:
         - type: other
           value:
             kind: variable
-            description: 20% of purchase price; check must be cashed within 6 months of event or funds are forfeited.
+            description: 20% of qualifying purchases made during the hosted event; check must be cashed within 6 months of event or funds are donated to the selected charity.
           basis: Program-specific qualifying activity described by the provider
           conditions:
             - 501(c)(3) status required.
           caveats:
-            - Terms are from the November 26 research snapshot; confirm your format and location before booking.
+            - Excludes engagement rings, hats, hat accessories, boots, blankets, and curated collection items.
         - type: upfront-cost
           value:
             kind: amount
@@ -96,38 +96,42 @@ programs:
       notes: []
     requirements:
       status: known
-      legal_status: []
+      legal_status:
+        - 501c3
+        - nonprofit
       age_range: null
       grade_range: null
       participation_requirements:
         - >-
-          Registered 501(c)(3) nonprofits aligned with women/youth empowerment (Health & Wellness, Education,
-          Entrepreneurship); excludes political or single-faith groups
-        - 501(c)(3) status required.
+          501(c)(3) organization aligned with empowering women and youth in Health & Wellness, Education, or
+          Entrepreneurship.
+        - Limit 1 Kendra Gives Back event per approved organization annually.
       minimum_group_size: null
       minimum_order: null
       minimum_sales: null
       other_restrictions:
+        - Excludes political causes and faith-based organizations serving a singular religious community.
         - >-
-          In-store at participating boutiques or 48-hour online code; excludes engagement rings, hats/accessories,
-          boots, blankets, curated collections.
+          In-store at participating retail stores or 48-hour online giveback code (valid through midnight PST); excludes
+          engagement rings, hats, hat accessories, boots, blankets, and curated collection items.
       editorial_summary: >-
-        Registered 501(c)(3) nonprofits aligned with women/youth empowerment (Health & Wellness, Education,
-        Entrepreneurship); excludes political or single-faith groups
+        501(c)(3) nonprofits aligned with empowering women and youth in Health & Wellness, Education, or
+        Entrepreneurship; excludes political causes and single-faith organizations.
     timing:
       status: known
-      setup_lead_time: null
+      setup_lead_time:
+        minimum:
+          value: 1
+          unit: months
       campaign_duration: null
       fulfillment_time: null
       funds_available_time: null
-      payout_time:
-        maximum:
-          value: 6
-          unit: weeks
+      payout_time: null
       payout_schedules: []
       notes:
-        - Apply via Submittable at least 30 days in advance; limit 1 Kendra Gives Back event per organization per year.
-        - Year-round
+        - Requests must be submitted via Submittable at least 1 month before the desired event date; limit 1 event per organization annually.
+        - Online giveback code is active for 48 hours through midnight PST.
+        - If a check is not received within 60 days of the event, contact Kendra Scott to reissue; checks must be cashed within 6 months of the event.
     logistics:
       status: known
       notes:
@@ -163,44 +167,60 @@ content:
 status:
   lifecycle: active
   first_verified_at: '2026-11-26'
-  last_verified_at: '2026-11-28'
+  last_verified_at: '2026-12-18'
   next_review_at: null
   inactive_since: null
   inactive_reason: null
 verification:
-  level: partially-verified
-  review_status: needs-recheck
+  level: verified
+  review_status: current
   completeness: standard
   first_researched_at: '2026-11-26'
   reviewed_by: Wake County supplied research
-  verified_by: null
+  verified_by: Independent web verification against kscott.submittable.com
   sources:
     - id: src_500027
-      type: official-program
+      type: official-website
       url: https://www.kendrascott.com/
-      title: 'Kendra Scott: program source supplied by Wake County research'
-      checked_at: '2026-11-26'
+      title: Kendra Scott official website
+      checked_at: '2026-12-18'
       status: current
       supports:
-        - path: programs
+        - path: identity
           status: current
-          notes: Imported from supplied research wc_027; brand program evidence does not confirm every store.
-      notes: Research inventory wc_027. Local participation and uncertain terms retain their qualifications.
+          notes: Confirms official Kendra Scott domain.
+      notes: Official brand website.
     - id: src_591027
       type: official-program-page
-      url: https://kendrascott.submittable.com/submit
-      title: Supplied request portal currently labeled DEMO
-      checked_at: '2026-11-28'
+      url: https://kscott.submittable.com/submit
+      title: Kendra Scott Submission Manager — Charitable Giving Terms & Conditions
+      checked_at: '2026-12-18'
       status: current
       supports:
-        - path: programs
+        - path: programs.0.url
           status: current
-          notes: >-
-            Do not assume this is a live production intake. Contact the North Hills boutique to confirm the current
-            request process.
-      notes: >-
-        Do not assume this is a live production intake. Contact the North Hills boutique to confirm the current request
-        process.
+          notes: Live Submittable application portal for Kendra Gives Back events and in-kind donation requests.
+        - path: programs.0.economics
+          status: current
+          notes: Confirms 20% of purchases made during hosted Kendra Gives Back events and 6-month check cashing requirement.
+        - path: programs.0.requirements
+          status: current
+          notes: Confirms 501(c)(3) mission alignment, 1 event/year limit, political/single-faith exclusions, and excluded merchandise categories.
+        - path: programs.0.timing
+          status: current
+          notes: Confirms 1-month advance request requirement, 48-hour online code window, 60-day check reissue contact window, and 6-month check cashing deadline.
+      notes: Replaces the previously cited DEMO portal URL (kendrascott.submittable.com/submit).
+    - id: src_591028
+      type: official-program-page
+      url: https://www.kendrascott.com/philanthropy.html
+      title: Kendra Scott Foundation & Philanthropy
+      checked_at: '2026-12-18'
+      status: current
+      supports:
+        - path: identity.fundraising_url
+          status: current
+          notes: Official Kendra Scott philanthropy overview page.
+      notes: Official philanthropy landing page.
 provenance:
   discovered_via:
     - editorial-research

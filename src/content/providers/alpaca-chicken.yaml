@@ -159,7 +159,7 @@ status:
   inactive_reason: null
 verification:
   level: partially-verified
-  review_status: current
+  review_status: needs-recheck
   completeness: standard
   first_researched_at: '2026-12-01'
   reviewed_by: December official-source research
@@ -169,28 +169,26 @@ verification:
       type: official-program-page
       url: https://www.alpacachicken.com/donations/
       title: Alpaca gives back
-      checked_at: '2026-12-01'
-      status: current
+      checked_at: '2026-12-18'
+      status: needs-recheck
       supports:
         - path: programs
-          status: current
-          notes: Official brand page links to its Force4Good application.
-      notes: Official brand page links to its Force4Good application.
+          status: needs-recheck
+          notes: Official brand page links to Force4Good; automated fetch returns HTTP 403 (Cloudflare), requiring manual browser verification.
+      notes: Official brand page; automated fetch blocked by Cloudflare (HTTP 403) on 2026-12-18.
     - id: src_591131
       type: official-program-page
       url: https://alpacachicken.force4good.com/apply
       title: Alpaca application terms
-      checked_at: '2026-12-01'
-      status: current
+      checked_at: '2026-12-18'
+      status: needs-recheck
       supports:
         - path: programs
-          status: current
+          status: needs-recheck
           notes: >-
-            20% eligible sales if $150 minimum met; tax, shipping, gift cards, alcohol and delivery excluded. Federal
-            tax ID generally required except public schools; execute agreement; no onsite solicitation.
-      notes: >-
-        20% eligible sales if $150 minimum met; tax, shipping, gift cards, alcohol and delivery excluded. Federal tax ID
-        generally required except public schools; execute agreement; no onsite solicitation.
+            20% eligible sales if $150 minimum met; tax, shipping, gift cards, alcohol and delivery excluded. Automated
+            fetch returns HTTP 403 (Cloudflare), requiring manual browser verification.
+      notes: Force4Good application page; automated fetch blocked by Cloudflare (HTTP 403) on 2026-12-18.
 provenance:
   discovered_via:
     - editorial-research

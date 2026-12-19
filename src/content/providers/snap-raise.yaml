@@ -16,7 +16,7 @@ identity:
   legal_name: null
   aliases: []
   website: "https://www.snapraise.com/"
-  fundraising_url: "https://www.snapraise.com/engage/team-club-fundraising/"
+  fundraising_url: "https://snapraise.com/welcome/pricing/"
   logo: null
 classification:
   methods: ["crowdfunding", "direct-donations"]
@@ -99,7 +99,7 @@ content:
 status:
   lifecycle: "active"
   first_verified_at: "2026-08-29"
-  last_verified_at: "2026-12-17"
+  last_verified_at: "2026-12-18"
   next_review_at: null
   inactive_since: null
   inactive_reason: null
@@ -109,25 +109,44 @@ verification:
   completeness: "standard"
   first_researched_at: "2026-12-17"
   reviewed_by: null
-  verified_by: null
+  verified_by: "Independent web verification against Snap! Raise pricing and helpdesk docs"
   sources:
     - id: "src_000014"
       type: "official-program-page"
       url: "https://www.snapraise.com/engage/team-club-fundraising/"
-      checked_at: "2026-12-17"
-      title: "Snap! Raise Team & Club Fundraising"
+      checked_at: "2026-12-18"
+      title: "Snap! Raise Local Fundraising & Guarantee Landing Page"
+      status: "stale"
+      supports:
+        - path: "programs.0.summary"
+          status: "current"
+          notes: "Landing page now focuses on getting started and the fundraising guarantee; no longer documents upfront costs or check-issuance timelines."
+      notes: "Retained for historical context; economics, timing, and eligibility are now supported by src_000214 and src_000215."
+    - id: "src_000214"
+      type: "terms-or-fees"
+      url: "https://snapraise.com/welcome/pricing/"
+      checked_at: "2026-12-18"
+      title: "Snap! Raise Pricing & Platform Overview"
       status: "current"
       supports:
         - path: "programs.0.economics"
           status: "current"
-          notes: "$0 upfront cost; universal platform/processing fee percentage is not publicly disclosed."
-        - path: "programs.0.timing"
-          status: "current"
-          notes: "Checks issued 8–14 days after campaign close."
+          notes: "Confirms zero upfront costs or hidden transaction fees for using the technology platform, with tailored program pricing via a Snap! Rep."
         - path: "programs.0.requirements"
           status: "current"
-          notes: "School, club, and youth team eligibility."
-      notes: "Documents the online campaign workflow, $0 upfront cost, 8–14 day post-campaign check issuance, and supported school, team, club, booster, classroom, and fine-arts groups."
+          notes: "Confirms eligible groups including high school teams, club sport groups, youth groups, after-school clubs, bands, cheer/dance, DECA, and art programs."
+      notes: "Official pricing page confirming $0 upfront cost, custom tailored pricing, and supported group types."
+    - id: "src_000215"
+      type: "platform-documentation"
+      url: "https://helpdesk.snapraise.com/when-will-i-receive-my-check"
+      checked_at: "2026-12-18"
+      title: "Snap! Mobile Support Center — When will I receive my check?"
+      status: "current"
+      supports:
+        - path: "programs.0.timing"
+          status: "current"
+          notes: "Confirms checks are typically issued 8–14 days after campaign end, arrive in 7–10 business days via USPS First-Class Mail (up to 20 business days), and expedited check processing is available for $25."
+      notes: "Official support documentation for payout timing and expedited check fee."
 provenance:
   discovered_via: ["web-research", "editorial-research"]
   intake_origins: []

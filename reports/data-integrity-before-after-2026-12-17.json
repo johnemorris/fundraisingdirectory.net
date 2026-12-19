@@ -2,16 +2,16 @@
   "generatedAt": "2026-12-18",
   "totalProviders": 106,
   "totalActiveProviders": 104,
-  "inactiveProviders": 1,
-  "uncertainProviders": 1,
+  "inactiveProviders": 2,
+  "uncertainProviders": 0,
   "totalActivePrograms": 144,
   "primaryMetric": "substantiveCompletenessPct",
   "substantiveCompleteness": {
-    "known": 1356,
-    "unavailable": 336,
-    "notApplicable": 596,
-    "applicable": 1692,
-    "completenessPct": 80.14,
+    "known": 1349,
+    "unavailable": 348,
+    "notApplicable": 591,
+    "applicable": 1697,
+    "completenessPct": 79.49,
     "definition": "Known applicable fundraising-information fields divided by total applicable fundraising-information fields, excluding administrative metadata (verification-status, last-verified, sources)."
   },
   "administrativeMetadataCompleteness": {
@@ -22,10 +22,10 @@
     "definition": "Administrative metadata fields (verification-status, last-verified, sources) tracked independently from substantive fundraising-information fields."
   },
   "evidenceCoverage": {
-    "providersWithCurrentSources": 104,
-    "providersWithCurrentSourcesPct": 100,
-    "knownSubstantiveFieldsOnProvidersWithCurrentSources": 1356,
-    "providerLevelSourceProxyPct": 80.14,
+    "providersWithCurrentSources": 103,
+    "providersWithCurrentSourcesPct": 99.04,
+    "knownSubstantiveFieldsOnProvidersWithCurrentSources": 1338,
+    "providerLevelSourceProxyPct": 78.85,
     "claimLevelEvidenceCoverage": {
       "measured": false,
       "status": "not-measured",
@@ -49,21 +49,21 @@
     "completenessPct": 74.36
   },
   "legacyOverallMetrics": {
-    "known": 1668,
-    "unavailable": 336,
-    "notApplicable": 596,
-    "applicable": 2004,
-    "legacyOverallCompletenessPct": 83.23,
-    "researchedUnknownCells": 92,
-    "unresolvedMissingCells": 244,
-    "researchDispositionCoveragePct": 87.82,
+    "known": 1661,
+    "unavailable": 348,
+    "notApplicable": 591,
+    "applicable": 2009,
+    "legacyOverallCompletenessPct": 82.68,
+    "researchedUnknownCells": 102,
+    "unresolvedMissingCells": 246,
+    "researchDispositionCoveragePct": 87.76,
     "label": "Legacy overall completeness (includes administrative metadata rows; retained for historical baseline comparison only)"
   },
   "improvements": {
-    "legacyVsOriginalBaselinePctPoints": 11.67,
-    "legacyVsCorrectedBaselinePctPoints": 8.87,
-    "netNewlyPopulatedCells": 151,
-    "unavailableReduction": 267,
+    "legacyVsOriginalBaselinePctPoints": 11.12,
+    "legacyVsCorrectedBaselinePctPoints": 8.32,
+    "netNewlyPopulatedCells": 144,
+    "unavailableReduction": 255,
     "unassessedProvidersRemaining": 0,
     "providersRequiringOutreach": 89
   },
@@ -88,15 +88,15 @@
     },
     "restaurant-business-partnerships": {
       "providers": 31,
-      "known": 374,
-      "unavailable": 99,
-      "notApplicable": 209
+      "known": 369,
+      "unavailable": 109,
+      "notApplicable": 204
     },
     "product-sales": {
       "providers": 31,
-      "known": 437,
-      "unavailable": 115,
-      "notApplicable": 130
+      "known": 432,
+      "unavailable": 122,
+      "notApplicable": 128
     },
     "events-activities": {
       "providers": 25,
@@ -160,14 +160,14 @@
       "notApplicable": 177
     },
     "Timing and operations": {
-      "known": 293,
-      "unavailable": 155,
-      "notApplicable": 72
+      "known": 290,
+      "unavailable": 159,
+      "notApplicable": 71
     },
     "Eligibility and requirements": {
-      "known": 216,
-      "unavailable": 0,
-      "notApplicable": 200
+      "known": 214,
+      "unavailable": 6,
+      "notApplicable": 196
     },
     "Fundraising methods": {
       "known": 252,
@@ -180,8 +180,8 @@
       "notApplicable": 85
     },
     "Restrictions and exceptions": {
-      "known": 198,
-      "unavailable": 8,
+      "known": 196,
+      "unavailable": 10,
       "notApplicable": 2
     }
   },
@@ -212,19 +212,19 @@
       "notApplicable": 8
     },
     "setup-lead-time": {
-      "known": 38,
-      "unavailable": 64,
+      "known": 37,
+      "unavailable": 65,
       "notApplicable": 2
     },
     "payout-timing": {
-      "known": 39,
-      "unavailable": 59,
+      "known": 38,
+      "unavailable": 60,
       "notApplicable": 6
     },
     "fulfillment-time": {
-      "known": 14,
-      "unavailable": 32,
-      "notApplicable": 58
+      "known": 13,
+      "unavailable": 34,
+      "notApplicable": 57
     },
     "fulfillment-method": {
       "known": 98,
@@ -237,19 +237,19 @@
       "notApplicable": 0
     },
     "legal-status": {
-      "known": 104,
-      "unavailable": 0,
+      "known": 102,
+      "unavailable": 2,
       "notApplicable": 0
     },
     "age-grade": {
       "known": 7,
-      "unavailable": 0,
-      "notApplicable": 97
+      "unavailable": 2,
+      "notApplicable": 95
     },
     "group-size": {
       "known": 1,
-      "unavailable": 0,
-      "notApplicable": 103
+      "unavailable": 2,
+      "notApplicable": 101
     },
     "geography": {
       "known": 104,
@@ -292,8 +292,8 @@
       "notApplicable": 2
     },
     "participation-restrictions": {
-      "known": 104,
-      "unavailable": 0,
+      "known": 102,
+      "unavailable": 2,
       "notApplicable": 0
     }
   },
@@ -306,14 +306,14 @@
     },
     {
       "key": "setup-lead-time",
-      "unavailable": 64,
-      "known": 38,
+      "unavailable": 65,
+      "known": 37,
       "notApplicable": 2
     },
     {
       "key": "payout-timing",
-      "unavailable": 59,
-      "known": 39,
+      "unavailable": 60,
+      "known": 38,
       "notApplicable": 6
     },
     {
@@ -324,9 +324,9 @@
     },
     {
       "key": "fulfillment-time",
-      "unavailable": 32,
-      "known": 14,
-      "notApplicable": 58
+      "unavailable": 34,
+      "known": 13,
+      "notApplicable": 57
     },
     {
       "key": "proceeds-profit",
@@ -363,9 +363,56 @@
       "unavailable": 3,
       "known": 28,
       "notApplicable": 73
+    },
+    {
+      "key": "legal-status",
+      "unavailable": 2,
+      "known": 102,
+      "notApplicable": 0
+    },
+    {
+      "key": "age-grade",
+      "unavailable": 2,
+      "known": 7,
+      "notApplicable": 95
+    },
+    {
+      "key": "group-size",
+      "unavailable": 2,
+      "known": 1,
+      "notApplicable": 101
+    },
+    {
+      "key": "participation-restrictions",
+      "unavailable": 2,
+      "known": 102,
+      "notApplicable": 0
     }
   ],
   "providerCompletenessSummary": [
+    {
+      "slug": "chick-fil-a",
+      "name": "Chick-fil-A",
+      "methods": [
+        "restaurant-business-partnerships"
+      ],
+      "known": 6,
+      "unavailable": 12,
+      "notApplicable": 4,
+      "completenessPct": 33.3
+    },
+    {
+      "slug": "bojangles",
+      "name": "Bojangles",
+      "methods": [
+        "restaurant-business-partnerships",
+        "product-sales"
+      ],
+      "known": 8,
+      "unavailable": 11,
+      "notApplicable": 3,
+      "completenessPct": 42.1
+    },
     {
       "slug": "american-pride-xpress-carwash",
       "name": "American Pride Xpress Carwash",
@@ -426,17 +473,6 @@
       "name": "Bumble Brews Play Cafe",
       "methods": [
         "events-activities"
-      ],
-      "known": 8,
-      "unavailable": 7,
-      "notApplicable": 7,
-      "completenessPct": 53.3
-    },
-    {
-      "slug": "chick-fil-a",
-      "name": "Chick-fil-A",
-      "methods": [
-        "restaurant-business-partnerships"
       ],
       "known": 8,
       "unavailable": 7,
@@ -589,18 +625,6 @@
       "unavailable": 5,
       "notApplicable": 8,
       "completenessPct": 64.3
-    },
-    {
-      "slug": "bojangles",
-      "name": "Bojangles",
-      "methods": [
-        "restaurant-business-partnerships",
-        "product-sales"
-      ],
-      "known": 11,
-      "unavailable": 6,
-      "notApplicable": 5,
-      "completenessPct": 64.7
     },
     {
       "slug": "sky-zone",
@@ -969,6 +993,17 @@
       "unavailable": 3,
       "notApplicable": 5,
       "completenessPct": 82.4
+    },
+    {
+      "slug": "double-good",
+      "name": "Double Good",
+      "methods": [
+        "product-sales"
+      ],
+      "known": 15,
+      "unavailable": 3,
+      "notApplicable": 4,
+      "completenessPct": 83.3
     },
     {
       "slug": "dutch-mill-bulbs",
@@ -1438,17 +1473,6 @@
     {
       "slug": "charleston-wrap",
       "name": "Charleston Wrap",
-      "methods": [
-        "product-sales"
-      ],
-      "known": 17,
-      "unavailable": 1,
-      "notApplicable": 4,
-      "completenessPct": 94.4
-    },
-    {
-      "slug": "double-good",
-      "name": "Double Good",
       "methods": [
         "product-sales"
       ],

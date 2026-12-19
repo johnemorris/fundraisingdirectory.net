@@ -164,7 +164,7 @@ test('one physical location can reference several formats without leaking local 
  assert.throws(()=>validateLocalReferences(providers,[{...stars,additional_program_ids:['prog_500022']}]),/provider\/program/);
 });
 test('fresh primary-source contradictions are excluded without pretending the brand closed',()=>{
- const ht=providers.find(p=>p.identity.slug==='harris-teeter');assert.equal(ht.status.lifecycle,'uncertain');assert.equal(ht.programs[0].economics.status,'researched-unknown');
+ const ht=providers.find(p=>p.identity.slug==='harris-teeter');assert.equal(ht.status.lifecycle,'inactive');assert.equal(ht.programs[0].lifecycle,'discontinued');assert.equal(ht.programs[0].economics.status,'not-applicable');
  const noodles=providers.find(p=>p.identity.slug==='noodles-and-company');assert.match(noodles.programs[0].economics.arrangements[0].value.description,/^20%/);
  const serialized=serializeFinderProvider(noodles);assert.equal(serialized.programs.length,2);assert.match(noodles.programs[1].summary,/Minnesota/);assert.equal(noodles.programs[1].local_discovery,undefined);
  assert.ok(!fullIndex.programs.some(p=>p.providerSlug==='harris-teeter'||p.programId==='prog_510061'));

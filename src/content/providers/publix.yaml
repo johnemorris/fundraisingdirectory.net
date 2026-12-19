@@ -106,12 +106,12 @@ status:
   inactive_since: '2025-06-29'
   inactive_reason: Publix discontinued the Publix Partners program effective June 29, 2025.
 verification:
-  level: verified
+  level: partially-verified
   review_status: current
   completeness: standard
   first_researched_at: '2026-11-26'
   reviewed_by: Wake County supplied research
-  verified_by: Independent web research and legacy URL check
+  verified_by: Secondary school-district and participating-school discontinuation notices
   sources:
     - id: src_590031
       type: official-program-page
@@ -119,11 +119,8 @@ verification:
       title: 'Publix Partners (legacy program URL — HTTP 404)'
       checked_at: '2026-12-18'
       status: stale
-      supports:
-        - path: status
-          status: current
-          notes: Legacy Publix Partners URL returns HTTP 404 following June 29, 2025 discontinuation.
-      notes: Official Publix Partners program URL now returns HTTP 404.
+      supports: []
+      notes: Official Publix Partners program URL returns HTTP 404 following June 29, 2025 discontinuation; retained as historical reference only.
     - id: src_590032
       type: official-website
       url: https://www.publix.com/
@@ -133,22 +130,30 @@ verification:
       supports:
         - path: identity
           status: current
-          notes: Confirms official Publix corporate domain; no active Publix Partners fundraising enrollment is offered.
+          notes: Confirms official Publix corporate domain; no active Publix Partners school fundraising enrollment is offered.
       notes: Official corporate website; does not list an active Publix Partners school fundraising program.
     - id: src_590033
-      type: frd-editorial-note
-      url: https://www.publix.com/partners
-      title: Discontinuation verification record (June 29, 2025)
+      type: reputable-third-party
+      url: https://media.cobbk12.org/media/WWWCobb/medialib/04262025.77d202111884.pdf
+      title: Cobb County School District — Publix Partners Discontinuation Notice (Secondary Evidence)
       checked_at: '2026-12-18'
       status: current
       supports:
         - path: status
           status: current
-          notes: >-
-            Independent school district and PTSO notices (including Cobb County School District and Montessori School
-            of Anderson) confirm Publix Partners ended effective June 29, 2025 (final earning day June 28, 2025),
-            corroborated by HTTP 404 on both legacy Publix Partners URLs.
-      notes: Publix Partners discontinued effective June 29, 2025.
+          notes: Secondary school district notice confirming Publix Partners ended effective June 29, 2025 (final earning day June 28, 2025).
+      notes: Secondary evidence (participating school district notice) used because the official Publix discontinuation notice URL returns HTTP 404.
+    - id: src_590034
+      type: reputable-third-party
+      url: https://www.msasc.org/support-msa/shop-support.cfm
+      title: Montessori School of Anderson — Shop & Support Notice (Secondary Evidence)
+      checked_at: '2026-12-18'
+      status: current
+      supports:
+        - path: status
+          status: current
+          notes: Secondary participating school notice confirming Publix discontinued its community Publix Partners program.
+      notes: Secondary corroborating evidence from a participating school.
 provenance:
   discovered_via:
     - editorial-research
