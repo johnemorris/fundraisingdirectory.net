@@ -10,6 +10,7 @@ import {
 import {
   COMPARISON_SECTIONS,
   collectProviderComparisonDataGaps,
+  computeCanonicalCompleteness,
   structuredComparisonRecord,
 } from "../src/data/providerComparison.ts";
 import { providerSchema } from "../src/data/providerSchema.ts";
@@ -168,17 +169,42 @@ test("standardized unavailable display states distinguish Not disclosed, Pending
   assert.equal(structuredComparisonRecord(missingReview).lastReviewedAt, null);
 });
 
-test("comparison component omits all-N/A rows, collapses all-unavailable sections, and shows review dates and disclaimer", () => {
+test("comparison component renders unified review dates, disclaimer, and fixed colgroup layout", () => {
   const compSource = fs.readFileSync("src/components/ProviderComparison.astro", "utf8");
-  assert.match(compSource, /chosen\.some\(\(record\) => record\.cells\[row\.key\]\?\.state !== "not-applicable"\)/);
-  assert.match(compSource, /hasKnownCell \? section\.defaultOpen : false/);
-  assert.match(compSource, /Last reviewed \$\{formatReviewDate\(record\.lastReviewedAt\)\}/);
-  assert.match(compSource, /Fundraising terms may change\. Confirm current details with the provider\./);
-  assert.match(compSource, /Not disclosed indicates information that was not publicly available/);
+  assert.match(compSource, /Reviewed \$\{formatProviderDate\(record\.lastReviewedAt\)\}/);
+  assert.match(compSource, /Platform fees, processing fees, and product profits describe different economic models\./);
   assert.match(compSource, /table-layout:\s*fixed/);
   assert.match(compSource, /document\.createElement\("colgroup"\)/);
-  assert.match(compSource, /compare-col-attr/);
-  assert.match(compSource, /compare-col-provider/);
+  assert.match(compSource, /compare-unified-header/);
+});
+
+test("ANTI-13: all active providers have valid review dates not exceeding latest source check and canonical completeness reconciles", () => {
+  const allFiles = fs.readdirSync(PROVIDERS_DIR).filter((f) => f.endsWith(".yaml")).sort();
+  const allProviders = allFiles.map((f) => yaml.load(fs.readFileSync(path.join(PROVIDERS_DIR, f), "utf8")));
+  const summary = computeCanonicalCompleteness(allProviders);
+
+  assert.equal(summary.totalProviders, 106);
+  assert.equal(summary.activeProviders, 105);
+  assert.equal(summary.inactiveOrUncertainProviders, 1);
+  assert.equal(summary.activePrograms, 145);
+  assert.equal(summary.applicableCells, 2025);
+  assert.equal(summary.knownCells, 1678);
+
+  const dateRe = /^\d{4}-\d{2}-\d{2}$/;
+  for (const provider of loadActiveProviders()) {
+    assert.match(provider.status.last_verified_at, dateRe, `${provider.identity.slug} invalid last_verified_at`);
+    const maxSrcDate = provider.verification.sources.map((s) => s.checked_at).filter(Boolean).sort().pop();
+    assert.ok(maxSrcDate, `${provider.identity.slug} missing source checked_at`);
+    assert.ok(
+      provider.status.last_verified_at <= maxSrcDate,
+      `${provider.identity.slug} last_verified_at (${provider.status.last_verified_at}) exceeds latest source check (${maxSrcDate})`,
+    );
+  }
+
+  const publix = structuredComparisonRecord(loadProvider("publix"));
+  assert.equal(publix.cells["proceeds-profit"].state, "unavailable");
+  assert.equal(publix.cells["minimum-commitment"].state, "unavailable");
+  assert.equal(loadProvider("grantstation").programs[0].url, "https://grantstation.com/why-join/member-benefits");
 });
 
 test("standard and hybrid provider profiles share the unified ProviderHero component", () => {

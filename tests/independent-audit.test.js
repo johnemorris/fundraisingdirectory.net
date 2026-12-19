@@ -19,7 +19,7 @@ const allProviders = async () => Promise.all((await readdir("src/content/provide
 
 test("featured eligibility rejects incomplete, stale, future and unsupported records without fallback", async () => {
   const good = await readProvider("givebutter");
-  const weak = await readProvider("fundraising-com");
+  const weak = await readProvider("publix");
   assert.equal(isFeaturedEligible(good, "2026-11-20"), true);
   assert.equal(isFeaturedEligible(weak, "2026-11-20"), false);
   assert.equal(isFeaturedEligible(good, "2027-02-17"), false);

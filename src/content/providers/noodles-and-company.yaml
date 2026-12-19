@@ -16,7 +16,7 @@ identity:
   legal_name: null
   aliases: []
   website: https://www.noodles.com/
-  fundraising_url: https://www.noodles.com/fundraising/
+  fundraising_url: https://www.noodles.com/about-noodles/giving-back
   logo: null
 classification:
   methods:
@@ -32,7 +32,7 @@ programs:
   - id: prog_510060
     name: Fundraiser Nights
     slug: fundraiser-nights
-    url: https://www.noodles.com/fundraising/
+    url: https://www.noodles.com/about-noodles/giving-back
     method: restaurant-business-partnerships
     products_services: []
     channels:
@@ -211,7 +211,7 @@ content:
 status:
   lifecycle: active
   first_verified_at: '2026-11-26'
-  last_verified_at: '2026-12-17'
+  last_verified_at: '2026-12-01'
   next_review_at: null
   inactive_since: null
   inactive_reason: null
@@ -236,7 +236,7 @@ verification:
       notes: Research inventory wc_006. Local participation and uncertain terms retain their qualifications.
     - id: src_591006
       type: official-program-page
-      url: https://www.noodles.com/fundraising/
+      url: https://www.noodles.com/about-noodles/giving-back
       title: Current official fundraising page
       checked_at: '2026-11-28'
       status: current

@@ -15,7 +15,7 @@ identity:
   slug: american-pride-xpress-carwash
   legal_name: null
   aliases: []
-  website: https://www.americanpridexpress.com/
+  website: https://americanpridexpress.com/
   fundraising_url: https://americanpridexpress.com/about-us/fundraising/
   logo: null
 classification:
@@ -132,7 +132,7 @@ verification:
   sources:
     - id: src_500040
       type: official-program
-      url: https://www.americanpridexpress.com/
+      url: https://americanpridexpress.com/
       title: 'American Pride Xpress Carwash: program source supplied by Wake County research'
       checked_at: '2026-11-26'
       status: current

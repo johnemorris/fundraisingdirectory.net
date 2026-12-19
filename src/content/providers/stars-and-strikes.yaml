@@ -15,7 +15,7 @@ identity:
   slug: stars-and-strikes
   legal_name: null
   aliases: []
-  website: https://www.starsandstrikes.com/
+  website: https://starsandstrikes.com/
   fundraising_url: https://starsandstrikes.com/events/fundraisers/
   logo: null
 classification:
@@ -307,7 +307,7 @@ content:
 status:
   lifecycle: active
   first_verified_at: '2026-11-26'
-  last_verified_at: '2026-12-17'
+  last_verified_at: '2026-11-28'
   next_review_at: null
   inactive_since: null
   inactive_reason: null
@@ -321,7 +321,7 @@ verification:
   sources:
     - id: src_500037
       type: official-program
-      url: https://www.starsandstrikes.com/
+      url: https://starsandstrikes.com/
       title: 'Stars and Strikes: program source supplied by Wake County research'
       checked_at: '2026-11-26'
       status: current

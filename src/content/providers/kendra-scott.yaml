@@ -30,7 +30,7 @@ programs:
   - id: prog_500054
     name: Kendra Gives Back
     slug: kendra-gives-back
-    url: https://kendrascott.submittable.com/
+    url: https://kendrascott.submittable.com/submit
     method: restaurant-business-partnerships
     products_services: []
     channels:
@@ -163,7 +163,7 @@ content:
 status:
   lifecycle: active
   first_verified_at: '2026-11-26'
-  last_verified_at: '2026-12-17'
+  last_verified_at: '2026-11-28'
   next_review_at: null
   inactive_since: null
   inactive_reason: null
@@ -188,7 +188,7 @@ verification:
       notes: Research inventory wc_027. Local participation and uncertain terms retain their qualifications.
     - id: src_591027
       type: official-program-page
-      url: https://kendrascott.submittable.com/
+      url: https://kendrascott.submittable.com/submit
       title: Supplied request portal currently labeled DEMO
       checked_at: '2026-11-28'
       status: current

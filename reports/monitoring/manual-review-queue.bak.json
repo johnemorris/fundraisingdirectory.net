@@ -1,0 +1,2563 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-19T02:17:46.482Z",
+  "items": [
+    {
+      "id": "rev_523a417e99",
+      "providerSlug": "booster",
+      "providerName": "Booster",
+      "programNames": [
+        "Boosterthon Fitness Fundraiser"
+      ],
+      "sourceUrl": "https://boosterthon.com/",
+      "affectedAttributes": [
+        "programs.0.economics",
+        "programs.0.requirements"
+      ],
+      "reason": "Access restricted or failing (HTTP 403)",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "HTTP 403",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-12-17",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_ec299111ce",
+      "providerSlug": "alpaca-chicken",
+      "providerName": "Alpaca Chicken",
+      "programNames": [
+        "In-store fundraising"
+      ],
+      "sourceUrl": "https://alpacachicken.force4good.com/apply",
+      "affectedAttributes": [
+        "programs"
+      ],
+      "reason": "Page appears JavaScript-dependent with insufficient static text.",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "Page appears JavaScript-dependent with insufficient static text.",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-12-17",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_da8974f122",
+      "providerSlug": "quickies-car-wash",
+      "providerName": "Quickies Car Wash",
+      "programNames": [
+        "Digital car wash fundraising"
+      ],
+      "sourceUrl": "https://carwashquickies.com/fundraising/",
+      "affectedAttributes": [
+        "programs"
+      ],
+      "reason": "Access restricted or failing (HTTP 403)",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "HTTP 403",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-12-01",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_735dff0aab",
+      "providerSlug": "donorbox",
+      "providerName": "Donorbox",
+      "programNames": [
+        "Donorbox Fundraising Platform"
+      ],
+      "sourceUrl": "https://donorbox.org/explore/fundraising-for-nonprofits",
+      "affectedAttributes": [
+        "classification",
+        "programs.donorbox-fundraising-platform.summary",
+        "programs.donorbox-fundraising-platform.requirements",
+        "programs.donorbox-fundraising-platform.logistics"
+      ],
+      "reason": "Source redirected to https://donorbox.org/product/fundraising-for-nonprofits",
+      "classification": "redirected",
+      "previousObservation": null,
+      "currentObservation": "Super-easy fundraising for nonprofits and charity organizations - Create a simple and easy donation form for your nonprofit organization. - Collect donations on your dedicated fundraising page hosted on Donorbox. - Benefit from a secure, state of the art donation management features. Sign up now Live Example All-in-one fundraising solution for nonprofits Fun",
+      "lastSuccessfulCheckAt": "2026-12-17T17:08:47.906Z",
+      "lastFactualVerificationAt": "2026-09-20",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "resolved",
+      "resolvedAt": "2026-12-19T02:17:45.472Z",
+      "resolutionNote": "ANTI-13: Audited destination and updated canonical YAML source or downgraded unsubstantiated claims"
+    },
+    {
+      "id": "rev_7342c56083",
+      "providerSlug": "donorbox",
+      "providerName": "Donorbox",
+      "programNames": [
+        "Donorbox Fundraising Platform"
+      ],
+      "sourceUrl": "https://donorbox.org/pricing",
+      "affectedAttributes": [
+        "programs.donorbox-fundraising-platform.economics",
+        "geography"
+      ],
+      "reason": "Source redirected to https://donorbox.org/plans/pricing",
+      "classification": "redirected",
+      "previousObservation": null,
+      "currentObservation": "Plans That Meet Your Nonprofit’s Needs And Budget Join 100,000 nonprofit organizations who power their fundraising with Donorbox. Standard plan Free For smaller nonprofits looking to streamline fundraising and donor management. Fees between 2.95% and 3.95% Essential, free features to boost donations 5 team members Unlimited and customizable Donation forms Do",
+      "lastSuccessfulCheckAt": "2026-12-17T17:08:47.906Z",
+      "lastFactualVerificationAt": "2026-09-20",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "resolved",
+      "resolvedAt": "2026-12-19T02:17:45.621Z",
+      "resolutionNote": "ANTI-13: Audited destination and updated canonical YAML source or downgraded unsubstantiated claims"
+    },
+    {
+      "id": "rev_b404d52f90",
+      "providerSlug": "publix",
+      "providerName": "Publix",
+      "programNames": [
+        "Publix Partners"
+      ],
+      "sourceUrl": "https://corporate.publix.com/about-publix/publix-faq/-/media/CD9820B7C63D4659943B89A43F653537.ashx",
+      "affectedAttributes": [
+        "programs"
+      ],
+      "reason": "Source redirected to https://corporate.publix.com/404",
+      "classification": "redirected",
+      "previousObservation": null,
+      "currentObservation": "Skip to Main Content This is the main content. Uh-oh! This page is past its sell-by date. We're sorry! We can't seem to find the page you're looking for. This can happen when you have an expired link, or one that has moved.",
+      "lastSuccessfulCheckAt": "2026-12-17T17:08:47.906Z",
+      "lastFactualVerificationAt": "2026-11-26",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "resolved",
+      "resolvedAt": "2026-12-19T02:17:45.035Z",
+      "resolutionNote": "ANTI-13: Audited destination and updated canonical YAML source or downgraded unsubstantiated claims"
+    },
+    {
+      "id": "rev_5a8e0909f8",
+      "providerSlug": "fundraising-com",
+      "providerName": "Fundraising.com",
+      "programNames": [
+        "Direct Sale Fundraising",
+        "Order-Taker Fundraising",
+        "Online Fundraiser Store",
+        "Online Donation Campaign"
+      ],
+      "sourceUrl": "https://fundraising.com/",
+      "affectedAttributes": [],
+      "reason": "Anti-bot or human verification challenge detected.",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "Anti-bot or human verification challenge detected.",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-12-17",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_605ba4081d",
+      "providerSlug": "fundraising-com",
+      "providerName": "Fundraising.com",
+      "programNames": [
+        "Direct Sale Fundraising",
+        "Order-Taker Fundraising",
+        "Online Fundraiser Store",
+        "Online Donation Campaign"
+      ],
+      "sourceUrl": "https://fundraising.com/direct-sale",
+      "affectedAttributes": [],
+      "reason": "Anti-bot or human verification challenge detected.",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "Anti-bot or human verification challenge detected.",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-12-17",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_3a5555da79",
+      "providerSlug": "freddy-s-frozen-custard-and-steakburgers",
+      "providerName": "Freddy's Frozen Custard & Steakburgers",
+      "programNames": [
+        "Freddy's Giveback Fundraisers"
+      ],
+      "sourceUrl": "https://freddys.force4good.com/",
+      "affectedAttributes": [
+        "programs"
+      ],
+      "reason": "Page appears JavaScript-dependent with insufficient static text.",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "Page appears JavaScript-dependent with insufficient static text.",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-12-17",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_17fa4b7acb",
+      "providerSlug": "fundraising-com",
+      "providerName": "Fundraising.com",
+      "programNames": [
+        "Direct Sale Fundraising",
+        "Order-Taker Fundraising",
+        "Online Fundraiser Store",
+        "Online Donation Campaign"
+      ],
+      "sourceUrl": "https://fundraising.com/online-fundraiser-store",
+      "affectedAttributes": [],
+      "reason": "Anti-bot or human verification challenge detected.",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "Anti-bot or human verification challenge detected.",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-12-17",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_7cdad39bf3",
+      "providerSlug": "beacon-design",
+      "providerName": "Beacon Design",
+      "programNames": [
+        "Custom Ornament Fundraising"
+      ],
+      "sourceUrl": "https://beacondesign.com/register/",
+      "affectedAttributes": [
+        "programs.custom-ornament-fundraising.requirements"
+      ],
+      "reason": "Anti-bot or human verification challenge detected.",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "Anti-bot or human verification challenge detected.",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-12-16",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_d1babed334",
+      "providerSlug": "fundraising-com",
+      "providerName": "Fundraising.com",
+      "programNames": [
+        "Direct Sale Fundraising",
+        "Order-Taker Fundraising",
+        "Online Fundraiser Store",
+        "Online Donation Campaign"
+      ],
+      "sourceUrl": "https://fundraising.com/online-fundraising-platform",
+      "affectedAttributes": [],
+      "reason": "Anti-bot or human verification challenge detected.",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "Anti-bot or human verification challenge detected.",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-12-17",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_5aa963f78a",
+      "providerSlug": "fundraising-com",
+      "providerName": "Fundraising.com",
+      "programNames": [
+        "Direct Sale Fundraising",
+        "Order-Taker Fundraising",
+        "Online Fundraiser Store",
+        "Online Donation Campaign"
+      ],
+      "sourceUrl": "https://fundraising.com/online-fundraising/products",
+      "affectedAttributes": [],
+      "reason": "Anti-bot or human verification challenge detected.",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "Anti-bot or human verification challenge detected.",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-12-17",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_8d11eb6ba1",
+      "providerSlug": "fundraising-com",
+      "providerName": "Fundraising.com",
+      "programNames": [
+        "Direct Sale Fundraising",
+        "Order-Taker Fundraising",
+        "Online Fundraiser Store",
+        "Online Donation Campaign"
+      ],
+      "sourceUrl": "https://fundraising.com/order-taker-program",
+      "affectedAttributes": [],
+      "reason": "Anti-bot or human verification challenge detected.",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "Anti-bot or human verification challenge detected.",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-12-17",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_1c27b2a1e1",
+      "providerSlug": "dutch-mill-bulbs",
+      "providerName": "Dutch Mill Bulbs",
+      "programNames": [
+        "Brochure Flower Bulb Fundraiser",
+        "Online Flower Bulb Fundraiser"
+      ],
+      "sourceUrl": "https://dutchmillbulbs.com/",
+      "affectedAttributes": [
+        "identity",
+        "classification",
+        "economics",
+        "programs.brochure-flower-bulb-fundraiser.requirements",
+        "programs.brochure-flower-bulb-fundraiser.timing",
+        "programs.online-flower-bulb-fundraiser.requirements",
+        "programs.online-flower-bulb-fundraiser.timing",
+        "geography"
+      ],
+      "reason": "Anti-bot or human verification challenge detected.",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "Anti-bot or human verification challenge detected.",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-09-20",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_4b521ce397",
+      "providerSlug": "noodles-and-company",
+      "providerName": "Noodles & Company",
+      "programNames": [
+        "Fundraiser Nights",
+        "Noodles for a Cause regional vouchers"
+      ],
+      "sourceUrl": "https://groupraise.zendesk.com/hc/en-us/articles/18672471657235-Noodles-for-a-Cause-Fundraising-Campaigns-FAQ",
+      "affectedAttributes": [
+        "programs"
+      ],
+      "reason": "Access restricted or failing (HTTP 403)",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "HTTP 403",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-12-17",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_a4f61000e0",
+      "providerSlug": "groupraise",
+      "providerName": "GroupRaise",
+      "programNames": [
+        "Restaurant Fundraising Meal"
+      ],
+      "sourceUrl": "https://groupraise.zendesk.com/hc/en-us/articles/230917367-What-is-a-GroupRaise-meal",
+      "affectedAttributes": [
+        "programs.restaurant-fundraising-meal.summary",
+        "programs.restaurant-fundraising-meal.logistics"
+      ],
+      "reason": "Access restricted or failing (HTTP 403)",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "HTTP 403",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-09-20",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_925170a8d9",
+      "providerSlug": "dave-and-buster-s",
+      "providerName": "Dave & Buster's",
+      "programNames": [
+        "Power Card Fundraising",
+        "Spirit Nights",
+        "Digital Power Card campaign"
+      ],
+      "sourceUrl": "https://groupraise.zendesk.com/hc/en-us/articles/32739376014355-Dave-Buster-s-Fundraising-Campaigns-FAQ",
+      "affectedAttributes": [
+        "programs"
+      ],
+      "reason": "Access restricted or failing (HTTP 403)",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "HTTP 403",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-12-17",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_71ba79c6a6",
+      "providerSlug": "groupraise",
+      "providerName": "GroupRaise",
+      "programNames": [
+        "Restaurant Fundraising Meal"
+      ],
+      "sourceUrl": "https://groupraise.zendesk.com/hc/en-us/articles/360001798208-General-Guidelines-to-Organizing-an-Event-Through-GroupRaise",
+      "affectedAttributes": [
+        "programs.restaurant-fundraising-meal.economics",
+        "programs.restaurant-fundraising-meal.requirements",
+        "programs.restaurant-fundraising-meal.timing",
+        "programs.restaurant-fundraising-meal.logistics",
+        "geography.notes"
+      ],
+      "reason": "Access restricted or failing (HTTP 403)",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "HTTP 403",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-09-20",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_b05ccb7704",
+      "providerSlug": "chuck-e-cheese",
+      "providerName": "Chuck E. Cheese",
+      "programNames": [
+        "Chuck E. Cheese FUNdraising Nights",
+        "Digital play-pass fundraising"
+      ],
+      "sourceUrl": "https://groupraise.zendesk.com/hc/en-us/articles/53291562463891-Chuck-E-Cheese-Fundraising-Campaigns-FAQ",
+      "affectedAttributes": [
+        "programs"
+      ],
+      "reason": "Access restricted or failing (HTTP 403)",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "HTTP 403",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-12-17",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_b463088ccc",
+      "providerSlug": "grantstation",
+      "providerName": "GrantStation",
+      "programNames": [
+        "GrantStation Membership"
+      ],
+      "sourceUrl": "https://grantstation.com/why-join/member-benefits-old",
+      "affectedAttributes": [
+        "classification",
+        "programs.grantstation-membership.summary",
+        "programs.grantstation-membership.logistics",
+        "geography"
+      ],
+      "reason": "Source redirected to https://grantstation.com/user/login?destination=/why-join/member-benefits-delete",
+      "classification": "redirected",
+      "previousObservation": null,
+      "currentObservation": "Log in | GrantStation Skip to main content Find funders, build your strategy, and strengthen proposals for just 41¢ a day! Join now Join now Log in Username Password Show password in plain text. Phone: 877-784-7268 Fax: 612-268-0253 Email: info@grantstation.com GrantStation.com, Inc. All rights reserved.",
+      "lastSuccessfulCheckAt": "2026-12-17T17:08:47.906Z",
+      "lastFactualVerificationAt": "2026-09-20",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "resolved",
+      "resolvedAt": "2026-12-19T02:17:45.181Z",
+      "resolutionNote": "ANTI-13: Audited destination and updated canonical YAML source or downgraded unsubstantiated claims"
+    },
+    {
+      "id": "rev_3ca521e186",
+      "providerSlug": "dutch-mill-bulbs",
+      "providerName": "Dutch Mill Bulbs",
+      "programNames": [
+        "Brochure Flower Bulb Fundraiser",
+        "Online Flower Bulb Fundraiser"
+      ],
+      "sourceUrl": "https://dutchmillbulbs.com/how-to-fundraise/",
+      "affectedAttributes": [
+        "programs.brochure-flower-bulb-fundraiser.summary",
+        "programs.brochure-flower-bulb-fundraiser.logistics",
+        "programs.online-flower-bulb-fundraiser.summary",
+        "programs.online-flower-bulb-fundraiser.logistics"
+      ],
+      "reason": "Anti-bot or human verification challenge detected.",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "Anti-bot or human verification challenge detected.",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-09-20",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_f336b918ea",
+      "providerSlug": "shopraise",
+      "providerName": "ShopRaise",
+      "programNames": [
+        "Online Shopping Rewards",
+        "Digital Gift Card Rewards"
+      ],
+      "sourceUrl": "https://help.shopraise.com/hc/en-us/articles/218391578-How-much-does-it-cost-Are-there-any-fees",
+      "affectedAttributes": [
+        "economics"
+      ],
+      "reason": "Access restricted or failing (HTTP 403)",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "HTTP 403",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-09-20",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_978254ed67",
+      "providerSlug": "help-hope-live",
+      "providerName": "Help Hope Live",
+      "programNames": [
+        "Medical Fundraising Campaign"
+      ],
+      "sourceUrl": "https://helphopelive.org/about/faqs/",
+      "affectedAttributes": [
+        "classification",
+        "economics",
+        "programs.medical-fundraising-campaign.requirements",
+        "programs.medical-fundraising-campaign.timing",
+        "programs.medical-fundraising-campaign.logistics",
+        "geography"
+      ],
+      "reason": "Access restricted or failing (HTTP 403)",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "HTTP 403",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-09-20",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_0f6fd37185",
+      "providerSlug": "shopraise",
+      "providerName": "ShopRaise",
+      "programNames": [
+        "Online Shopping Rewards",
+        "Digital Gift Card Rewards"
+      ],
+      "sourceUrl": "https://help.shopraise.com/hc/en-us/articles/218910497-Who-can-sign-up-for-an-account",
+      "affectedAttributes": [
+        "programs.online-shopping-rewards.requirements",
+        "programs.digital-gift-card-rewards.requirements"
+      ],
+      "reason": "Access restricted or failing (HTTP 403)",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "HTTP 403",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-09-20",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_0be3b1e31d",
+      "providerSlug": "help-hope-live",
+      "providerName": "Help Hope Live",
+      "programNames": [
+        "Medical Fundraising Campaign"
+      ],
+      "sourceUrl": "https://helphopelive.org/get-started/request-help/",
+      "affectedAttributes": [
+        "identity",
+        "programs.medical-fundraising-campaign.summary",
+        "programs.medical-fundraising-campaign.requirements"
+      ],
+      "reason": "Access restricted or failing (HTTP 403)",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "HTTP 403",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-09-20",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_05d904f14d",
+      "providerSlug": "shopraise",
+      "providerName": "ShopRaise",
+      "programNames": [
+        "Online Shopping Rewards",
+        "Digital Gift Card Rewards"
+      ],
+      "sourceUrl": "https://help.shopraise.com/hc/en-us/articles/360032985831-How-do-I-request-a-payout",
+      "affectedAttributes": [
+        "economics",
+        "programs.online-shopping-rewards.timing",
+        "programs.digital-gift-card-rewards.timing"
+      ],
+      "reason": "Access restricted or failing (HTTP 403)",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "HTTP 403",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-09-20",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_b1bd785531",
+      "providerSlug": "help-hope-live",
+      "providerName": "Help Hope Live",
+      "programNames": [
+        "Medical Fundraising Campaign"
+      ],
+      "sourceUrl": "https://helphopelive.org/we-reduced-our-admin-fee/",
+      "affectedAttributes": [
+        "economics"
+      ],
+      "reason": "Access restricted or failing (HTTP 403)",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "HTTP 403",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-09-20",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_83d8aa62b3",
+      "providerSlug": "givebutter",
+      "providerName": "Givebutter",
+      "programNames": [
+        "Online Fundraising Platform"
+      ],
+      "sourceUrl": "https://help.givebutter.com/en/articles/17234450-how-to-manage-your-event-tickets",
+      "affectedAttributes": [
+        "programs.online-fundraising-platform.feature_availability",
+        "programs.online-fundraising-platform.logistics"
+      ],
+      "reason": "Source redirected to https://help.givebutter.com/en/articles/17234450-how-to-manage-your-event-tickets-in-the-givebutter-portal",
+      "classification": "redirected",
+      "previousObservation": null,
+      "currentObservation": "How to manage your event tickets in the Givebutter Portal Pull up your QR code, update attendee details, and assign tickets to others. Written by Alyssa Updated over 3 weeks ago Table of contents If you're an admin or event organizer and want to manage tickets you've sold , you'll do this from your dashboard, not a donor's Portal. From your Givebutter Portal",
+      "lastSuccessfulCheckAt": "2026-12-17T17:08:47.906Z",
+      "lastFactualVerificationAt": "2026-11-18",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "resolved",
+      "resolvedAt": "2026-12-19T02:17:45.908Z",
+      "resolutionNote": "ANTI-13: Audited destination and updated canonical YAML source or downgraded unsubstantiated claims"
+    },
+    {
+      "id": "rev_96a8fd4e69",
+      "providerSlug": "dutch-mill-bulbs",
+      "providerName": "Dutch Mill Bulbs",
+      "programNames": [
+        "Brochure Flower Bulb Fundraiser",
+        "Online Flower Bulb Fundraiser"
+      ],
+      "sourceUrl": "https://dutchmillbulbs.com/terms-of-use/",
+      "affectedAttributes": [
+        "economics",
+        "programs.brochure-flower-bulb-fundraiser.requirements",
+        "programs.brochure-flower-bulb-fundraiser.timing",
+        "programs.brochure-flower-bulb-fundraiser.logistics",
+        "programs.online-flower-bulb-fundraiser.timing",
+        "programs.online-flower-bulb-fundraiser.logistics"
+      ],
+      "reason": "Anti-bot or human verification challenge detected.",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "Anti-bot or human verification challenge detected.",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-09-20",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_d09e52d81a",
+      "providerSlug": "help-hope-live",
+      "providerName": "Help Hope Live",
+      "programNames": [
+        "Medical Fundraising Campaign"
+      ],
+      "sourceUrl": "https://helphopelive.org/what-is-a-501c3/",
+      "affectedAttributes": [
+        "economics",
+        "programs.medical-fundraising-campaign.logistics",
+        "content.considerations"
+      ],
+      "reason": "Access restricted or failing (HTTP 403)",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "HTTP 403",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-09-20",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_461d4c16ea",
+      "providerSlug": "kendra-scott",
+      "providerName": "Kendra Scott",
+      "programNames": [
+        "Kendra Gives Back"
+      ],
+      "sourceUrl": "https://kendrascott.submittable.com/",
+      "affectedAttributes": [
+        "programs"
+      ],
+      "reason": "Source redirected to https://kendrascott.submittable.com/submit",
+      "classification": "redirected",
+      "previousObservation": null,
+      "currentObservation": "Kendra Scott DEMO Submission Manager Skip to Main Content Home View Your Submissions Kendra Gives Back Guidelines for Kendra Gives Back Guidelines Apply Now to Kendra Gives Back We are honored to support women and youth causes in our local communities through Kendra Gives Back events This request form is specifically for interest in a Kendra Gives Back event",
+      "lastSuccessfulCheckAt": "2026-12-17T17:08:47.906Z",
+      "lastFactualVerificationAt": "2026-12-17",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "resolved",
+      "resolvedAt": "2026-12-19T02:17:46.196Z",
+      "resolutionNote": "ANTI-13: Audited destination and updated canonical YAML source or downgraded unsubstantiated claims"
+    },
+    {
+      "id": "rev_820bd02fb3",
+      "providerSlug": "chipotle-community-fundraising",
+      "providerName": "Chipotle Community Fundraising",
+      "programNames": [
+        "Chipotle Restaurant Fundraiser"
+      ],
+      "sourceUrl": "https://marketing.chipotle.com/partner/fundraiser-request/",
+      "affectedAttributes": [
+        "classification.organizations",
+        "programs.chipotle-restaurant-fundraiser.requirements",
+        "programs.chipotle-restaurant-fundraiser.timing",
+        "geography"
+      ],
+      "reason": "Page appears JavaScript-dependent with insufficient static text.",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "Page appears JavaScript-dependent with insufficient static text.",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-09-20",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_fb7223c181",
+      "providerSlug": "quail-ridge",
+      "providerName": "Quail Ridge Books",
+      "programNames": [
+        "Literacy-focused donation requests"
+      ],
+      "sourceUrl": "https://quailridgebooks.com/donations",
+      "affectedAttributes": [
+        "programs"
+      ],
+      "reason": "Access restricted or failing (HTTP 403)",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "HTTP 403",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-12-01",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_617d7def86",
+      "providerSlug": "savearound",
+      "providerName": "SaveAround",
+      "programNames": [
+        "SaveAround Coupon Book Fundraiser",
+        "SaveAround Digital Pass Fundraiser"
+      ],
+      "sourceUrl": "https://savearound.com/pages/digital-pass",
+      "affectedAttributes": [
+        "programs.digital-pass-fundraiser.summary",
+        "programs.digital-pass-fundraiser.economics",
+        "programs.digital-pass-fundraiser.requirements",
+        "programs.digital-pass-fundraiser.timing",
+        "programs.digital-pass-fundraiser.logistics",
+        "geography"
+      ],
+      "reason": "Anti-bot or human verification challenge detected.",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "Anti-bot or human verification challenge detected.",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-09-20",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_cba1184887",
+      "providerSlug": "savearound",
+      "providerName": "SaveAround",
+      "programNames": [
+        "SaveAround Coupon Book Fundraiser",
+        "SaveAround Digital Pass Fundraiser"
+      ],
+      "sourceUrl": "https://savearound.com/pages/fundraiser-google",
+      "affectedAttributes": [
+        "identity",
+        "classification",
+        "programs.coupon-book-fundraiser.summary",
+        "programs.coupon-book-fundraiser.economics",
+        "programs.coupon-book-fundraiser.requirements",
+        "geography"
+      ],
+      "reason": "Anti-bot or human verification challenge detected.",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "Anti-bot or human verification challenge detected.",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-09-20",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_52f07639e6",
+      "providerSlug": "shake-shack",
+      "providerName": "Shake Shack",
+      "programNames": [
+        "Donation Days"
+      ],
+      "sourceUrl": "https://shakeshack.com/fundraising",
+      "affectedAttributes": [
+        "programs"
+      ],
+      "reason": "Access restricted or failing (HTTP 403)",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "HTTP 403",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-12-17",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_a6f654890c",
+      "providerSlug": "savearound",
+      "providerName": "SaveAround",
+      "programNames": [
+        "SaveAround Coupon Book Fundraiser",
+        "SaveAround Digital Pass Fundraiser"
+      ],
+      "sourceUrl": "https://savearound.com/pages/supportourgroups",
+      "affectedAttributes": [
+        "programs.coupon-book-fundraiser.logistics",
+        "programs.coupon-book-fundraiser.capabilities"
+      ],
+      "reason": "Anti-bot or human verification challenge detected.",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "Anti-bot or human verification challenge detected.",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-09-20",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_65efd53e6a",
+      "providerSlug": "shopraise",
+      "providerName": "ShopRaise",
+      "programNames": [
+        "Online Shopping Rewards",
+        "Digital Gift Card Rewards"
+      ],
+      "sourceUrl": "https://shopraise.com/gift-cards",
+      "affectedAttributes": [
+        "economics",
+        "programs.digital-gift-card-rewards.summary",
+        "programs.digital-gift-card-rewards.timing",
+        "programs.digital-gift-card-rewards.logistics"
+      ],
+      "reason": "Page appears JavaScript-dependent with insufficient static text.",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "Page appears JavaScript-dependent with insufficient static text.",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-09-20",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_5b87b15828",
+      "providerSlug": "shopraise",
+      "providerName": "ShopRaise",
+      "programNames": [
+        "Online Shopping Rewards",
+        "Digital Gift Card Rewards"
+      ],
+      "sourceUrl": "https://shopraise.com/schools",
+      "affectedAttributes": [
+        "classification.organizations",
+        "economics",
+        "programs.online-shopping-rewards.summary",
+        "programs.online-shopping-rewards.logistics"
+      ],
+      "reason": "Page appears JavaScript-dependent with insufficient static text.",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "Page appears JavaScript-dependent with insufficient static text.",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-09-20",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_7043d0e38e",
+      "providerSlug": "gofundme",
+      "providerName": "GoFundMe",
+      "programNames": [
+        "Online Crowdfunding"
+      ],
+      "sourceUrl": "https://support.gofundme.com/hc/en-us/articles/203603984-Choosing-a-fundraiser-type",
+      "affectedAttributes": [],
+      "reason": "Access restricted or failing (HTTP 403)",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "HTTP 403",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-10-14",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_d6291ba5d2",
+      "providerSlug": "globalgiving",
+      "providerName": "GlobalGiving",
+      "programNames": [
+        "GlobalGiving Nonprofit Partnership"
+      ],
+      "sourceUrl": "https://support.globalgiving.org/hc/en-us/articles/8407592519444-When-will-my-organization-receive-the-money-we-raised-for-organizations-registered-in-China",
+      "affectedAttributes": [
+        "programs.globalgiving-nonprofit-partnership.timing"
+      ],
+      "reason": "Access restricted or failing (HTTP 403)",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "HTTP 403",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-09-20",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_82c70af238",
+      "providerSlug": "raiseright",
+      "providerName": "RaiseRight",
+      "programNames": [
+        "Gift Card Fundraising",
+        "Shop Online Earnings",
+        "Local Dining Earnings",
+        "Travel Booking Earnings"
+      ],
+      "sourceUrl": "https://support.raiseright.com/hc/en-us/articles/44381442013075-Organization-earnings-payout-timelines",
+      "affectedAttributes": [
+        "programs.gift-card-fundraising.timing"
+      ],
+      "reason": "Access restricted or failing (HTTP 403)",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "HTTP 403",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-09-20",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_bc3f6aa51c",
+      "providerSlug": "lowes-foods",
+      "providerName": "Lowes Foods",
+      "programNames": [
+        "Cart to Class",
+        "Club Cash gift-card fundraising"
+      ],
+      "sourceUrl": "https://support.lowesfoods.com/hc/en-us/articles/21967916722189-What-is-Club-Cash",
+      "affectedAttributes": [
+        "programs"
+      ],
+      "reason": "Access restricted or failing (HTTP 403)",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "HTTP 403",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-12-17",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_20b1d795aa",
+      "providerSlug": "streamlabs-charity",
+      "providerName": "Streamlabs Charity",
+      "programNames": [
+        "Charity Livestream Fundraising"
+      ],
+      "sourceUrl": "https://support.streamlabs.com/hc/en-us/articles/1260800791989-How-to-Export-Data-as-a-Charity",
+      "affectedAttributes": [
+        "classification",
+        "programs.charity-livestream-fundraising.logistics"
+      ],
+      "reason": "Access restricted or failing (HTTP 403)",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "HTTP 403",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-09-20",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_a0e58bff9b",
+      "providerSlug": "seedosity",
+      "providerName": "Seedosity",
+      "programNames": [
+        "Voluntary Business Support & Content Pages"
+      ],
+      "sourceUrl": "https://seedosity.com/",
+      "affectedAttributes": [
+        "identity",
+        "content",
+        "identity.contact",
+        "classification"
+      ],
+      "reason": "Blocked by site robots.txt; verify manually.",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "Blocked by robots.txt policy",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-12-16",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_4165c6b5fd",
+      "providerSlug": "seedosity",
+      "providerName": "Seedosity",
+      "programNames": [
+        "Voluntary Business Support & Content Pages"
+      ],
+      "sourceUrl": "https://seedosity.com/terms",
+      "affectedAttributes": [
+        "programs",
+        "geography"
+      ],
+      "reason": "Blocked by site robots.txt; verify manually.",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "Blocked by robots.txt policy",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-12-16",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_88cf863cb4",
+      "providerSlug": "waggle",
+      "providerName": "Waggle",
+      "programNames": [
+        "Pet Medical Crowdfunding"
+      ],
+      "sourceUrl": "https://support.waggle.org/hc/en-us/articles/31713562952852-How-does-BILL-work",
+      "affectedAttributes": [
+        "economics",
+        "programs.pet-medical-crowdfunding.logistics",
+        "geography"
+      ],
+      "reason": "Access restricted or failing (HTTP 403)",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "HTTP 403",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-09-20",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_397ea61cce",
+      "providerSlug": "lowes-foods",
+      "providerName": "Lowes Foods",
+      "programNames": [
+        "Cart to Class",
+        "Club Cash gift-card fundraising"
+      ],
+      "sourceUrl": "https://support.lowesfoods.com/hc/en-us/articles/21967981102605-How-do-I-get-started",
+      "affectedAttributes": [
+        "programs.prog_590031"
+      ],
+      "reason": "Access restricted or failing (HTTP 403)",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "HTTP 403",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-12-17",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_7b2ae81666",
+      "providerSlug": "tom-pollard-designs",
+      "providerName": "Tom Pollard Designs",
+      "programNames": [
+        "Custom Brass Ornament Fundraiser",
+        "School and Team Mascot Ornaments",
+        "Collectible Ornament Bulk Resale",
+        "Tracked Collectible Ornament Sales"
+      ],
+      "sourceUrl": "https://tompollarddesigns.com/contact/",
+      "affectedAttributes": [
+        "identity.contact"
+      ],
+      "reason": "Access restricted or failing (HTTP 403)",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "HTTP 403",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-12-16",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_6592a953c0",
+      "providerSlug": "streamlabs-charity",
+      "providerName": "Streamlabs Charity",
+      "programNames": [
+        "Charity Livestream Fundraising"
+      ],
+      "sourceUrl": "https://support.streamlabs.com/hc/en-us/articles/1260800840970-How-to-Create-a-Streamlabs-Charity-Profile",
+      "affectedAttributes": [
+        "identity",
+        "classification",
+        "economics",
+        "programs.charity-livestream-fundraising.requirements",
+        "programs.charity-livestream-fundraising.timing",
+        "geography",
+        "content.summary"
+      ],
+      "reason": "Access restricted or failing (HTTP 403)",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "HTTP 403",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-09-20",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_377c2993b5",
+      "providerSlug": "tom-pollard-designs",
+      "providerName": "Tom Pollard Designs",
+      "programNames": [
+        "Custom Brass Ornament Fundraiser",
+        "School and Team Mascot Ornaments",
+        "Collectible Ornament Bulk Resale",
+        "Tracked Collectible Ornament Sales"
+      ],
+      "sourceUrl": "https://tompollarddesigns.com/faq/custom-ornament-faq/",
+      "affectedAttributes": [
+        "programs.custom-brass-ornaments.economics",
+        "programs.custom-brass-ornaments.requirements",
+        "programs.custom-brass-ornaments.timing",
+        "programs.custom-brass-ornaments.logistics"
+      ],
+      "reason": "Access restricted or failing (HTTP 403)",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "HTTP 403",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-12-16",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_1a60ee1c08",
+      "providerSlug": "waggle",
+      "providerName": "Waggle",
+      "programNames": [
+        "Pet Medical Crowdfunding"
+      ],
+      "sourceUrl": "https://support.waggle.org/hc/en-us/articles/360033474531-Does-my-veterinarian-need-to-partner-with-Waggle",
+      "affectedAttributes": [
+        "economics",
+        "programs.pet-medical-crowdfunding.requirements",
+        "programs.pet-medical-crowdfunding.logistics",
+        "geography"
+      ],
+      "reason": "Access restricted or failing (HTTP 403)",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "HTTP 403",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-09-20",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_a7ca617528",
+      "providerSlug": "streamlabs-charity",
+      "providerName": "Streamlabs Charity",
+      "programNames": [
+        "Charity Livestream Fundraising"
+      ],
+      "sourceUrl": "https://support.streamlabs.com/hc/en-us/articles/1260800841090-How-to-Start-a-Charity-Fundraising-Campaign",
+      "affectedAttributes": [
+        "classification",
+        "programs.charity-livestream-fundraising.summary",
+        "programs.charity-livestream-fundraising.requirements",
+        "programs.charity-livestream-fundraising.timing",
+        "programs.charity-livestream-fundraising.logistics",
+        "content.how_it_works"
+      ],
+      "reason": "Access restricted or failing (HTTP 403)",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "HTTP 403",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-09-20",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_f55fe10bd5",
+      "providerSlug": "tom-pollard-designs",
+      "providerName": "Tom Pollard Designs",
+      "programNames": [
+        "Custom Brass Ornament Fundraiser",
+        "School and Team Mascot Ornaments",
+        "Collectible Ornament Bulk Resale",
+        "Tracked Collectible Ornament Sales"
+      ],
+      "sourceUrl": "https://tompollarddesigns.com/faq/mascot-ornament-fundraiser-faq/",
+      "affectedAttributes": [
+        "programs.mascot-ornaments.requirements",
+        "programs.mascot-ornaments.economics"
+      ],
+      "reason": "Access restricted or failing (HTTP 403)",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "HTTP 403",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-12-16",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_5ca59bb276",
+      "providerSlug": "autobell-car-wash",
+      "providerName": "Autobell Car Wash",
+      "programNames": [
+        "Autobell Car Wash Fundraising Program"
+      ],
+      "sourceUrl": "https://www.autobell.com/",
+      "affectedAttributes": [
+        "programs"
+      ],
+      "reason": "Anti-bot or human verification challenge detected.",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "Anti-bot or human verification challenge detected.",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-12-17",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_4b1330132a",
+      "providerSlug": "waggle",
+      "providerName": "Waggle",
+      "programNames": [
+        "Pet Medical Crowdfunding"
+      ],
+      "sourceUrl": "https://support.waggle.org/hc/en-us/articles/360033479551-Does-my-full-donation-really-go-to-the-pet-s-care",
+      "affectedAttributes": [
+        "economics",
+        "programs.pet-medical-crowdfunding.requirements",
+        "content.considerations"
+      ],
+      "reason": "Access restricted or failing (HTTP 403)",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "HTTP 403",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-09-20",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_05059be56c",
+      "providerSlug": "autobell-car-wash",
+      "providerName": "Autobell Car Wash",
+      "programNames": [
+        "Autobell Car Wash Fundraising Program"
+      ],
+      "sourceUrl": "https://www.autobell.com/fundraising/",
+      "affectedAttributes": [
+        "programs"
+      ],
+      "reason": "Anti-bot or human verification challenge detected.",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "Anti-bot or human verification challenge detected.",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-12-17",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_fed2c7a856",
+      "providerSlug": "streamlabs-charity",
+      "providerName": "Streamlabs Charity",
+      "programNames": [
+        "Charity Livestream Fundraising"
+      ],
+      "sourceUrl": "https://support.streamlabs.com/hc/en-us/articles/40564944768539-Important-Update-for-Streamlabs-Charity-Users-Changes-in-Light-of-California-Assembly-Bill-488",
+      "affectedAttributes": [
+        "programs.charity-livestream-fundraising.requirements",
+        "geography",
+        "content.considerations"
+      ],
+      "reason": "Access restricted or failing (HTTP 403)",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "HTTP 403",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-09-20",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_611df2b809",
+      "providerSlug": "tom-pollard-designs",
+      "providerName": "Tom Pollard Designs",
+      "programNames": [
+        "Custom Brass Ornament Fundraiser",
+        "School and Team Mascot Ornaments",
+        "Collectible Ornament Bulk Resale",
+        "Tracked Collectible Ornament Sales"
+      ],
+      "sourceUrl": "https://tompollarddesigns.com/fundraising/",
+      "affectedAttributes": [
+        "classification",
+        "content",
+        "programs.custom-brass-ornaments.summary",
+        "programs.custom-brass-ornaments.economics"
+      ],
+      "reason": "Access restricted or failing (HTTP 403)",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "HTTP 403",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-12-16",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_a68324e92d",
+      "providerSlug": "waggle",
+      "providerName": "Waggle",
+      "programNames": [
+        "Pet Medical Crowdfunding"
+      ],
+      "sourceUrl": "https://support.waggle.org/hc/en-us/articles/44255793446164-Does-Waggle-take-a-fee-from-donations",
+      "affectedAttributes": [
+        "economics",
+        "content.considerations"
+      ],
+      "reason": "Access restricted or failing (HTTP 403)",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "HTTP 403",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-09-20",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_c23868a085",
+      "providerSlug": "streamlabs-charity",
+      "providerName": "Streamlabs Charity",
+      "programNames": [
+        "Charity Livestream Fundraising"
+      ],
+      "sourceUrl": "https://support.streamlabs.com/hc/en-us/articles/4413170327067-How-to-Start-a-Live-Stream-for-Charity",
+      "affectedAttributes": [
+        "classification",
+        "economics",
+        "programs.charity-livestream-fundraising.summary",
+        "programs.charity-livestream-fundraising.logistics",
+        "content.best_for"
+      ],
+      "reason": "Access restricted or failing (HTTP 403)",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "HTTP 403",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-09-20",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_e4af50d269",
+      "providerSlug": "tom-pollard-designs",
+      "providerName": "Tom Pollard Designs",
+      "programNames": [
+        "Custom Brass Ornament Fundraiser",
+        "School and Team Mascot Ornaments",
+        "Collectible Ornament Bulk Resale",
+        "Tracked Collectible Ornament Sales"
+      ],
+      "sourceUrl": "https://tompollarddesigns.com/fundraising/collectible-ornament-fundraiser/",
+      "affectedAttributes": [
+        "programs.stock-ornament-resale.economics",
+        "programs.stock-ornament-resale.requirements",
+        "programs.tracked-collectible-sales.economics",
+        "programs.tracked-collectible-sales.requirements",
+        "programs.tracked-collectible-sales.timing",
+        "programs.tracked-collectible-sales.logistics"
+      ],
+      "reason": "Access restricted or failing (HTTP 403)",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "HTTP 403",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-12-16",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_39a5642cdb",
+      "providerSlug": "waggle",
+      "providerName": "Waggle",
+      "programNames": [
+        "Pet Medical Crowdfunding"
+      ],
+      "sourceUrl": "https://support.waggle.org/hc/en-us/articles/50075583215124-What-Happens-After-My-Pet-s-Campaign-Closes",
+      "affectedAttributes": [
+        "programs.pet-medical-crowdfunding.requirements",
+        "programs.pet-medical-crowdfunding.timing",
+        "programs.pet-medical-crowdfunding.logistics"
+      ],
+      "reason": "Access restricted or failing (HTTP 403)",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "HTTP 403",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-09-20",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_a7f606f373",
+      "providerSlug": "bojangles",
+      "providerName": "Bojangles",
+      "programNames": [
+        "Share Nights",
+        "Bo Flavor Coupon Book Resale"
+      ],
+      "sourceUrl": "https://www.bojangles.com/",
+      "affectedAttributes": [
+        "programs"
+      ],
+      "reason": "Access restricted or failing (HTTP 403)",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "HTTP 403",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-12-17",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_e6677d1eff",
+      "providerSlug": "tom-pollard-designs",
+      "providerName": "Tom Pollard Designs",
+      "programNames": [
+        "Custom Brass Ornament Fundraiser",
+        "School and Team Mascot Ornaments",
+        "Collectible Ornament Bulk Resale",
+        "Tracked Collectible Ornament Sales"
+      ],
+      "sourceUrl": "https://tompollarddesigns.com/fundraising/mascot-ornament-fundraiser/",
+      "affectedAttributes": [
+        "geography",
+        "programs.mascot-ornaments.summary",
+        "programs.mascot-ornaments.requirements",
+        "programs.mascot-ornaments.economics",
+        "programs.mascot-ornaments.logistics"
+      ],
+      "reason": "Access restricted or failing (HTTP 403)",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "HTTP 403",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-12-16",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_421b441c4b",
+      "providerSlug": "american-pride-xpress-carwash",
+      "providerName": "American Pride Xpress Carwash",
+      "programNames": [
+        "Local Nonprofit & Charity Carwash Fundraising"
+      ],
+      "sourceUrl": "https://www.americanpridexpress.com/",
+      "affectedAttributes": [
+        "programs"
+      ],
+      "reason": "Source redirected to https://americanpridexpress.com/",
+      "classification": "redirected",
+      "previousObservation": null,
+      "currentObservation": "The Go-To Carwash in the Raleigh Area Always a Happy Customer Choose Xpress or Self Serve below to find a location closest to you Xpress Tunnel Carwash Locations Raleigh – Glenwood Ave NOW OPEN! 6450 Glenwood Avenue, Raleigh NC VISIT Raleigh – New Bern Ave 3810 New Bern Ave, Raleigh NC VISIT Raleigh – Six Forks Rd 8909 Six Forks Rd, Raleigh NC VISIT Garner 1",
+      "lastSuccessfulCheckAt": "2026-12-17T17:08:47.906Z",
+      "lastFactualVerificationAt": "2026-11-26",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "resolved",
+      "resolvedAt": "2026-12-19T02:17:45.325Z",
+      "resolutionNote": "ANTI-13: Audited destination and updated canonical YAML source or downgraded unsubstantiated claims"
+    },
+    {
+      "id": "rev_5d0b0a2c9b",
+      "providerSlug": "tom-pollard-designs",
+      "providerName": "Tom Pollard Designs",
+      "programNames": [
+        "Custom Brass Ornament Fundraiser",
+        "School and Team Mascot Ornaments",
+        "Collectible Ornament Bulk Resale",
+        "Tracked Collectible Ornament Sales"
+      ],
+      "sourceUrl": "https://tompollarddesigns.com/help-selling-your-custom-ornaments/",
+      "affectedAttributes": [
+        "programs.custom-brass-ornaments.logistics",
+        "programs.mascot-ornaments.logistics"
+      ],
+      "reason": "Access restricted or failing (HTTP 403)",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "HTTP 403",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-12-16",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_f75ced4bc4",
+      "providerSlug": "city-barbeque",
+      "providerName": "City Barbeque",
+      "programNames": [
+        "Community fundraising"
+      ],
+      "sourceUrl": "https://www.citybbq.com/community",
+      "affectedAttributes": [
+        "programs"
+      ],
+      "reason": "Access restricted or failing (HTTP 403)",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "HTTP 403",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-12-17",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_18e103ace9",
+      "providerSlug": "bumble-brews",
+      "providerName": "Bumble Brews Play Cafe",
+      "programNames": [
+        "Spirit Nights"
+      ],
+      "sourceUrl": "https://www.bumblebrewsplaycafe.com/uploads/b/77c2a9e0-685d-11ee-8a80-59368a75ef5b/NewCorporate%20Events%202.pdf",
+      "affectedAttributes": [
+        "programs"
+      ],
+      "reason": "Unsupported content format (application/pdf) requires manual check",
+      "classification": "unsupported-content-format",
+      "previousObservation": null,
+      "currentObservation": "Unsupported content-type: application/pdf",
+      "lastSuccessfulCheckAt": "2026-12-17T17:08:47.906Z",
+      "lastFactualVerificationAt": "2026-12-01",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_dd9f6df9a7",
+      "providerSlug": "tom-pollard-designs",
+      "providerName": "Tom Pollard Designs",
+      "programNames": [
+        "Custom Brass Ornament Fundraiser",
+        "School and Team Mascot Ornaments",
+        "Collectible Ornament Bulk Resale",
+        "Tracked Collectible Ornament Sales"
+      ],
+      "sourceUrl": "https://tompollarddesigns.com/ornament-pricing/",
+      "affectedAttributes": [
+        "programs.custom-brass-ornaments.economics",
+        "programs.custom-brass-ornaments.requirements"
+      ],
+      "reason": "Access restricted or failing (HTTP 403)",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "HTTP 403",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-12-16",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_e8842f808c",
+      "providerSlug": "dave-and-buster-s",
+      "providerName": "Dave & Buster's",
+      "programNames": [
+        "Power Card Fundraising",
+        "Spirit Nights",
+        "Digital Power Card campaign"
+      ],
+      "sourceUrl": "https://www.daveandbusters.com/",
+      "affectedAttributes": [
+        "programs"
+      ],
+      "reason": "Anti-bot or human verification challenge detected.",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "Anti-bot or human verification challenge detected.",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-12-17",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_fc7d1f2618",
+      "providerSlug": "bricks-r-us",
+      "providerName": "Bricks R Us",
+      "programNames": [
+        "Engraved Brick, Paver & Tile Fundraising"
+      ],
+      "sourceUrl": "https://www.bricksrus.com/downloads/Downloads/pricing.pdf",
+      "affectedAttributes": [
+        "programs.engraved-brick-paver-and-tile-fundraising.economics",
+        "programs.engraved-brick-paver-and-tile-fundraising.requirements"
+      ],
+      "reason": "Unsupported content format (application/pdf) requires manual check",
+      "classification": "unsupported-content-format",
+      "previousObservation": null,
+      "currentObservation": "Unsupported content-type: application/pdf",
+      "lastSuccessfulCheckAt": "2026-12-17T17:08:47.906Z",
+      "lastFactualVerificationAt": "2026-12-15",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_55f5cdc08b",
+      "providerSlug": "tom-pollard-designs",
+      "providerName": "Tom Pollard Designs",
+      "programNames": [
+        "Custom Brass Ornament Fundraiser",
+        "School and Team Mascot Ornaments",
+        "Collectible Ornament Bulk Resale",
+        "Tracked Collectible Ornament Sales"
+      ],
+      "sourceUrl": "https://tompollarddesigns.com/rush-order-charges/",
+      "affectedAttributes": [
+        "programs.custom-brass-ornaments.timing",
+        "programs.custom-brass-ornaments.logistics",
+        "programs.mascot-ornaments.timing"
+      ],
+      "reason": "Access restricted or failing (HTTP 403)",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "HTTP 403",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-12-16",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_51ada07c1d",
+      "providerSlug": "dick-s-sporting-goods",
+      "providerName": "Dick's Sporting Goods",
+      "programNames": [
+        "Community Youth Sports Sponsorships & Shop Days (Versaic Portal)"
+      ],
+      "sourceUrl": "https://www.dickssportinggoods.com/s/community-programs",
+      "affectedAttributes": [
+        "programs"
+      ],
+      "reason": "Access restricted or failing (HTTP 403)",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "HTTP 403",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-12-17",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_4f580f2d0c",
+      "providerSlug": "double-good",
+      "providerName": "Double Good",
+      "programNames": [
+        "Virtual Popcorn Fundraiser"
+      ],
+      "sourceUrl": "https://www.doublegood.com/youth-organizations",
+      "affectedAttributes": [
+        "programs.0.economics",
+        "programs.0.timing"
+      ],
+      "reason": "Source redirected to https://www.doublegood.com/clubs-activities",
+      "classification": "redirected",
+      "previousObservation": null,
+      "currentObservation": "ONLINE POPCORN FUNDRAISING The Easiest Fundraiser For Every Youth Organization In 2024, organizations raised over $120 million through Double Good’s Virtual Fundraising platform. This empowered schools, teams, and youth clubs to fund impactful initiatives, such as STEM labs, sports equipment, and travel expenses. In 2024, organizations raised over $120 milli",
+      "lastSuccessfulCheckAt": "2026-12-17T17:08:47.906Z",
+      "lastFactualVerificationAt": "2026-12-17",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "resolved",
+      "resolvedAt": "2026-12-19T02:17:45.763Z",
+      "resolutionNote": "ANTI-13: Audited destination and updated canonical YAML source or downgraded unsubstantiated claims"
+    },
+    {
+      "id": "rev_07cc5b5732",
+      "providerSlug": "eteamsponsor",
+      "providerName": "eTeamSponsor",
+      "programNames": [
+        "TeamFunder",
+        "FundRaker"
+      ],
+      "sourceUrl": "https://www.eteamsponsor.com/",
+      "affectedAttributes": [
+        "identity",
+        "classification",
+        "programs.teamfunder.summary",
+        "programs.teamfunder.timing",
+        "programs.fundraker.summary",
+        "programs.fundraker.timing",
+        "geography"
+      ],
+      "reason": "Access restricted or failing (HTTP 403)",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "HTTP 403",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-09-20",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_83db64076c",
+      "providerSlug": "eteamsponsor",
+      "providerName": "eTeamSponsor",
+      "programNames": [
+        "TeamFunder",
+        "FundRaker"
+      ],
+      "sourceUrl": "https://www.eteamsponsor.com/faqs/",
+      "affectedAttributes": [
+        "programs.teamfunder.economics",
+        "programs.teamfunder.requirements",
+        "programs.teamfunder.timing",
+        "programs.teamfunder.logistics",
+        "programs.fundraker.economics",
+        "programs.fundraker.requirements",
+        "programs.fundraker.timing",
+        "programs.fundraker.logistics"
+      ],
+      "reason": "Access restricted or failing (HTTP 403)",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "HTTP 403",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-09-20",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_db1a99190e",
+      "providerSlug": "eteamsponsor",
+      "providerName": "eTeamSponsor",
+      "programNames": [
+        "TeamFunder",
+        "FundRaker"
+      ],
+      "sourceUrl": "https://www.eteamsponsor.com/why-eteamsponsor/",
+      "affectedAttributes": [
+        "programs.teamfunder.economics",
+        "programs.fundraker.economics",
+        "programs.teamfunder.timing",
+        "programs.fundraker.timing",
+        "content.considerations"
+      ],
+      "reason": "Access restricted or failing (HTTP 403)",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "HTTP 403",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-09-20",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_750f8ef122",
+      "providerSlug": "give-inkind",
+      "providerName": "Give InKind",
+      "programNames": [
+        "InKind Support Page"
+      ],
+      "sourceUrl": "https://www.giveinkind.com/faq",
+      "affectedAttributes": [
+        "classification",
+        "programs.inkind-support-page.economics",
+        "programs.inkind-support-page.requirements",
+        "programs.inkind-support-page.timing",
+        "programs.inkind-support-page.logistics"
+      ],
+      "reason": "Access restricted or failing (HTTP 403)",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "HTTP 403",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-09-20",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_80b9081bbc",
+      "providerSlug": "globalgiving",
+      "providerName": "GlobalGiving",
+      "programNames": [
+        "GlobalGiving Nonprofit Partnership"
+      ],
+      "sourceUrl": "https://www.globalgiving.org/aboutus/fee/",
+      "affectedAttributes": [
+        "economics"
+      ],
+      "reason": "Access restricted or failing (HTTP 403)",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "HTTP 403",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-09-20",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_d3f17c18b6",
+      "providerSlug": "give-inkind",
+      "providerName": "Give InKind",
+      "programNames": [
+        "InKind Support Page"
+      ],
+      "sourceUrl": "https://www.giveinkind.com/how-inkind-works",
+      "affectedAttributes": [
+        "identity",
+        "classification",
+        "programs.inkind-support-page.summary",
+        "programs.inkind-support-page.requirements",
+        "programs.inkind-support-page.timing",
+        "programs.inkind-support-page.logistics",
+        "geography"
+      ],
+      "reason": "Access restricted or failing (HTTP 403)",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "HTTP 403",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-09-20",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_2428ddb658",
+      "providerSlug": "globalgiving",
+      "providerName": "GlobalGiving",
+      "programNames": [
+        "GlobalGiving Nonprofit Partnership"
+      ],
+      "sourceUrl": "https://www.globalgiving.org/aboutus/how-it-works/",
+      "affectedAttributes": [
+        "identity",
+        "classification",
+        "programs.globalgiving-nonprofit-partnership.summary",
+        "geography",
+        "content.summary"
+      ],
+      "reason": "Access restricted or failing (HTTP 403)",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "HTTP 403",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-09-20",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_6cffa4e9c7",
+      "providerSlug": "globalgiving",
+      "providerName": "GlobalGiving",
+      "programNames": [
+        "GlobalGiving Nonprofit Partnership"
+      ],
+      "sourceUrl": "https://www.globalgiving.org/aboutus/how-it-works/vetting/",
+      "affectedAttributes": [
+        "programs.globalgiving-nonprofit-partnership.requirements",
+        "programs.globalgiving-nonprofit-partnership.logistics"
+      ],
+      "reason": "Access restricted or failing (HTTP 403)",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "HTTP 403",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-09-20",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_14e4c22094",
+      "providerSlug": "globalgiving",
+      "providerName": "GlobalGiving",
+      "programNames": [
+        "GlobalGiving Nonprofit Partnership"
+      ],
+      "sourceUrl": "https://www.globalgiving.org/leaderboards/givingtuesday-2026/info/",
+      "affectedAttributes": [
+        "economics"
+      ],
+      "reason": "Access restricted or failing (HTTP 403)",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "HTTP 403",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-09-20",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_9953454cc3",
+      "providerSlug": "jeremiah-s-italian-ice",
+      "providerName": "Jeremiah's Italian Ice",
+      "programNames": [
+        "Ice Nights & Partial-Proceeds Off-Site Catering"
+      ],
+      "sourceUrl": "https://www.jeremiahsice.com/fundraising",
+      "affectedAttributes": [
+        "programs"
+      ],
+      "reason": "Source redirected to https://jeremiahsice.com/community-fundraising/",
+      "classification": "redirected",
+      "previousObservation": null,
+      "currentObservation": "During our ICE NIGHTS we dedicate an entire day to give back a percentage of our Sales to your organization, from patrons who mention you! CONTACT US Let’s Raise Funds for your Organization! Add a cool twist to your next event! https://cdn.jeremiahsice.com/wp-content/uploads/2022/08/04191201/fund-title-discounts.svg We offer a wide variety of CATERING PACKAG",
+      "lastSuccessfulCheckAt": "2026-12-17T17:08:47.906Z",
+      "lastFactualVerificationAt": "2026-11-26",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "resolved",
+      "resolvedAt": "2026-12-19T02:17:46.053Z",
+      "resolutionNote": "ANTI-13: Audited destination and updated canonical YAML source or downgraded unsubstantiated claims"
+    },
+    {
+      "id": "rev_b2357c4e05",
+      "providerSlug": "globalgiving",
+      "providerName": "GlobalGiving",
+      "programNames": [
+        "GlobalGiving Nonprofit Partnership"
+      ],
+      "sourceUrl": "https://www.globalgiving.org/leaderboards/givingtuesday-2026/terms/",
+      "affectedAttributes": [
+        "economics"
+      ],
+      "reason": "Access restricted or failing (HTTP 403)",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "HTTP 403",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-09-20",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_e731bc7b4c",
+      "providerSlug": "globalgiving",
+      "providerName": "GlobalGiving",
+      "programNames": [
+        "GlobalGiving Nonprofit Partnership"
+      ],
+      "sourceUrl": "https://www.globalgiving.org/nonprofit-partner-handbook/start-fundraising/",
+      "affectedAttributes": [
+        "economics",
+        "programs.globalgiving-nonprofit-partnership.timing",
+        "programs.globalgiving-nonprofit-partnership.logistics"
+      ],
+      "reason": "Access restricted or failing (HTTP 403)",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "HTTP 403",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-09-20",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_4e6a4c960d",
+      "providerSlug": "morris-press-cookbooks",
+      "providerName": "Morris Press Cookbooks",
+      "programNames": [
+        "Community & Keepsake Cookbook Fundraising"
+      ],
+      "sourceUrl": "https://www.morriscookbooks.com/dc/PriceList.pdf",
+      "affectedAttributes": [
+        "programs.community-and-keepsake-cookbook-fundraising.economics",
+        "programs.community-and-keepsake-cookbook-fundraising.requirements"
+      ],
+      "reason": "Unsupported content format (application/pdf) requires manual check",
+      "classification": "unsupported-content-format",
+      "previousObservation": null,
+      "currentObservation": "Unsupported content-type: application/pdf",
+      "lastSuccessfulCheckAt": "2026-12-17T17:08:47.906Z",
+      "lastFactualVerificationAt": "2026-12-15",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_1f46ed5d13",
+      "providerSlug": "globalgiving",
+      "providerName": "GlobalGiving",
+      "programNames": [
+        "GlobalGiving Nonprofit Partnership"
+      ],
+      "sourceUrl": "https://www.globalgiving.org/nonprofits/",
+      "affectedAttributes": [
+        "programs.globalgiving-nonprofit-partnership.requirements",
+        "geography",
+        "content.best_for"
+      ],
+      "reason": "Access restricted or failing (HTTP 403)",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "HTTP 403",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-09-20",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_8301c4cc3a",
+      "providerSlug": "noodles-and-company",
+      "providerName": "Noodles & Company",
+      "programNames": [
+        "Fundraiser Nights",
+        "Noodles for a Cause regional vouchers"
+      ],
+      "sourceUrl": "https://www.noodles.com/fundraising/",
+      "affectedAttributes": [
+        "programs"
+      ],
+      "reason": "Source redirected to https://www.noodles.com/about-noodles/giving-back",
+      "classification": "redirected",
+      "previousObservation": null,
+      "currentObservation": "Fundraising Add some flavor to your fundraising. With a Noodles Fundraiser Night, it’s easier and tastier than ever to raise funds for your organization. We have tons of experience bringing good food and a good cause into one event with 20% of all qualifying sales going back to your non-profit organization. It’s how we’re turning favorites into funds for you",
+      "lastSuccessfulCheckAt": "2026-12-17T17:08:47.906Z",
+      "lastFactualVerificationAt": "2026-12-17",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "resolved",
+      "resolvedAt": "2026-12-19T02:17:46.339Z",
+      "resolutionNote": "ANTI-13: Audited destination and updated canonical YAML source or downgraded unsubstantiated claims"
+    },
+    {
+      "id": "rev_494d17a020",
+      "providerSlug": "raising-cane-s",
+      "providerName": "Raising Cane's",
+      "programNames": [
+        "Raising Cane's Spirit Night Fundraisers & Community Requests"
+      ],
+      "sourceUrl": "https://www.raisingcanescommunity.com/",
+      "affectedAttributes": [
+        "programs"
+      ],
+      "reason": "Access restricted or failing (HTTP 403)",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "HTTP 403",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-12-17",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_8278c423b0",
+      "providerSlug": "publix",
+      "providerName": "Publix",
+      "programNames": [
+        "Publix Partners"
+      ],
+      "sourceUrl": "https://www.publix.com/partners",
+      "affectedAttributes": [
+        "programs"
+      ],
+      "reason": "Broken official source (HTTP 404)",
+      "classification": "broken-source",
+      "previousObservation": null,
+      "currentObservation": "HTTP 404",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-11-26",
+      "recommendedAction": "Verify replacement official URL and update provider YAML.",
+      "priority": "P1",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "resolved",
+      "resolvedAt": "2026-12-19T02:17:44.888Z",
+      "resolutionNote": "ANTI-13: Audited destination and updated canonical YAML source or downgraded unsubstantiated claims"
+    },
+    {
+      "id": "rev_620c0983b3",
+      "providerSlug": "raiseright",
+      "providerName": "RaiseRight",
+      "programNames": [
+        "Gift Card Fundraising",
+        "Shop Online Earnings",
+        "Local Dining Earnings",
+        "Travel Booking Earnings"
+      ],
+      "sourceUrl": "https://www.raiseright.com/hubfs/Flyer_RaiseRightOverview_2026.pdf",
+      "affectedAttributes": [
+        "programs.local-dining-earnings.summary",
+        "programs.local-dining-earnings.economics",
+        "programs.travel-booking-earnings.summary",
+        "programs.travel-booking-earnings.economics"
+      ],
+      "reason": "Unsupported content format (application/pdf) requires manual check",
+      "classification": "unsupported-content-format",
+      "previousObservation": null,
+      "currentObservation": "Unsupported content-type: application/pdf",
+      "lastSuccessfulCheckAt": "2026-12-17T17:08:47.906Z",
+      "lastFactualVerificationAt": "2026-09-20",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_276b841de4",
+      "providerSlug": "stars-and-strikes",
+      "providerName": "Stars and Strikes",
+      "programNames": [
+        "Spirit Nights",
+        "Arcade Game Card Fundraising",
+        "Bowling Package Fundraising"
+      ],
+      "sourceUrl": "https://www.starsandstrikes.com/",
+      "affectedAttributes": [
+        "programs"
+      ],
+      "reason": "Source redirected to https://starsandstrikes.com/",
+      "classification": "redirected",
+      "previousObservation": null,
+      "currentObservation": "New Birthday Packages! Learn More Holiday Break Specials Learn More New Year’s Eve Packages Celebrate Early or Late! Learn More New Year’s Eve Arcade Package Learn More Entertainment Happy Hour Learn More Noon Year’s Eve Balloon Drop Learn More Claw Town Cumming, GA is now Open! Learn More Winter Leagues Now Forming Learn More Bowling Reservations Learn More",
+      "lastSuccessfulCheckAt": "2026-12-17T17:08:47.906Z",
+      "lastFactualVerificationAt": "2026-12-17",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "resolved",
+      "resolvedAt": "2026-12-19T02:17:46.482Z",
+      "resolutionNote": "ANTI-13: Audited destination and updated canonical YAML source or downgraded unsubstantiated claims"
+    },
+    {
+      "id": "rev_358aef63f0",
+      "providerSlug": "zaxby-s",
+      "providerName": "Zaxby's",
+      "programNames": [
+        "Zaxby's Spirit Nights"
+      ],
+      "sourceUrl": "https://www.zaxbys.com/",
+      "affectedAttributes": [
+        "programs"
+      ],
+      "reason": "Access restricted or failing (HTTP 403)",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "HTTP 403",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-12-17",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_52a18002ed",
+      "providerSlug": "yougivegoods",
+      "providerName": "YouGiveGoods",
+      "programNames": [
+        "Online GoodsDrive"
+      ],
+      "sourceUrl": "https://yougivegoods.com/",
+      "affectedAttributes": [
+        "identity",
+        "classification",
+        "programs.online-goodsdrive.summary",
+        "programs.online-goodsdrive.logistics",
+        "content.summary"
+      ],
+      "reason": "Page appears JavaScript-dependent with insufficient static text.",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "Page appears JavaScript-dependent with insufficient static text.",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-09-20",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_052170dba3",
+      "providerSlug": "yougivegoods",
+      "providerName": "YouGiveGoods",
+      "programNames": [
+        "Online GoodsDrive"
+      ],
+      "sourceUrl": "https://yougivegoods.com/individuals",
+      "affectedAttributes": [
+        "classification",
+        "programs.online-goodsdrive.economics",
+        "programs.online-goodsdrive.requirements",
+        "programs.online-goodsdrive.logistics",
+        "geography",
+        "content.best_for"
+      ],
+      "reason": "Page appears JavaScript-dependent with insufficient static text.",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "Page appears JavaScript-dependent with insufficient static text.",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-09-20",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_414af7e3f9",
+      "providerSlug": "yougivegoods",
+      "providerName": "YouGiveGoods",
+      "programNames": [
+        "Online GoodsDrive"
+      ],
+      "sourceUrl": "https://yougivegoods.com/starting-a-goodsdrive",
+      "affectedAttributes": [
+        "classification",
+        "programs.online-goodsdrive.summary",
+        "programs.online-goodsdrive.requirements",
+        "programs.online-goodsdrive.logistics",
+        "geography"
+      ],
+      "reason": "Page appears JavaScript-dependent with insufficient static text.",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "Page appears JavaScript-dependent with insufficient static text.",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-09-20",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_c7126632a3",
+      "providerSlug": "yougivegoods",
+      "providerName": "YouGiveGoods",
+      "programNames": [
+        "Online GoodsDrive"
+      ],
+      "sourceUrl": "https://yougivegoods.com/terms-of-use",
+      "affectedAttributes": [
+        "identity",
+        "programs.online-goodsdrive.economics",
+        "programs.online-goodsdrive.requirements"
+      ],
+      "reason": "Page appears JavaScript-dependent with insufficient static text.",
+      "classification": "manual-review-required",
+      "previousObservation": null,
+      "currentObservation": "Page appears JavaScript-dependent with insufficient static text.",
+      "lastSuccessfulCheckAt": null,
+      "lastFactualVerificationAt": "2026-09-20",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    }
+  ]
+}

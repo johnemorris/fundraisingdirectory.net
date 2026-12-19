@@ -423,7 +423,7 @@ verification:
       notes: "Verifies multi-participant checkout on ticketed registration fundraising (including optional email/phone for children), single-person limits on minimum-donation registration, and linked ticket/fundraising-page transfers."
     - id: "src_000195"
       type: "platform-documentation"
-      url: "https://help.givebutter.com/en/articles/17234450-how-to-manage-your-event-tickets"
+      url: "https://help.givebutter.com/en/articles/17234450-how-to-manage-your-event-tickets-in-the-givebutter-portal"
       title: "How to manage your event tickets"
       checked_at: "2026-11-18"
       status: "current"

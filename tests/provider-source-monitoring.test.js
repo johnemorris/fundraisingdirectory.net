@@ -100,7 +100,7 @@ test("monitoring handles baseline, 304 unchanged, meaningful change, 404, PDF, t
     if (url.endsWith("/robots.txt")) {
       return new Response("User-agent: *\nAllow: /\n", { status: 200 });
     }
-    if (url.includes("doublegood.com/youth-organizations")) {
+    if (url.includes("doublegood.com/clubs-activities")) {
       const body =
         phase === 1
           ? "<main><p>Double Good offers 50% profit on virtual popcorn fundraisers nationwide.</p></main>"
@@ -168,7 +168,69 @@ test("monitoring handles baseline, 304 unchanged, meaningful change, 404, PDF, t
 
   // Corrupted state recovery
   fs.writeFileSync(path.join(monitoringDir, "source-monitor-state.json"), "{corrupted", "utf8");
-  const recovered = loadMonitoringState(path.join(monitoringDir, "source-monitor-state.json"), "2026-12-24T13:00:00Z");
-  assert.equal(recovered.recoveredFromCorruption, true);
-  assert.equal(recovered.firstRun, true);
+  const recoveredFromBak = loadMonitoringState(path.join(monitoringDir, "source-monitor-state.json"), "2026-12-24T13:00:00Z");
+  assert.equal(recoveredFromBak.recoveredFromCorruption, true);
+  assert.equal(recoveredFromBak.recoveredFromBackup, true);
+  assert.equal(recoveredFromBak.baselineStatus, "recovered-from-backup");
+  assert.equal(recoveredFromBak.firstRun, false);
+});
+
+test("monitoring durability: cache miss with backup, unrecoverable loss, total outage preservation, and unresolved queue", async () => {
+  const tmpRoot = fs.mkdtempSync(path.join(os.tmpdir(), "frd-monitor-durability-"));
+  const providersDir = path.join(tmpRoot, "providers");
+  const monitoringDir = path.join(tmpRoot, "monitoring");
+  fs.mkdirSync(providersDir, { recursive: true });
+  const p1Yaml = fs.readFileSync(path.resolve("src/content/providers/double-good.yaml"), "utf8");
+  const p2Yaml = fs.readFileSync(path.resolve("src/content/providers/booster.yaml"), "utf8");
+  fs.writeFileSync(path.join(providersDir, "double-good.yaml"), p1Yaml, "utf8");
+  fs.writeFileSync(path.join(providersDir, "booster.yaml"), p2Yaml, "utf8");
+
+  const okFetch = async (url) => {
+    if (url.endsWith("/robots.txt")) return new Response("User-agent: *\nAllow: /\n", { status: 200 });
+    return new Response("<html><body><main>Fundraiser 40% profit</main></body></html>", { status: 200, headers: { "content-type": "text/html" } });
+  };
+
+  // 1. Normal initial run establishes baseline + .bak.json
+  const r1 = await runSourceMonitoring({ providersDir, monitoringDir, fetchImpl: okFetch, domainDelayMs: 0, backoffMs: 0, now: () => new Date("2026-12-18T12:00:00Z") });
+  assert.equal(r1.firstRun, true);
+  assert.equal(r1.baselineStatus, "first-run");
+  assert.equal(fs.existsSync(path.join(monitoringDir, "source-monitor-state.bak.json")), true);
+
+  // 2. Cache miss with valid backup recovery (primary deleted, backup intact)
+  fs.unlinkSync(path.join(monitoringDir, "source-monitor-state.json"));
+  const r2 = await runSourceMonitoring({ providersDir, monitoringDir, fetchImpl: okFetch, domainDelayMs: 0, backoffMs: 0, now: () => new Date("2026-12-19T12:00:00Z") });
+  assert.equal(r2.firstRun, false);
+  assert.equal(r2.baselineStatus, "recovered-from-backup");
+  assert.equal(r2.countsByClassification.unchanged, 3);
+
+  // 3. Partial source failure + unresolved review item preserved
+  const partialFetch = async (url) => {
+    if (url.endsWith("/robots.txt")) return new Response("User-agent: *\nAllow: /\n", { status: 200 });
+    if (url.includes("boosterthon.com")) return new Response("Service Unavailable", { status: 503 });
+    if (url.includes("doublegood.com/clubs-activities")) {
+      return new Response("<html><body><main>Fundraiser 45% profit changed</main></body></html>", { status: 200, headers: { "content-type": "text/html" } });
+    }
+    return new Response("<html><body><main>Fundraiser 40% profit</main></body></html>", { status: 200, headers: { "content-type": "text/html" } });
+  };
+  const r3 = await runSourceMonitoring({ providersDir, monitoringDir, fetchImpl: partialFetch, domainDelayMs: 0, backoffMs: 0, maxRetries: 0, now: () => new Date("2026-12-20T12:00:00Z") });
+  assert.equal(r3.countsByClassification["temporarily-inaccessible"], 1);
+  assert.equal(r3.countsByClassification["potential-content-change"], 1);
+  assert.equal(r3.outstandingReviewItems, 1);
+
+  // 4. Total network outage preserves backup and unresolved review items
+  const outageFetch = async () => { throw new Error("ECONNREFUSED"); };
+  const r4 = await runSourceMonitoring({ providersDir, monitoringDir, fetchImpl: outageFetch, domainDelayMs: 0, backoffMs: 0, maxRetries: 0, now: () => new Date("2026-12-21T12:00:00Z") });
+  assert.equal(r4.countsByClassification["temporarily-inaccessible"], 3);
+  assert.equal(r4.outstandingReviewItems, 2);
+  const bakAfterOutage = JSON.parse(fs.readFileSync(path.join(monitoringDir, "source-monitor-state.bak.json"), "utf8"));
+  assert.equal(bakAfterOutage.sources["https://www.doublegood.com/clubs-activities"].lastStatus, "potential-content-change");
+
+  // 5. Cache miss without recoverable baseline (both primary & backup deleted while queue has open item)
+  fs.unlinkSync(path.join(monitoringDir, "source-monitor-state.json"));
+  fs.unlinkSync(path.join(monitoringDir, "source-monitor-state.bak.json"));
+  const r5 = await runSourceMonitoring({ providersDir, monitoringDir, fetchImpl: okFetch, domainDelayMs: 0, backoffMs: 0, now: () => new Date("2026-12-22T12:00:00Z") });
+  assert.equal(r5.firstRun, false);
+  assert.equal(r5.baselineStatus, "unrecoverable-baseline-loss");
+  assert.ok(r5.baselineRecoveryNote?.includes("no recoverable backup"));
+  assert.equal(r5.outstandingReviewItems, 2);
 });

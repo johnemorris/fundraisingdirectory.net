@@ -384,7 +384,11 @@ function summarizeMinimum(provider: CanonicalProvider): ComparisonCell {
 
   if (sawNotApplicable && !sawKnown && gapStates.length === 0) return notApplicableCell();
   const usesMinimum = provider.classification.methods.some((m) => MINIMUM_COMMITMENT_METHODS.has(m));
-  if (!usesMinimum && sawKnown && fromEcon.unavailableReason === undefined) {
+  const econHasGap = provider.programs.some((program) => {
+    const economics = resolveProgramEconomics(provider, program, { includeExpired: true });
+    return !economics || (economics.status !== "known" && economics.status !== "not-applicable");
+  });
+  if (!usesMinimum && sawKnown && !econHasGap) {
     return notApplicableCell("No minimum order published");
   }
   return unavailableCell(
@@ -796,6 +800,72 @@ export function collectProviderComparisonDataGaps(
   }
 
   return gaps.sort((a, b) => b.missingAttributes.length - a.missingAttributes.length || a.name.localeCompare(b.name));
+}
+
+export interface CanonicalCompletenessSummary {
+  totalProviders: number;
+  activeProviders: number;
+  inactiveOrUncertainProviders: number;
+  activePrograms: number;
+  totalCells: number;
+  applicableCells: number;
+  knownCells: number;
+  unavailableCells: number;
+  notApplicableCells: number;
+  completenessPct: number;
+  evidenceSupportedCells: number;
+  evidenceCoveragePct: number;
+}
+
+export function computeCanonicalCompleteness(
+  providers: CanonicalProvider[],
+): CanonicalCompletenessSummary {
+  const active = providers.filter((p) => !p.meta.deleted && p.status.lifecycle === "active");
+  const inactiveOrUncertainProviders = providers.length - active.length;
+  const activePrograms = active.reduce((sum, p) => sum + p.programs.length, 0);
+  const rows = COMPARISON_SECTIONS.flatMap((s) => s.rows);
+
+  let knownCells = 0;
+  let unavailableCells = 0;
+  let notApplicableCells = 0;
+  let evidenceSupportedCells = 0;
+
+  for (const provider of active) {
+    const hasCurrentSource = provider.verification.sources.some((s) => s.status === "current");
+    const record = structuredComparisonRecord(provider);
+    for (const row of rows) {
+      const cell = record.cells[row.key];
+      if (cell.state === "known") {
+        knownCells++;
+        if (hasCurrentSource) evidenceSupportedCells++;
+      } else if (cell.state === "unavailable") {
+        unavailableCells++;
+      } else {
+        notApplicableCells++;
+      }
+    }
+  }
+
+  const totalCells = active.length * rows.length;
+  const applicableCells = knownCells + unavailableCells;
+  const completenessPct = applicableCells > 0 ? Number(((knownCells / applicableCells) * 100).toFixed(2)) : 0;
+  const evidenceCoveragePct =
+    applicableCells > 0 ? Number(((evidenceSupportedCells / applicableCells) * 100).toFixed(2)) : 0;
+
+  return {
+    totalProviders: providers.length,
+    activeProviders: active.length,
+    inactiveOrUncertainProviders,
+    activePrograms,
+    totalCells,
+    applicableCells,
+    knownCells,
+    unavailableCells,
+    notApplicableCells,
+    completenessPct,
+    evidenceSupportedCells,
+    evidenceCoveragePct,
+  };
 }
 
 export { normalizeComparisonSelection } from "../lib/comparisonSelection.ts";

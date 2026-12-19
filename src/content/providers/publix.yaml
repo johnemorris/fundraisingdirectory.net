@@ -62,45 +62,27 @@ programs:
         tobacco, lottery, prescriptions, stamps. Current enrollment URL needs recheck; contact Publix Community
         Relations before relying on this program.
       source_ids:
-        - src_590030
+        - src_590031
       research_id: wc_030
     economics_mode: program-specific
     economics:
-      status: known
-      arrangements:
-        - type: other
-          value:
-            kind: variable
-            description: >-
-              Quarterly checks issued up to 4x/year based on linked supporter grocery spend; balances under $250 roll
-              over.
-          basis: Program-specific qualifying activity described by the provider
-          conditions:
-            - $250 quarterly minimum earning threshold for check issuance.
-          caveats:
-            - Terms are from the November 26 research snapshot; confirm your format and location before booking.
+      status: researched-unknown
+      arrangements: []
       notes: []
     requirements:
-      status: known
+      status: researched-unknown
       legal_status: []
       age_range: null
       grade_range: null
-      participation_requirements:
-        - Accredited K-12 schools
-        - $250 quarterly minimum earning threshold for check issuance.
+      participation_requirements: []
       minimum_group_size: null
       minimum_order: null
       minimum_sales: null
-      other_restrictions:
-        - >-
-          In-store checkout only (phone number or Publix App); excludes Instacart delivery/curbside, gift cards,
-          alcohol, tobacco, lottery, prescriptions, stamps.
-      editorial_summary: Accredited K-12 schools
+      other_restrictions: []
+      editorial_summary: null
     timing:
-      status: known
-      notes:
-        - Must link My Publix Partner in Club Publix profile.
-        - Year-round
+      status: researched-unknown
+      notes: []
       setup_lead_time: null
       campaign_duration: null
       fulfillment_time: null
@@ -137,11 +119,10 @@ content:
     - >-
       In-store checkout only (phone number or Publix App); excludes Instacart delivery/curbside, gift cards, alcohol,
       tobacco, lottery, prescriptions, stamps.
-    - $250 quarterly minimum earning threshold for check issuance.
-    - 'Seasonal availability: Year-round'
     - >-
-      The research URL publix.com/partners returned 404 during the November 28 automated check. An official
-      participation document supports the program, but confirm current enrollment with Publix Community Relations.
+      Both previously cited Publix Partners URLs (publix.com/partners and the corporate FAQ PDF) returned HTTP 404.
+      Previously reported terms ($250 quarterly threshold, K-12 eligibility) are downgraded pending direct confirmation
+      with Publix Community Relations.
 status:
   lifecycle: active
   first_verified_at: '2026-11-26'
@@ -157,28 +138,19 @@ verification:
   reviewed_by: Wake County supplied research
   verified_by: null
   sources:
-    - id: src_500030
-      type: official-program
-      url: https://www.publix.com/partners
-      title: 'Publix: program source supplied by Wake County research'
-      checked_at: '2026-11-26'
+    - id: src_590031
+      type: official-program-page
+      url: https://corporate.publix.com/community/requests/community-relations-contacts
+      title: 'Publix: Community Relations Contacts'
+      checked_at: '2026-12-18'
       status: needs-recheck
       supports:
         - path: programs
-          status: current
-          notes: Imported from supplied research wc_030; brand program evidence does not confirm every store.
-      notes: Research inventory wc_030. Local participation and uncertain terms retain their qualifications.
-    - id: src_590030
-      type: official-document
-      url: https://corporate.publix.com/about-publix/publix-faq/-/media/CD9820B7C63D4659943B89A43F653537.ashx
-      title: Publix Partners participation form
-      checked_at: '2026-11-28'
-      status: current
-      supports:
-        - path: programs
-          status: current
-          notes: Published participation agreement; current enrollment remains subject to confirmation.
-      notes: Keeps a primary program source while the research landing URL is unavailable.
+          status: needs-recheck
+          notes: >-
+            Replaced dead 404 URLs (https://www.publix.com/partners and the corporate FAQ .ashx PDF) on 2026-12-18;
+            current Publix Partners terms and enrollment require direct confirmation.
+      notes: Official Publix Community Relations contact directory; Publix Partners program details are behind Club Publix sign-in or no longer published at the legacy URLs.
 provenance:
   discovered_via:
     - editorial-research

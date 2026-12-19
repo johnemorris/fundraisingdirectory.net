@@ -57,7 +57,7 @@ programs:
   - id: "prog_000052"
     name: "GrantStation Membership"
     slug: "grantstation-membership"
-    url: "https://grantstation.com/why-join/member-benefits-old"
+    url: "https://grantstation.com/why-join/member-benefits"
     method: "grant-seeking"
     products_services: []
     channels:
@@ -155,9 +155,9 @@ verification:
       notes: null
     - id: "src_000116"
       type: "official-program"
-      url: "https://grantstation.com/why-join/member-benefits-old"
+      url: "https://grantstation.com/why-join/member-benefits"
       title: "GrantStation Member Benefits"
-      checked_at: "2026-09-20"
+      checked_at: "2026-12-18"
       status: "current"
       supports:
         - path: "classification"

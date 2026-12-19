@@ -16,7 +16,7 @@ identity:
   legal_name: null
   aliases: []
   website: "https://donorbox.org/"
-  fundraising_url: "https://donorbox.org/explore/fundraising-for-nonprofits"
+  fundraising_url: "https://donorbox.org/product/fundraising-for-nonprofits"
   logo: null
 classification:
   methods:
@@ -68,7 +68,7 @@ programs:
   - id: "prog_000020"
     name: "Donorbox Fundraising Platform"
     slug: "donorbox-fundraising-platform"
-    url: "https://donorbox.org/explore/fundraising-for-nonprofits"
+    url: "https://donorbox.org/product/fundraising-for-nonprofits"
     method: "direct-donations"
     products_services:
       - "donation-platform"
@@ -238,7 +238,7 @@ verification:
   sources:
     - id: "src_000038"
       type: "terms-or-fees"
-      url: "https://donorbox.org/pricing"
+      url: "https://donorbox.org/plans/pricing"
       title: "Donorbox Pricing"
       checked_at: "2026-09-20"
       status: "current"
@@ -252,7 +252,7 @@ verification:
       notes: null
     - id: "src_000039"
       type: "official-program"
-      url: "https://donorbox.org/explore/fundraising-for-nonprofits"
+      url: "https://donorbox.org/product/fundraising-for-nonprofits"
       title: "Fundraising for Nonprofits"
       checked_at: "2026-09-20"
       status: "current"

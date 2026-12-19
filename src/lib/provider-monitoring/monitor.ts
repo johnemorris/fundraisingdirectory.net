@@ -5,6 +5,7 @@ import yaml from "js-yaml";
 import type { CanonicalProvider } from "../../data/providerSchema.ts";
 import { classifyChangePriority, extractAndFingerprintHtml } from "./extract.ts";
 import type {
+  BaselineStatus,
   DiscoveredSource,
   ManualReviewItem,
   ManualReviewQueueFile,
@@ -90,49 +91,109 @@ export function discoverActiveProviderSources(providersDir: string): {
   };
 }
 
-export function loadMonitoringState(statePath: string, nowIso: string): {
-  state: MonitoringStateFile;
-  firstRun: boolean;
-  recoveredFromCorruption: boolean;
-} {
-  if (!fs.existsSync(statePath)) {
-    return {
-      state: { schemaVersion: 1, initializedAt: nowIso, lastRunAt: null, sources: {} },
-      firstRun: true,
-      recoveredFromCorruption: false,
-    };
-  }
-  try {
-    const parsed = JSON.parse(fs.readFileSync(statePath, "utf8")) as MonitoringStateFile;
-    if (parsed && parsed.schemaVersion === 1 && parsed.sources && typeof parsed.sources === "object") {
-      return {
-        state: parsed,
-        firstRun: parsed.lastRunAt === null && Object.keys(parsed.sources).length === 0,
-        recoveredFromCorruption: false,
-      };
-    }
-  } catch {
-    // Fall through to safe recovery
-  }
-  return {
-    state: { schemaVersion: 1, initializedAt: nowIso, lastRunAt: null, sources: {} },
-    firstRun: true,
-    recoveredFromCorruption: true,
-  };
+function writeFileAtomic(filePath: string, content: string): void {
+  fs.mkdirSync(path.dirname(filePath), { recursive: true });
+  const tmpPath = `${filePath}.tmp.${process.pid}`;
+  fs.writeFileSync(tmpPath, content, "utf8");
+  fs.renameSync(tmpPath, filePath);
 }
 
-export function loadReviewQueue(queuePath: string, nowIso: string): ManualReviewQueueFile {
-  if (!fs.existsSync(queuePath)) {
-    return { schemaVersion: 1, updatedAt: nowIso, items: [] };
-  }
+function tryParseStateFile(filePath: string): MonitoringStateFile | null {
+  if (!fs.existsSync(filePath)) return null;
   try {
-    const parsed = JSON.parse(fs.readFileSync(queuePath, "utf8")) as ManualReviewQueueFile;
+    const parsed = JSON.parse(fs.readFileSync(filePath, "utf8")) as MonitoringStateFile;
+    if (parsed && parsed.schemaVersion === 1 && parsed.sources && typeof parsed.sources === "object") {
+      return parsed;
+    }
+  } catch {
+    return null;
+  }
+  return null;
+}
+
+function tryParseQueueFile(filePath: string): ManualReviewQueueFile | null {
+  if (!fs.existsSync(filePath)) return null;
+  try {
+    const parsed = JSON.parse(fs.readFileSync(filePath, "utf8")) as ManualReviewQueueFile;
     if (parsed && parsed.schemaVersion === 1 && Array.isArray(parsed.items)) {
       return parsed;
     }
   } catch {
-    // Safe fallback
+    return null;
   }
+  return null;
+}
+
+export function loadMonitoringState(
+  statePath: string,
+  nowIso: string,
+  options: { priorQueueItemsCount?: number } = {},
+): {
+  state: MonitoringStateFile;
+  firstRun: boolean;
+  recoveredFromCorruption: boolean;
+  recoveredFromBackup: boolean;
+  baselineStatus: BaselineStatus;
+  baselineRecoveryNote: string | null;
+} {
+  const primaryExists = fs.existsSync(statePath);
+  const primary = tryParseStateFile(statePath);
+  if (primary) {
+    const isInitialEmpty = primary.lastRunAt === null && Object.keys(primary.sources).length === 0;
+    return {
+      state: primary,
+      firstRun: isInitialEmpty,
+      recoveredFromCorruption: false,
+      recoveredFromBackup: false,
+      baselineStatus: isInitialEmpty ? "first-run" : "ok",
+      baselineRecoveryNote: null,
+    };
+  }
+
+  const backupPath = statePath.replace(/\.json$/, ".bak.json");
+  const backup = backupPath !== statePath ? tryParseStateFile(backupPath) : null;
+  if (backup && Object.keys(backup.sources).length > 0) {
+    return {
+      state: backup,
+      firstRun: false,
+      recoveredFromCorruption: primaryExists,
+      recoveredFromBackup: true,
+      baselineStatus: "recovered-from-backup",
+      baselineRecoveryNote: primaryExists
+        ? "Primary monitoring state was corrupted; recovered baseline from durable backup."
+        : "Primary monitoring state was missing; recovered baseline from durable backup.",
+    };
+  }
+
+  const hadPriorHistory = primaryExists || (options.priorQueueItemsCount ?? 0) > 0;
+  if (hadPriorHistory) {
+    return {
+      state: { schemaVersion: 1, initializedAt: nowIso, lastRunAt: null, sources: {} },
+      firstRun: false,
+      recoveredFromCorruption: primaryExists,
+      recoveredFromBackup: false,
+      baselineStatus: "unrecoverable-baseline-loss",
+      baselineRecoveryNote:
+        "Historical monitoring baseline was missing or corrupted with no recoverable backup; re-establishing baseline.",
+    };
+  }
+
+  return {
+    state: { schemaVersion: 1, initializedAt: nowIso, lastRunAt: null, sources: {} },
+    firstRun: true,
+    recoveredFromCorruption: false,
+    recoveredFromBackup: false,
+    baselineStatus: "first-run",
+    baselineRecoveryNote: null,
+  };
+}
+
+export function loadReviewQueue(queuePath: string, nowIso: string): ManualReviewQueueFile {
+  const primary = tryParseQueueFile(queuePath);
+  if (primary) return primary;
+  const backupPath = queuePath.replace(/\.json$/, ".bak.json");
+  const backup = backupPath !== queuePath ? tryParseQueueFile(backupPath) : null;
+  if (backup) return backup;
   return { schemaVersion: 1, updatedAt: nowIso, items: [] };
 }
 
@@ -581,10 +642,15 @@ export async function runSourceMonitoring(options: MonitorOptions = {}): Promise
 
   try {
     const discovered = discoverActiveProviderSources(providersDir);
+    if (discovered.sources.length === 0) {
+      throw new Error("No monitorable provider sources discovered; aborting to preserve monitoring baseline.");
+    }
     const allSources = options.limit ? discovered.sources.slice(0, options.limit) : discovered.sources;
 
-    const { state, firstRun } = loadMonitoringState(statePath, nowIso);
     const queue = loadReviewQueue(queuePath, nowIso);
+    const { state, firstRun, baselineStatus, baselineRecoveryNote } = loadMonitoringState(statePath, nowIso, {
+      priorQueueItemsCount: queue.items.length,
+    });
     const robotsCache = new Map<string, string[]>();
     const domainLastFetch = new Map<string, number>();
 
@@ -680,8 +746,11 @@ export async function runSourceMonitoring(options: MonitorOptions = {}): Promise
 
     await Promise.all(Array.from({ length: Math.min(concurrency, domainEntries.length || 1) }, () => worker()));
 
-    // Remove state entries for URLs no longer in active inventory (only on full runs)
-    if (!options.limit) {
+    const totalTransientFailures = counts["temporarily-inaccessible"];
+    const totalOutage = !firstRun && allSources.length > 0 && totalTransientFailures === allSources.length;
+
+    // Remove state entries for URLs no longer in active inventory (only on full healthy runs)
+    if (!options.limit && !totalOutage) {
       const activeUrlSet = new Set(allSources.map((s) => s.url));
       for (const url of Object.keys(state.sources)) {
         if (!activeUrlSet.has(url)) {
@@ -705,6 +774,8 @@ export async function runSourceMonitoring(options: MonitorOptions = {}): Promise
       generatedAt: nowIso,
       durationMs: Date.now() - startMs,
       firstRun,
+      baselineStatus,
+      baselineRecoveryNote,
       activeProvidersCovered: discovered.activeProvidersCount,
       fundraisingProgramsCovered: discovered.activeProgramsCount,
       uniqueSourceUrlsDiscovered: discovered.sources.length,
@@ -716,6 +787,8 @@ export async function runSourceMonitoring(options: MonitorOptions = {}): Promise
       countsByPriority,
       providersLackingMonitorableSources: discovered.providersLackingMonitorableSources,
       recommendedActions: [
+        ...(baselineRecoveryNote ? [baselineRecoveryNote] : []),
+        ...(totalOutage ? ["All checked sources were temporarily inaccessible; preserved prior baseline backup."] : []),
         countsByPriority.P1 > 0
           ? `Review ${countsByPriority.P1} P1 item(s) affecting financial terms, eligibility, or broken critical sources.`
           : "No P1 source exceptions requiring immediate review.",
@@ -726,13 +799,17 @@ export async function runSourceMonitoring(options: MonitorOptions = {}): Promise
     };
 
     if (!options.dryRun) {
-      fs.mkdirSync(monitoringDir, { recursive: true });
-      fs.writeFileSync(statePath, `${JSON.stringify(state, null, 2)}\n`, "utf8");
-      fs.writeFileSync(queuePath, `${JSON.stringify(queue, null, 2)}\n`, "utf8");
-      fs.writeFileSync(
+      const stateJson = `${JSON.stringify(state, null, 2)}\n`;
+      const queueJson = `${JSON.stringify(queue, null, 2)}\n`;
+      writeFileAtomic(statePath, stateJson);
+      writeFileAtomic(queuePath, queueJson);
+      if (!totalOutage && Object.keys(state.sources).length > 0) {
+        writeFileAtomic(statePath.replace(/\.json$/, ".bak.json"), stateJson);
+        writeFileAtomic(queuePath.replace(/\.json$/, ".bak.json"), queueJson);
+      }
+      writeFileAtomic(
         path.join(monitoringDir, "weekly-maintenance-latest.json"),
         `${JSON.stringify(report, null, 2)}\n`,
-        "utf8",
       );
 
       const mdReport = [
@@ -740,6 +817,7 @@ export async function runSourceMonitoring(options: MonitorOptions = {}): Promise
         "",
         `- **Generated:** ${report.generatedAt} (${report.durationMs}ms)`,
         `- **Run type:** ${report.firstRun ? "Initial baseline run" : "Subsequent monitoring run"}`,
+        `- **Baseline status:** ${report.baselineStatus}${report.baselineRecoveryNote ? ` (${report.baselineRecoveryNote})` : ""}`,
         `- **Active providers covered:** ${report.activeProvidersCovered} (${report.fundraisingProgramsCovered} programs)`,
         `- **Unique monitorable source URLs discovered:** ${report.uniqueSourceUrlsDiscovered}`,
         `- **Sources checked this run:** ${report.sourcesChecked}`,

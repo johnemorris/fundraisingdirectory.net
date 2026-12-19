@@ -10,6 +10,11 @@ export type MonitoringClassification =
 
 export type ReviewPriority = "P1" | "P2" | "P3";
 export type ResolutionStatus = "open" | "resolved";
+export type BaselineStatus =
+  | "first-run"
+  | "ok"
+  | "recovered-from-backup"
+  | "unrecoverable-baseline-loss";
 
 export interface SourceProviderRef {
   providerSlug: string;
@@ -81,6 +86,8 @@ export interface WeeklyMaintenanceReport {
   generatedAt: string;
   durationMs: number;
   firstRun: boolean;
+  baselineStatus: BaselineStatus;
+  baselineRecoveryNote: string | null;
   activeProvidersCovered: number;
   fundraisingProgramsCovered: number;
   uniqueSourceUrlsDiscovered: number;

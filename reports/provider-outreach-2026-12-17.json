@@ -1,9 +1,9 @@
 {
   "generatedAt": "2026-12-17",
   "authorizationNote": "PREPARATION ONLY — Do not send emails or contact providers without owner authorization.",
-  "totalProvidersRequiringOutreach": 93,
+  "totalProvidersRequiringOutreach": 90,
   "p1Count": 32,
-  "p2Count": 61,
+  "p2Count": 58,
   "providers": [
     {
       "slug": "booster",
@@ -64,7 +64,7 @@
     {
       "slug": "american-pride-xpress-carwash",
       "name": "American Pride Xpress Carwash",
-      "website": "https://www.americanpridexpress.com/",
+      "website": "https://americanpridexpress.com/",
       "contact": {
         "email": null,
         "phone": null,
@@ -107,7 +107,7 @@
       ],
       "researchAttempted": [
         {
-          "url": "https://www.americanpridexpress.com/",
+          "url": "https://americanpridexpress.com/",
           "checked_at": "2026-11-26",
           "status": "current"
         },
@@ -666,7 +666,7 @@
       ],
       "researchAttempted": [
         {
-          "url": "https://www.jeremiahsice.com/fundraising",
+          "url": "https://jeremiahsice.com/community-fundraising/",
           "checked_at": "2026-11-26",
           "status": "needs-recheck"
         },
@@ -1058,60 +1058,6 @@
       ]
     },
     {
-      "slug": "graham-pelton",
-      "name": "Graham-Pelton",
-      "website": "https://grahampelton.com/",
-      "contact": {
-        "email": null,
-        "phone": null,
-        "notes": null
-      },
-      "methods": [
-        "direct-donations"
-      ],
-      "priority": "P1",
-      "missingHighImpactKeys": [
-        "processing-fee",
-        "minimum-commitment",
-        "payout-timing"
-      ],
-      "missingOtherKeys": [
-        "setup-lead-time",
-        "fulfillment-time"
-      ],
-      "unansweredQuestions": [
-        "What payment or credit-card processing fees apply, and can donors cover them?",
-        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
-        "How and when are fundraising proceeds paid out after the event or campaign closes?",
-        "How far in advance must an organization apply or schedule an event?",
-        "What is the typical shipping or production timeline after orders close?"
-      ],
-      "whyItMatters": [
-        "Processing fees directly affect net campaign proceeds.",
-        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
-        "Groups plan tournament deposits and school budgets around payout schedules.",
-        "Coordinators need lead-time visibility to meet school calendar deadlines.",
-        "Organizers must coordinate supporter delivery expectations."
-      ],
-      "researchAttempted": [
-        {
-          "url": "https://grahampelton.com/",
-          "checked_at": "2026-09-20",
-          "status": "current"
-        },
-        {
-          "url": "https://grahampelton.com/llm-info/",
-          "checked_at": "2026-09-20",
-          "status": "current"
-        },
-        {
-          "url": "https://grahampelton.com/contact/",
-          "checked_at": "2026-09-20",
-          "status": "current"
-        }
-      ]
-    },
-    {
       "slug": "maple-view",
       "name": "Maple View Farm Ice Cream",
       "website": "https://mapleviewfarm.com/",
@@ -1236,13 +1182,20 @@
       ],
       "missingOtherKeys": [
         "setup-lead-time",
-        "online-ordering"
+        "fulfillment-time",
+        "legal-status",
+        "age-grade",
+        "group-size",
+        "online-ordering",
+        "financial-conditions",
+        "participation-restrictions"
       ],
       "unansweredQuestions": [
         "What percentage or dollar amount of qualifying sales does the fundraising group receive?",
         "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
         "How and when are fundraising proceeds paid out after the event or campaign closes?",
         "How far in advance must an organization apply or schedule an event?",
+        "What is the typical shipping or production timeline after orders close?",
         "Can supporters place qualifying orders online or via mobile app using a promo code?"
       ],
       "whyItMatters": [
@@ -1250,18 +1203,14 @@
         "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
         "Groups plan tournament deposits and school budgets around payout schedules.",
         "Coordinators need lead-time visibility to meet school calendar deadlines.",
+        "Organizers must coordinate supporter delivery expectations.",
         "Online ordering expands reach beyond in-person attendees."
       ],
       "researchAttempted": [
         {
-          "url": "https://www.publix.com/partners",
-          "checked_at": "2026-11-26",
+          "url": "https://corporate.publix.com/community/requests/community-relations-contacts",
+          "checked_at": "2026-12-18",
           "status": "needs-recheck"
-        },
-        {
-          "url": "https://corporate.publix.com/about-publix/publix-faq/-/media/CD9820B7C63D4659943B89A43F653537.ashx",
-          "checked_at": "2026-11-28",
-          "status": "current"
         }
       ]
     },
@@ -1350,48 +1299,6 @@
         {
           "url": "https://www.skyzone.com/",
           "checked_at": "2026-11-26",
-          "status": "current"
-        }
-      ]
-    },
-    {
-      "slug": "snap-raise",
-      "name": "Snap! Raise",
-      "website": "https://www.snapraise.com/",
-      "contact": {
-        "email": null,
-        "phone": null,
-        "notes": null
-      },
-      "methods": [
-        "crowdfunding",
-        "direct-donations"
-      ],
-      "priority": "P1",
-      "missingHighImpactKeys": [
-        "platform-fee",
-        "processing-fee",
-        "minimum-commitment"
-      ],
-      "missingOtherKeys": [
-        "setup-lead-time"
-      ],
-      "unansweredQuestions": [
-        "What platform fee percentage or flat fee (if any) applies to standard campaigns?",
-        "What payment or credit-card processing fees apply, and can donors cover them?",
-        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
-        "How far in advance must an organization apply or schedule an event?"
-      ],
-      "whyItMatters": [
-        "Organizers must know how much of each dollar raised is retained by the platform.",
-        "Processing fees directly affect net campaign proceeds.",
-        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
-        "Coordinators need lead-time visibility to meet school calendar deadlines."
-      ],
-      "researchAttempted": [
-        {
-          "url": "https://www.snapraise.com/engage/team-club-fundraising/",
-          "checked_at": "2026-12-17",
           "status": "current"
         }
       ]
@@ -1528,6 +1435,57 @@
       ]
     },
     {
+      "slug": "graham-pelton",
+      "name": "Graham-Pelton",
+      "website": "https://grahampelton.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "direct-donations"
+      ],
+      "priority": "P1",
+      "missingHighImpactKeys": [
+        "processing-fee",
+        "payout-timing"
+      ],
+      "missingOtherKeys": [
+        "setup-lead-time",
+        "fulfillment-time"
+      ],
+      "unansweredQuestions": [
+        "What payment or credit-card processing fees apply, and can donors cover them?",
+        "How and when are fundraising proceeds paid out after the event or campaign closes?",
+        "How far in advance must an organization apply or schedule an event?",
+        "What is the typical shipping or production timeline after orders close?"
+      ],
+      "whyItMatters": [
+        "Processing fees directly affect net campaign proceeds.",
+        "Groups plan tournament deposits and school budgets around payout schedules.",
+        "Coordinators need lead-time visibility to meet school calendar deadlines.",
+        "Organizers must coordinate supporter delivery expectations."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://grahampelton.com/",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://grahampelton.com/llm-info/",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://grahampelton.com/contact/",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        }
+      ]
+    },
+    {
       "slug": "noodles-and-company",
       "name": "Noodles & Company",
       "website": "https://www.noodles.com/",
@@ -1560,13 +1518,52 @@
           "status": "needs-recheck"
         },
         {
-          "url": "https://www.noodles.com/fundraising/",
+          "url": "https://www.noodles.com/about-noodles/giving-back",
           "checked_at": "2026-11-28",
           "status": "current"
         },
         {
           "url": "https://groupraise.zendesk.com/hc/en-us/articles/18672471657235-Noodles-for-a-Cause-Fundraising-Campaigns-FAQ",
           "checked_at": "2026-12-01",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "snap-raise",
+      "name": "Snap! Raise",
+      "website": "https://www.snapraise.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "crowdfunding",
+        "direct-donations"
+      ],
+      "priority": "P1",
+      "missingHighImpactKeys": [
+        "platform-fee",
+        "processing-fee"
+      ],
+      "missingOtherKeys": [
+        "setup-lead-time"
+      ],
+      "unansweredQuestions": [
+        "What platform fee percentage or flat fee (if any) applies to standard campaigns?",
+        "What payment or credit-card processing fees apply, and can donors cover them?",
+        "How far in advance must an organization apply or schedule an event?"
+      ],
+      "whyItMatters": [
+        "Organizers must know how much of each dollar raised is retained by the platform.",
+        "Processing fees directly affect net campaign proceeds.",
+        "Coordinators need lead-time visibility to meet school calendar deadlines."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://www.snapraise.com/engage/team-club-fundraising/",
+          "checked_at": "2026-12-17",
           "status": "current"
         }
       ]
@@ -1783,51 +1780,6 @@
         {
           "url": "https://groupraise.zendesk.com/hc/en-us/articles/32739376014355-Dave-Buster-s-Fundraising-Campaigns-FAQ",
           "checked_at": "2026-12-01",
-          "status": "current"
-        }
-      ]
-    },
-    {
-      "slug": "donorschoose",
-      "name": "DonorsChoose",
-      "website": "https://www.donorschoose.org/",
-      "contact": {
-        "email": null,
-        "phone": null,
-        "notes": null
-      },
-      "methods": [
-        "crowdfunding",
-        "direct-donations"
-      ],
-      "priority": "P2",
-      "missingHighImpactKeys": [
-        "minimum-commitment",
-        "payout-timing"
-      ],
-      "missingOtherKeys": [],
-      "unansweredQuestions": [
-        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
-        "How and when are fundraising proceeds paid out after the event or campaign closes?"
-      ],
-      "whyItMatters": [
-        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
-        "Groups plan tournament deposits and school budgets around payout schedules."
-      ],
-      "researchAttempted": [
-        {
-          "url": "https://www.donorschoose.org/about",
-          "checked_at": "2026-09-20",
-          "status": "current"
-        },
-        {
-          "url": "https://www.donorschoose.org/teachers",
-          "checked_at": "2026-09-20",
-          "status": "current"
-        },
-        {
-          "url": "https://www.donorschoose.org/about/finance.html",
-          "checked_at": "2026-09-20",
           "status": "current"
         }
       ]
@@ -2094,50 +2046,6 @@
       ]
     },
     {
-      "slug": "instrumentl",
-      "name": "Instrumentl",
-      "website": "https://www.instrumentl.com/",
-      "contact": {
-        "email": null,
-        "phone": null,
-        "notes": null
-      },
-      "methods": [
-        "grant-seeking"
-      ],
-      "priority": "P2",
-      "missingHighImpactKeys": [
-        "minimum-commitment",
-        "payout-timing"
-      ],
-      "missingOtherKeys": [],
-      "unansweredQuestions": [
-        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
-        "How and when are fundraising proceeds paid out after the event or campaign closes?"
-      ],
-      "whyItMatters": [
-        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
-        "Groups plan tournament deposits and school budgets around payout schedules."
-      ],
-      "researchAttempted": [
-        {
-          "url": "https://www.instrumentl.com/pricing",
-          "checked_at": "2026-09-20",
-          "status": "current"
-        },
-        {
-          "url": "https://www.instrumentl.com/solutions/nonprofits",
-          "checked_at": "2026-09-20",
-          "status": "current"
-        },
-        {
-          "url": "https://help.instrumentl.com/en/articles/3723776-which-kinds-of-funding-opportunities-does-instrumentl-have",
-          "checked_at": "2026-09-20",
-          "status": "current"
-        }
-      ]
-    },
-    {
       "slug": "jason-s-deli",
       "name": "Jason's Deli",
       "website": "https://fundraising.jasonsdeli.com/",
@@ -2389,54 +2297,6 @@
       ]
     },
     {
-      "slug": "seedosity",
-      "name": "Seedosity",
-      "website": "https://seedosity.com/",
-      "contact": {
-        "email": "support@seedosity.com",
-        "phone": null,
-        "notes": "Official support email published on seedosity.com and seedosity.com/terms."
-      },
-      "methods": [
-        "crowdfunding"
-      ],
-      "priority": "P2",
-      "missingHighImpactKeys": [
-        "minimum-commitment",
-        "payout-timing"
-      ],
-      "missingOtherKeys": [
-        "setup-lead-time"
-      ],
-      "unansweredQuestions": [
-        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?",
-        "How and when are fundraising proceeds paid out after the event or campaign closes?",
-        "How far in advance must an organization apply or schedule an event?"
-      ],
-      "whyItMatters": [
-        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met.",
-        "Groups plan tournament deposits and school budgets around payout schedules.",
-        "Coordinators need lead-time visibility to meet school calendar deadlines."
-      ],
-      "researchAttempted": [
-        {
-          "url": "https://seedosity.com/",
-          "checked_at": "2026-12-16",
-          "status": "current"
-        },
-        {
-          "url": "https://seedosity.com/terms",
-          "checked_at": "2026-12-16",
-          "status": "current"
-        },
-        {
-          "url": "https://seedosity.com/",
-          "checked_at": "2026-12-16",
-          "status": "current"
-        }
-      ]
-    },
-    {
       "slug": "shake-shack",
       "name": "Shake Shack",
       "website": "https://shakeshack.com/",
@@ -2473,7 +2333,7 @@
     {
       "slug": "stars-and-strikes",
       "name": "Stars and Strikes",
-      "website": "https://www.starsandstrikes.com/",
+      "website": "https://starsandstrikes.com/",
       "contact": {
         "email": null,
         "phone": null,
@@ -2506,7 +2366,7 @@
       ],
       "researchAttempted": [
         {
-          "url": "https://www.starsandstrikes.com/",
+          "url": "https://starsandstrikes.com/",
           "checked_at": "2026-11-26",
           "status": "current"
         },
@@ -2815,49 +2675,6 @@
       ]
     },
     {
-      "slug": "99pledges",
-      "name": "99Pledges",
-      "website": "https://99pledges.com/",
-      "contact": {
-        "email": null,
-        "phone": null,
-        "notes": null
-      },
-      "methods": [
-        "pledge-athon",
-        "peer-to-peer",
-        "crowdfunding"
-      ],
-      "priority": "P2",
-      "missingHighImpactKeys": [
-        "minimum-commitment"
-      ],
-      "missingOtherKeys": [],
-      "unansweredQuestions": [
-        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?"
-      ],
-      "whyItMatters": [
-        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met."
-      ],
-      "researchAttempted": [
-        {
-          "url": "https://schools.99pledges.com/",
-          "checked_at": "2026-09-20",
-          "status": "current"
-        },
-        {
-          "url": "https://help.99pledges.com/en/articles/687644-start-a-read-a-thon-with-99pledges",
-          "checked_at": "2026-09-20",
-          "status": "current"
-        },
-        {
-          "url": "https://help.99pledges.com/en/articles/675806-when-will-we-get-paid",
-          "checked_at": "2026-09-20",
-          "status": "current"
-        }
-      ]
-    },
-    {
       "slug": "beacon-design",
       "name": "Beacon Design",
       "website": "https://beacondesign.com/",
@@ -3093,17 +2910,59 @@
       ],
       "researchAttempted": [
         {
-          "url": "https://donorbox.org/pricing",
+          "url": "https://donorbox.org/plans/pricing",
           "checked_at": "2026-09-20",
           "status": "current"
         },
         {
-          "url": "https://donorbox.org/explore/fundraising-for-nonprofits",
+          "url": "https://donorbox.org/product/fundraising-for-nonprofits",
           "checked_at": "2026-09-20",
           "status": "current"
         },
         {
           "url": "https://donorbox.org/nonprofit-blog/get-started-with-donorbox",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "donorschoose",
+      "name": "DonorsChoose",
+      "website": "https://www.donorschoose.org/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "crowdfunding",
+        "direct-donations"
+      ],
+      "priority": "P2",
+      "missingHighImpactKeys": [
+        "payout-timing"
+      ],
+      "missingOtherKeys": [],
+      "unansweredQuestions": [
+        "How and when are fundraising proceeds paid out after the event or campaign closes?"
+      ],
+      "whyItMatters": [
+        "Groups plan tournament deposits and school budgets around payout schedules."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://www.donorschoose.org/about",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://www.donorschoose.org/teachers",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://www.donorschoose.org/about/finance.html",
           "checked_at": "2026-09-20",
           "status": "current"
         }
@@ -3134,7 +2993,7 @@
       ],
       "researchAttempted": [
         {
-          "url": "https://www.doublegood.com/youth-organizations",
+          "url": "https://www.doublegood.com/clubs-activities",
           "checked_at": "2026-12-17",
           "status": "current"
         },
@@ -3488,7 +3347,7 @@
           "status": "current"
         },
         {
-          "url": "https://help.givebutter.com/en/articles/17234450-how-to-manage-your-event-tickets",
+          "url": "https://help.givebutter.com/en/articles/17234450-how-to-manage-your-event-tickets-in-the-givebutter-portal",
           "checked_at": "2026-11-18",
           "status": "current"
         },
@@ -3500,99 +3359,6 @@
         {
           "url": "https://help.givebutter.com/en/articles/8421352-givebutter-gives-back-giving-tuesday",
           "checked_at": "2026-11-26",
-          "status": "current"
-        }
-      ]
-    },
-    {
-      "slug": "gofundme",
-      "name": "GoFundMe",
-      "website": "https://www.gofundme.com/",
-      "contact": {
-        "email": null,
-        "phone": null,
-        "notes": null
-      },
-      "methods": [
-        "crowdfunding",
-        "direct-donations"
-      ],
-      "priority": "P2",
-      "missingHighImpactKeys": [
-        "minimum-commitment"
-      ],
-      "missingOtherKeys": [],
-      "unansweredQuestions": [
-        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?"
-      ],
-      "whyItMatters": [
-        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met."
-      ],
-      "researchAttempted": [
-        {
-          "url": "https://www.gofundme.com/c/how-it-works",
-          "checked_at": "2026-08-29",
-          "status": "current"
-        },
-        {
-          "url": "https://support.gofundme.com/hc/en-us/articles/203603984-Choosing-a-fundraiser-type",
-          "checked_at": "2026-08-29",
-          "status": "current"
-        },
-        {
-          "url": "https://www.gofundme.com/c/pricing",
-          "checked_at": "2026-10-14",
-          "status": "current"
-        },
-        {
-          "url": "https://www.gofundme.com/c/partnerships",
-          "checked_at": "2026-10-14",
-          "status": "current"
-        },
-        {
-          "url": "https://www.gofundme.com/c/crowdfunding",
-          "checked_at": "2026-10-14",
-          "status": "current"
-        }
-      ]
-    },
-    {
-      "slug": "grantstation",
-      "name": "GrantStation",
-      "website": "https://grantstation.com/",
-      "contact": {
-        "email": null,
-        "phone": null,
-        "notes": null
-      },
-      "methods": [
-        "grant-seeking"
-      ],
-      "priority": "P2",
-      "missingHighImpactKeys": [
-        "minimum-commitment"
-      ],
-      "missingOtherKeys": [],
-      "unansweredQuestions": [
-        "Is there a minimum sales threshold, minimum order quantity, or minimum payout amount?"
-      ],
-      "whyItMatters": [
-        "Small groups risk earning $0 if an undisclosed minimum sales threshold is not met."
-      ],
-      "researchAttempted": [
-        {
-          "url": "https://grantstation.com/product/grantstation-membership-just-write-grants",
-          "checked_at": "2026-09-20",
-          "status": "current"
-        },
-        {
-          "url": "https://grantstation.com/why-join/member-benefits-old",
-          "checked_at": "2026-09-20",
-          "status": "current"
-        },
-        {
-          "url": "https://grantstation.com/eula",
-          "checked_at": "2026-09-20",
           "status": "current"
         }
       ]
@@ -3699,6 +3465,47 @@
       ]
     },
     {
+      "slug": "instrumentl",
+      "name": "Instrumentl",
+      "website": "https://www.instrumentl.com/",
+      "contact": {
+        "email": null,
+        "phone": null,
+        "notes": null
+      },
+      "methods": [
+        "grant-seeking"
+      ],
+      "priority": "P2",
+      "missingHighImpactKeys": [
+        "payout-timing"
+      ],
+      "missingOtherKeys": [],
+      "unansweredQuestions": [
+        "How and when are fundraising proceeds paid out after the event or campaign closes?"
+      ],
+      "whyItMatters": [
+        "Groups plan tournament deposits and school budgets around payout schedules."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://www.instrumentl.com/pricing",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://www.instrumentl.com/solutions/nonprofits",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        },
+        {
+          "url": "https://help.instrumentl.com/en/articles/3723776-which-kinds-of-funding-opportunities-does-instrumentl-have",
+          "checked_at": "2026-09-20",
+          "status": "current"
+        }
+      ]
+    },
+    {
       "slug": "kendra-scott",
       "name": "Kendra Scott",
       "website": "https://www.kendrascott.com/",
@@ -3732,7 +3539,7 @@
           "status": "current"
         },
         {
-          "url": "https://kendrascott.submittable.com/",
+          "url": "https://kendrascott.submittable.com/submit",
           "checked_at": "2026-11-28",
           "status": "current"
         }
@@ -4238,6 +4045,51 @@
         {
           "url": "https://www.redrobin.com/",
           "checked_at": "2026-11-26",
+          "status": "current"
+        }
+      ]
+    },
+    {
+      "slug": "seedosity",
+      "name": "Seedosity",
+      "website": "https://seedosity.com/",
+      "contact": {
+        "email": "support@seedosity.com",
+        "phone": null,
+        "notes": "Official support email published on seedosity.com and seedosity.com/terms."
+      },
+      "methods": [
+        "crowdfunding"
+      ],
+      "priority": "P2",
+      "missingHighImpactKeys": [
+        "payout-timing"
+      ],
+      "missingOtherKeys": [
+        "setup-lead-time"
+      ],
+      "unansweredQuestions": [
+        "How and when are fundraising proceeds paid out after the event or campaign closes?",
+        "How far in advance must an organization apply or schedule an event?"
+      ],
+      "whyItMatters": [
+        "Groups plan tournament deposits and school budgets around payout schedules.",
+        "Coordinators need lead-time visibility to meet school calendar deadlines."
+      ],
+      "researchAttempted": [
+        {
+          "url": "https://seedosity.com/",
+          "checked_at": "2026-12-16",
+          "status": "current"
+        },
+        {
+          "url": "https://seedosity.com/terms",
+          "checked_at": "2026-12-16",
+          "status": "current"
+        },
+        {
+          "url": "https://seedosity.com/",
+          "checked_at": "2026-12-16",
           "status": "current"
         }
       ]

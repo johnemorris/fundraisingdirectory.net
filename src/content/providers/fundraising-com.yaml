@@ -365,7 +365,7 @@ content:
 status:
   lifecycle: "active"
   first_verified_at: "2026-08-24"
-  last_verified_at: "2026-12-17"
+  last_verified_at: "2026-08-24"
   next_review_at: null
   inactive_since: null
   inactive_reason: null

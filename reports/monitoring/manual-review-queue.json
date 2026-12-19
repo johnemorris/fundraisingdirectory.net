@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T17:09:21.592Z",
+  "updatedAt": "2026-12-19T02:17:46.482Z",
   "items": [
     {
       "id": "rev_523a417e99",
@@ -96,7 +96,9 @@
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
       "mostRecentDetectedAt": "2026-12-17",
-      "resolutionStatus": "open"
+      "resolutionStatus": "resolved",
+      "resolvedAt": "2026-12-19T02:17:45.472Z",
+      "resolutionNote": "ANTI-13: Audited destination and updated canonical YAML source or downgraded unsubstantiated claims"
     },
     {
       "id": "rev_7342c56083",
@@ -120,7 +122,9 @@
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
       "mostRecentDetectedAt": "2026-12-17",
-      "resolutionStatus": "open"
+      "resolutionStatus": "resolved",
+      "resolvedAt": "2026-12-19T02:17:45.621Z",
+      "resolutionNote": "ANTI-13: Audited destination and updated canonical YAML source or downgraded unsubstantiated claims"
     },
     {
       "id": "rev_b404d52f90",
@@ -143,7 +147,9 @@
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
       "mostRecentDetectedAt": "2026-12-17",
-      "resolutionStatus": "open"
+      "resolutionStatus": "resolved",
+      "resolvedAt": "2026-12-19T02:17:45.035Z",
+      "resolutionNote": "ANTI-13: Audited destination and updated canonical YAML source or downgraded unsubstantiated claims"
     },
     {
       "id": "rev_5a8e0909f8",
@@ -514,7 +520,9 @@
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
       "mostRecentDetectedAt": "2026-12-17",
-      "resolutionStatus": "open"
+      "resolutionStatus": "resolved",
+      "resolvedAt": "2026-12-19T02:17:45.181Z",
+      "resolutionNote": "ANTI-13: Audited destination and updated canonical YAML source or downgraded unsubstantiated claims"
     },
     {
       "id": "rev_3ca521e186",
@@ -716,7 +724,9 @@
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
       "mostRecentDetectedAt": "2026-12-17",
-      "resolutionStatus": "open"
+      "resolutionStatus": "resolved",
+      "resolvedAt": "2026-12-19T02:17:45.908Z",
+      "resolutionNote": "ANTI-13: Audited destination and updated canonical YAML source or downgraded unsubstantiated claims"
     },
     {
       "id": "rev_96a8fd4e69",
@@ -793,7 +803,9 @@
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
       "mostRecentDetectedAt": "2026-12-17",
-      "resolutionStatus": "open"
+      "resolutionStatus": "resolved",
+      "resolvedAt": "2026-12-19T02:17:46.196Z",
+      "resolutionNote": "ANTI-13: Audited destination and updated canonical YAML source or downgraded unsubstantiated claims"
     },
     {
       "id": "rev_820bd02fb3",
@@ -1693,7 +1705,9 @@
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
       "mostRecentDetectedAt": "2026-12-17",
-      "resolutionStatus": "open"
+      "resolutionStatus": "resolved",
+      "resolvedAt": "2026-12-19T02:17:45.325Z",
+      "resolutionNote": "ANTI-13: Audited destination and updated canonical YAML source or downgraded unsubstantiated claims"
     },
     {
       "id": "rev_5d0b0a2c9b",
@@ -1917,7 +1931,9 @@
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
       "mostRecentDetectedAt": "2026-12-17",
-      "resolutionStatus": "open"
+      "resolutionStatus": "resolved",
+      "resolvedAt": "2026-12-19T02:17:45.763Z",
+      "resolutionNote": "ANTI-13: Audited destination and updated canonical YAML source or downgraded unsubstantiated claims"
     },
     {
       "id": "rev_07cc5b5732",
@@ -2182,7 +2198,9 @@
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
       "mostRecentDetectedAt": "2026-12-17",
-      "resolutionStatus": "open"
+      "resolutionStatus": "resolved",
+      "resolvedAt": "2026-12-19T02:17:46.053Z",
+      "resolutionNote": "ANTI-13: Audited destination and updated canonical YAML source or downgraded unsubstantiated claims"
     },
     {
       "id": "rev_b2357c4e05",
@@ -2303,7 +2321,9 @@
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
       "mostRecentDetectedAt": "2026-12-17",
-      "resolutionStatus": "open"
+      "resolutionStatus": "resolved",
+      "resolvedAt": "2026-12-19T02:17:46.339Z",
+      "resolutionNote": "ANTI-13: Audited destination and updated canonical YAML source or downgraded unsubstantiated claims"
     },
     {
       "id": "rev_494d17a020",
@@ -2349,7 +2369,9 @@
       "priority": "P1",
       "firstDetectedAt": "2026-12-17",
       "mostRecentDetectedAt": "2026-12-17",
-      "resolutionStatus": "open"
+      "resolutionStatus": "resolved",
+      "resolvedAt": "2026-12-19T02:17:44.888Z",
+      "resolutionNote": "ANTI-13: Audited destination and updated canonical YAML source or downgraded unsubstantiated claims"
     },
     {
       "id": "rev_620c0983b3",
@@ -2403,7 +2425,9 @@
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
       "mostRecentDetectedAt": "2026-12-17",
-      "resolutionStatus": "open"
+      "resolutionStatus": "resolved",
+      "resolvedAt": "2026-12-19T02:17:46.482Z",
+      "resolutionNote": "ANTI-13: Audited destination and updated canonical YAML source or downgraded unsubstantiated claims"
     },
     {
       "id": "rev_358aef63f0",

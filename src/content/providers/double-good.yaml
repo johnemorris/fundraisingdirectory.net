@@ -138,7 +138,7 @@ verification:
   sources:
     - id: "src_000004"
       type: "official-program-page"
-      url: "https://www.doublegood.com/youth-organizations"
+      url: "https://www.doublegood.com/clubs-activities"
       checked_at: "2026-12-17"
       title: "Double Good Youth Organizations Fundraising"
       status: "current"

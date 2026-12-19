@@ -139,7 +139,7 @@ verification:
   sources:
     - id: src_500043
       type: official-program
-      url: https://www.jeremiahsice.com/fundraising
+      url: https://jeremiahsice.com/community-fundraising/
       title: 'Jeremiah''s Italian Ice: program source supplied by Wake County research'
       checked_at: '2026-11-26'
       status: needs-recheck
