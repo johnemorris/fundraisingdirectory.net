@@ -190,17 +190,17 @@ test("ANTI-13E: all active providers have valid review dates, Publix & Harris Te
   assert.equal(summary.inactiveOrUncertainProviders, 2);
   assert.equal(summary.activePrograms, 144);
   assert.equal(summary.substantiveApplicableCells, 1697);
-  assert.equal(summary.substantiveKnownCells, 1349);
-  assert.equal(summary.substantiveCompletenessPct, 79.49);
+  assert.equal(summary.substantiveKnownCells, 1347);
+  assert.equal(summary.substantiveCompletenessPct, 79.38);
   assert.equal(summary.administrativeApplicableCells, 312);
   assert.equal(summary.administrativeKnownCells, 312);
   assert.equal(summary.administrativeCompletenessPct, 100);
   assert.equal(summary.applicableCells, 2009);
-  assert.equal(summary.knownCells, 1661);
-  assert.equal(summary.legacyOverallCompletenessPct, 82.68);
+  assert.equal(summary.knownCells, 1659);
+  assert.equal(summary.legacyOverallCompletenessPct, 82.58);
   assert.equal(summary.providersWithCurrentSources, 103);
   assert.equal(summary.providersWithCurrentSourcesPct, 99.04);
-  assert.equal(summary.knownSubstantiveFieldsOnProvidersWithCurrentSources, 1338);
+  assert.equal(summary.knownSubstantiveFieldsOnProvidersWithCurrentSources, 1336);
   assert.equal(summary.claimLevelEvidenceCoverage.measured, false);
   assert.equal(summary.claimLevelEvidenceCoverage.status, "not-measured");
 

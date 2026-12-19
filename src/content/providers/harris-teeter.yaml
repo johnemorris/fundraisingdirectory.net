@@ -43,8 +43,8 @@ programs:
     upfront_cost: not-applicable
     ease_to_raise: null
     summary: >-
-      Harris Teeter's school-linked Together in Education (VIC card) program ended after the 2025–26 school year and is
-      no longer available for open school enrollment. The current Together in Education Round Up campaign benefits
+      Harris Teeter's legacy school-linked Together in Education (VIC card) program is discontinued and is no longer
+      available for open school enrollment. The current Together in Education Round Up campaign benefits
       corporate-selected nonprofit partners.
     economics_mode: program-specific
     economics:
@@ -87,7 +87,7 @@ geography:
   notes: Harris Teeter footprint (NC, SC, VA, MD, DE, DC, FL, GA). Research reports Wake County presence; this does not certify all stores participate.
 content:
   summary: >-
-    Harris Teeter's school-linked Together in Education program ended after the 2025–26 school year. The current
+    Harris Teeter's legacy school-linked Together in Education program is discontinued. The current
     in-store Round Up campaign supports corporate-selected nonprofit partners rather than open school enrollment.
   how_it_works: >-
     The legacy school-linked VIC-card Together in Education program is discontinued. Harris Teeter now runs seasonal
@@ -96,7 +96,7 @@ content:
     open school enrollment is not available.
   best_for: []
   considerations:
-    - School-linked Together in Education enrollment ended after the 2025–26 school year; do not plan a school-linked VIC-card campaign.
+    - School-linked Together in Education enrollment is discontinued; do not plan a school-linked VIC-card campaign.
     - The current Round Up campaign supports corporate-selected nonprofit partners rather than open school sign-ups.
 status:
   lifecycle: inactive
@@ -105,7 +105,7 @@ status:
   next_review_at: null
   inactive_since: null
   inactive_reason: >-
-    School-linked Together in Education ended after the 2025–26 school year; the replacement Round Up campaign benefits
+    School-linked Together in Education is discontinued; the replacement Round Up campaign benefits
     corporate-selected nonprofit partners rather than open school enrollment.
 verification:
   level: verified

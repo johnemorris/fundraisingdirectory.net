@@ -39,7 +39,7 @@ programs:
     fulfillment:
       - varies
     inventory_model: not-applicable
-    upfront_cost: none
+    upfront_cost: unknown
     ease_to_raise: null
     summary: >-
       Kendra Gives Back. In-store at participating boutiques or 48-hour online code; excludes engagement rings,
@@ -75,24 +75,9 @@ programs:
           basis: Program-specific qualifying activity described by the provider
           conditions:
             - 501(c)(3) status required.
+            - Check must be cashed within 6 months of event date.
           caveats:
             - Excludes engagement rings, hats, hat accessories, boots, blankets, and curated collection items.
-        - type: upfront-cost
-          value:
-            kind: amount
-            amount: 0
-            currency: USD
-          basis: Hosting a Kendra Gives Back event
-          conditions: []
-          caveats: []
-        - type: restaurant-give-back
-          value:
-            kind: percentage
-            percent: 20
-          basis: Qualifying in-store and 48-hour online code purchases
-          conditions:
-            - Check must be cashed within 6 months of event date.
-          caveats: []
       notes: []
     requirements:
       status: known
