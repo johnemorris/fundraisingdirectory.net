@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T02:17:46.482Z",
+  "updatedAt": "2026-12-19T14:52:30.285Z",
   "items": [
     {
       "id": "rev_523a417e99",
@@ -46,7 +46,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-19",
       "resolutionStatus": "open"
     },
     {
@@ -2557,6 +2557,30 @@
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
       "mostRecentDetectedAt": "2026-12-17",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_68a6b48314",
+      "providerSlug": "beacon-design",
+      "providerName": "Beacon Design",
+      "programNames": [
+        "Custom Ornament Fundraising"
+      ],
+      "sourceUrl": "https://beacondesign.com/design-options/",
+      "affectedAttributes": [
+        "programs.custom-ornament-fundraising.economics",
+        "programs.custom-ornament-fundraising.timing"
+      ],
+      "reason": "Potential content change detected on official source",
+      "classification": "potential-content-change",
+      "previousObservation": "1 General information 2 Design Options 3 Finish Options 4 Dimension Options 5 Packaging Options 6 Other Offerings Email This field is for validation purposes and should be left unchanged. General Information Company (Required) Address (Required) Street Address City Alabama Alaska American Samoa Arizona Arkansas California Colorado Connecticut Delaware Distri",
+      "currentObservation": "1 General information 2 Design Options 3 Finish Options 4 Dimension Options 5 Packaging Options 6 Other Offerings Company This field is for validation purposes and should be left unchanged. General Information Company (Required) Address (Required) Street Address City Alabama Alaska American Samoa Arizona Arkansas California Colorado Connecticut Delaware Dist",
+      "lastSuccessfulCheckAt": "2026-12-19T14:52:30.285Z",
+      "lastFactualVerificationAt": "2026-12-16",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P1",
+      "firstDetectedAt": "2026-12-19",
+      "mostRecentDetectedAt": "2026-12-19",
       "resolutionStatus": "open"
     }
   ]

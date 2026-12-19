@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "initializedAt": "2026-12-17T17:08:47.906Z",
-  "lastRunAt": "2026-12-17T17:09:21.592Z",
+  "lastRunAt": "2026-12-19T14:52:30.285Z",
   "sources": {
     "https://beacondesign.com/custom-ornaments-creation/": {
       "url": "https://beacondesign.com/custom-ornaments-creation/",
       "fingerprint": "ddf1ae77fcf20d85a4f8df01289e7339b85ea807d385cc88def2cf096d8a6628",
       "etag": null,
-      "lastModified": "Thu, 17 Dec 2026 17:08:48 GMT",
-      "lastCheckedAt": "2026-12-17T17:09:21.592Z",
-      "lastSuccessAt": "2026-12-17T17:09:21.592Z",
+      "lastModified": "Sat, 19 Dec 2026 14:52:30 GMT",
+      "lastCheckedAt": "2026-12-19T14:52:30.285Z",
+      "lastSuccessAt": "2026-12-19T14:52:30.285Z",
       "lastChangedAt": null,
       "lastStatus": "unchanged",
-      "httpStatus": 304,
+      "httpStatus": 200,
       "finalUrl": "https://beacondesign.com/custom-ornaments-creation/",
       "consecutiveFailures": 0,
       "excerpt": "Turn Visitors into Annual Collectors Create an annual program to boost revenue by encouraging visitors and customers to return year after year. Get Started Request Info Increase Donations and Revenue Create a custom keepsake to sell or give away with specific donation amounts. Get Started Request Info Engage and Retain Your Donors Creating a custom keepsake "
@@ -47,17 +47,17 @@
     },
     "https://beacondesign.com/design-options/": {
       "url": "https://beacondesign.com/design-options/",
-      "fingerprint": "674e1db004597cfb0adc1513d5954333cce1f5caf7e9634e3797fb1a85df3d53",
+      "fingerprint": "f1df20c1bb1fd6e4ba5bc837681866d1208cd8f8550ecd7277bc694e3e8f5d9a",
       "etag": null,
-      "lastModified": "Thu, 17 Dec 2026 17:08:48 GMT",
-      "lastCheckedAt": "2026-12-17T17:09:21.592Z",
-      "lastSuccessAt": "2026-12-17T17:09:21.592Z",
-      "lastChangedAt": null,
-      "lastStatus": "unchanged",
-      "httpStatus": 304,
+      "lastModified": "Sat, 19 Dec 2026 14:52:31 GMT",
+      "lastCheckedAt": "2026-12-19T14:52:30.285Z",
+      "lastSuccessAt": "2026-12-19T14:52:30.285Z",
+      "lastChangedAt": "2026-12-19T14:52:30.285Z",
+      "lastStatus": "potential-content-change",
+      "httpStatus": 200,
       "finalUrl": "https://beacondesign.com/design-options/",
       "consecutiveFailures": 0,
-      "excerpt": "1 General information 2 Design Options 3 Finish Options 4 Dimension Options 5 Packaging Options 6 Other Offerings Email This field is for validation purposes and should be left unchanged. General Information Company (Required) Address (Required) Street Address City Alabama Alaska American Samoa Arizona Arkansas California Colorado Connecticut Delaware Distri"
+      "excerpt": "1 General information 2 Design Options 3 Finish Options 4 Dimension Options 5 Packaging Options 6 Other Offerings Company This field is for validation purposes and should be left unchanged. General Information Company (Required) Address (Required) Street Address City Alabama Alaska American Samoa Arizona Arkansas California Colorado Connecticut Delaware Dist"
     },
     "https://blog.every.org/every-org-partners-with-teleskope-to-enable-employee-giving-and-matching-programs/": {
       "url": "https://blog.every.org/every-org-partners-with-teleskope-to-enable-employee-giving-and-matching-programs/",
@@ -106,7 +106,7 @@
       "fingerprint": null,
       "etag": null,
       "lastModified": null,
-      "lastCheckedAt": "2026-12-17T17:09:21.592Z",
+      "lastCheckedAt": "2026-12-19T14:52:30.285Z",
       "lastSuccessAt": null,
       "lastChangedAt": null,
       "lastStatus": "manual-review-required",
@@ -218,8 +218,8 @@
       "fingerprint": "6d5f7c280945efd83fffc6f961df354bc936e0bab53e523f57299f3afaccd946",
       "etag": "\"1797487074-141569\"",
       "lastModified": "Thu, 17 Dec 2026 05:57:54 GMT",
-      "lastCheckedAt": "2026-12-17T17:09:21.592Z",
-      "lastSuccessAt": "2026-12-17T17:09:21.592Z",
+      "lastCheckedAt": "2026-12-19T14:52:30.285Z",
+      "lastSuccessAt": "2026-12-19T14:52:30.285Z",
       "lastChangedAt": null,
       "lastStatus": "unchanged",
       "httpStatus": 304,
@@ -4384,6 +4384,20 @@
       "finalUrl": "https://www.square1art.com/virtual-program/",
       "consecutiveFailures": 0,
       "excerpt": "100% Virtual Fundraiser The perfect solution for schools with students learning remotely. Our virtual fundraiser allows students to create art at home and upload digitally! How It Works: Receive your Digital Toolbox Your Digital Toolbox contains everything you need for a successful fundraiser including videos, email templates, and lesson plans. Still have so"
+    },
+    "https://americanpridexpress.com/": {
+      "url": "https://americanpridexpress.com/",
+      "fingerprint": "f115fe84801a9c9720d3dbf8bc1018a7b3cc0c4877688febbef7455d6b2ce10b",
+      "etag": "W/\"1797481038-188444\"",
+      "lastModified": "Thu, 17 Dec 2026 04:17:18 GMT",
+      "lastCheckedAt": "2026-12-19T14:52:30.285Z",
+      "lastSuccessAt": "2026-12-19T14:52:30.285Z",
+      "lastChangedAt": null,
+      "lastStatus": "baseline-established",
+      "httpStatus": 200,
+      "finalUrl": "https://americanpridexpress.com/",
+      "consecutiveFailures": 0,
+      "excerpt": "The Go-To Carwash in the Raleigh Area Always a Happy Customer Choose Xpress or Self Serve below to find a location closest to you Xpress Tunnel Carwash Locations Raleigh – Glenwood Ave NOW OPEN! 6450 Glenwood Avenue, Raleigh NC VISIT Raleigh – New Bern Ave 3810 New Bern Ave, Raleigh NC VISIT Raleigh – Six Forks Rd 8909 Six Forks Rd, Raleigh NC VISIT Garner 1"
     }
   }
 }
