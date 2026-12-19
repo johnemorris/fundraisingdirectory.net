@@ -1,7 +1,8 @@
 import { execFileSync } from "node:child_process";
 import fs from "node:fs";
 import path from "node:path";
-import type { ManualReviewItem, ManualReviewQueueFile, MonitoringStateFile } from "./types.ts";
+import { WEEKLY_REPORT_JSON, WEEKLY_REPORT_MARKDOWN } from "./reportFiles.ts";
+import type { ManualReviewItem, ManualReviewQueueFile, MonitoringStateFile, WeeklyMaintenanceReport } from "./types.ts";
 
 export const MONITORING_STATE_FILES = [
   "source-monitor-state.json",
@@ -9,8 +10,8 @@ export const MONITORING_STATE_FILES = [
   "manual-review-queue.json",
   "manual-review-queue.bak.json",
   "manual-review-queue.md",
-  "weekly-maintenance-report.json",
-  "weekly-maintenance-report.md",
+  WEEKLY_REPORT_JSON,
+  WEEKLY_REPORT_MARKDOWN,
 ] as const;
 
 export interface DurableStateOptions {
@@ -138,6 +139,40 @@ function validateDirectoryState(dir: string): {
   }
 
   return { state, queue, usedBackup };
+}
+
+function isWeeklyReport(value: unknown): value is WeeklyMaintenanceReport {
+  const report = value as Partial<WeeklyMaintenanceReport> | null;
+  return Boolean(
+    report &&
+    typeof report.generatedAt === "string" &&
+    Number.isFinite(Date.parse(report.generatedAt)) &&
+    Number.isSafeInteger(report.sourcesChecked) &&
+    typeof report.sourcesChecked === "number" &&
+    report.sourcesChecked >= 0
+  );
+}
+
+function validatePersistenceOutput(dir: string): ReturnType<typeof validateDirectoryState> {
+  const validated = validateDirectoryState(dir);
+  if (validated.usedBackup) {
+    throw new Error("Monitoring output is missing or corrupt: repair the primary state and queue before persisting.");
+  }
+
+  const missing = MONITORING_STATE_FILES.filter((name) => !fs.existsSync(path.join(dir, name)));
+  if (missing.length > 0) {
+    throw new Error(`Monitoring output is missing required files: ${missing.join(", ")}.`);
+  }
+  if (
+    !readJsonValidated(path.join(dir, "source-monitor-state.bak.json"), isValidStateObject) ||
+    !readJsonValidated(path.join(dir, "manual-review-queue.bak.json"), isValidQueueObject) ||
+    !readJsonValidated(path.join(dir, WEEKLY_REPORT_JSON), isWeeklyReport) ||
+    !fs.readFileSync(path.join(dir, WEEKLY_REPORT_MARKDOWN), "utf8").trim() ||
+    !fs.readFileSync(path.join(dir, "manual-review-queue.md"), "utf8").trim()
+  ) {
+    throw new Error("Monitoring output is missing or corrupt: repair the backups or reports before persisting.");
+  }
+  return validated;
 }
 
 export function mergeMonitoringStates(
@@ -276,7 +311,7 @@ export function persistDurableState(options: DurableStateOptions): PersistResult
   const authorEmail = options.gitAuthorEmail ?? "monitoring@fundraisingdirectory.net";
 
   // Refuse to persist corrupt or incomplete monitoring output.
-  const localValidated = validateDirectoryState(options.monitoringDir);
+  const localValidated = validatePersistenceOutput(options.monitoringDir);
 
   if (!fs.existsSync(options.worktreeDir)) {
     throw new Error(`Monitoring worktree ${options.worktreeDir} does not exist. Run restoreDurableState first.`);
@@ -286,7 +321,7 @@ export function persistDurableState(options: DurableStateOptions): PersistResult
   runGit(options.worktreeDir, ["config", "user.email", authorEmail]);
 
   copyMonitoringFiles(options.monitoringDir, options.worktreeDir);
-  runGit(options.worktreeDir, ["add", "--", ...MONITORING_STATE_FILES.filter((f) => fs.existsSync(path.join(options.worktreeDir, f)))]);
+  runGit(options.worktreeDir, ["add", "--", ...MONITORING_STATE_FILES]);
 
   const status = runGit(options.worktreeDir, ["status", "--porcelain"]);
   if (!status) {
@@ -349,7 +384,7 @@ export function persistDurableState(options: DurableStateOptions): PersistResult
       "utf8",
     );
 
-    runGit(options.worktreeDir, ["add", "--", ...MONITORING_STATE_FILES.filter((f) => fs.existsSync(path.join(options.worktreeDir, f)))]);
+    runGit(options.worktreeDir, ["add", "--", ...MONITORING_STATE_FILES]);
     runGit(options.worktreeDir, [
       "commit",
       "--allow-empty",

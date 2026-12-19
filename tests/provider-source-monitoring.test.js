@@ -1,9 +1,10 @@
-import { execFileSync } from "node:child_process";
+import { execFileSync, spawnSync } from "node:child_process";
 import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
+import yaml from "js-yaml";
 import {
   persistDurableState,
   restoreDurableState,
@@ -434,6 +435,21 @@ editorial:
   const branchFiles = git(tmpRoot, ["--git-dir", remoteDir, "ls-tree", "--name-only", "monitoring-state"]).split("\n");
   assert.ok(!branchFiles.includes("README.md"));
   assert.ok(branchFiles.includes("source-monitor-state.json"));
+  const expectedFiles = [
+    "manual-review-queue.bak.json",
+    "manual-review-queue.json",
+    "manual-review-queue.md",
+    "source-monitor-state.bak.json",
+    "source-monitor-state.json",
+    "weekly-maintenance-latest.json",
+    "weekly-maintenance-latest.md",
+  ];
+  assert.deepEqual(branchFiles, expectedFiles);
+  const remoteFile = (name) => git(tmpRoot, ["--git-dir", remoteDir, "show", `monitoring-state:${name}`]);
+  const originalReport = JSON.parse(remoteFile("weekly-maintenance-latest.json"));
+  assert.equal(originalReport.sourcesChecked, 2);
+  assert.equal(originalReport.generatedAt, "2026-12-18T12:00:00.000Z");
+  assert.match(remoteFile("weekly-maintenance-latest.md"), /Sources checked this run:\*\* 2/);
 
   // 3. Fresh runner without cache + 4. Recovery of latest state & unresolved queue
   phase = "changed";
@@ -447,6 +463,10 @@ editorial:
   });
   assert.equal(restore2.mode, "restored");
   assert.equal(restore2.sourcesCount, 2);
+  assert.deepEqual(fs.readdirSync(r2MonDir).sort(), expectedFiles);
+  for (const name of expectedFiles) {
+    assert.equal(fs.readFileSync(path.join(r2MonDir, name), "utf8").trim(), remoteFile(name));
+  }
 
   const r2Report = await runSourceMonitoring({
     providersDir,
@@ -468,6 +488,9 @@ editorial:
     monitoringDir: r3MonDir,
   });
   assert.equal(restore3.openQueueItems, 1);
+  assert.deepEqual(fs.readdirSync(r3MonDir).sort(), expectedFiles);
+  assert.equal(JSON.parse(remoteFile("weekly-maintenance-latest.json")).generatedAt, r2Report.generatedAt);
+  assert.match(remoteFile("weekly-maintenance-latest.md"), /2026-12-19/);
 
   // 7. Partial source failure
   phase = "partial";
@@ -483,6 +506,7 @@ editorial:
 
   // 8. Total monitoring outage
   phase = "outage";
+  const baselineBackup = remoteFile("source-monitor-state.bak.json");
   const outageReport = await runSourceMonitoring({
     providersDir,
     monitoringDir: r3MonDir,
@@ -493,13 +517,29 @@ editorial:
   assert.ok(outageReport.outstandingReviewItems >= 2);
   persistDurableState({ repoDir: runner3, worktreeDir: path.join(runner3, ".tmp/wt"), monitoringDir: r3MonDir });
 
+  assert.equal(remoteFile("source-monitor-state.bak.json"), baselineBackup);
+  assert.deepEqual(git(tmpRoot, ["--git-dir", remoteDir, "ls-tree", "--name-only", "monitoring-state"]).split("\n"), expectedFiles);
+
   // 9. Interrupted state update
+  const remoteBeforeFailure = git(tmpRoot, ["--git-dir", remoteDir, "rev-parse", "monitoring-state"]);
+  const persistR3 = () => persistDurableState({
+    repoDir: runner3, worktreeDir: path.join(runner3, ".tmp/wt"), monitoringDir: r3MonDir,
+  });
+  const reportPath = path.join(r3MonDir, "weekly-maintenance-latest.json");
+  fs.writeFileSync(reportPath, "{}", "utf8");
+  assert.throws(persistR3, /missing or corrupt/);
+  fs.unlinkSync(reportPath);
+  assert.throws(persistR3, /missing required files/);
+  fs.writeFileSync(reportPath, remoteFile("weekly-maintenance-latest.json"), "utf8");
   fs.writeFileSync(path.join(r3MonDir, "source-monitor-state.json"), "{broken", "utf8");
+  assert.throws(persistR3, /repair the primary/);
   fs.writeFileSync(path.join(r3MonDir, "source-monitor-state.bak.json"), "{broken", "utf8");
   assert.throws(
     () => persistDurableState({ repoDir: runner3, worktreeDir: path.join(runner3, ".tmp/wt"), monitoringDir: r3MonDir }),
     /missing or corrupt/,
   );
+
+  assert.equal(git(tmpRoot, ["--git-dir", remoteDir, "rev-parse", "monitoring-state"]), remoteBeforeFailure);
 
   // 10. Concurrent / conflicting state updates
   const runnerA = path.join(tmpRoot, "runnerA");
@@ -514,11 +554,24 @@ editorial:
   phase = "baseline";
   await runSourceMonitoring({ providersDir, monitoringDir: monA, fetchImpl: fetchSim, domainDelayMs: 0, now: () => new Date("2026-12-22T12:00:00Z") });
   await runSourceMonitoring({ providersDir, monitoringDir: monB, fetchImpl: fetchSim, domainDelayMs: 0, now: () => new Date("2026-12-22T13:00:00Z") });
+  const queuePathA = path.join(monA, "manual-review-queue.json");
+  const queueA = loadReviewQueue(queuePathA, "2026-12-22T12:30:00Z");
+  const itemToResolve = queueA.items.find((item) => item.resolutionStatus === "open");
+  assert.ok(itemToResolve);
+  assert.equal(resolveReviewItem(queueA, itemToResolve.id, "Verified during concurrent monitoring", "2026-12-22T12:30:00Z"), 1);
+  fs.writeFileSync(queuePathA, JSON.stringify(queueA), "utf8");
+
   const pushA = persistDurableState({ repoDir: runnerA, worktreeDir: path.join(runnerA, ".tmp/wt"), monitoringDir: monA });
   const pushB = persistDurableState({ repoDir: runnerB, worktreeDir: path.join(runnerB, ".tmp/wt"), monitoringDir: monB });
   assert.equal(pushA.pushed, true);
   assert.equal(pushB.pushed, true);
   assert.equal(pushB.reconciledConcurrentUpdate, true);
+  for (const queueName of ["manual-review-queue.json", "manual-review-queue.bak.json"]) {
+    const mergedItem = JSON.parse(remoteFile(queueName)).items.find((item) => item.id === itemToResolve.id);
+    assert.equal(mergedItem.resolutionStatus, "resolved");
+    assert.equal(mergedItem.resolutionNote, "Verified during concurrent monitoring");
+  }
+  assert.equal(JSON.parse(remoteFile("weekly-maintenance-latest.json")).generatedAt, "2026-12-22T13:00:00.000Z");
 
   // 6. Corrupt durable state (primary corrupt -> backup; both corrupt -> explicit fail)
   const runnerCorrupt = path.join(tmpRoot, "runnerCorrupt");
@@ -563,4 +616,47 @@ editorial:
   assert.doesNotMatch(workflow, /^\s*push:/m);
 
   fs.rmSync(tmpRoot, { recursive: true, force: true });
+});
+
+test("workflow validates dispatch limits before checkout, monitor, or persistence", () => {
+  const workflow = yaml.load(fs.readFileSync(".github/workflows/provider-source-monitoring.yml", "utf8"));
+  const job = workflow.jobs.monitor;
+  const [validation] = job.steps;
+  const monitoring = job.steps.find((step) => step.name === "Run provider source monitor");
+  assert.equal(validation.name, "Validate monitoring limit");
+  assert.equal(validation.shell, "bash");
+  assert.equal(job.env.MONITORING_LIMIT, "$" + "{{ inputs.limit }}");
+  assert.equal(workflow.on.workflow_dispatch.inputs.limit.default, "");
+  assert.ok(workflow.on.schedule.length > 0);
+  assert.deepEqual(workflow.permissions, { contents: "write" });
+  assert.ok(job.steps.every((step) => !step.run?.includes("$" + "{{")));
+
+  const run = (limit) => {
+    const env = { ...process.env };
+    delete env.MONITORING_LIMIT;
+    if (limit !== undefined) env.MONITORING_LIMIT = limit;
+    return spawnSync("bash", ["-e", "-c", [
+      'npm() { printf "arg:%s\\n" "$@"; }',
+      validation.run,
+      monitoring.run,
+      'printf "step:persist\\n"',
+    ].join("\n")], { env, encoding: "utf8" });
+  };
+
+  for (const limit of [undefined, ""]) {
+    const result = run(limit);
+    assert.equal(result.status, 0, result.stderr);
+    assert.equal(result.stdout, "arg:run\narg:providers:monitor\nstep:persist\n");
+  }
+  for (const limit of ["5", "1000"]) {
+    const result = run(limit);
+    assert.equal(result.status, 0, result.stderr);
+    assert.equal(result.stdout, `arg:run\narg:providers:monitor\narg:--\narg:--limit\narg:${limit}\nstep:persist\n`);
+  }
+  for (const limit of ["word", "5;", "5&", "-1", "0", "5.0", "1e2", " 5", "05", "1001", "999999999999"]) {
+    const result = run(limit);
+    assert.equal(result.status, 1, limit);
+    assert.equal(result.stdout, "", limit);
+    assert.match(result.stderr, /Monitoring limit must be blank/);
+  }
 });

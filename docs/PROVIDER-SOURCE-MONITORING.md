@@ -1,7 +1,7 @@
 # Provider Source Monitoring & Maintenance Guide
 
-**Script:** `npm run providers:monitor` ([scripts/monitor-provider-sources.ts](file:///Users/mojo/repos/projects/fundraisingdirectory.net/scripts/monitor-provider-sources.ts))  
-**Workflow:** [.github/workflows/provider-source-monitoring.yml](file:///Users/mojo/repos/projects/fundraisingdirectory.net/.github/workflows/provider-source-monitoring.yml)  
+**Script:** `npm run providers:monitor` ([scripts/monitor-provider-sources.ts](../scripts/monitor-provider-sources.ts))
+**Workflow:** [.github/workflows/provider-source-monitoring.yml](../.github/workflows/provider-source-monitoring.yml)
 **Cost:** `$0/month` (runs on standard GitHub Actions `ubuntu-latest` + `actions/cache`; no paid AI APIs or external services).
 
 ---
@@ -19,14 +19,16 @@ npm run providers:monitor -- --dry-run --limit 10
 ## 2. Scheduled Execution
 
 - Runs automatically every **Monday at 12:00 UTC** (`7:00 AM EST` / `8:00 AM EDT`; GitHub Actions cron uses UTC year-round, so summer runs occur at 8:00 AM EDT).
-- Supports manual triggering via **Actions → Provider Source Monitoring → Run workflow**.
-- Uses `permissions: { contents: read }` and `concurrency: provider-source-monitoring` — it never commits to `main` and never triggers Cloudflare production deployments.
+- Run manually from **Actions → Provider Source Monitoring → Run workflow**. Leave `limit` blank to check all sources, or enter a decimal integer from 1 to 1000 without leading zeros (for example, `5`). Scheduled runs check all sources.
+- The workflow receives the dispatch limit through an environment variable and validates it before checkout. Invalid input fails the workflow before any state restore or persistence. Valid limits are passed as a quoted argument.
+- The workflow requests only `contents: write` for durable state persistence and serializes runs through the `provider-source-monitoring` concurrency group.
 
 ## 3. State & Reports Storage
 
-- **Persistent State:** `reports/monitoring/source-monitor-state.json` (stored in Git and persisted across GitHub Actions runs via `actions/cache` + 90-day artifacts). Stores normalized SHA-256 fingerprints, `ETag`/`Last-Modified`, check timestamps, and a 360-character excerpt (never full-page HTML).
+- **Persistent State:** `reports/monitoring/source-monitor-state.json` (persisted in the dedicated `monitoring-state` Git branch). Stores normalized SHA-256 fingerprints, `ETag`/`Last-Modified`, check timestamps, and a 360-character excerpt (never full-page HTML).
 - **Review Queue:** `reports/monitoring/manual-review-queue.json` and `reports/monitoring/manual-review-queue.md`.
-- **Weekly Maintenance Report:** `reports/monitoring/weekly-maintenance-latest.json` and `reports/monitoring/weekly-maintenance-latest.md`.
+- **Weekly Maintenance Report:** `reports/monitoring/weekly-maintenance-latest.json` and `reports/monitoring/weekly-maintenance-latest.md`. The monitor, Git persistence, and workflow artifacts use these same filenames.
+- **Workflow artifacts:** GitHub Actions uploads the monitoring directory for 90 days for inspection. Durable restore reads the Git branch.
 
 ## 4. Reviewing, Verifying, and Resolving Findings
 
@@ -56,21 +58,22 @@ Cross-run persistence uses a dedicated orphan Git branch (`monitoring-state`) ma
 
 - **No cache dependency:** GitHub Actions cache is no longer used for state persistence.
 - **Deployment-trigger protection:** `monitoring-state` is an orphan branch containing only monitoring JSON/Markdown files (no application code, no `package.json`, no `astro.config.*`). Commits include `[skip ci]`, and `provider-source-monitoring.yml` triggers only on `schedule` and `workflow_dispatch` (never `push`). Configure **Cloudflare Workers Builds** branch build exclusions to exclude `monitoring-state` from all automated builds.
-- **GitHub Actions permissions & branch protection:** The monitoring workflow requires `permissions: contents: write` to push updates to `origin/monitoring-state`. Keep `main` branch protection strict, and ensure repository/ruleset protections do not block the workflow from pushing fast-forward commits to `monitoring-state` (never use `--force`).
+- **GitHub Actions permissions & branch protection:** The monitoring workflow requires `permissions: contents: write` to push updates to `origin/monitoring-state`. Protect `main` and verify that repository and organization rules allow the workflow to push fast-forward commits to `monitoring-state`. The GitHub preflight on 2026-12-19 reported `main` as unprotected. Treat branch protection as a recommendation and verify the live policy before activation.
 - **Concurrency & history safety:** Pushes never use `--force`. Non-fast-forward updates trigger a fetch, per-URL timestamp merge + review-queue reconciliation, and fast-forward commit on top of `origin/monitoring-state`.
 
 ### Production Initialization & Activation Procedure
 
 Do **not** initialize `origin/monitoring-state` until authorized for production. Follow this exact initialization order:
 
-1. **Configure Cloudflare Workers Builds exclusions first:** Exclude `monitoring-state` in Cloudflare Workers Builds settings (production branch remains `main`) so pushing `monitoring-state` never triggers a Worker build or preview deployment.
-2. **Verify GitHub Actions permissions and branch rules:** Confirm `provider-source-monitoring.yml` has `contents: write` and that `monitoring-state` is writable by GitHub Actions while `main` remains protected.
+1. **Verify Cloudflare Workers Builds first:** Confirm the production Worker is connected to the intended GitHub repository, production builds are triggered by `main`, and `monitoring-state` is excluded from all automatic builds and previews. Before releasing the application, verify that `PUBLIC_GA_MEASUREMENT_ID` is configured as a production build variable and that production builds reject a missing or invalid ID.
+2. **Verify GitHub Actions permissions and branch rules:** Confirm Actions is enabled, the workflow can request `contents: write`, and its token may push to `monitoring-state`. Verify the actual policy for `main` against the approved protection policy.
 3. **Initialize from an authorized clean checkout of `main`** (with the verified baseline in `reports/monitoring/`):
    ```bash
    node scripts/sync-monitoring-state.ts restore --init
    node scripts/sync-monitoring-state.ts persist
    ```
-4. **Verify persistence on `origin/monitoring-state`:** Confirm `origin/monitoring-state` exists on GitHub and contains only the 7 monitoring files (`source-monitor-state.json`, `source-monitor-state.bak.json`, `manual-review-queue.json`, `manual-review-queue.bak.json`, `manual-review-queue.md`, `weekly-maintenance-report.json`, `weekly-maintenance-report.md`).
+4. **Verify persistence on `origin/monitoring-state`:** Confirm `origin/monitoring-state` exists on GitHub and contains only the 7 monitoring files (`source-monitor-state.json`, `source-monitor-state.bak.json`, `manual-review-queue.json`, `manual-review-queue.bak.json`, `manual-review-queue.md`, `weekly-maintenance-latest.json`, `weekly-maintenance-latest.md`).
+   A fresh restore copies the same seven files into `reports/monitoring/`. A legacy branch missing weekly reports can still restore its valid state and queue. A successful monitor run regenerates the reports before persistence. If any required output is missing or invalid, persistence fails before committing.
 5. **Run a limited `workflow_dispatch` check:** Trigger `Provider Source Monitoring` manually with a small limit (e.g., `limit: 5`) and confirm both `Restore durable monitoring state` and `Persist updated monitoring state` succeed without `--init`, and that a new commit appears on `origin/monitoring-state` without triggering a Cloudflare Workers Build.
 6. **Failure and recovery procedures:**
    - If `source-monitor-state.json` or `manual-review-queue.json` is corrupt, `restoreDurableState` automatically falls back to the `.bak.json` file and records a recovery note.

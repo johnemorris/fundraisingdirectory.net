@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       limit:
-        description: "Optional max number of sources to check (blank for all)"
+        description: "Maximum sources to check, 1–1000 (blank for all)"
         required: false
         default: ""
 
@@ -22,7 +22,17 @@ jobs:
   monitor:
     runs-on: ubuntu-latest
     timeout-minutes: 25
+    env:
+      MONITORING_LIMIT: ${{ inputs.limit }}
     steps:
+      - name: Validate monitoring limit
+        shell: bash
+        run: |
+          if [[ -n "$MONITORING_LIMIT" && ! "$MONITORING_LIMIT" =~ ^([1-9][0-9]{0,2}|1000)$ ]]; then
+            echo "Monitoring limit must be blank or a decimal integer from 1 to 1000." >&2
+            exit 1
+          fi
+
       - name: Checkout repository
         uses: actions/checkout@v4
 
@@ -40,8 +50,8 @@ jobs:
 
       - name: Run provider source monitor
         run: |
-          if [ -n "${{ github.event.inputs.limit }}" ]; then
-            npm run providers:monitor -- --limit "${{ github.event.inputs.limit }}"
+          if [ -n "$MONITORING_LIMIT" ]; then
+            npm run providers:monitor -- --limit "$MONITORING_LIMIT"
           else
             npm run providers:monitor
           fi

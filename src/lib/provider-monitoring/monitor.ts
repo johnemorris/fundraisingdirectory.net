@@ -15,6 +15,7 @@ import type {
   ReviewPriority,
   WeeklyMaintenanceReport,
 } from "./types.ts";
+import { WEEKLY_REPORT_JSON, WEEKLY_REPORT_MARKDOWN } from "./reportFiles.ts";
 import { isSafePublicHttpUrl } from "./urlSafety.ts";
 
 export type FetchLike = (input: string, init?: RequestInit) => Promise<Response>;
@@ -808,7 +809,7 @@ export async function runSourceMonitoring(options: MonitorOptions = {}): Promise
         writeFileAtomic(queuePath.replace(/\.json$/, ".bak.json"), queueJson);
       }
       writeFileAtomic(
-        path.join(monitoringDir, "weekly-maintenance-latest.json"),
+        path.join(monitoringDir, WEEKLY_REPORT_JSON),
         `${JSON.stringify(report, null, 2)}\n`,
       );
 
@@ -841,7 +842,7 @@ export async function runSourceMonitoring(options: MonitorOptions = {}): Promise
         "",
       ].join("\n");
 
-      fs.writeFileSync(path.join(monitoringDir, "weekly-maintenance-latest.md"), `${mdReport}\n`, "utf8");
+      writeFileAtomic(path.join(monitoringDir, WEEKLY_REPORT_MARKDOWN), `${mdReport}\n`);
 
       const queueMd = [
         `# Prioritized Manual Review Queue — ${today}`,
