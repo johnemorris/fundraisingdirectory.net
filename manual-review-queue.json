@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T20:56:53.878Z",
+  "updatedAt": "2026-12-28T22:11:12.300Z",
   "items": [
     {
       "id": "rev_523a417e99",
@@ -18,12 +18,12 @@
       "classification": "manual-review-required",
       "previousObservation": null,
       "currentObservation": "HTTP 403",
-      "lastSuccessfulCheckAt": null,
+      "lastSuccessfulCheckAt": "2026-12-21T20:56:53.878Z",
       "lastFactualVerificationAt": "2026-12-17",
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -46,7 +46,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -64,12 +64,12 @@
       "classification": "manual-review-required",
       "previousObservation": null,
       "currentObservation": "HTTP 403",
-      "lastSuccessfulCheckAt": null,
+      "lastSuccessfulCheckAt": "2026-12-21T20:56:53.878Z",
       "lastFactualVerificationAt": "2026-12-01",
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -172,7 +172,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -196,7 +196,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -219,7 +219,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -243,7 +243,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -266,7 +266,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -290,7 +290,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -314,7 +314,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -338,7 +338,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -364,12 +364,12 @@
       "classification": "manual-review-required",
       "previousObservation": null,
       "currentObservation": "Anti-bot or human verification challenge detected.",
-      "lastSuccessfulCheckAt": null,
+      "lastSuccessfulCheckAt": "2026-12-21T20:56:53.878Z",
       "lastFactualVerificationAt": "2026-09-20",
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -393,7 +393,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -417,7 +417,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -442,7 +442,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -469,7 +469,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -493,7 +493,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -543,12 +543,12 @@
       "classification": "manual-review-required",
       "previousObservation": null,
       "currentObservation": "Anti-bot or human verification challenge detected.",
-      "lastSuccessfulCheckAt": null,
+      "lastSuccessfulCheckAt": "2026-12-21T20:56:53.878Z",
       "lastFactualVerificationAt": "2026-09-20",
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -572,7 +572,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -600,7 +600,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -625,7 +625,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -650,7 +650,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -676,7 +676,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -699,7 +699,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -749,12 +749,12 @@
       "classification": "manual-review-required",
       "previousObservation": null,
       "currentObservation": "Anti-bot or human verification challenge detected.",
-      "lastSuccessfulCheckAt": null,
+      "lastSuccessfulCheckAt": "2026-12-21T20:56:53.878Z",
       "lastFactualVerificationAt": "2026-09-20",
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -779,7 +779,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -830,7 +830,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -853,7 +853,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -882,7 +882,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -911,7 +911,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -934,7 +934,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -959,7 +959,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -1034,7 +1034,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -1057,7 +1057,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -1083,7 +1083,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -1107,7 +1107,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -1131,7 +1131,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -1157,7 +1157,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -1181,7 +1181,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -1206,7 +1206,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -1230,7 +1230,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -1256,7 +1256,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -1285,7 +1285,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -1314,7 +1314,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -1340,7 +1340,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -1368,7 +1368,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -1395,7 +1395,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -1443,7 +1443,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -1491,7 +1491,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -1520,7 +1520,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -1544,7 +1544,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -1571,7 +1571,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -1602,7 +1602,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -1627,7 +1627,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -1651,7 +1651,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -1681,7 +1681,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -1733,7 +1733,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -1756,7 +1756,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -1806,7 +1806,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -1831,7 +1831,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -1883,7 +1883,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -1906,7 +1906,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -1957,12 +1957,12 @@
       "classification": "manual-review-required",
       "previousObservation": null,
       "currentObservation": "HTTP 403",
-      "lastSuccessfulCheckAt": null,
+      "lastSuccessfulCheckAt": "2026-12-21T20:56:53.878Z",
       "lastFactualVerificationAt": "2026-09-20",
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -1988,12 +1988,12 @@
       "classification": "manual-review-required",
       "previousObservation": null,
       "currentObservation": "HTTP 403",
-      "lastSuccessfulCheckAt": null,
+      "lastSuccessfulCheckAt": "2026-12-21T20:56:53.878Z",
       "lastFactualVerificationAt": "2026-09-20",
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -2016,12 +2016,12 @@
       "classification": "manual-review-required",
       "previousObservation": null,
       "currentObservation": "HTTP 403",
-      "lastSuccessfulCheckAt": null,
+      "lastSuccessfulCheckAt": "2026-12-21T20:56:53.878Z",
       "lastFactualVerificationAt": "2026-09-20",
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-17",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -2048,7 +2048,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -2071,7 +2071,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -2100,7 +2100,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -2127,7 +2127,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -2151,7 +2151,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -2174,7 +2174,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -2222,7 +2222,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -2247,7 +2247,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -2296,7 +2296,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -2345,7 +2345,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -2449,7 +2449,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-17",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -2574,13 +2574,13 @@
       "reason": "Potential content change detected on official source",
       "classification": "potential-content-change",
       "previousObservation": "1 General information 2 Design Options 3 Finish Options 4 Dimension Options 5 Packaging Options 6 Other Offerings Email This field is for validation purposes and should be left unchanged. General Information Company (Required) Address (Required) Street Address City Alabama Alaska American Samoa Arizona Arkansas California Colorado Connecticut Delaware Distri",
-      "currentObservation": "1 General information 2 Design Options 3 Finish Options 4 Dimension Options 5 Packaging Options 6 Other Offerings LinkedIn This field is for validation purposes and should be left unchanged. General Information Company (Required) Address (Required) Street Address City Alabama Alaska American Samoa Arizona Arkansas California Colorado Connecticut Delaware Dis",
-      "lastSuccessfulCheckAt": "2026-12-21T20:56:53.878Z",
+      "currentObservation": "1 General information 2 Design Options 3 Finish Options 4 Dimension Options 5 Packaging Options 6 Other Offerings Email This field is for validation purposes and should be left unchanged. General Information Company (Required) Address (Required) Street Address City Alabama Alaska American Samoa Arizona Arkansas California Colorado Connecticut Delaware Distri",
+      "lastSuccessfulCheckAt": "2026-12-28T22:11:12.300Z",
       "lastFactualVerificationAt": "2026-12-16",
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P1",
       "firstDetectedAt": "2026-12-19",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -2623,12 +2623,12 @@
       "classification": "potential-content-change",
       "previousObservation": "School & Student Groups Charleston Wrap -05:00 School & Student Group Fundraising School Fundraising Made Easy for Clubs, Boosters & Student Groups Raise money for your school, club, band, choir, or booster program with an online fundraiser families can share by text, email, or social media. Free Fundraising Kit ✓ Quick to Get Started Once your fundraiser is",
       "currentObservation": "School & Student Groups Charleston Wrap -05:00 School & Student Group Fundraising School Fundraising Made Easy for Clubs, Boosters & Student Groups Raise money for your school, club, band, choir, or booster program with an online fundraiser families can share by text, email, or social media. Free Fundraising Kit ✓ Quick to Get Started Once your fundraiser is",
-      "lastSuccessfulCheckAt": "2026-12-21T20:56:53.878Z",
+      "lastSuccessfulCheckAt": "2026-12-28T22:11:12.300Z",
       "lastFactualVerificationAt": "2026-12-17",
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P1",
       "firstDetectedAt": "2026-12-21",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -2650,12 +2650,12 @@
       "classification": "potential-content-change",
       "previousObservation": "Back to updates Nov 23, 2026 New functionality Fundraisers AI Coach for P2P fundraisers Fundraisers in your P2P campaigns can now get help from AI Coach, an AI chat on their page. It guides each fundraiser from a new page to the first donations. Right after sign-up, many fundraisers don’t know what to do next. AI Coach shows them, one step at a time. It can:",
       "currentObservation": "Back to updates Nov 23, 2026 New functionality Fundraisers AI Coach for P2P fundraisers Fundraisers in your P2P campaigns can now get help from AI Coach, an AI chat on their page. It guides each fundraiser from a new page to the first donations. Right after sign-up, many fundraisers don’t know what to do next. AI Coach shows them, one step at a time. It can:",
-      "lastSuccessfulCheckAt": "2026-12-21T20:56:53.878Z",
+      "lastSuccessfulCheckAt": "2026-12-28T22:11:12.300Z",
       "lastFactualVerificationAt": "2026-11-18",
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P1",
       "firstDetectedAt": "2026-12-21",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -2676,12 +2676,12 @@
       "classification": "potential-content-change",
       "previousObservation": "Back to updates Nov 12, 2026 Improvement Campaign configuration Custom field values for each gift in Gift Cart Each gift in Gift Cart can now have its own custom field values. Custom fields let you add your own information to donations, such as an appeal code or a fund code for your CRM. Until now, custom field values in Gift Cart were set for the whole cata",
       "currentObservation": "Back to updates Nov 12, 2026 Improvement Campaign configuration Custom field values for each gift in Gift Cart Each gift in Gift Cart can now have its own custom field values. Custom fields let you add your own information to donations, such as an appeal code or a fund code for your CRM. Until now, custom field values in Gift Cart were set for the whole cata",
-      "lastSuccessfulCheckAt": "2026-12-21T20:56:53.878Z",
+      "lastSuccessfulCheckAt": "2026-12-28T22:11:12.300Z",
       "lastFactualVerificationAt": "2026-11-18",
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P3",
       "firstDetectedAt": "2026-12-21",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -2702,12 +2702,12 @@
       "classification": "potential-content-change",
       "previousObservation": "Custom Fundraising Ornaments For Nonprofit Organizations Beacon Design specializes in crafting custom ornaments designed exclusively for fundraisers and non-profit organizations. Our personalized keepsakes are the perfect way to elevate your fundraising efforts and create lasting connections with your supporters. With a wide range of customization options av",
       "currentObservation": "Custom Fundraising Ornaments For Nonprofit Organizations Beacon Design specializes in crafting custom ornaments designed exclusively for fundraisers and non-profit organizations. Our personalized keepsakes are the perfect way to elevate your fundraising efforts and create lasting connections with your supporters. With a wide range of customization options av",
-      "lastSuccessfulCheckAt": "2026-12-21T20:56:53.878Z",
+      "lastSuccessfulCheckAt": "2026-12-28T22:11:12.300Z",
       "lastFactualVerificationAt": "2026-12-16",
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P1",
       "firstDetectedAt": "2026-12-21",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -2728,12 +2728,12 @@
       "classification": "potential-content-change",
       "previousObservation": "Back to updates Nov 23, 2026 New functionality Campaign configuration Daily gifts in Gift Cart can now have an end date You can now let supporters choose an end date for daily gifts in Gift Cart, the donation catalog you embed on your website. A daily donation stops on its end date, so a gift for Ramadan or a 30‑day challenge ends on time, and supporters don",
       "currentObservation": "Back to updates Nov 23, 2026 New functionality Campaign configuration Daily gifts in Gift Cart can now have an end date You can now let supporters choose an end date for daily gifts in Gift Cart, the donation catalog you embed on your website. A daily donation stops on its end date, so a gift for Ramadan or a 30‑day challenge ends on time, and supporters don",
-      "lastSuccessfulCheckAt": "2026-12-21T20:56:53.878Z",
+      "lastSuccessfulCheckAt": "2026-12-28T22:11:12.300Z",
       "lastFactualVerificationAt": "2026-11-18",
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P3",
       "firstDetectedAt": "2026-12-21",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -2754,12 +2754,12 @@
       "classification": "potential-content-change",
       "previousObservation": "Back to updates Nov 11, 2026 New functionality Compliance Cookie banner in Donor Portal Donor Portal, where supporters manage their donations and recurring plans, now has a built-in cookie banner. The banner appears when your organization, the supporter, or both are in a region with cookie consent laws, such as the EU, the UK, Switzerland, California, or Que",
       "currentObservation": "Back to updates Nov 11, 2026 New functionality Compliance Cookie banner in Donor Portal Donor Portal, where supporters manage their donations and recurring plans, now has a built-in cookie banner. The banner appears when your organization, the supporter, or both are in a region with cookie consent laws, such as the EU, the UK, Switzerland, California, or Que",
-      "lastSuccessfulCheckAt": "2026-12-21T20:56:53.878Z",
+      "lastSuccessfulCheckAt": "2026-12-28T22:11:12.300Z",
       "lastFactualVerificationAt": "2026-11-18",
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P3",
       "firstDetectedAt": "2026-12-21",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -2779,12 +2779,12 @@
       "classification": "potential-content-change",
       "previousObservation": "Back to updates Nov 3, 2026 Improvement Campaign management Edit gifts on their own Dashboard page in Gift Cart Gift settings in Gift Cart now open on their own page in the Dashboard, instead of a pop-up window. Sponsorship profiles use the same page. Each part of the settings has its own section: content, designation, amounts, categories, donation matching,",
       "currentObservation": "Back to updates Nov 3, 2026 Improvement Campaign management Edit gifts on their own Dashboard page in Gift Cart Gift settings in Gift Cart now open on their own page in the Dashboard, instead of a pop-up window. Sponsorship profiles use the same page. Each part of the settings has its own section: content, designation, amounts, categories, donation matching,",
-      "lastSuccessfulCheckAt": "2026-12-21T20:56:53.878Z",
+      "lastSuccessfulCheckAt": "2026-12-28T22:11:12.300Z",
       "lastFactualVerificationAt": "2026-11-18",
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P3",
       "firstDetectedAt": "2026-12-21",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -2805,12 +2805,12 @@
       "classification": "potential-content-change",
       "previousObservation": "Back to updates Nov 10, 2026 New functionality Campaign configuration FAQ block in Gift Cart You can now add an FAQ block to Gift Cart, the donation catalog you embed on your website. Supporters will see your questions and answers below the gifts, so they can find out what they need before they give, for example what a gift funds or whether a donation is tax",
       "currentObservation": "Back to updates Nov 10, 2026 New functionality Campaign configuration FAQ block in Gift Cart You can now add an FAQ block to Gift Cart, the donation catalog you embed on your website. Supporters will see your questions and answers below the gifts, so they can find out what they need before they give, for example what a gift funds or whether a donation is tax",
-      "lastSuccessfulCheckAt": "2026-12-21T20:56:53.878Z",
+      "lastSuccessfulCheckAt": "2026-12-28T22:11:12.300Z",
       "lastFactualVerificationAt": "2026-11-18",
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P3",
       "firstDetectedAt": "2026-12-21",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -2831,12 +2831,12 @@
       "classification": "potential-content-change",
       "previousObservation": "Back to updates Nov 16, 2026 New functionality Security In-person giving: hide supporter details from staff and volunteers You can now hide supporters' personal details from staff and volunteers who collect donations in the Fundraise Up app, so they see only what they need to take a donation. These team members can also now run Giving Station campaigns, in a",
       "currentObservation": "Back to updates Nov 16, 2026 New functionality Security In-person giving: hide supporter details from staff and volunteers You can now hide supporters' personal details from staff and volunteers who collect donations in the Fundraise Up app, so they see only what they need to take a donation. These team members can also now run Giving Station campaigns, in a",
-      "lastSuccessfulCheckAt": "2026-12-21T20:56:53.878Z",
+      "lastSuccessfulCheckAt": "2026-12-28T22:11:12.300Z",
       "lastFactualVerificationAt": "2026-11-18",
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P3",
       "firstDetectedAt": "2026-12-21",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -2858,12 +2858,12 @@
       "classification": "potential-content-change",
       "previousObservation": "Back to updates Nov 18, 2026 New functionality Fundraisers P2P fundraisers: fundraise on behalf of a company, school, or club, and other updates A fundraiser’s page can now show the organization they represent, next to their name, so supporters see who is behind the fundraiser. When a team fundraises for one organization, the person who starts the team names",
       "currentObservation": "Back to updates Nov 18, 2026 New functionality Fundraisers P2P fundraisers: fundraise on behalf of a company, school, or club, and other updates A fundraiser’s page can now show the organization they represent, next to their name, so supporters see who is behind the fundraiser. When a team fundraises for one organization, the person who starts the team names",
-      "lastSuccessfulCheckAt": "2026-12-21T20:56:53.878Z",
+      "lastSuccessfulCheckAt": "2026-12-28T22:11:12.300Z",
       "lastFactualVerificationAt": "2026-11-18",
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P3",
       "firstDetectedAt": "2026-12-21",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -2884,12 +2884,12 @@
       "classification": "potential-content-change",
       "previousObservation": "Back to updates Nov 11, 2026 Improvement Fundraisers P2P fundraisers: marketing consent, tributes, and team admin changes P2P fundraisers can now agree to hear from your organization when they sign up. Donations on In memory and In honor pages are now dedicated to the honoree, so they appear as tributes in your exports and CRM. You can now also change a team",
       "currentObservation": "Back to updates Nov 11, 2026 Improvement Fundraisers P2P fundraisers: marketing consent, tributes, and team admin changes P2P fundraisers can now agree to hear from your organization when they sign up. Donations on In memory and In honor pages are now dedicated to the honoree, so they appear as tributes in your exports and CRM. You can now also change a team",
-      "lastSuccessfulCheckAt": "2026-12-21T20:56:53.878Z",
+      "lastSuccessfulCheckAt": "2026-12-28T22:11:12.300Z",
       "lastFactualVerificationAt": "2026-11-18",
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P3",
       "firstDetectedAt": "2026-12-21",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -2910,12 +2910,12 @@
       "classification": "potential-content-change",
       "previousObservation": "Back to updates Nov 23, 2026 New functionality Elements Ramadan Giving: schedule donations for the nights of Ramadan Organizations can now add Ramadan Giving element to their website. Ramadan Giving is a donation button that opens a calendar of the nights of Ramadan, where supporters can choose the nights they want to give on and how much to give on each. Th",
       "currentObservation": "Back to updates Nov 23, 2026 New functionality Elements Ramadan Giving: schedule donations for the nights of Ramadan Organizations can now add Ramadan Giving element to their website. Ramadan Giving is a donation button that opens a calendar of the nights of Ramadan, where supporters can choose the nights they want to give on and how much to give on each. Th",
-      "lastSuccessfulCheckAt": "2026-12-21T20:56:53.878Z",
+      "lastSuccessfulCheckAt": "2026-12-28T22:11:12.300Z",
       "lastFactualVerificationAt": "2026-11-18",
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P3",
       "firstDetectedAt": "2026-12-21",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -2933,13 +2933,13 @@
       "reason": "Potential content change detected on official source",
       "classification": "potential-content-change",
       "previousObservation": "Find a location near you Find participating Panera Bread fundraising locations Search by address, city, or state to find participating locations and view available fundraiser options. Search Use my location There are 1,874 participating Panera Bread fundraising locations in the United States Browse by state Alabama ( 25 ) Arizona ( 35 ) Arkansas ( 9 ) Califo",
-      "currentObservation": "Find a location near you Find participating Panera Bread fundraising locations Search by address, city, or state to find participating locations and view available fundraiser options. Search Use my location There are 1,897 participating Panera Bread fundraising locations in the United States Browse by state Alabama ( 25 ) Arizona ( 35 ) Arkansas ( 9 ) Califo",
-      "lastSuccessfulCheckAt": "2026-12-21T20:56:53.878Z",
+      "currentObservation": "Find a location near you Find participating Panera Bread fundraising locations Search by address, city, or state to find participating locations and view available fundraiser options. Search Use my location There are 1,910 participating Panera Bread fundraising locations in the United States Browse by state Alabama ( 25 ) Arizona ( 35 ) Arkansas ( 9 ) Califo",
+      "lastSuccessfulCheckAt": "2026-12-28T22:11:12.300Z",
       "lastFactualVerificationAt": "2026-11-18",
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P3",
       "firstDetectedAt": "2026-12-21",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -2961,12 +2961,12 @@
       "classification": "potential-content-change",
       "previousObservation": "Answers to Your Shoe Drive Fundraiser FAQs | Funds2Orgs Shoe Drive FAQ Got shoes and burning questions? We've got answers! Fundraising Collecting Shoes Impact About Logistics Fundraising What is a shoe drive fundraiser? During a shoe drive fundraiser, you ask your community to collect gently worn, used and new shoes and sneakers of all styles and sizes. This",
       "currentObservation": "Answers to Your Shoe Drive Fundraiser FAQs | Funds2Orgs Shoe Drive FAQ Got shoes and burning questions? We've got answers! Fundraising Collecting Shoes Impact About Logistics Fundraising What is a shoe drive fundraiser? During a shoe drive fundraiser, you ask your community to collect gently worn, used and new shoes and sneakers of all styles and sizes. This",
-      "lastSuccessfulCheckAt": "2026-12-21T20:56:53.878Z",
+      "lastSuccessfulCheckAt": "2026-12-28T22:11:12.300Z",
       "lastFactualVerificationAt": "2026-09-20",
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P1",
       "firstDetectedAt": "2026-12-21",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -2988,12 +2988,12 @@
       "classification": "potential-content-change",
       "previousObservation": "Back to updates Nov 5, 2026 New functionality Campaign management Tap to Donate and Giving Station are now available in the United Kingdom Organizations in the United Kingdom can now collect in-person donations with Tap to Donate and Giving Station. Donations are in British pounds, and supporters can claim Gift Aid. The app runs in UK English and lists your ",
       "currentObservation": "Back to updates Nov 5, 2026 New functionality Campaign management Tap to Donate and Giving Station are now available in the United Kingdom Organizations in the United Kingdom can now collect in-person donations with Tap to Donate and Giving Station. Donations are in British pounds, and supporters can claim Gift Aid. The app runs in UK English and lists your ",
-      "lastSuccessfulCheckAt": "2026-12-21T20:56:53.878Z",
+      "lastSuccessfulCheckAt": "2026-12-28T22:11:12.300Z",
       "lastFactualVerificationAt": "2026-11-18",
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P3",
       "firstDetectedAt": "2026-12-21",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -3014,12 +3014,12 @@
       "classification": "potential-content-change",
       "previousObservation": "Funds2Orgs | School Shoe Drive Fundraisers for PTOs & Clubs School Shoe Drive Fundraisers Raise Money. Teach Values. Help the Planet. Start a Free Fundraiser How It Works ONE Collect gently worn, used and new shoes from your community and supporters—every pair counts. TWO We pick up your shoes and ship them to micro-entrepreneurs who sell them in their commu",
       "currentObservation": "Funds2Orgs | School Shoe Drive Fundraisers for PTOs & Clubs School Shoe Drive Fundraisers Raise Money. Teach Values. Help the Planet. Start a Free Fundraiser How It Works ONE Collect gently worn, used and new shoes from your community and supporters—every pair counts. TWO We pick up your shoes and ship them to micro-entrepreneurs who sell them in their commu",
-      "lastSuccessfulCheckAt": "2026-12-21T20:56:53.878Z",
+      "lastSuccessfulCheckAt": "2026-12-28T22:11:12.300Z",
       "lastFactualVerificationAt": "2026-09-20",
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P3",
       "firstDetectedAt": "2026-12-21",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -3036,13 +3036,13 @@
       "reason": "Potential content change detected on official source",
       "classification": "potential-content-change",
       "previousObservation": "Groups Event/Party Regulations Event/Party Regulations Groups are Recommended to BOOK at least ONE WEEK in advance. We require a $200 deposit to hold the reservation at time of booking that goes towards the group balance. Group Balances are expected in ONE SINGLE payment and are due the day of the event. Galaxy does not split group balances into individual p",
-      "currentObservation": "One moment, please... Please wait while your request is being verified...",
-      "lastSuccessfulCheckAt": "2026-12-21T20:56:53.878Z",
+      "currentObservation": "Groups Event/Party Regulations Event/Party Regulations Groups are Recommended to BOOK at least ONE WEEK in advance. We require a $200 deposit to hold the reservation at time of booking that goes towards the group balance. Group Balances are expected in ONE SINGLE payment and are due the day of the event. Galaxy does not split group balances into individual p",
+      "lastSuccessfulCheckAt": "2026-12-28T22:11:12.300Z",
       "lastFactualVerificationAt": "2026-12-01",
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P1",
       "firstDetectedAt": "2026-12-21",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -3059,13 +3059,13 @@
       "reason": "Potential content change detected on official source",
       "classification": "potential-content-change",
       "previousObservation": "Fundraising Events Start Your Fundraiser With a Bang! Fundraising events are hosted Wednesday - Friday throughout the year. What better way to raise money for your company or event than with an out of this world fundraiser at Galaxy Fun Park! Please call to book or get more information from an Event Specialist 919-584-4000 Parties@galaxyfunpark.com Our Fundr",
-      "currentObservation": "One moment, please... Please wait while your request is being verified...",
-      "lastSuccessfulCheckAt": "2026-12-21T20:56:53.878Z",
+      "currentObservation": "Fundraising Events Start Your Fundraiser With a Bang! Fundraising events are hosted Wednesday - Friday throughout the year. What better way to raise money for your company or event than with an out of this world fundraiser at Galaxy Fun Park! Please call to book or get more information from an Event Specialist 919-584-4000 Parties@galaxyfunpark.com Our Fundr",
+      "lastSuccessfulCheckAt": "2026-12-28T22:11:12.300Z",
       "lastFactualVerificationAt": "2026-12-01",
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P3",
       "firstDetectedAt": "2026-12-21",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -3090,12 +3090,12 @@
       "classification": "potential-content-change",
       "previousObservation": "Overview Campaign setup Overview Tags Campaign settings Payment methods Currency Frequencies Donation amounts Minimum amounts Transaction costs Tributes Designations in campaigns Comment Employer matching Supporter Marketing consent Terms & conditions Disclaimer Gift Aid (UK only) Questions Offline Custom fields Localization Emails Create and update campaign",
       "currentObservation": "Overview Campaign setup Overview Tags Campaign settings Payment methods Currency Frequencies Donation amounts Minimum amounts Transaction costs Tributes Designations in campaigns Comment Employer matching Supporter Marketing consent Terms & conditions Disclaimer Gift Aid (UK only) Questions Offline Custom fields Localization Emails Create and update campaign",
-      "lastSuccessfulCheckAt": "2026-12-21T20:56:53.878Z",
+      "lastSuccessfulCheckAt": "2026-12-28T22:11:12.300Z",
       "lastFactualVerificationAt": "2026-11-18",
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P1",
       "firstDetectedAt": "2026-12-21",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -3138,12 +3138,12 @@
       "classification": "potential-content-change",
       "previousObservation": "How much does BetterWorld cost? Best-in-class fundraising tools designed to help you raise more with less effort, with flexible plan options to fit your needs. Written by Johalys Marte Updated over a month ago Table of contents Our mission at BetterWorld is to provide best-in-class fundraising tools for individuals and organizations around the country. Plan ",
       "currentObservation": "How much does BetterWorld cost? Best-in-class fundraising tools designed to help you raise more with less effort, with flexible plan options to fit your needs. Written by Johalys Marte November 19, 2026 Table of contents Our mission at BetterWorld is to provide best-in-class fundraising tools for individuals and organizations around the country. Plan options",
-      "lastSuccessfulCheckAt": "2026-12-21T20:56:53.878Z",
+      "lastSuccessfulCheckAt": "2026-12-28T22:11:12.300Z",
       "lastFactualVerificationAt": "2026-09-20",
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P1",
       "firstDetectedAt": "2026-12-21",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -3160,13 +3160,13 @@
       "reason": "Potential content change detected on official source",
       "classification": "potential-content-change",
       "previousObservation": "Givebutter Standard pricing explained How Givebutter Standard pricing works, including optional donor tips, platform fees, and the Givebutter Guarantee. Written by Alyssa Updated over 2 weeks ago Table of contents Accounts created before Sept. 9, 2025: You’ll remain on Legacy pricing by default, without any changes to your Givebutter pricing. You can switch ",
-      "currentObservation": "Givebutter Standard pricing explained How Givebutter Standard pricing works, including optional donor tips, platform fees, and the Givebutter Guarantee. Written by Alyssa Updated over 3 weeks ago Table of contents Accounts created before Sept. 9, 2025: You’ll remain on Legacy pricing by default, without any changes to your Givebutter pricing. You can switch ",
-      "lastSuccessfulCheckAt": "2026-12-21T20:56:53.878Z",
+      "currentObservation": "Givebutter Standard pricing explained How Givebutter Standard pricing works, including optional donor tips, platform fees, and the Givebutter Guarantee. Written by Alyssa Updated this week Table of contents Accounts created before Sept. 9, 2025: You’ll remain on Legacy pricing by default, without any changes to your Givebutter pricing. You can switch to Stan",
+      "lastSuccessfulCheckAt": "2026-12-28T22:11:12.300Z",
       "lastFactualVerificationAt": "2026-11-18",
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P1",
       "firstDetectedAt": "2026-12-21",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -3186,13 +3186,13 @@
       "reason": "Potential content change detected on official source",
       "classification": "potential-content-change",
       "previousObservation": "How to connect an AI assistant to your account Ask AI assistants like Claude or ChatGPT questions about your account, using your organization's live data. Written by Alyssa Updated over 2 weeks ago Table of contents About AI Connectors 🤖 AI Connectors let you link an AI assistant (like Claude or ChatGPT) directly to your Givebutter account. Once connected, ",
-      "currentObservation": "How to connect an AI assistant to your account Ask AI assistants like Claude or ChatGPT questions about your account, using your organization's live data. Written by Alyssa Updated over 3 weeks ago Table of contents About AI Connectors 🤖 AI Connectors let you link an AI assistant (like Claude or ChatGPT) directly to your Givebutter account. Once connected, ",
-      "lastSuccessfulCheckAt": "2026-12-21T20:56:53.878Z",
+      "currentObservation": "How to connect an AI assistant to your account Ask AI assistants like Claude or ChatGPT questions about your account, using your organization's live data. Written by Alyssa Updated this week Table of contents About AI Connectors 🤖 AI Connectors let you link an AI assistant (like Claude or ChatGPT) directly to your Givebutter account. Once connected, you can",
+      "lastSuccessfulCheckAt": "2026-12-28T22:11:12.300Z",
       "lastFactualVerificationAt": "2026-11-18",
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P1",
       "firstDetectedAt": "2026-12-21",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -3212,12 +3212,12 @@
       "classification": "potential-content-change",
       "previousObservation": "Which kinds of funding opportunities does Instrumentl have? Learn about the variety of funding sources represented in Instrument's database Written by Nate White June 8, 2026 Table of contents Instrumentl is the most comprehensive, up­-to­-date source of active grants for nonprofits in any field. As of 2026, we have over 31k+ live grants and 470k+ funders, e",
       "currentObservation": "Which kinds of funding opportunities does Instrumentl have? Learn about the variety of funding sources represented in Instrument's database Written by Nate White June 8, 2026 Table of contents Instrumentl is the most comprehensive, up­-to­-date source of active grants for nonprofits in any field. As of 2026, we have over 31k+ live grants and 470k+ funders, e",
-      "lastSuccessfulCheckAt": "2026-12-21T20:56:53.878Z",
+      "lastSuccessfulCheckAt": "2026-12-28T22:11:12.300Z",
       "lastFactualVerificationAt": "2026-09-20",
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P1",
       "firstDetectedAt": "2026-12-21",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -3236,13 +3236,13 @@
       "reason": "Potential content change detected on official source",
       "classification": "potential-content-change",
       "previousObservation": "How to withdraw funds You can withdraw funds to your bank account, debit card, or Givebutter Wallet, regardless of whether you reach your goal Written by Alyssa Updated this week Table of contents We know how important it is for you to get the funds you raise quickly and securely, which is why we don't set any limits on when or how often you can withdraw and",
-      "currentObservation": "How to withdraw funds You can withdraw funds to your bank account, debit card, or Givebutter Wallet, regardless of whether you reach your goal Written by Alyssa Updated over a week ago Table of contents We know how important it is for you to get the funds you raise quickly and securely, which is why we don't set any limits on when or how often you can withdr",
-      "lastSuccessfulCheckAt": "2026-12-21T20:56:53.878Z",
+      "currentObservation": "How to withdraw funds You can withdraw funds to your bank account, debit card, or Givebutter Wallet, regardless of whether you reach your goal Written by Alyssa Updated this week Table of contents We know how important it is for you to get the funds you raise quickly and securely, which is why we don't set any limits on when or how often you can withdraw and",
+      "lastSuccessfulCheckAt": "2026-12-28T22:11:12.300Z",
       "lastFactualVerificationAt": "2026-11-18",
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P1",
       "firstDetectedAt": "2026-12-21",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -3265,7 +3265,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-21",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -3308,12 +3308,12 @@
       "classification": "potential-content-change",
       "previousObservation": "Online Bookstore: Books, NOOK ebooks, Music, Movies & Toys | Barnes & Noble® Accessibility Close Successfully Added to Cart View Cart Don't miss earning stamps on your purchase! 10 stamps = $5 reward Sign Up Close Close Close B&N Home Bestsellers See All Quick Add Whale Harbor (2026 B&N Book of the Year) Mary Beth Keane Hardcover $29.00 Quick Add Is This a P",
       "currentObservation": "Online Bookstore: Books, NOOK ebooks, Music, Movies & Toys | Barnes & Noble® Accessibility Close Successfully Added to Cart View Cart Don't miss earning stamps on your purchase! 10 stamps = $5 reward Sign Up Close Close Close B&N Home Bestsellers See All Quick Add Whale Harbor (2026 B&N Book of the Year) Mary Beth Keane Hardcover $29.00 Quick Add Is This a P",
-      "lastSuccessfulCheckAt": "2026-12-21T20:56:53.878Z",
+      "lastSuccessfulCheckAt": "2026-12-28T22:11:12.300Z",
       "lastFactualVerificationAt": "2026-11-26",
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P1",
       "firstDetectedAt": "2026-12-21",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -3334,12 +3334,12 @@
       "classification": "potential-content-change",
       "previousObservation": "Engraved bricks for fundraising that turn every gift into a lasting tribute. For nearly 40 years, Bricks R Us has helped schools, nonprofits, universities, municipalities and professional sports teams raise money with engraved bricks, pavers and tiles. We walk you through every step. Start a Campaign Not sure yet? Ask for a free sample brick . Just tell us w",
       "currentObservation": "Engraved bricks for fundraising that turn every gift into a lasting tribute. For over 35 years, Bricks R Us has helped schools, nonprofits, universities, municipalities and professional sports teams raise money with engraved bricks, pavers and tiles. We walk you through every step. Start a Campaign Not sure yet? Ask for a free sample brick . Just tell us whe",
-      "lastSuccessfulCheckAt": "2026-12-21T20:56:53.878Z",
+      "lastSuccessfulCheckAt": "2026-12-28T22:11:12.300Z",
       "lastFactualVerificationAt": "2026-12-15",
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P1",
       "firstDetectedAt": "2026-12-21",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -3356,13 +3356,13 @@
       "reason": "Potential content change detected on official source",
       "classification": "potential-content-change",
       "previousObservation": "skip to main content Every Thursday BOGO Free Boneless Wings Watch football with BOGO Free Boneless wings every Thursday night. Order online and in the app. View terms",
-      "currentObservation": "skip to main content IT'S WINGSMAS AT B-DUBS PICK 6 FROM $19.99 Celebrate Wingsmas with meals for less than $10 a person. Get 2 entrees, 2 sides and 2 drinks starting at $19.99. View Details",
-      "lastSuccessfulCheckAt": "2026-12-21T20:56:53.878Z",
+      "currentObservation": "skip to main content 20 Bone-in, Fries + 4 Dips​ 20 Bone-in Bundle 20 bone-in wings + Large Fries + 4 dips all for $21.99. Only available when you order online or in the app. Price may be higher in AK, CA, HI, NY, OR & WA. Tax & fees (including service) extra. View terms",
+      "lastSuccessfulCheckAt": "2026-12-28T22:11:12.300Z",
       "lastFactualVerificationAt": "2026-11-26",
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P1",
       "firstDetectedAt": "2026-12-21",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -3385,7 +3385,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-21",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -3408,7 +3408,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-21",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -3427,12 +3427,12 @@
       "classification": "potential-content-change",
       "previousObservation": "Engraved Brick Pricing Transparent pricing since 1989 Engraved brick pricing, with no surprises. Compare every published size and finish below. Brick pricing includes the brick, engraving, and shipping within the contiguous United States. Every customer can receive discounts through our Brick Rewards and Bonus Bricks programs, and volume pricing is available",
       "currentObservation": "Engraved Brick Pricing Transparent pricing since 1989 Engraved brick pricing, with no surprises. Compare every published size and finish below. Brick pricing includes the brick, engraving, and shipping within the contiguous United States. Every customer can receive discounts through our Brick Rewards and Bonus Bricks programs, and volume pricing is available",
-      "lastSuccessfulCheckAt": "2026-12-21T20:56:53.878Z",
+      "lastSuccessfulCheckAt": "2026-12-28T22:11:12.300Z",
       "lastFactualVerificationAt": "2026-12-15",
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P1",
       "firstDetectedAt": "2026-12-21",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -3460,7 +3460,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-21",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -3486,7 +3486,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-21",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -3512,7 +3512,7 @@
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-21",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -3529,13 +3529,13 @@
       "reason": "Potential content change detected on official source",
       "classification": "potential-content-change",
       "previousObservation": "All-Natural Frozen Custard | Goodberry’s Frozen Custard Serving Joy Smiles Happiness Delight Fun Memories Since 1988 (sometimes even upside down) Shop Order Online Flavor of the Day - Dec 17 Strawberry See Calendar What makes Goodberry's so good An honest-to-goodness all-natural recipe made from scratch and served at peak freshness Only milk, eggs, cream, pu",
-      "currentObservation": "All-Natural Frozen Custard | Goodberry’s Frozen Custard Serving Joy Smiles Happiness Delight Fun Memories Since 1988 (sometimes even upside down) Shop Order Online Flavor of the Day - Dec 21 Mint Chocolate Chip See Calendar What makes Goodberry's so good An honest-to-goodness all-natural recipe made from scratch and served at peak freshness Only milk, eggs, ",
-      "lastSuccessfulCheckAt": "2026-12-21T20:56:53.878Z",
+      "currentObservation": "All-Natural Frozen Custard | Goodberry’s Frozen Custard Serving Joy Smiles Happiness Delight Fun Memories Since 1988 (sometimes even upside down) Shop Order Online Flavor of the Day - Dec 28 Pumpkin See Calendar What makes Goodberry's so good An honest-to-goodness all-natural recipe made from scratch and served at peak freshness Only milk, eggs, cream, pure ",
+      "lastSuccessfulCheckAt": "2026-12-28T22:11:12.300Z",
       "lastFactualVerificationAt": "2026-11-28",
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-21",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -3556,13 +3556,13 @@
       "reason": "Potential content change detected on official source",
       "classification": "potential-content-change",
       "previousObservation": "Restaurant Fundraisers | Easy Nonprofit Fundraising Idea | GroupRaise Menu Organize a meal For Brands For Restaurants Sign Up Sign In Sign In Sign Up Help For Restaurants For Brands Organize a meal HOLIDAY COUNTDOWN FUNDRAISING CHALLENGE: 8 festive days to compete for a share of $3,315 in bonus donations, December 17th–24th! Check the Leaderboard to see wher",
-      "currentObservation": "Restaurant Fundraisers | Easy Nonprofit Fundraising Idea | GroupRaise Menu Organize a meal For Brands For Restaurants Sign Up Sign In Sign In Sign Up Help For Restaurants For Brands Organize a meal HOLIDAY COUNTDOWN FUNDRAISING CHALLENGE: 8 festive days to compete for a share of $3,315 in bonus donations, December 17th–24th! Check the Leaderboard to see wher",
-      "lastSuccessfulCheckAt": "2026-12-21T20:56:53.878Z",
+      "currentObservation": "Restaurant Fundraisers | Easy Nonprofit Fundraising Idea | GroupRaise Menu Organize a meal For Brands For Restaurants Sign Up Sign In Sign In Sign Up Help For Restaurants For Brands Organize a meal Over 10,000 Restaurants that Fundraise Choose GroupRaise Organize delicious restaurant fundraisers for non-profit groups online! Unable to process autocomplete - ",
+      "lastSuccessfulCheckAt": "2026-12-28T22:11:12.300Z",
       "lastFactualVerificationAt": "2026-09-20",
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P1",
       "firstDetectedAt": "2026-12-21",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -3579,13 +3579,13 @@
       "reason": "Potential content change detected on official source",
       "classification": "potential-content-change",
       "previousObservation": "BOGO 50% FASHION BOGO 50% COLOR BAR GIFTS $50 & UNDER GIFTS $75 & UNDER GIFTS $100 & UNDER EXTRA 30% OFF SALE See Details In-store and online. Excludes Fine, Demi-Fine, Men’s, Yellow Rose by Kendra Scott, Eyewear, Limited-Edition Collabs, Kendra Scott Collection, Kendra Scott Ever, giveback products, lifestyle, gift sets, gift cards, pre-order, and layering ",
-      "currentObservation": "Still Time to Gift - 0 day 11 hrs 7 min 32 sec See Details Free 2-Day Shipping for orders $100 or more Online only through 12/21 at 11:59 p.m. PT. Two-day shipping only with qualifying purchase of $100 or more (excluding add-ons) before sales tax and shipping, after discounts. Cannot be applied to previous purchases. We reserve the right to change this offer",
-      "lastSuccessfulCheckAt": "2026-12-21T20:56:53.878Z",
+      "currentObservation": "SALE NECKLACES SALE BRACELETS SALE EARRINGS SALE RINGS SALE DEMI & FINE ALL SALE See Details In-store and online. Markdown styles only. Offer ends 1/3 at 11:59 p.m. PT. Cannot be applied to previous purchases or combined with other offers. All markdown sales final. We reserve the right to change this offer at any time. Shop Sale Styles Daphne Crystal Frame G",
+      "lastSuccessfulCheckAt": "2026-12-28T22:11:12.300Z",
       "lastFactualVerificationAt": "2026-12-18",
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P1",
       "firstDetectedAt": "2026-12-21",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -3605,13 +3605,13 @@
       "reason": "Potential content change detected on official source",
       "classification": "potential-content-change",
       "previousObservation": "Grant Management Platform for Nonprofits | Instrumentl Pricing Grants Database Resources Try 14 days free Log In Try 14 days free For Small to Mid-Sized Nonprofits More reliable, resilient, grant funding. One system to grow your grants portfolio, and stay on top of every deadline, report, and relationship. Try 14 days free Book a demo Nonprofits that are tru",
-      "currentObservation": "Grant Management Platform for Nonprofits | Instrumentl Pricing Grants Database Resources Try 14 days free Log In Try 14 days free For Small to Mid-Sized Nonprofits More reliable, resilient, grant funding. One system to grow your grants portfolio, and stay on top of every deadline, report, and relationship. Try 14 days free Book a demo Nonprofits that are tru",
-      "lastSuccessfulCheckAt": "2026-12-21T20:56:53.878Z",
+      "currentObservation": "Grant Management Platform for Nonprofits | Instrumentl Upcoming Webinar Steal These 3 AI Workflows for Grant Teams Live January 13 Pricing Grants Database Resources Try 14 days free Log In Try 14 days free For Small to Mid-Sized Nonprofits More reliable, resilient, grant funding. One system to grow your grants portfolio, and stay on top of every deadline, re",
+      "lastSuccessfulCheckAt": "2026-12-28T22:11:12.300Z",
       "lastFactualVerificationAt": "2026-09-20",
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P1",
       "firstDetectedAt": "2026-12-21",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -3631,13 +3631,13 @@
       "reason": "Potential content change detected on official source",
       "classification": "potential-content-change",
       "previousObservation": "Online Fundraising | Digital Dozens | Krispy Kreme Menu Catering Rewards Gift Cards Fundraising Grocery SHOPS CAREERS JOIN REWARDS SIGN IN SHOPS JOIN REWARDS Fundraising Krispy Kreme Fundraising Digital Dozens: Online Fundraising Krispy Kreme Pre-sell Forms Pre-Sell Order One-Day Sale Digital Dozens Online Fundraising Made Easy Fundraising will never be easi",
-      "currentObservation": "Loading page Menu Catering Rewards Gift Cards Fundraising Grocery SHOPS CAREERS JOIN REWARDS SIGN IN SHOPS JOIN REWARDS Fundraising Online Fundraising | Digital Dozens | Krispy Kreme Krispy Kreme Fundraising Digital Dozens: Online Fundraising Krispy Kreme Pre-sell Forms Pre-Sell Order One-Day Sale Digital Dozens Online Fundraising Made Easy Fundraising will ",
-      "lastSuccessfulCheckAt": "2026-12-21T20:56:53.878Z",
+      "currentObservation": "Online Fundraising | Digital Dozens | Krispy Kreme Menu Catering Rewards Gift Cards Fundraising Grocery SHOPS CAREERS JOIN REWARDS SIGN IN SHOPS JOIN REWARDS Fundraising Krispy Kreme Fundraising Digital Dozens: Online Fundraising Krispy Kreme Pre-sell Forms Pre-Sell Order One-Day Sale Digital Dozens Online Fundraising Made Easy Fundraising will never be easi",
+      "lastSuccessfulCheckAt": "2026-12-28T22:11:12.300Z",
       "lastFactualVerificationAt": "2026-09-20",
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P2",
       "firstDetectedAt": "2026-12-21",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -3680,13 +3680,13 @@
       "reason": "Potential content change detected on official source",
       "classification": "potential-content-change",
       "previousObservation": "Find a Kona Ice Near You Gabby's Dollhouse Partnership Sour Powder Candy Find a Kona Ice Near You Kona Ice Let's start a party! Sports | Corporate | Parties | More We are dedicated to providing a unique shaved ice experience, spreading fun, and creating smiles while giving back to our local communities. From our one-of-a-kind Flavorwave to our giveback of ov",
-      "currentObservation": "One moment, please... Please wait while your request is being verified...",
-      "lastSuccessfulCheckAt": "2026-12-21T20:56:53.878Z",
+      "currentObservation": "Find a Kona Ice Near You Gabby's Dollhouse Partnership Sour Powder Candy Find a Kona Ice Near You Kona Ice Let's start a party! Sports | Corporate | Parties | More We are dedicated to providing a unique shaved ice experience, spreading fun, and creating smiles while giving back to our local communities. From our one-of-a-kind Flavorwave to our giveback of ov",
+      "lastSuccessfulCheckAt": "2026-12-28T22:11:12.300Z",
       "lastFactualVerificationAt": "2026-11-26",
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P1",
       "firstDetectedAt": "2026-12-21",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -3730,13 +3730,13 @@
       "reason": "Potential content change detected on official source",
       "classification": "potential-content-change",
       "previousObservation": "Fundraising | Pre-Sell Order Request Menu Catering Rewards Gift Cards Fundraising Grocery SHOPS CAREERS JOIN REWARDS SIGN IN SHOPS JOIN REWARDS Fundraising Krispy Kreme Place Your Pre-Sale Fundraising Order Once you've collected all your orders, enter the total for each product below & choose delivery or pickup. Submit your order request & it's time to turn ",
-      "currentObservation": "Loading page Menu Catering Rewards Gift Cards Fundraising Grocery SHOPS CAREERS JOIN REWARDS SIGN IN SHOPS JOIN REWARDS Fundraising Fundraising | Pre-Sell Order Request Krispy Kreme Place Your Pre-Sale Fundraising Order Once you've collected all your orders, enter the total for each product below & choose delivery or pickup. Submit your order request & it's ",
-      "lastSuccessfulCheckAt": "2026-12-21T20:56:53.878Z",
+      "currentObservation": "Fundraising | Pre-Sell Order Request Menu Catering Rewards Gift Cards Fundraising Grocery SHOPS CAREERS JOIN REWARDS SIGN IN SHOPS JOIN REWARDS Fundraising Krispy Kreme Place Your Pre-Sale Fundraising Order Once you've collected all your orders, enter the total for each product below & choose delivery or pickup. Submit your order request & it's time to turn ",
+      "lastSuccessfulCheckAt": "2026-12-28T22:11:12.300Z",
       "lastFactualVerificationAt": "2026-09-20",
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P1",
       "firstDetectedAt": "2026-12-21",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -3808,12 +3808,12 @@
       "classification": "potential-content-change",
       "previousObservation": "SupportNow: Help families with money, meals, and more | SupportNow.org As seen in Read the coverage Here for whatever you're going through Every family's hardest season looks different. Start with the one that sounds like yours. Learn More Cancer Loss Disability Hospitalization Diagnosis Natural Disaster ...and more Trusted by families, care teams, and advoc",
       "currentObservation": "SupportNow: Help families with money, meals, and more | SupportNow.org As seen in Read the coverage Here for whatever you're going through Every family's hardest season looks different. Start with the one that sounds like yours. Learn More Cancer Loss Disability Hospitalization Diagnosis Natural Disaster ...and more Trusted by families, care teams, and advoc",
-      "lastSuccessfulCheckAt": "2026-12-21T20:56:53.878Z",
+      "lastSuccessfulCheckAt": "2026-12-28T22:11:12.300Z",
       "lastFactualVerificationAt": "2026-10-14",
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P1",
       "firstDetectedAt": "2026-12-21",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     },
     {
@@ -3857,12 +3857,690 @@
       "classification": "potential-content-change",
       "previousObservation": "Don’t miss out: 50% off prepaid birthday parties. Book now, host by 12/31/27! Book a Party Urban Air Adventure Park Let 'em fly. Play all day for one low price. Find Your Adventure Urban Air Adventure Park Let 'em fly. Play all day for one low price. Find Your Adventure Holiday Deals Holiday Deals Don’t Miss Out! 50% Off Prepaid Birthday Parties Book now, ho",
       "currentObservation": "Don’t miss out: 50% off prepaid birthday parties. Book now, host by 12/31/27! Book a Party Urban Air Adventure Park Let 'em fly. Play all day for one low price. Find Your Adventure Urban Air Adventure Park Let 'em fly. Play all day for one low price. Find Your Adventure Holiday Deals Holiday Deals Don’t Miss Out! 50% Off Prepaid Birthday Parties Book now, ho",
-      "lastSuccessfulCheckAt": "2026-12-21T20:56:53.878Z",
+      "lastSuccessfulCheckAt": "2026-12-28T22:11:12.300Z",
       "lastFactualVerificationAt": "2026-11-26",
       "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
       "priority": "P1",
       "firstDetectedAt": "2026-12-21",
-      "mostRecentDetectedAt": "2026-12-21",
+      "mostRecentDetectedAt": "2026-12-28",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_7d78191b0e",
+      "providerSlug": "fundraise-up",
+      "providerName": "Fundraise Up",
+      "programNames": [
+        "Online Giving Checkout, Campaign Pages, and Gift Cart",
+        "DIY Peer-to-Peer Fundraising",
+        "In-Person Giving (Tap to Donate & Giving Station)"
+      ],
+      "sourceUrl": "https://fundraiseup.com/docs/gift-cart/",
+      "affectedAttributes": [
+        "programs.online-giving-and-gift-cart.summary",
+        "programs.online-giving-and-gift-cart.feature_availability",
+        "programs.online-giving-and-gift-cart.requirements",
+        "programs.online-giving-and-gift-cart.logistics"
+      ],
+      "reason": "Potential content change detected on official source",
+      "classification": "potential-content-change",
+      "previousObservation": "Overview Campaign setup Overview Tags Campaign settings Payment methods Currency Frequencies Donation amounts Minimum amounts Transaction costs Tributes Designations in campaigns Comment Employer matching Supporter Marketing consent Terms & conditions Disclaimer Gift Aid (UK only) Questions Offline Custom fields Localization Emails Create and update campaign",
+      "currentObservation": "Overview Campaign setup Overview Tags Campaign settings Payment methods Currency Frequencies Donation amounts Minimum amounts Transaction costs Tributes Designations in campaigns Comment Employer matching Supporter Marketing consent Terms & conditions Disclaimer Gift Aid (UK only) Questions Offline Custom fields Localization Emails Create and update campaign",
+      "lastSuccessfulCheckAt": "2026-12-28T22:11:12.300Z",
+      "lastFactualVerificationAt": "2026-11-18",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P1",
+      "firstDetectedAt": "2026-12-28",
+      "mostRecentDetectedAt": "2026-12-28",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_74da9c6851",
+      "providerSlug": "betterworld",
+      "providerName": "BetterWorld",
+      "programNames": [
+        "BetterWorld Fundraising Platform"
+      ],
+      "sourceUrl": "https://help.betterworld.org/en/articles/14187622-how-to-enable-and-set-up-automatic-payouts",
+      "affectedAttributes": [
+        "economics",
+        "programs.betterworld-fundraising-platform.timing"
+      ],
+      "reason": "Potential content change detected on official source",
+      "classification": "potential-content-change",
+      "previousObservation": "How to enable and set up automatic payouts Verified non-profits on our Partner or Keystone plan can now set up automatic payouts! Written by Anna Speicher September 21, 2026 Automatic payouts allow you to schedule recurring transfers of your available funds to a connected bank account (or via check) on a daily, weekly or monthly basis. To use automatic payou",
+      "currentObservation": "How to enable and set up automatic payouts Verified nonprofits on the Partner or Keystone plan can send funds to their bank automatically every day, week, or month Written by Sam Jauch Updated this week Table of contents Automatic payouts send your available funds to your connected bank account or debit card, or by check, on a daily, weekly, or monthly sched",
+      "lastSuccessfulCheckAt": "2026-12-28T22:11:12.300Z",
+      "lastFactualVerificationAt": "2026-09-20",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P1",
+      "firstDetectedAt": "2026-12-28",
+      "mostRecentDetectedAt": "2026-12-28",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_3147cb6c65",
+      "providerSlug": "fundraise-up",
+      "providerName": "Fundraise Up",
+      "programNames": [
+        "Online Giving Checkout, Campaign Pages, and Gift Cart",
+        "DIY Peer-to-Peer Fundraising",
+        "In-Person Giving (Tap to Donate & Giving Station)"
+      ],
+      "sourceUrl": "https://fundraiseup.com/docs/set-up-p2p-campaign/",
+      "affectedAttributes": [
+        "programs.diy-peer-to-peer-fundraising.requirements",
+        "programs.diy-peer-to-peer-fundraising.timing",
+        "programs.diy-peer-to-peer-fundraising.logistics",
+        "programs.online-giving-and-gift-cart.logistics"
+      ],
+      "reason": "Potential content change detected on official source",
+      "classification": "potential-content-change",
+      "previousObservation": "Overview Campaign setup Overview Tags Campaign settings Payment methods Currency Frequencies Donation amounts Minimum amounts Transaction costs Tributes Designations in campaigns Comment Employer matching Supporter Marketing consent Terms & conditions Disclaimer Gift Aid (UK only) Questions Offline Custom fields Localization Emails Create and update campaign",
+      "currentObservation": "Overview Campaign setup Overview Tags Campaign settings Payment methods Currency Frequencies Donation amounts Minimum amounts Transaction costs Tributes Designations in campaigns Comment Employer matching Supporter Marketing consent Terms & conditions Disclaimer Gift Aid (UK only) Questions Offline Custom fields Localization Emails Create and update campaign",
+      "lastSuccessfulCheckAt": "2026-12-28T22:11:12.300Z",
+      "lastFactualVerificationAt": "2026-11-18",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P1",
+      "firstDetectedAt": "2026-12-28",
+      "mostRecentDetectedAt": "2026-12-28",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_495543224c",
+      "providerSlug": "betterworld",
+      "providerName": "BetterWorld",
+      "programNames": [
+        "BetterWorld Fundraising Platform"
+      ],
+      "sourceUrl": "https://help.betterworld.org/en/articles/8553867-how-to-receive-the-funds-i-raised",
+      "affectedAttributes": [
+        "economics",
+        "programs.betterworld-fundraising-platform.timing",
+        "programs.betterworld-fundraising-platform.logistics"
+      ],
+      "reason": "Potential content change detected on official source",
+      "classification": "potential-content-change",
+      "previousObservation": "How to receive the funds I raised Learn more about Stripe, how to connect a bank account and withdraw funds, Stripe issues and payout fees. Written by Whit Hunter October 1, 2026 Table of contents How to transfer funds to my organization How to connect a bank account or link an existing stripe account How to resolve a Stripe issue /check if my organization i",
+      "currentObservation": "How to receive the funds I raised Learn more about Stripe, how to connect a bank account and withdraw funds, Stripe issues and payout fees. Written by Sam Jauch Updated this week Table of contents BetterWorld pays out the funds you raise to your organization’s bank account through Stripe. This article explains how payouts work, how to connect your bank accou",
+      "lastSuccessfulCheckAt": "2026-12-28T22:11:12.300Z",
+      "lastFactualVerificationAt": "2026-09-20",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P1",
+      "firstDetectedAt": "2026-12-28",
+      "mostRecentDetectedAt": "2026-12-28",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_ca5cac6b8e",
+      "providerSlug": "fundraise-up",
+      "providerName": "Fundraise Up",
+      "programNames": [
+        "Online Giving Checkout, Campaign Pages, and Gift Cart",
+        "DIY Peer-to-Peer Fundraising",
+        "In-Person Giving (Tap to Donate & Giving Station)"
+      ],
+      "sourceUrl": "https://fundraiseup.com/docs/transaction-costs/",
+      "affectedAttributes": [
+        "economics",
+        "programs.online-giving-and-gift-cart.logistics"
+      ],
+      "reason": "Potential content change detected on official source",
+      "classification": "potential-content-change",
+      "previousObservation": "Overview Campaign setup Overview Tags Campaign settings Payment methods Currency Frequencies Donation amounts Minimum amounts Transaction costs Tributes Designations in campaigns Comment Employer matching Supporter Marketing consent Terms & conditions Disclaimer Gift Aid (UK only) Questions Offline Custom fields Localization Emails Create and update campaign",
+      "currentObservation": "Overview Campaign setup Overview Tags Campaign settings Payment methods Currency Frequencies Donation amounts Minimum amounts Transaction costs Tributes Designations in campaigns Comment Employer matching Supporter Marketing consent Terms & conditions Disclaimer Gift Aid (UK only) Questions Offline Custom fields Localization Emails Create and update campaign",
+      "lastSuccessfulCheckAt": "2026-12-28T22:11:12.300Z",
+      "lastFactualVerificationAt": "2026-11-18",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P1",
+      "firstDetectedAt": "2026-12-28",
+      "mostRecentDetectedAt": "2026-12-28",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_dd3dd6a14f",
+      "providerSlug": "givebutter",
+      "providerName": "Givebutter",
+      "programNames": [
+        "Online Fundraising Platform"
+      ],
+      "sourceUrl": "https://help.givebutter.com/en/articles/10401823-how-to-add-your-bank-account-and-payout-information-with-stripe-connect",
+      "affectedAttributes": [
+        "programs.online-fundraising-platform.requirements",
+        "geography"
+      ],
+      "reason": "Potential content change detected on official source",
+      "classification": "potential-content-change",
+      "previousObservation": "How to add your bank account and payout information with Stripe Connect Connect your bank account or a debit card to withdraw funds via Stripe Connect and edit your existing payout information Written by Alyssa October 6, 2026 Table of contents To go live with your first campaign, you'll need to connect your payout information. You can connect either a US (o",
+      "currentObservation": "How to add your bank account and payout information with Stripe Connect Connect your bank account or a debit card to withdraw funds via Stripe Connect and edit your existing payout information Written by Alyssa Updated this week Table of contents To go live with your first campaign, you'll need to connect your payout information. You can connect either a US ",
+      "lastSuccessfulCheckAt": "2026-12-28T22:11:12.300Z",
+      "lastFactualVerificationAt": "2026-11-18",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P1",
+      "firstDetectedAt": "2026-12-28",
+      "mostRecentDetectedAt": "2026-12-28",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_5f68965d17",
+      "providerSlug": "betterworld",
+      "providerName": "BetterWorld",
+      "programNames": [
+        "BetterWorld Fundraising Platform"
+      ],
+      "sourceUrl": "https://help.betterworld.org/en/articles/8557833-my-organization-is-based-outside-the-u-s-can-we-use-betterworld",
+      "affectedAttributes": [
+        "programs.betterworld-fundraising-platform.requirements",
+        "geography"
+      ],
+      "reason": "Potential content change detected on official source",
+      "classification": "potential-content-change",
+      "previousObservation": "My organization is based outside the U.S. – can we use BetterWorld International Use of BetterWorld Written by Whit Hunter November 5, 2025 Presently, BetterWorld is best set up for organizations located within the United States. If your organization has a U.S. bank account, you should be good to go! Technically, it is possible to connect a bank / Stripe acc",
+      "currentObservation": "My organization is based outside the U.S. – can we use BetterWorld International Use of BetterWorld Written by Whit Hunter November 5, 2025 Presently, BetterWorld is best set up for organizations located within the United States. If your organization has a U.S. bank account, you should be good to go! Technically, it is possible to connect a bank / Stripe acc",
+      "lastSuccessfulCheckAt": "2026-12-28T22:11:12.300Z",
+      "lastFactualVerificationAt": "2026-09-20",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P1",
+      "firstDetectedAt": "2026-12-28",
+      "mostRecentDetectedAt": "2026-12-28",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_68885c0041",
+      "providerSlug": "givebutter",
+      "providerName": "Givebutter",
+      "programNames": [
+        "Online Fundraising Platform"
+      ],
+      "sourceUrl": "https://help.givebutter.com/en/articles/125627-how-to-create-a-campaign-to-start-raising-funds",
+      "affectedAttributes": [
+        "programs.online-fundraising-platform.capabilities",
+        "programs.online-fundraising-platform.requirements",
+        "programs.online-fundraising-platform.logistics"
+      ],
+      "reason": "Potential content change detected on official source",
+      "classification": "potential-content-change",
+      "previousObservation": "How to create a campaign to start raising funds Start a new campaign and understand the key differences between Givebutter campaign types. Written by Sunny October 1, 2026 Table of contents To start your first campaign, you'll need a free Givebutter account! If you don't have one yet, you'll need to create a new account . Learn the ropes with Givebutter Acad",
+      "currentObservation": "How to create a campaign to start raising funds Start a new campaign and understand the key differences between Givebutter campaign types. Written by Alyssa Updated this week Table of contents To start your first campaign, you'll need a free Givebutter account! If you don't have one yet, you'll need to create a new account . Learn the ropes with Givebutter A",
+      "lastSuccessfulCheckAt": "2026-12-28T22:11:12.300Z",
+      "lastFactualVerificationAt": "2026-11-18",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P1",
+      "firstDetectedAt": "2026-12-28",
+      "mostRecentDetectedAt": "2026-12-28",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_256123c661",
+      "providerSlug": "givebutter",
+      "providerName": "Givebutter",
+      "programNames": [
+        "Online Fundraising Platform"
+      ],
+      "sourceUrl": "https://help.givebutter.com/en/articles/17234450-how-to-manage-your-event-tickets-in-the-givebutter-portal",
+      "affectedAttributes": [
+        "programs.online-fundraising-platform.feature_availability",
+        "programs.online-fundraising-platform.logistics"
+      ],
+      "reason": "Potential content change detected on official source",
+      "classification": "potential-content-change",
+      "previousObservation": "How to manage your event tickets in the Givebutter Portal Pull up your QR code, update attendee details, and assign tickets to others. Written by Alyssa November 20, 2026 Table of contents If you're an admin or event organizer and want to manage tickets you've sold , you'll do this from your dashboard, not a donor's Portal. From your Givebutter Portal , you ",
+      "currentObservation": "How to manage your event tickets in the Givebutter Portal Pull up your QR code, update attendee details, and assign tickets to others. Written by Alyssa Updated this week Table of contents If you're an admin or event organizer and want to manage tickets you've sold , you'll do this from your dashboard, not a donor's Portal. From your Givebutter Portal , you ",
+      "lastSuccessfulCheckAt": "2026-12-28T22:11:12.300Z",
+      "lastFactualVerificationAt": "2026-11-18",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P1",
+      "firstDetectedAt": "2026-12-28",
+      "mostRecentDetectedAt": "2026-12-28",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_de74619afd",
+      "providerSlug": "givebutter",
+      "providerName": "Givebutter",
+      "programNames": [
+        "Online Fundraising Platform"
+      ],
+      "sourceUrl": "https://help.givebutter.com/en/articles/1726542-supported-countries-and-currencies-on-givebutter",
+      "affectedAttributes": [
+        "programs.online-fundraising-platform.requirements",
+        "geography"
+      ],
+      "reason": "Potential content change detected on official source",
+      "classification": "potential-content-change",
+      "previousObservation": "Supported countries and currencies on Givebutter Givebutter can accept donations from all over the world, and all donations are processed in USD. Written by Alyssa September 22, 2026 Table of contents For donors 💳 You can donate to a Givebutter campaign from almost anywhere in the world. All donations are processed in USD. Regarding international donations ",
+      "currentObservation": "Supported countries and currencies on Givebutter Givebutter can accept donations from all over the world, and all donations are processed in USD. Written by Alyssa Updated this week Table of contents For donors 💳 You can donate to a Givebutter campaign from almost anywhere in the world, except the restricted countries listed below. All donations are process",
+      "lastSuccessfulCheckAt": "2026-12-28T22:11:12.300Z",
+      "lastFactualVerificationAt": "2026-11-18",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P1",
+      "firstDetectedAt": "2026-12-28",
+      "mostRecentDetectedAt": "2026-12-28",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_23b5febbf2",
+      "providerSlug": "givebutter",
+      "providerName": "Givebutter",
+      "programNames": [
+        "Online Fundraising Platform"
+      ],
+      "sourceUrl": "https://help.givebutter.com/en/articles/1726576-who-can-use-givebutter-and-what-can-i-raise-money-for",
+      "affectedAttributes": [
+        "classification.organizations",
+        "classification.beneficiary_types",
+        "programs.online-fundraising-platform.requirements"
+      ],
+      "reason": "Potential content change detected on official source",
+      "classification": "potential-content-change",
+      "previousObservation": "Who can use Givebutter and what can I raise money for? Thousands of nonprofits, schools, PTAs, arts organizations, faith-based organizations, and sports teams use Givebutter to fundraise for causes of all kinds Written by Alyssa October 28, 2026 Table of contents What can I raise money for? 💰 You can raise funds for any lawful cause that doesn't go against ",
+      "currentObservation": "Who can use Givebutter and what can I raise money for? Thousands of nonprofits, schools, PTAs, arts organizations, faith-based organizations, and sports teams use Givebutter to fundraise for causes of all kinds Written by Alyssa Updated this week Table of contents What can I raise money for? 💰 You can raise funds for any lawful cause that doesn't go against",
+      "lastSuccessfulCheckAt": "2026-12-28T22:11:12.300Z",
+      "lastFactualVerificationAt": "2026-11-18",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P1",
+      "firstDetectedAt": "2026-12-28",
+      "mostRecentDetectedAt": "2026-12-28",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_87d90c0b78",
+      "providerSlug": "givebutter",
+      "providerName": "Givebutter",
+      "programNames": [
+        "Online Fundraising Platform"
+      ],
+      "sourceUrl": "https://help.givebutter.com/en/articles/1726586-what-is-givebutter-and-how-does-it-work",
+      "affectedAttributes": [
+        "classification.methods",
+        "classification.capabilities",
+        "programs.online-fundraising-platform.summary",
+        "programs.online-fundraising-platform.logistics"
+      ],
+      "reason": "Potential content change detected on official source",
+      "classification": "potential-content-change",
+      "previousObservation": "What is Givebutter and how does it work? Givebutter is an easy-to-use, all-in-one nonprofit fundraising platform that helps organizations raise funds, engage supporters, manage finances, and track progress in one place. Written by Alyssa October 28, 2026 Table of contents What is Givebutter? 🤩 Givebutter is an all-in-one nonprofit fundraising platform that ",
+      "currentObservation": "What is Givebutter and how does it work? Givebutter is an easy-to-use, all-in-one nonprofit fundraising platform that helps organizations raise funds, engage supporters, manage finances, and track progress in one place. Written by Alyssa Updated this week Table of contents What is Givebutter? 🤩 Givebutter is an all-in-one nonprofit fundraising platform that",
+      "lastSuccessfulCheckAt": "2026-12-28T22:11:12.300Z",
+      "lastFactualVerificationAt": "2026-11-18",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P1",
+      "firstDetectedAt": "2026-12-28",
+      "mostRecentDetectedAt": "2026-12-28",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_7e1950c183",
+      "providerSlug": "givebutter",
+      "providerName": "Givebutter",
+      "programNames": [
+        "Online Fundraising Platform"
+      ],
+      "sourceUrl": "https://help.givebutter.com/en/articles/3270211-how-to-manage-your-fundraising-page",
+      "affectedAttributes": [
+        "programs.online-fundraising-platform.feature_availability",
+        "programs.online-fundraising-platform.requirements",
+        "programs.online-fundraising-platform.logistics"
+      ],
+      "reason": "Potential content change detected on official source",
+      "classification": "potential-content-change",
+      "previousObservation": "How to manage your fundraising page Edit, share and invite donors to your fundraising page, and manage every page you run from your Givebutter Portal. Written by Alyssa October 27, 2026 Table of contents Peer-to-peer fundraising is an effective and fun way to raise money for causes you care about. Raise more for your favorite campaigns by adding photos, a st",
+      "currentObservation": "How to manage your fundraising page Edit, share and invite donors to your fundraising page, and manage every page you run from your Givebutter Portal. Written by Alyssa Updated this week Table of contents Peer-to-peer fundraising is an effective and fun way to raise money for causes you care about. Raise more for your favorite campaigns by adding photos, a s",
+      "lastSuccessfulCheckAt": "2026-12-28T22:11:12.300Z",
+      "lastFactualVerificationAt": "2026-11-18",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P1",
+      "firstDetectedAt": "2026-12-28",
+      "mostRecentDetectedAt": "2026-12-28",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_393b034c22",
+      "providerSlug": "givebutter",
+      "providerName": "Givebutter",
+      "programNames": [
+        "Online Fundraising Platform"
+      ],
+      "sourceUrl": "https://help.givebutter.com/en/articles/7668929-how-to-use-registration-fundraising",
+      "affectedAttributes": [
+        "programs.online-fundraising-platform.feature_availability",
+        "programs.online-fundraising-platform.requirements",
+        "programs.online-fundraising-platform.logistics"
+      ],
+      "reason": "Potential content change detected on official source",
+      "classification": "potential-content-change",
+      "previousObservation": "How to use registration fundraising Let participants register themselves, their family, or their group and launch their fundraising pages, all in one checkout flow Written by Alyssa October 30, 2026 Table of contents About registration fundraising 🎟️ Registration fundraising combines event registration and fundraiser signup into one experience. Participants",
+      "currentObservation": "How to use registration fundraising Let participants register themselves, their family, or their group and launch their fundraising pages, all in one checkout flow Written by Alyssa Updated this week Table of contents About registration fundraising 🎟️ Registration fundraising combines event registration and fundraiser signup into one experience. Participant",
+      "lastSuccessfulCheckAt": "2026-12-28T22:11:12.300Z",
+      "lastFactualVerificationAt": "2026-11-18",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P1",
+      "firstDetectedAt": "2026-12-28",
+      "mostRecentDetectedAt": "2026-12-28",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_01c274839c",
+      "providerSlug": "stars-and-strikes",
+      "providerName": "Stars and Strikes",
+      "programNames": [
+        "Spirit Nights",
+        "Arcade Game Card Fundraising",
+        "Bowling Package Fundraising"
+      ],
+      "sourceUrl": "https://starsandstrikes.com/events/fundraisers/",
+      "affectedAttributes": [
+        "programs"
+      ],
+      "reason": "Potential content change detected on official source",
+      "classification": "potential-content-change",
+      "previousObservation": "Fundraisers Stars and Strikes is the perfect place to raise money. Most organizations need additional funds, so we’ve developed ways to achieve your goals of a successful fundraiser. Why Book Stars & Strikes Good Old Fashion Fun From bowling to laser tag, and VR to escape rooms, you're guaranteed to have a good time. Personal Party Planner When you plan an e",
+      "currentObservation": "Fundraisers Stars and Strikes is the perfect place to raise money. Most organizations need additional funds, so we’ve developed ways to achieve your goals of a successful fundraiser. Why Book Stars & Strikes Good Old Fashion Fun From bowling to laser tag, and VR to escape rooms, you're guaranteed to have a good time. Personal Party Planner When you plan an e",
+      "lastSuccessfulCheckAt": "2026-12-28T22:11:12.300Z",
+      "lastFactualVerificationAt": "2026-11-28",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P3",
+      "firstDetectedAt": "2026-12-28",
+      "mostRecentDetectedAt": "2026-12-28",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_99330ae5e8",
+      "providerSlug": "givebutter",
+      "providerName": "Givebutter",
+      "programNames": [
+        "Online Fundraising Platform"
+      ],
+      "sourceUrl": "https://help.givebutter.com/en/articles/8421352-givebutter-gives-back-giving-tuesday",
+      "affectedAttributes": [
+        "programs.online-fundraising-platform.feature_availability",
+        "programs.online-fundraising-platform.economics"
+      ],
+      "reason": "Potential content change detected on official source",
+      "classification": "potential-content-change",
+      "previousObservation": "Givebutter Gives Back: Giving Tuesday Get a 1% match from Givebutter on eligible Giving Tuesday donations, plus resources to plan your campaign. Written by Alyssa Updated over 3 weeks ago Table of contents To celebrate the changemakers who use Givebutter to make the world a better place, we're matching 1% of eligible online donations raised by verified nonpr",
+      "currentObservation": "Givebutter Gives Back: Giving Tuesday Get a 1% match from Givebutter on eligible Giving Tuesday donations, plus resources to plan your campaign. Written by Alyssa Updated this week Table of contents To celebrate the changemakers who use Givebutter to make the world a better place, we're matching 1% of eligible online donations raised by verified nonprofits t",
+      "lastSuccessfulCheckAt": "2026-12-28T22:11:12.300Z",
+      "lastFactualVerificationAt": "2026-11-18",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P1",
+      "firstDetectedAt": "2026-12-28",
+      "mostRecentDetectedAt": "2026-12-28",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_64dc56ff67",
+      "providerSlug": "donorschoose",
+      "providerName": "DonorsChoose",
+      "programNames": [
+        "Classroom Project Funding",
+        "Classroom Essentials"
+      ],
+      "sourceUrl": "https://www.donorschoose.org/about",
+      "affectedAttributes": [
+        "identity.website",
+        "programs.classroom-project-funding.logistics"
+      ],
+      "reason": "Potential content change detected on official source",
+      "classification": "potential-content-change",
+      "previousObservation": "About us | DonorsChoose You're on track to get doubled donations (and unlock a reward for the colleague who referred you). Keep up the great work! Take credit for your charitable giving! Check out your tax receipts In a rush to make a major tax-deductible gift before the year's end? Purchase account credits now, and choose projects later! In a rush to make a",
+      "currentObservation": "About us | DonorsChoose You're on track to get doubled donations (and unlock a reward for the colleague who referred you). Keep up the great work! Take credit for your charitable giving! Check out your tax receipts In a rush to make a major tax-deductible gift before the year's end? Purchase account credits now, and choose projects later! In a rush to make a",
+      "lastSuccessfulCheckAt": "2026-12-28T22:11:12.300Z",
+      "lastFactualVerificationAt": "2026-09-20",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P3",
+      "firstDetectedAt": "2026-12-28",
+      "mostRecentDetectedAt": "2026-12-28",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_f96ba0982d",
+      "providerSlug": "bricks-r-us",
+      "providerName": "Bricks R Us",
+      "programNames": [
+        "Engraved Brick, Paver & Tile Fundraising"
+      ],
+      "sourceUrl": "https://www.bricksrus.com/faq/",
+      "affectedAttributes": [
+        "programs.engraved-brick-paver-and-tile-fundraising.requirements",
+        "programs.engraved-brick-paver-and-tile-fundraising.timing",
+        "programs.engraved-brick-paver-and-tile-fundraising.logistics"
+      ],
+      "reason": "Potential content change detected on official source",
+      "classification": "potential-content-change",
+      "previousObservation": "Fundraising - Frequently Asked Questions For over 35+ years, customers have relied on us to help them with their brick fundraising projects. On this page, you will see questions commonly asked by our customers. If you can’t find an answer to your question, contact us today and we’ll reach out to you within 24 hours! How many characters can we fit on a brick?",
+      "currentObservation": "Fundraising - Frequently Asked Questions For over 35+ years, customers have relied on us to help them with their brick fundraising projects. On this page, you will see questions commonly asked by our customers. If you can’t find an answer to your question, contact us today and we’ll reach out to you within 24 hours! How many characters can you put on an engr",
+      "lastSuccessfulCheckAt": "2026-12-28T22:11:12.300Z",
+      "lastFactualVerificationAt": "2026-12-15",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P1",
+      "firstDetectedAt": "2026-12-28",
+      "mostRecentDetectedAt": "2026-12-28",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_e6db8ac35c",
+      "providerSlug": "donorschoose",
+      "providerName": "DonorsChoose",
+      "programNames": [
+        "Classroom Project Funding",
+        "Classroom Essentials"
+      ],
+      "sourceUrl": "https://www.donorschoose.org/about/finance.html",
+      "affectedAttributes": [
+        "economics"
+      ],
+      "reason": "Potential content change detected on official source",
+      "classification": "potential-content-change",
+      "previousObservation": "Financials | DonorsChoose You're on track to get doubled donations (and unlock a reward for the colleague who referred you). Keep up the great work! Take credit for your charitable giving! Check out your tax receipts In a rush to make a major tax-deductible gift before the year's end? Purchase account credits now, and choose projects later! In a rush to make",
+      "currentObservation": "Financials | DonorsChoose You're on track to get doubled donations (and unlock a reward for the colleague who referred you). Keep up the great work! Take credit for your charitable giving! Check out your tax receipts In a rush to make a major tax-deductible gift before the year's end? Purchase account credits now, and choose projects later! In a rush to make",
+      "lastSuccessfulCheckAt": "2026-12-28T22:11:12.300Z",
+      "lastFactualVerificationAt": "2026-09-20",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P1",
+      "firstDetectedAt": "2026-12-28",
+      "mostRecentDetectedAt": "2026-12-28",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_e779a23985",
+      "providerSlug": "double-good",
+      "providerName": "Double Good",
+      "programNames": [
+        "Virtual Popcorn Fundraiser"
+      ],
+      "sourceUrl": "https://www.doublegood.com/blog/fast-flexible-fundraising",
+      "affectedAttributes": [
+        "programs.0.timing"
+      ],
+      "reason": "Potential content change detected on official source",
+      "classification": "potential-content-change",
+      "previousObservation": "Blog Fast, Flexible Fundraising: Choose 4 or 7 Days with Double Good Double Good April 8, 2026 • Read 2 Min Double Good fundraisers are known for short, focused events that help groups raise meaningful funds in just a few days. For many teams, that works well. But for others, a little more time can make a big difference in how many supporters you reach. Now,",
+      "currentObservation": "Blog Fast, Flexible Fundraising: Choose 4 or 7 Days with Double Good Double Good April 8, 2026 • Read 2 Min Double Good fundraisers are known for short, focused events that help groups raise meaningful funds in just a few days. For many teams, that works well. But for others, a little more time can make a big difference in how many supporters you reach. Now,",
+      "lastSuccessfulCheckAt": "2026-12-28T22:11:12.300Z",
+      "lastFactualVerificationAt": "2026-12-18",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-28",
+      "mostRecentDetectedAt": "2026-12-28",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_ba328c1863",
+      "providerSlug": "double-good",
+      "providerName": "Double Good",
+      "programNames": [
+        "Virtual Popcorn Fundraiser"
+      ],
+      "sourceUrl": "https://www.doublegood.com/clubs-activities",
+      "affectedAttributes": [
+        "programs.0.economics"
+      ],
+      "reason": "Potential content change detected on official source",
+      "classification": "potential-content-change",
+      "previousObservation": "ONLINE FUNDRAISING FOR CLUBS & ACTIVITIES Fundraising for clubs and activities Fundraising for your club or activity is easier when nobody has to handle product or cash. Each group member shares their own Pop-Up Store® link, supporters order online, and the popcorn ships straight to their door. Whether you run a band or a scout troop, Double Good works for a",
+      "currentObservation": "ONLINE FUNDRAISING FOR CLUBS & ACTIVITIES Fundraising for clubs and activities Fundraising for your club or activity is easier when nobody has to handle product or cash. Each group member shares their own Pop-Up Store® link, supporters order online, and the popcorn ships straight to their door. Whether you run a band or a scout troop, Double Good works for a",
+      "lastSuccessfulCheckAt": "2026-12-28T22:11:12.300Z",
+      "lastFactualVerificationAt": "2026-12-18",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P1",
+      "firstDetectedAt": "2026-12-28",
+      "mostRecentDetectedAt": "2026-12-28",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_06bb5c4cad",
+      "providerSlug": "donorschoose",
+      "providerName": "DonorsChoose",
+      "programNames": [
+        "Classroom Project Funding",
+        "Classroom Essentials"
+      ],
+      "sourceUrl": "https://www.donorschoose.org/teachers",
+      "affectedAttributes": [
+        "classification.organizations",
+        "classification.outcomes",
+        "programs.classroom-project-funding.summary",
+        "programs.classroom-project-funding.requirements",
+        "programs.classroom-project-funding.timing",
+        "programs.classroom-essentials.summary",
+        "programs.classroom-essentials.requirements",
+        "programs.classroom-essentials.timing",
+        "programs.classroom-essentials.logistics",
+        "geography.countries"
+      ],
+      "reason": "Potential content change detected on official source",
+      "classification": "potential-content-change",
+      "previousObservation": "Teacher Sign-up | DonorsChoose You're on track to get doubled donations (and unlock a reward for the colleague who referred you). Keep up the great work! Take credit for your charitable giving! Check out your tax receipts In a rush to make a major tax-deductible gift before the year's end? Purchase account credits now, and choose projects later! In a rush to",
+      "currentObservation": "Teacher Sign-up | DonorsChoose You're on track to get doubled donations (and unlock a reward for the colleague who referred you). Keep up the great work! Take credit for your charitable giving! Check out your tax receipts In a rush to make a major tax-deductible gift before the year's end? Purchase account credits now, and choose projects later! In a rush to",
+      "lastSuccessfulCheckAt": "2026-12-28T22:11:12.300Z",
+      "lastFactualVerificationAt": "2026-09-20",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P1",
+      "firstDetectedAt": "2026-12-28",
+      "mostRecentDetectedAt": "2026-12-28",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_f46bc429fc",
+      "providerSlug": "instrumentl",
+      "providerName": "Instrumentl",
+      "programNames": [
+        "Grant Discovery and Management Platform"
+      ],
+      "sourceUrl": "https://www.instrumentl.com/pricing",
+      "affectedAttributes": [
+        "economics",
+        "programs.grant-discovery-and-management-platform.summary",
+        "programs.grant-discovery-and-management-platform.timing",
+        "programs.grant-discovery-and-management-platform.capabilities"
+      ],
+      "reason": "Potential content change detected on official source",
+      "classification": "potential-content-change",
+      "previousObservation": "shared--pricing-carousel#closePlanDropdown\"> Find the right plan for your grants practice Discover Establish your grants program $299 /month Paid upfront annually (or $349 paid monthly) Try 14 days free Everything you need to find grants and stay organized. Up to 3 users Find opportunities that are the best fit for your mission Track deadlines so nothing fal",
+      "currentObservation": "shared--pricing-carousel#closePlanDropdown\"> Find the right plan for your grants practice Discover Establish your grants program $299 /month Paid upfront annually (or $349 paid monthly) Try 14 days free Everything you need to find grants and stay organized. Up to 3 users Find opportunities that are the best fit for your mission Track deadlines so nothing fal",
+      "lastSuccessfulCheckAt": "2026-12-28T22:11:12.300Z",
+      "lastFactualVerificationAt": "2026-09-20",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P1",
+      "firstDetectedAt": "2026-12-28",
+      "mostRecentDetectedAt": "2026-12-28",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_d4c5193bd0",
+      "providerSlug": "nothing-bundt-cakes",
+      "providerName": "Nothing Bundt Cakes",
+      "programNames": [
+        "Nothing Bundt Cakes Bundtlet Pre-Sale Fundraising"
+      ],
+      "sourceUrl": "https://www.nothingbundtcakes.com/",
+      "affectedAttributes": [
+        "programs"
+      ],
+      "reason": "Potential content change detected on official source",
+      "classification": "potential-content-change",
+      "previousObservation": "SHARE THE JOY WITH EVERY SLICE MAKE THIS SEASON EXTRA SWEET LEARN MORE LEARN MORE PEPPERMINT BARK RICH CHOCOLATE CAKE CRAFTED WITH GHIRARDELLI &reg; DUTCH COCOA, GHIRARDELLI &reg; PEPPERMINT BARK PIECES AND FINISHED WITH A DRIZZLE OF GHIRARDELLI &reg; CHOCOLATE SAUCE ORDER NOW Limited time only, while supplies last. May have an additional charge. Naturally a",
+      "currentObservation": "CINNAMON ROLL CAKE YELLOW CAKE INFUSED WITH BROWN SUGAR AND CINNAMON, AND FILLED AND TOPPED WITH CINNAMON CARAMEL SAUCE. ORDER NOW Limited time only, while supplies last. May have an additional charge. Naturally and artificially flavored. SHARE THE JOY WITH EVERY SLICE MAKE THIS SEASON EXTRA SWEET LEARN MORE WINTER BIRTHDAYS START WITH GREAT CAKE SHOP BIRTHD",
+      "lastSuccessfulCheckAt": "2026-12-28T22:11:12.300Z",
+      "lastFactualVerificationAt": "2026-11-26",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P2",
+      "firstDetectedAt": "2026-12-28",
+      "mostRecentDetectedAt": "2026-12-28",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_c887f4cd94",
+      "providerSlug": "red-robin",
+      "providerName": "Red Robin",
+      "programNames": [
+        "Give-Back Fundraising",
+        "Bulk Gift Card Program"
+      ],
+      "sourceUrl": "https://www.redrobin.com/",
+      "affectedAttributes": [
+        "programs"
+      ],
+      "reason": "Potential content change detected on official source",
+      "classification": "potential-content-change",
+      "previousObservation": "Start Your Order December Flash Sale Get a $25 Bonus Buck when you buy four $25 Gift Cards online. Buy Now Offer valid 12/1/2026 - 12/31/2026 in the U.S. for ONLINE gift card purchases only. Canada? Click here. Your browser does not support the video tag. Your browser does not support the video tag. Get a Free App When You Sign Up! Earn points with every mea",
+      "currentObservation": "Start Your Order Holidays? Handled. You've Got Celebrating To Do. Sleigh The Holidays Your browser does not support the video tag. Your browser does not support the video tag. Get a Free App When You Sign Up! Earn points with every meal Sign up now Trending at Red Robin Big Yummm Deals Starting at $9.99 , these deals are so tasty, you may never cook again. D",
+      "lastSuccessfulCheckAt": "2026-12-28T22:11:12.300Z",
+      "lastFactualVerificationAt": "2026-11-26",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P1",
+      "firstDetectedAt": "2026-12-28",
+      "mostRecentDetectedAt": "2026-12-28",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_bd66735f60",
+      "providerSlug": "tidal-wave-auto-spa",
+      "providerName": "Tidal Wave Auto Spa",
+      "programNames": [
+        "Tidal Wave Car Wash Fundraising Program"
+      ],
+      "sourceUrl": "https://www.tidalwaveautospa.com/",
+      "affectedAttributes": [
+        "programs"
+      ],
+      "reason": "Potential content change detected on official source",
+      "classification": "potential-content-change",
+      "previousObservation": "Tidal Wave Auto Spa - The Best Express Car Wash and Vacuum Your browser does not support the video tag. Get Clean Car Happy At Tidal Wave Auto Spa Find your nearest Tidal Wave Auto Spa Search Previous Next Our Washes Graph-X4 + Super Shammy The Tidal Wave Graph-X4 + Super Shammy ® is most advanced wash that helps protect your car from dirt and UV rays with a",
+      "currentObservation": "Tidal Wave Auto Spa - The Best Express Car Wash and Vacuum Your browser does not support the video tag. Get Clean Car Happy At Tidal Wave Auto Spa Find your nearest Tidal Wave Auto Spa Search Previous Next Our Washes Graph-X4 + Super Shammy The Tidal Wave Graph-X4 + Super Shammy ® is most advanced wash that helps protect your car from dirt and UV rays with a",
+      "lastSuccessfulCheckAt": "2026-12-28T22:11:12.300Z",
+      "lastFactualVerificationAt": "2026-11-26",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P3",
+      "firstDetectedAt": "2026-12-28",
+      "mostRecentDetectedAt": "2026-12-28",
+      "resolutionStatus": "open"
+    },
+    {
+      "id": "rev_e33950cd07",
+      "providerSlug": "zeffy",
+      "providerName": "Zeffy",
+      "programNames": [
+        "All-in-One Fundraising Platform"
+      ],
+      "sourceUrl": "https://www.zeffy.com/",
+      "affectedAttributes": [
+        "identity.website",
+        "classification",
+        "economics",
+        "programs.all-in-one-fundraising-platform.summary",
+        "programs.all-in-one-fundraising-platform.logistics"
+      ],
+      "reason": "Potential content change detected on official source",
+      "classification": "potential-content-change",
+      "previousObservation": "All-in-one fundraising platform with zero fees. From donations and ticketing to raffles, auctions, and donor management. Used and loved by over 100,000 nonprofits. Donations Donations Ticketing Ticketing Raffles & Lotteries Raffles & Lotteries Donor Management Donor Management Auction Auction Online Store Online Store Peer-to-peer campaigns Peer-to-Peer Camp",
+      "currentObservation": "All-in-one fundraising platform with zero fees. From donations and ticketing to raffles, auctions, and donor management. Used and loved by over 100,000 nonprofits. Donations Donations Ticketing Ticketing Raffles & Lotteries Raffles & Lotteries Donor Management Donor Management Auction Auction Online Store Online Store Peer-to-peer campaigns Peer-to-Peer Camp",
+      "lastSuccessfulCheckAt": "2026-12-28T22:11:12.300Z",
+      "lastFactualVerificationAt": "2026-09-20",
+      "recommendedAction": "Review official source page and confirm whether canonical provider facts changed.",
+      "priority": "P1",
+      "firstDetectedAt": "2026-12-28",
+      "mostRecentDetectedAt": "2026-12-28",
       "resolutionStatus": "open"
     }
   ]
